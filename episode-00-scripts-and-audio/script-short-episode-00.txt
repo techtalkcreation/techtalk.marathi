@@ -1,0 +1,9 @@
+Linux शिकायचं आहे, पण सुरुवात कुठून करायची हे समजत नाहीये? मग ही journey तुमच्यासाठी आहे!
+
+Linux From Zero To Pro या free Marathi series मध्ये आपण अगदी basics पासून सुरुवात करून real-world Linux Server Administration आणि DevOps पर्यंत जाणार आहोत.
+
+आपला प्रवास पाच stages मध्ये असेल. पहिल्या stage मध्ये Linux fundamentals आणि terminal commands. दुसऱ्यात files, users, groups आणि permissions. तिसऱ्यात processes, services, storage आणि networking. चौथ्यात SSH, SELinux, troubleshooting आणि performance monitoring. आणि शेवटच्या stage मध्ये AWS, Docker, automation आणि Prometheus-Grafana monitoring.
+
+आपलं मुख्य practical environment असेल Red Hat Enterprise Linux 9.8. प्रत्येक topic मध्ये concepts सोबत practical examples आणि real server scenarios शिकणार आहोत.
+
+ही series पूर्णपणे free आहे. @techtalk.marathi ला YouTube आणि Instagram वर follow करा आणि पहिला lesson — Linux म्हणजे काय? — नक्की पाहा. चला, Linux शिकायला सुरुवात करूया!
