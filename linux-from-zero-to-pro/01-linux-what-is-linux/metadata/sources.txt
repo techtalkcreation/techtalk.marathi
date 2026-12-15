@@ -1,0 +1,28 @@
+RESEARCH REFERENCES — EPISODE 01: LINUX म्हणजे काय?
+
+OFFICIAL / PRIMARY SOURCES
+1. Linux Kernel — About Linux Kernel
+   https://www.kernel.org/linux.html
+   Used for: Linux kernel description, general capabilities, and clarification that a kernel alone is not the complete distribution a beginner normally installs.
+
+2. Red Hat — What is Linux?
+   https://www.redhat.com/en/topics/linux/what-is-linux
+   Used for: Operating System explanation, kernel + user space + applications, open-source context, and common Linux use cases.
+
+3. Red Hat — What is the Linux kernel?
+   https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel
+   Used for: Kernel role, hardware/process interface, process management, memory management, device drivers and system calls.
+
+4. Red Hat Enterprise Linux 9 — Managing, monitoring, and updating the kernel
+   https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_monitoring_and_updating_the_kernel/
+   Used for: RHEL 9 kernel context and RHEL-specific kernel management background. The episode only gives a light system-identification demo.
+
+5. Debian Installation Guide — What is GNU/Linux?
+   https://www.debian.org/releases/stable/amd64/ch01s02.en.html
+   Used for: Distinguishing the Linux kernel from the broader GNU/Linux operating system environment.
+
+EDITORIAL NOTES
+- Linux is technically the kernel; everyday usage often uses “Linux” as shorthand for a complete Linux-based operating system/distribution.
+- GNU/Linux is a useful technical term for systems combining the Linux kernel with GNU components; not every distribution consists only of GNU software.
+- “Open source” does not mean a system is automatically secure or that all licenses have identical conditions.
+- Command examples are included for RHEL 9.8 context. Actual terminal output must be captured from a real system; no output is fabricated in these deliverables.
