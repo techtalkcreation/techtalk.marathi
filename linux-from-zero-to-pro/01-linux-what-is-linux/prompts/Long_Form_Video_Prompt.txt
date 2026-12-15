@@ -1,0 +1,68 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 01
+TITLE: Linux म्हणजे काय? Complete Introduction
+PREVIOUS COMPLETED: Episode 00 – Your Complete Linux Learning Journey
+STAGE: Stage 1 – Linux Fundamentals (Beginner)
+PRIMARY LAB: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+BRAND: @techtalk.marathi
+DELIVERY: Create a long-form YouTube video production package only. Do NOT render/export an MP4 in this workflow. This prompt is for the creator's external video-production AI/tool.
+
+CORE OBJECTIVE
+Teach a complete beginner what Linux is, distinguish the Linux kernel from a Linux distribution, explain the role of the kernel and open-source model, introduce the history and common use cases, and show a light RHEL 9.8 system-identification demo. Do not drift into Episode 02's OS comparison, Episode 03's distribution survey, Episode 04's full architecture lesson, or Episode 05's installation tutorial. Briefly preview those topics only.
+
+NARRATION SOURCE OF TRUTH
+Use the exact Marathi Devanagari narration supplied alongside this prompt in Long_Form_Script.txt. Do not rewrite, summarize, reorder, translate, or add spoken lines. One narrator only. Technical terms and commands remain in standard English. Synchronize every visual to the spoken narration. Do not add voiceover or dialogue that is absent from the script.
+
+EDITORIAL DURATION AND FORMAT
+Target approximately 10–13 minutes, adjusted to the actual narration pace; do not pad. 16:9 landscape, 1920x1080 preferred (minimum 1280x720), 30 fps, H.264 delivery settings for the external renderer. Keep text legible on mobile. Use clean cuts and meaningful pacing.
+
+VISUAL IDENTITY
+Premium but restrained technology documentary. Dark charcoal / graphite base, warm practical desk lighting, controlled red accent, off-white typography. Clean editorial composition, natural shadows, realistic hardware and real terminal footage. Avoid generic AI cyberpunk, random code walls, floating holograms, excessive neon, fake dashboards, glowing brains, unnecessary lens flares, and decorative 3D. Tux may appear as a small recognizable Linux mascot, not as a childish main character. Keep branding consistent with @techtalk.marathi; do not invent logos or URLs.
+
+SCENE PLAN (TIMINGS ARE GUIDES; FOLLOW THE NARRATION)
+1. 00:00–00:35 — Cold open: close-up of a real workstation booting, a browser and terminal on screen, server rack cutaway. Title reveal “Linux म्हणजे काय?” Promise that the viewer will understand kernel, distribution and real-world uses.
+2. 00:35–01:25 — OS context: simple clean diagram showing User → Operating System → Hardware. Animate CPU, RAM, storage icons only as each is mentioned. Explain OS as a bridge/resource manager.
+3. 01:25–02:35 — Kernel vs distribution: show Linux Kernel as the central layer, then a complete distribution package around it: shell, utilities, libraries, package manager and applications. Use an accurate layered diagram. Label “Kernel” separately from “Distribution”.
+4. 02:35–03:55 — File request example: animate an application requesting a file, system-call boundary, kernel/filesystem/storage interaction, and response. Keep it conceptual and technically accurate; do not imply applications always directly use a single simplistic path.
+5. 03:55–05:05 — Kernel responsibilities: four restrained motion-graphic chapters: Process Management, Memory Management, Device Management, System Calls. Show multiple process cards sharing CPU time, memory allocation visualization, device driver connecting hardware, and safe user-space/kernel-space boundary.
+6. 05:05–06:05 — History: minimal timeline beginning 1991 with Linus Torvalds; show GNU project tools and Linux kernel coming together in a broad ecosystem diagram. Avoid invented historical quotations or fabricated screenshots.
+7. 06:05–07:10 — Open source: show source code review, collaboration and a version-control contribution flow. Explain that permissions depend on the relevant license; do not say all software is automatically free of all conditions or automatically secure.
+8. 07:10–08:20 — Why Linux is used: restrained cards for flexibility, automation, server/cloud ecosystem, customization. Include balanced note: choose OS based on workload, compatibility, support and team skills.
+9. 08:20–09:30 — Real-world use cases: web application stack, cloud virtual machine, container host, networking/embedded device, Android kernel distinction. Do not invent customer logos or adoption statistics.
+10. 09:30–10:50 — RHEL 9.8 practical overview: real screen recording from an actual RHEL 9.8 system if available. Show commands exactly:
+    cat /etc/redhat-release
+    uname -r
+    uname -a
+    hostnamectl
+    Explain that uname -r shows the running kernel release, not the complete RHEL product version. Never fabricate terminal output; if no real capture is available, use a clearly labeled illustrative terminal mockup and do not claim it was executed.
+11. 10:50–11:40 — Common misconceptions: Linux is not only terminal; it is not one single distribution; Linux does not make a system automatically secure; Linux is used by many roles.
+12. 11:40–12:30 — Learning path and recap: kernel vs distribution, core responsibilities, use cases. Tease Episode 02 “Linux vs Windows vs macOS”. End card @techtalk.marathi.
+
+GRAPHICS AND SCREEN RULES
+- Use correct spelling: Linux, Kernel, Distribution, Operating System, Open Source, RHEL 9.8.
+- Commands must be monospaced and character-perfect.
+- Do not show commands not present in the lesson as if they were executed.
+- Never fabricate output, performance numbers, statistics or company examples.
+- Diagrams should be accurate, minimal and labeled in English for technical terms.
+- Avoid overloading screens; one key idea per frame.
+- Captions must match the Marathi narration exactly if captions are included.
+
+AUDIO AND EDITING
+- Narration is primary, clean and centered; no competing dialogue.
+- Use restrained cinematic underscore, low under speech.
+- Use subtle keyboard typing only during terminal shots, soft UI clicks for actual interface interactions, and light whoosh for meaningful section transitions. No random SFX.
+- Do not assume any user SFX library is available. Inspect only if the creator supplies it in the external environment.
+- Keep dialogue intelligible on phone speakers; avoid clipping and abrupt cuts.
+
+THUMBNAIL BRIEF — LONG-FORM
+Create a distinct 16:9 composition. Main headline: “LINUX म्हणजे काय?” Supporting label: “EPISODE 01”. Visual: realistic desktop workstation/terminal on left and a clean three-layer concept graphic on right: User Applications / Linux Kernel / Hardware. Dark charcoal background with controlled red accent and warm practical light. Strong contrast, minimal objects, readable at small size. Do not include long text, fake code, or incorrect Devanagari.
+
+FINAL CHECKS FOR EXTERNAL TOOL
+- Narration exactly matches Long_Form_Script.txt.
+- Episode scope remains “Linux म्हणजे काय? Complete Introduction”.
+- No accidental deep dive into later episodes.
+- RHEL 9.8 is the primary lab.
+- Terminal output is real or explicitly illustrative.
+- No invented statistics, quotes, results or logos.
+- 16:9, 1080p, 30 fps target.
+- Chapters can be finalized from the actual edit; do not pretend guide timestamps are final.
+- Do not claim the MP4 has been rendered in this workflow.
