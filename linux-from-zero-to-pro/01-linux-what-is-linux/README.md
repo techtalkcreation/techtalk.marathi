@@ -9,19 +9,19 @@
 ## Episode objective
 Introduce Linux, distinguish the Linux kernel from a Linux distribution, explain the kernel's core responsibilities, introduce the open-source model and common real-world use cases, and show basic RHEL 9.8 system-identification commands.
 
-## Planned package structure
+## Package contents
 - scripts/Long_Form_Script.txt
 - scripts/Short_Script.txt
 - prompts/Long_Form_Video_Prompt.txt
 - prompts/Short_Video_Prompt.txt
-- thumbnails/youtube-thumbnail.png (16:9)
-- thumbnails/short-cover.png (9:16)
 - metadata/youtube-metadata.txt
 - metadata/instagram-metadata.txt
 - metadata/sources.txt
 
+**Thumbnails are intentionally not uploaded**, as requested.
+
 ## Production status
-The narration, prompts, metadata, source list, and thumbnail assets were generated locally for this episode. This README commit is the only Episode 01 item currently published to this repository; the remaining package files have not yet been uploaded. No MP4 videos or audio tracks were rendered.
+All seven text assets listed above have been committed to the main branch. The README is also committed. Thumbnail image files remain local and are excluded from GitHub. No MP4 videos or audio tracks were rendered.
 
 ## Practical commands shown
 ```bash
