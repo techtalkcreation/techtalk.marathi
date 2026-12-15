@@ -1,6 +1,0 @@
-GitHub push test
-
-This demo file was created by ChatGPT to verify that the connected GitHub account can push commits.
-
-Repository: techtalkcreation/techtalk.marathi
-Branch: main
