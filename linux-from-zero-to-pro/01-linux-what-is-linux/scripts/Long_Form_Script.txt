@@ -1,0 +1,49 @@
+नमस्कार मित्रांनो! TechTalk Marathi च्या Linux From Zero To Pro या complete Marathi learning journey मध्ये तुमचं स्वागत आहे. Episode 00 मध्ये आपण संपूर्ण 36 episodes चा roadmap पाहिला. आता आजपासून actual learning सुरू करणार आहोत. आणि पहिला प्रश्न आहे — Linux म्हणजे नेमकं काय?
+
+आपण laptop किंवा computer सुरू करतो, browser उघडतो, files save करतो, applications वापरतो. या सगळ्या गोष्टींच्या मागे एक महत्त्वाचा software असतो — Operating System. Windows, macOS आणि Linux ही Operating Systems ची उदाहरणं आहेत. Operating System म्हणजे user, applications आणि computer hardware यांच्यामधला दुवा. ती CPU, RAM, storage आणि इतर devices यांचा वापर manage करते आणि applications चालण्यासाठी environment देते.
+
+मग Linux म्हणजे काय? तांत्रिकदृष्ट्या Linux हा एक Operating System Kernel आहे. Kernel हा Operating System चा core भाग असतो. तो hardware resources manage करतो आणि applications ना आवश्यक services पुरवतो. रोजच्या बोलण्यात आपण Linux म्हणतो तेव्हा बहुतेक वेळा Linux kernel सोबत system utilities, libraries, shell, package manager आणि applications असलेली पूर्ण system अभिप्रेत असते. अशा तयार system ला Linux Distribution किंवा Distro म्हणतात. उदाहरणार्थ Red Hat Enterprise Linux, Ubuntu, Debian आणि Fedora.
+
+हे समजण्यासाठी एक सोपं उदाहरण घेऊ. समजा तुमच्या computer मध्ये एक application आहे ज्याला file वाचायची आहे. Application थेट hardware ला नियंत्रित करत नाही. ती Operating System च्या interfaces वापरून request करते. Kernel त्या request नुसार permissions तपासतो, storage device आणि filesystem सोबत काम करतो आणि application ला result परत देतो. म्हणजे Kernel हा applications आणि hardware यांच्यामधला मुख्य व्यवस्थापक आहे.
+
+Kernel नेमकं काय manage करतो? पहिली गोष्ट म्हणजे Process Management. Computer वर एकाच वेळी अनेक programs चालू असतात. Browser, database, web server किंवा background service — या सगळ्यांना CPU time द्यायचा आणि त्यांची execution manage करायची जबाबदारी Kernel ची असते. दुसरी गोष्ट म्हणजे Memory Management. कोणत्या process ला किती memory द्यायची, memory वापर कसा track करायचा आणि processes एकमेकांच्या memory मध्ये अनधिकृतपणे हस्तक्षेप करू नयेत याची काळजी Kernel घेतो. तिसरी गोष्ट म्हणजे Device Management. Storage, network interface, keyboard आणि इतर hardware devices सोबत संवाद साधण्यासाठी Kernel device drivers आणि संबंधित interfaces वापरतो. चौथी गोष्ट म्हणजे System Calls. Applications ना file access, process creation किंवा network communication सारख्या कामांसाठी Kernel कडे विनंती करण्याचा मार्ग System Calls देतात.
+
+आता Linux चा थोडक्यात इतिहास पाहू. 1991 मध्ये Linus Torvalds यांनी Linux Kernel चं development सुरू केलं. सुरुवातीला हा personal project होता; पुढे जगभरातील developers आणि organizations यांच्या योगदानामुळे तो मोठ्या open-source project मध्ये विकसित झाला. GNU Project ने आधीपासूनच compiler, shell आणि अनेक उपयोगी system tools तयार केले होते. Linux Kernel आणि अशा tools च्या एकत्रित वापरातून आज आपण वापरतो त्या अनेक GNU/Linux systems तयार झाल्या. म्हणून technical context मध्ये GNU/Linux हा शब्दही वापरला जातो; मात्र सामान्य वापरात Linux हा शब्द प्रचलित आहे.
+
+Open Source म्हणजे काय? एखाद्या software चा source code उपलब्ध असतो आणि त्याचा license परवानगी देत असेल तर लोक तो code अभ्यासू शकतात, बदल करू शकतात आणि अटींनुसार redistribute करू शकतात. याचा अर्थ प्रत्येक Linux distribution एकसारखी किंवा पूर्णपणे समान नसते असा नाही. वेगवेगळ्या distributions मध्ये default tools, release model, package management, desktop environment आणि support model वेगळे असू शकतात. Open source म्हणजे security आपोआप मिळते असंही नाही. योग्य configuration, updates, permissions आणि monitoring आवश्यकच असतात.
+
+Linux इतका वापरला का जातो? पहिलं कारण म्हणजे Flexibility. Linux desktop, server, cloud, embedded devices आणि अनेक वेगवेगळ्या environments मध्ये वापरता येतो. दुसरं कारण म्हणजे Automation. Shell आणि command-line tools वापरून repetitive कामं scripts ने automate करता येतात. तिसरं कारण म्हणजे Server आणि Cloud ecosystem मधील मोठा वापर. Web servers, databases, containers आणि अनेक cloud workloads Linux environments वर चालतात. चौथं कारण म्हणजे Customization आणि open development model. गरजेनुसार system निवडता आणि configure करता येते. मात्र प्रत्येक use case साठी Linux हाच सर्वोत्तम पर्याय आहे असं नाही; workload, compatibility, support आणि team skills पाहून Operating System निवडली जाते.
+
+चला, आता real-world मध्ये Linux कुठे वापरला जातो ते पाहू. एखाद्या e-commerce website चा विचार करा. तिचं frontend, backend API, database, caching service आणि monitoring components वेगवेगळ्या servers किंवा containers मध्ये चालू शकतात. त्यापैकी अनेक workloads Linux वर असू शकतात. Cloud मध्ये EC2 सारख्या virtual machines वर Linux server चालवता येतो. DevOps मध्ये Docker containers आणि Kubernetes nodes साठी Linux महत्त्वाचा पाया आहे. Networking devices, routers आणि embedded systems मध्येही Linux-based systems आढळतात. Android च्या architecture मध्येही Linux kernel वापरला जातो, पण Android हा सामान्य desktop Linux distribution सारखा नसतो.
+
+या series मध्ये आपण Red Hat Enterprise Linux 9.8 म्हणजे RHEL 9.8 हा आपला primary practical server environment वापरणार आहोत. पुढील episodes मध्ये आपण RHEL शी संबंधित DNF आणि RPM package management, systemd, NetworkManager, firewalld आणि SELinux यांसारख्या गोष्टी योग्य ठिकाणी शिकणार आहोत. आजच्या episode मध्ये मात्र installation किंवा advanced configuration करायची नाही. आजचा उद्देश Linux ची ओळख आणि त्याचा उपयोग समजून घेणे हा आहे.
+
+आता एक छोटा practical overview पाहू. तुमच्याकडे RHEL 9.8 system असेल तर terminal मध्ये खालील commands वापरून basic system information पाहू शकता.
+
+cat /etc/redhat-release
+
+ही command Red Hat Enterprise Linux ची release information दाखवते. Output system वर install असलेल्या release नुसार वेगळा असू शकतो.
+
+uname -r
+
+ही command सध्या चालू असलेल्या Linux Kernel ची release version दाखवते. लक्षात ठेवा, uname -r हे RHEL चं पूर्ण product version दाखवत नाही; ते running kernel release दाखवतं.
+
+uname -a
+
+ही command kernel name, hostname, kernel release, version, machine architecture आणि इतर system information एका ओळीत दाखवते. Output तुमच्या system नुसार बदलतो.
+
+hostnamectl
+
+ही command hostname आणि operating system संबंधित माहिती दाखवू शकते. System configuration नुसार दिसणारे fields बदलू शकतात.
+
+या commands फक्त माहिती वाचतात; त्या system configuration बदलत नाहीत. या episode मध्ये आपण त्यांचा उपयोग फक्त ओळख करून घेण्यासाठी करतोय. पुढे terminal आणि essential commands साठी स्वतंत्र episodes असतील.
+
+Linux शिकताना सुरुवातीला काही गैरसमज होऊ शकतात. पहिला गैरसमज — Linux म्हणजे फक्त black screen आणि commands. प्रत्यक्षात अनेक distributions मध्ये graphical desktop environments असतात. दुसरा गैरसमज — Linux म्हणजे एकच operating system किंवा एकच version. प्रत्यक्षात अनेक distributions आणि त्यांच्या वेगवेगळ्या releases असतात. तिसरा गैरसमज — Linux वापरला की server आपोआप secure होतो. तसं नाही; security ही योग्य configuration, updates, access control आणि monitoring वर अवलंबून असते. चौथा गैरसमज — Linux फक्त programmers साठी आहे. Linux चा वापर developers, system administrators, cloud engineers, DevOps teams, researchers आणि सामान्य desktop users अशा अनेक लोकांकडून केला जातो.
+
+जर तुम्ही Linux शिकायला सुरुवात करत असाल, तर लगेच advanced commands पाठ करण्याची गरज नाही. आधी Operating System, Kernel आणि Distribution यांच्यातला फरक समजून घ्या. मग terminal वापरायला शिका. त्यानंतर files, directories, users, permissions, packages, services, storage, networking आणि security या गोष्टी क्रमाने शिकू. हाच या 36-episode journey चा उद्देश आहे — अगदी basics पासून real-world Linux System Administration आणि DevOps पर्यंत.
+
+तर आजच्या episode मधून तीन गोष्टी लक्षात ठेवा. Linux हा Kernel आहे जो hardware resources आणि processes manage करतो. Linux Distribution म्हणजे Kernel सोबत आवश्यक tools आणि software एकत्र करून तयार केलेली usable system. आणि Linux चा वापर desktop पासून servers, cloud, containers आणि embedded systems पर्यंत अनेक ठिकाणी होतो.
+
+पुढच्या Episode 02 मध्ये आपण Linux vs Windows vs macOS यांची practical आणि technical comparison करणार आहोत. कोणत्या use case साठी कोणती Operating System योग्य ठरू शकते, त्यांचे फायदे आणि मर्यादा काय आहेत, हे समजून घेऊ.
+
+हा episode उपयोगी वाटला असेल तर video like करा, तुमचे प्रश्न comments मध्ये विचारा आणि @techtalk.marathi ला YouTube आणि Instagram दोन्हीकडे follow करा. Linux From Zero To Pro ही complete learning series मोफत आहे. भेटूया पुढच्या episode मध्ये. तोपर्यंत शिकत राहा, प्रयोग करत राहा आणि technology मध्ये पुढे जात राहा!
