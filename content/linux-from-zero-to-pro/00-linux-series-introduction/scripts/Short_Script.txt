@@ -1,0 +1,14 @@
+EPISODE 00 — SHORT SCRIPT
+Target duration: 60–80 seconds
+Use for the identical YouTube Short and Instagram Reel.
+Brand CTA: @techtalk.marathi
+
+Linux शिकायचं आहे, पण सुरुवात कुठून करायची हेच समजत नाहीये? मग ही complete learning journey तुमच्यासाठी आहे.
+
+Linux From Zero To Pro या Marathi series मध्ये आपण अगदी fundamentals पासून सुरुवात करून real-world Linux System Administration आणि DevOps पर्यंत जाणार आहोत.
+
+या प्रवासात असतील 36 core episodes आणि 5 learning stages. पहिल्या stage मध्ये Linux basics, distributions, architecture आणि terminal शिकू. दुसऱ्या stage मध्ये files, users, permissions आणि shell scripting. तिसऱ्या stage मध्ये processes, services, storage, networking आणि firewall. चौथ्या stage मध्ये SSH, SELinux, troubleshooting आणि performance monitoring. आणि शेवटच्या stage मध्ये AWS, Docker, automation, Prometheus आणि Grafana.
+
+आपलं primary practical lab असेल RHEL 9.8. ही पूर्ण series beginner-friendly, practical आणि 100% free असेल.
+
+ही journey क्रमाने शिकायची असेल, तर YouTube वर Linux From Zero To Pro ची complete series follow करा. Full roadmap साठी Episode 00 पाहा आणि पुढच्या lesson साठी channel subscribe करा. अशाच Marathi technology content साठी @techtalk.marathi ला follow करा.
