@@ -1,0 +1,9 @@
+Linux म्हणजे फक्त commands असलेली black screen नाही! Linux हा Kernel आहे — म्हणजे computer च्या hardware आणि applications मधला मुख्य व्यवस्थापक. तो CPU, RAM, storage आणि devices यांचा वापर manage करतो.
+
+पण आपण जेव्हा Ubuntu किंवा Red Hat Enterprise Linux वापरतो, तेव्हा ती पूर्ण Linux Distribution असते. त्यात Linux Kernel सोबत shell, system tools, libraries आणि applications असतात.
+
+उदाहरणार्थ, एखादा web server request handle करतो, तेव्हा त्यामागे चालणाऱ्या processes ना CPU time आणि memory manage करण्याचं काम Kernel करतो.
+
+म्हणजे लक्षात ठेवा: Linux म्हणजे Kernel, आणि Distribution म्हणजे Kernel सोबत वापरण्यास तयार केलेली complete system.
+
+याचा history, features आणि real-world use cases समजून घ्यायचे असतील तर YouTube वर Episode 01 चा full video पाहा. अशाच Marathi technology learning साठी @techtalk.marathi ला follow करा!
