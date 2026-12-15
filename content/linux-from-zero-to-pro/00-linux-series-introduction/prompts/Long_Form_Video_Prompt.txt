@@ -1,0 +1,75 @@
+LINUX FROM ZERO TO PRO — EPISODE 00
+Your Complete Linux Learning Journey
+Long-form YouTube video production prompt
+
+FORMAT
+- Landscape 16:9, 1920x1080 preferred.
+- 25 or 30 FPS; H.264 MP4 export.
+- Marathi narration in Devanagari; preserve English technical terms.
+- Brand: @techtalk.marathi.
+- Series positioning: Beginner to Advanced, Practical Learning, Marathi, Industry Focused, 100% FREE.
+
+NON-NEGOTIABLE WORKFLOW
+1. Use the supplied Long_Form_Script.txt as the only narration source. Do not rewrite, shorten, reorder or add spoken lines.
+2. The creator supplies/generates the final Marathi voiceover separately. Use that approved audio as the primary audio; do not create alternate narration.
+3. Create the video production output only. Do not publish automatically.
+4. Do not create a separate Instagram version.
+5. Do not fabricate terminal output, benchmarks, screenshots, logos or technical claims.
+6. Keep visuals simple, aesthetic, modern and human-directed. Avoid generic AI imagery, excessive neon, floating holograms, meaningless code walls and fake dashboards.
+7. Use restrained background music and subtle synchronized sound effects under the approved voiceover.
+
+VISUAL IDENTITY
+Dark charcoal/deep navy base, restrained Linux-green accents and warm neutral highlights. Use authentic laptop and terminal footage, clean editorial typography, simple roadmap diagrams and realistic server-room details. Tux may appear as a small Linux visual cue; do not invent an official series logo. Keep typography consistent, legible on mobile and correctly spelled.
+
+STORYBOARD
+Timings below are editorial estimates. Synchronize final cuts to the actual approved voiceover, not fixed timestamps.
+
+SCENE 1 — THE BEGINNER'S QUESTION
+Open on a laptop terminal with a blinking cursor. Cut to a learner looking at the terminal, then transition from desktop usage to a Linux server. On-screen hook: “Linux शिकायचंय… सुरुवात कुठून?” Establish that beginners and people moving toward System Administration, Cloud and DevOps are welcome.
+
+SCENE 2 — SERIES REVEAL
+Reveal “LINUX FROM ZERO TO PRO” and “A Complete Marathi Linux Learning Journey”. Animate a clean route from ZERO to PRO. Show “Episode 00 | 36 Core Episodes | 5 Learning Stages”.
+
+SCENE 3 — STAGE 1: LINUX FUNDAMENTALS (EPISODES 01–08)
+Visual path: Linux basics → OS comparison → distributions → Kernel/Shell/Hardware → lab setup → terminal → essential commands → filesystem. Use authentic terminal close-ups and clean diagrams.
+
+SCENE 4 — STAGE 2: LINUX CORE ADMINISTRATION (EPISODES 09–16)
+Show files and directories, user/group concepts, permission bits, package management and a Bash script being edited. Only show real and correctly typed terminal commands.
+
+SCENE 5 — STAGE 3: LINUX SYSTEM ADMINISTRATION (EPISODES 17–24)
+Show a realistic server environment. Visualize processes, systemd services, boot sequence, logs, disks, PV→VG→LV, network routes and firewall boundaries using accurate simplified diagrams.
+
+SCENE 6 — STAGE 4: ADVANCED LINUX AND SERVER MANAGEMENT (EPISODES 25–30)
+Show secure SSH access, mounted storage, shared folders, SELinux policy concepts, a troubleshooting checklist and performance graphs.
+
+SCENE 7 — STAGE 5: LINUX IN REAL-WORLD DEVOPS (EPISODES 31–36)
+Show AWS EC2 Linux, server-hardening concepts, Docker containers, Bash automation, Prometheus metrics, Grafana dashboards and an integrated project map.
+
+SCENE 8 — PRACTICAL ENVIRONMENT
+Show an authentic RHEL 9.8 terminal and callouts for DNF/RPM, systemd, NetworkManager/nmcli, firewalld and SELinux. Clearly distinguish Episode 05's Ubuntu installation on VirtualBox/VMware from the ongoing RHEL 9.8 lab. Never present Ubuntu-specific commands as RHEL commands.
+
+SCENE 9 — LEARNING OUTCOMES AND PUBLISHING
+Show a clean grid: understand Linux, manage a Linux machine, administer servers, troubleshoot, secure and monitor, connect Linux with DevOps. Show one long-form YouTube lesson plus one 60–80-second Short shared on YouTube Shorts and Instagram Reels. State that the series is free.
+
+SCENE 10 — CTA AND NEXT EPISODE
+Return to the laptop and roadmap. Display “Next: Episode 01 — Linux म्हणजे काय?” and “@techtalk.marathi”. End with a concise, confident card.
+
+AUDIO AND EDITING
+- Synchronize every stage transition to the supplied narration.
+- Use low-volume cinematic ambient music and restrained UI clicks/transition sounds only when motivated by on-screen actions.
+- Keep speech clear; do not mask Marathi consonants.
+- Add accurate Marathi Devanagari captions, retaining standard English technical terms.
+- Avoid filler shots and abrupt transitions.
+
+TECHNICAL ACCURACY
+- Stage ranges must be exact: 01–08, 09–16, 17–24, 25–30, 31–36.
+- Episode 00 is the introduction and is not counted among the 36 core lessons.
+- RHEL 9.8 is the primary practical server environment.
+- Episode 05 separately covers Ubuntu installation on VirtualBox/VMware.
+- Do not invent episode titles or imply that watching alone guarantees professional competency.
+
+FINAL QUALITY CHECK
+Confirm complete narration coverage, correct stage names/ranges, accurate Marathi captions, readable safe margins, voice/music balance and visual continuity. Export one 16:9 H.264 MP4 for YouTube. Do not create an Instagram-specific long-form edit. Do not claim a render exists until the external tool has rendered and verified it.
+
+THUMBNAIL BRIEF
+Landscape 16:9 YouTube thumbnail. Simple, aesthetic, attractive and clean. Dark navy/charcoal background, restrained Linux-green accent, strong readable headline “Your Complete Linux Learning Journey”, “EPISODE 00”, small terminal/Tux visual cue, no clutter, no fake badges or extra text. Keep important text away from edges.
