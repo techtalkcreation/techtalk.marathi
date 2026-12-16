@@ -41,7 +41,7 @@ AUDIO
 Use the supplied narration as the only voice track. Light rhythmic background music under speech. Subtle terminal typing at the opening, one restrained transition whoosh, and a soft UI click when the kernel/distribution labels appear. Do not let SFX cover narration. Do not assume any audio asset exists unless supplied and verified.
 
 TECHNICAL DELIVERY
-9:16 vertical, 1080x1920, 30 fps. Keep all important text and subject matter within platform-safe areas. H.264 MP4 export is for the external tool only. Captions, if included, must match the narration exactly. No black padding, no watermark, no separate Instagram version.
+9:16 vertical, 1080x1920, 30 fps. Keep all important text and subject matter within platform-safe areas. H.264 MP4 export is for the external tool only. NO subtitles or captions: disable burned-in subtitles, closed captions, auto-captions, transcript overlays, karaoke text, and lower-thirds that reproduce the spoken narration. Do not display the narration as text. Minimal technical labels, diagram labels, and the short hook/title are allowed only as instructional graphics, never as subtitles. No black padding, no watermark, no separate Instagram version.
 
 QUALITY CHECK
 Verify final duration is 60–80 seconds; narration is complete and synchronized; the kernel/distribution distinction is correct; no invented command output or statistics; Marathi spelling is correct; CTA uses @techtalk.marathi; same file is suitable for both platforms. Do not claim a rendered file exists in this workflow.
