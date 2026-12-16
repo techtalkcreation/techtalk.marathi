@@ -1,0 +1,100 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 02
+TOPIC: Linux vs Windows vs macOS
+BRAND: @techtalk.marathi
+PREVIOUS EPISODE: 01 — Linux म्हणजे काय?
+NEXT EPISODE: 03 — Linux Distributions Explained – Ubuntu, Debian, Fedora, RHEL, Kali
+
+IMPORTANT CREATOR REQUIREMENTS
+- Create production assets/prompts only; do not render or claim to render the final video unless explicitly asked.
+- Do NOT generate any thumbnail or cover image.
+- Do NOT add subtitles, closed captions, karaoke text, or burned-in transcription of narration at any point.
+- Do not display spoken narration as text on screen.
+- Real UI labels, terminal commands, product names and short technical diagram labels may appear only when needed to explain the visual. Keep them accurate and minimal.
+- Spoken narration is supplied separately in Long_Form_Script.txt. Use that narration verbatim; do not rewrite, shorten, translate or improvise.
+- Spoken language: natural Marathi in Devanagari, single narrator. Keep standard technical terms in English.
+- One long-form YouTube video only. No separate extra videos.
+- Do not invent benchmarks, market-share statistics, or claims that one OS is universally faster or more secure.
+
+DELIVERABLE
+Create a polished, cinematic, technically accurate long-form video for Episode 02. Target approximately 9–12 minutes, adjusting only to the supplied narration pace. 16:9 landscape, 1920x1080 preferred, 30 fps, H.264 MP4. Maintain clear voice-first mixing and professional sound design.
+
+CREATIVE DIRECTION
+Premium technology documentary, modern editorial design, restrained motion graphics, authentic devices and real operating-system interfaces. Use a calm dark-neutral base with distinct but restrained visual identities for each platform. Avoid generic cyberpunk imagery, random code walls, glowing brains, meaningless holograms, excessive neon, fake interfaces, distorted hardware, and decorative effects that do not teach.
+
+SCENE-BY-SCENE VISUAL PLAN
+1. Opening comparison (0:00–0:40)
+   - Cinematic close-ups of a Windows PC, a Mac and a Linux workstation/server.
+   - Three environments appear side-by-side; use authentic UI footage or faithful recreated interfaces.
+   - Establish the question: which OS fits which task? No subtitle or narration text.
+
+2. Operating system concept (0:40–1:30)
+   - Clean layered animation: user → applications → operating system → hardware.
+   - Show CPU, memory, storage and devices being coordinated.
+   - Explain that all three perform core OS responsibilities.
+
+3. Windows overview (1:30–2:40)
+   - Authentic Windows desktop, Start Menu, File Explorer and Settings.
+   - Show a Windows path such as C:\Users\Name\Documents in a technical callout.
+   - Show PowerShell and Command Prompt briefly.
+   - Do not imply Windows lacks CLI or server capabilities.
+
+4. Linux overview (2:40–4:00)
+   - Show a Linux distribution desktop and a real terminal.
+   - Animate the distro composition: Linux kernel + system tools + libraries + desktop + package manager + apps.
+   - Use accurate examples: Ubuntu, Debian, Fedora, RHEL.
+   - Show terminal commands uname -a, pwd, ls as authentic command visuals; do not fabricate output.
+   - Use server racks, cloud infrastructure and containers as real use-case visuals.
+
+5. macOS overview (4:00–5:00)
+   - Authentic Mac hardware and macOS interface: Finder, Dock, Terminal.
+   - A restrained architecture diagram showing Darwin and XNU, with Mach and BSD foundations.
+   - State visually that macOS and Linux are not the same OS, even though they share Unix-style command-line concepts.
+
+6. Comparison dimensions (5:00–7:30)
+   - Create clean, legible comparison graphics for licensing/source model, hardware ecosystem, application compatibility, software installation/update tools, administration and automation.
+   - Do not use absolute rankings or unsupported percentages.
+   - Distinguish Linux kernel open source from the fact that distributions bundle components under different licenses.
+   - Show Windows proprietary, macOS proprietary overall with some open-source components.
+
+7. Company scenario (7:30–8:40)
+   - Visualize a company environment: Windows employee laptops, Mac creative workstation, Linux cloud/server infrastructure.
+   - Show one company using all three for different roles.
+   - Cloud/server footage must not suggest Linux is the only possible server OS.
+
+8. Misconceptions and summary (8:40–end)
+   - Show performance and security as outcomes affected by configuration, workload, updates, hardware and user behavior.
+   - Close with a concise three-way visual summary and transition to Episode 03 on Linux distributions.
+
+EDITING AND MOTION
+- Use clear visual hierarchy and restrained kinetic elements.
+- Cut to the relevant OS interface when it is mentioned.
+- Use split-screen only for direct comparisons.
+- Use smooth camera movement, subtle parallax and purposeful transitions.
+- Keep all visual text limited to actual interface content, commands, and concise technical labels. Absolutely no subtitles/captions or narration transcription.
+- Avoid static slides; every graphic should clarify a comparison or process.
+- No thumbnail, no cover, no end-screen thumbnail composition.
+
+AUDIO
+- One narrator only.
+- Narration must remain clearly intelligible and take priority.
+- Use subtle technology documentary background music, low under narration.
+- Add restrained UI clicks, soft transitions and low-impact whooshes only when synchronized to visible actions.
+- Do not use copyrighted commercial music.
+- No unnecessary sound effects or loud impacts.
+
+TECHNICAL ACCURACY CHECK
+- Linux technically refers to the kernel; everyday usage often refers to a distribution.
+- Windows is based on the Windows NT family and is proprietary overall.
+- macOS is based on Darwin and uses the XNU kernel; macOS is UNIX-certified.
+- Linux distributions are Unix-like, but do not call Linux itself UNIX-certified.
+- Do not claim Linux, Windows or macOS is always fastest or safest.
+- Do not claim all Linux software is free.
+- Do not claim macOS and Linux are identical because both provide Unix-style shells.
+- Keep the RHEL 9.8 environment as the continuing practical Linux lab for this series; this comparison episode does not require a RHEL terminal lab.
+
+FINAL QC
+- Check the complete video against the supplied narration, from beginning to end.
+- Confirm no subtitles, captions, or burned-in narration text appear.
+- Verify every OS interface and technical diagram.
+- Confirm voice/music balance, clean cuts, consistent grade and 16:9 export.
+- Report only assets actually created and checks actually performed.
