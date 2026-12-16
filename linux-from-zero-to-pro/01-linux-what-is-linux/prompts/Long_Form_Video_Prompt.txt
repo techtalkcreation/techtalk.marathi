@@ -44,7 +44,7 @@ GRAPHICS AND SCREEN RULES
 - Never fabricate output, performance numbers, statistics or company examples.
 - Diagrams should be accurate, minimal and labeled in English for technical terms.
 - Avoid overloading screens; one key idea per frame.
-- Captions must match the Marathi narration exactly if captions are included.
+- NO subtitles or captions in the video: disable burned-in subtitles, closed captions, auto-captions, transcript overlays, karaoke text, and lower-thirds that reproduce the spoken narration. Do not display the narration as text. Minimal technical labels, diagram labels, command text, and the episode title are allowed only when they teach or identify a visual element; they must not function as subtitles.
 
 AUDIO AND EDITING
 - Narration is primary, clean and centered; no competing dialogue.
