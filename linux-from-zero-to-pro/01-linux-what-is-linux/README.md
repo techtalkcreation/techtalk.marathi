@@ -18,10 +18,10 @@ Introduce Linux, distinguish the Linux kernel from a Linux distribution, explain
 - metadata/instagram-metadata.txt
 - metadata/sources.txt
 
-**Thumbnails are intentionally not uploaded**, as requested.
+**Thumbnails:** Two PNG thumbnail assets are present in `thumbnails/` (one landscape YouTube thumbnail and one portrait Short/Reel cover). Verify their pixel dimensions before publishing.
 
 ## Production status
-All seven text assets listed above have been committed to the main branch. The README is also committed. Thumbnail image files remain local and are excluded from GitHub. No MP4 videos or audio tracks were rendered.
+The seven text assets listed above and this README are committed to the `main` branch. Two thumbnail PNG files and two narration audio files are also present in their respective folders. No MP4 video render is included in this episode folder. Audio files and thumbnails have not been independently listened to or visually/dimension-checked in this update.
 
 ## Practical commands shown
 ```bash
