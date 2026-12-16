@@ -1,0 +1,60 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 02 SHORT
+TOPIC: Linux vs Windows vs macOS
+BRAND: @techtalk.marathi
+FORMAT: One vertical short, 9:16, 1080x1920, 30 fps.
+DURATION: 60–80 seconds; target 70 seconds.
+DISTRIBUTION: Publish this exact same finished video to YouTube Shorts and Instagram Reels. Do not make a second edit.
+
+NON-NEGOTIABLE CREATOR RULES
+- Do NOT generate a thumbnail or cover.
+- Do NOT add subtitles, captions, closed captions, karaoke text, or burned-in narration transcription.
+- Do not show spoken narration as on-screen text.
+- Authentic OS UI, product names and minimal technical labels may appear only where necessary; do not turn them into subtitles.
+- Use the supplied Short_Script.txt narration verbatim. Do not rewrite or add dialogue.
+- Single Marathi narrator; standard technical terms remain in English.
+
+VISUAL STYLE
+Clean, premium, human-art-directed technology reel. Authentic computer hardware and credible operating-system interfaces. Restrained transitions, sharp cuts, subtle camera movement and purposeful motion graphics. Avoid generic AI sci-fi visuals, excessive neon, fake UI, random code walls and clutter.
+
+TIMED VISUAL PLAN
+0–5 sec:
+- Fast cinematic reveal: Windows PC, Mac and Linux workstation in three distinct frames.
+- Spoken hook is the opening question. No text transcription.
+
+5–20 sec:
+- Windows desktop and real File Explorer / business application imagery.
+- MacBook with macOS desktop and Terminal.
+- Use visual contrast, not labels that repeat the narration.
+
+20–42 sec:
+- Linux desktop transitions into a real terminal and server/cloud infrastructure.
+- Brief architecture animation: kernel at the center, with tools and applications around it.
+- If distro names appear, spell exactly: Ubuntu, Debian, Fedora, RHEL.
+
+42–58 sec:
+- Split screen showing Windows laptop, Mac workstation and Linux server infrastructure.
+- Visualize that each OS serves different needs; do not create a winner podium.
+
+58–70 sec:
+- End on a confident three-platform composition, then a clean brand sign-off using @techtalk.marathi.
+- Natural CTA in narration points to the full YouTube Episode 02.
+
+AUDIO
+- Narration first and clearly audible on phone speakers.
+- Subtle background beat, ducked under speech.
+- Use small transition whooshes and UI sounds only when synchronized with actual visual movement.
+- No loud impacts, no copyrighted music.
+
+TECHNICAL ACCURACY
+- Linux technically refers to the kernel; distributions package it with tools and applications.
+- macOS has a Unix-based foundation but is not the same OS as Linux.
+- Windows is proprietary overall.
+- Avoid claims that one OS is universally faster, safer or better.
+
+EXPORT AND QC
+- 9:16 vertical, 1080x1920, 30 fps, H.264 MP4.
+- Match edits to the exact supplied narration.
+- Confirm final duration is between 60 and 80 seconds.
+- Confirm no subtitles, captions or narration transcription appear.
+- Confirm the same short is suitable for both platforms.
+- Do not create any thumbnail, cover image or additional video.
