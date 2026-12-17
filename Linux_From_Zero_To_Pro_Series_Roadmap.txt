@@ -1,0 +1,368 @@
+LINUX FROM ZERO TO PRO A COMPLETE MARATHI LINUX LEARNING JOURNEY SERIES
+ROADMAP AND CONTINUITY FILE
+
+PURPOSE Add this TXT file to the same ChatGPT Project that contains the
+Marathi Technology Content Master Prompt. In every new chat, provide the
+last completed topic or episode. The assistant must use this roadmap
+together with the Master Prompt to identify and create the next episode
+package.
+
+============================================================ 1. SERIES
+IDENTITY ============================================================
+
+Series name: LINUX FROM ZERO TO PRO Subtitle: A Complete Marathi Linux
+Learning Journey
+
+Description: Learn Linux from the fundamentals to real-world Linux
+System Administration, Server Management and DevOps.
+
+Positioning: - Beginner to Advanced - Practical Learning - Marathi -
+Industry Focused - 100% FREE learning series
+
+Structure: - 36 core learning episodes. - 5 learning stages. - 1
+connected learning journey. - Episode 00 is the series introduction and
+complete roadmap. It is not counted among the 36 core episodes. -
+Episodes 01–36 are the actual lessons.
+
+PRIMARY PRACTICAL ENVIRONMENT: RED HAT ENTERPRISE LINUX 9.8 (RHEL 9.8)
+
+Use RHEL 9.8 as the primary teaching, server administration and
+practical demonstration environment throughout the series. Use
+RHEL-specific tools and commands where appropriate, including DNF/RPM,
+systemd, NetworkManager/nmcli, firewalld and SELinux.
+
+EPISODE 05 ENVIRONMENT CLARIFICATION: The supplied episode title
+mentions Ubuntu installation on VirtualBox/VMware. Preserve the episode
+topic as listed. However, keep RHEL 9.8 as the main ongoing series
+server and practical environment. Clearly distinguish any
+Ubuntu-specific installation demonstration from the RHEL 9.8 lab. Never
+present Ubuntu-specific commands or behavior as RHEL behavior.
+
+============================================================ 2. COMPLETE
+LEARNING JOURNEY – FIVE STAGES
+============================================================
+
+STAGE 1 – LINUX FUNDAMENTALS Level: Beginner Episodes: 01–08 Goal:
+Understand Linux, its architecture and basic terminal operations.
+
+Topics: - What Linux is and why it is used. - Differences between Linux,
+Windows and macOS. - Linux distributions and their use cases. - Linux
+architecture: Kernel, Shell and Hardware. - Linux installation and lab
+setup. - Linux Terminal and Shell. - Essential Linux commands. - Linux
+filesystem hierarchy.
+
+Expected outcome: Understand Linux fundamentals, recognize its main
+components, and become comfortable using the terminal and basic
+commands.
+
+STAGE 2 – LINUX CORE ADMINISTRATION Level: Beginner to Intermediate
+Episodes: 09–16 Goal: Learn how to manage users, files, permissions and
+software.
+
+Topics: - File and directory management. - File viewing and editing. -
+Users and groups. - File permissions and ownership. - Special
+permissions. - Package management. - Environment variables. - Shell
+scripting fundamentals.
+
+Expected outcome: Manage files, directories, users, groups, permissions,
+software packages and basic shell scripts on a Linux system.
+
+STAGE 3 – LINUX SYSTEM ADMINISTRATION Level: Intermediate Episodes:
+17–24 Goal: Understand how Linux servers operate internally.
+
+Topics: - Processes and process management. - Services and systemd. -
+Linux boot process. - Logs and log management. - Disk management. -
+Logical Volume Manager (LVM). - Linux networking. - Linux firewall and
+ports.
+
+Expected outcome: Understand and administer core Linux server
+components, including processes, services, logs, storage and networking.
+
+STAGE 4 – ADVANCED LINUX AND SERVER MANAGEMENT Level: Advanced Episodes:
+25–30 Goal: Prepare viewers for real-world Linux System Administrator
+responsibilities.
+
+Topics: - SSH and remote administration. - Mounting, fstab and swap. -
+NFS and Samba. - SELinux. - Real-world troubleshooting. - Performance
+monitoring.
+
+Expected outcome: Perform practical remote administration, manage
+storage and file sharing, understand Linux security, troubleshoot issues
+and monitor server performance.
+
+STAGE 5 – LINUX IN REAL-WORLD DEVOPS Level: Professional / DevOps
+Episodes: 31–36 Goal: Connect Linux knowledge with cloud infrastructure
+and DevOps engineering.
+
+Topics: - Linux server setup on AWS EC2. - Linux server hardening and
+security. - Docker and containers on Linux. - Linux automation. -
+Prometheus and Grafana monitoring. - Real-world Linux server
+administration project.
+
+Expected outcome: Apply Linux knowledge in cloud, container, automation
+and monitoring workflows, and complete an integrated practical server
+administration project.
+
+============================================================ 3. COMPLETE
+EPISODE INDEX – FIXED NUMBERING
+============================================================
+
+STAGE 1 – LINUX FUNDAMENTALS (BEGINNER)
+
+Episode 01 – Linux म्हणजे काय? Complete Introduction Episode 02 – Linux vs
+Windows vs macOS Episode 03 – Linux Distributions Explained – Ubuntu,
+Debian, Fedora, RHEL, Kali Episode 04 – Linux Architecture – Kernel,
+Shell and Hardware Episode 05 – Linux Installation – Ubuntu on
+VirtualBox / VMware Episode 06 – Linux Terminal and Shell Explained
+Episode 07 – Essential Linux Commands – pwd, ls, cd, mkdir, touch
+Episode 08 – Linux File System Hierarchy – /, /etc, /var, /home, /usr
+
+Stage 1 continuity: Episode 01 introduces Linux. Episode 02 compares
+operating systems. Episode 03 explains distributions. Episode 04
+explains internal architecture. Episode 05 introduces installation and
+the lab environment. Episodes 06–08 progressively teach terminal usage,
+essential commands and filesystem structure.
+
+STAGE 2 – LINUX CORE ADMINISTRATION (BEGINNER TO INTERMEDIATE)
+
+Episode 09 – Linux File and Directory Management Episode 10 – Linux File
+Viewing and Editing – cat, less, head, tail, nano, vim Episode 11 –
+Linux Users and Groups Management Episode 12 – Linux File Permissions –
+chmod, chown, chgrp Episode 13 – Linux Special Permissions – SUID, SGID,
+Sticky Bit Episode 14 – Linux Package Management – APT, DNF, RPM Episode
+15 – Linux Environment Variables – PATH, HOME, export Episode 16 – Linux
+Shell Scripting Fundamentals
+
+Stage 2 continuity: Once viewers understand commands and the filesystem,
+they learn to administer a Linux machine used by multiple users. Reuse
+commands from Stage 1 rather than teaching them again unnecessarily.
+
+STAGE 3 – LINUX SYSTEM ADMINISTRATION (INTERMEDIATE)
+
+Episode 17 – Linux Processes and Process Management Episode 18 – Linux
+Services and systemd – systemctl Episode 19 – Linux Boot Process – BIOS,
+GRUB, Kernel, systemd Episode 20 – Linux Logs and Log Management –
+journalctl, /var/log Episode 21 – Linux Disk Management – lsblk, fdisk,
+df, du Episode 22 – Linux LVM – PV, VG, LV Explained Episode 23 – Linux
+Networking – IP, DNS, Gateway, Routing Episode 24 – Linux Firewall –
+firewalld, iptables and ports
+
+Stage 3 continuity: Viewers move from managing individual commands and
+system resources to understanding the complete lifecycle and operation
+of a Linux server.
+
+STAGE 4 – ADVANCED LINUX AND SERVER MANAGEMENT (ADVANCED)
+
+Episode 25 – SSH – Remote Linux Server Management Episode 26 – Linux
+Storage – Mount, fstab and Swap Episode 27 – NFS and Samba – Network
+File Sharing Episode 28 – SELinux – Linux Security Explained Episode 29
+– Linux Troubleshooting – Real Server Problems Episode 30 – Linux
+Performance Monitoring – top, htop, vmstat, iostat
+
+Stage 4 continuity: This stage develops practical server administration
+skills, including remote access, storage, file sharing, security,
+troubleshooting and performance monitoring.
+
+STAGE 5 – LINUX IN REAL-WORLD DEVOPS (PROFESSIONAL / DEVOPS)
+
+Episode 31 – Linux Server Setup on AWS EC2 Episode 32 – Linux Server
+Hardening and Security Best Practices Episode 33 – Docker on Linux –
+Containers and Runtime Episode 34 – Linux Automation with Bash Shell
+Scripts Episode 35 – Linux Monitoring with Prometheus and Grafana
+Episode 36 – Real-World Linux Server Administration Project
+
+Final project: Set up and administer a Linux server with SSH, users,
+permissions, storage, firewall, monitoring and Docker deployment. The
+final project must combine concepts taught in earlier episodes. Do not
+introduce major unexplained dependencies at the final stage.
+
+============================================================ 4.
+RECOMMENDED LEARNING AND PUBLISHING ROADMAP
+============================================================
+
+The order matters. Do not jump directly into Docker or AWS before
+viewers understand Linux fundamentals.
+
+1.  Understand Linux – Episodes 01–08 Know what Linux is and how to use
+    the terminal.
+
+2.  Manage Linux – Episodes 09–16 Files, users, permissions, packages
+    and scripting.
+
+3.  Administer Linux – Episodes 17–24 Processes, services, storage,
+    networking and firewalls.
+
+4.  Master Linux Servers – Episodes 25–30 Remote access, security,
+    troubleshooting and monitoring.
+
+5.  Apply Linux in DevOps – Episodes 31–36 AWS, Docker, automation and a
+    production-style project.
+
+PUBLISHING STRATEGY: - Publish Episode 00 first as the complete series
+introduction. - Publish each core episode as its own separate long-form
+YouTube video. - Create one 60–80-second Short for each core episode. -
+Publish the same Short to YouTube Shorts and Instagram Reels. Do not
+create a separate Instagram edit or narration. - Organize the individual
+lessons into five YouTube playlists, one for each stage. - After
+completing a stage, optionally create one compilation video containing
+that stage’s episodes. - After all 36 lessons are complete, optionally
+create one complete Linux course compilation. - Compilation videos are
+additional content. They do not replace the individual episodes.
+
+============================================================ 5.
+CONTINUITY RULES FOR ALL FUTURE CHATS
+============================================================
+
+These rules are mandatory.
+
+1.  Every episode has a permanent episode number from 01 to 36.
+2.  Episode 00 is the introduction and is not part of the 36 core
+    lessons.
+3.  Never change, reuse or skip an episode number.
+4.  Never create an episode that duplicates a topic already completed.
+5.  When the user gives the previously completed topic or episode,
+    identify the next episode in this fixed roadmap.
+6.  If the user says Episode 00 is completed, the next episode is
+    Episode 01.
+7.  If the user gives Episode 01 as the previous topic, create Episode
+    02.
+8.  If the user gives Episode 08 as the previous topic, create Episode
+    09.
+9.  If the user gives Episode 16 as the previous topic, create Episode
+    17.
+10. If the user gives Episode 24 as the previous topic, create Episode
+    25.
+11. If the user gives Episode 30 as the previous topic, create Episode
+    31.
+12. If the user gives Episode 36 as the previous topic, the core series
+    is complete. Do not invent Episode 37. Offer a stage compilation or
+    complete-course compilation if requested.
+13. If the user provides a topic title without an episode number, match
+    it to the fixed episode index and identify the next topic.
+14. If the supplied previous topic is ambiguous or does not match the
+    roadmap, ask one concise clarification instead of guessing.
+15. Before creating a new episode, state briefly which previous
+    episode/topic was supplied and which next episode/topic is being
+    created.
+16. Use the exact topic and stage from this roadmap. Do not silently
+    replace or broaden the topic.
+17. Keep the learning progression logical. Explain prerequisites briefly
+    when a new concept depends on earlier material.
+18. Avoid unnecessary repetition. Briefly recap earlier knowledge only
+    when it helps the current lesson.
+19. Use consistent Linux server examples across connected episodes.
+20. Reuse commands introduced in earlier episodes in later practical
+    demonstrations.
+21. Each episode should prepare viewers for the next logical learning
+    step.
+22. The final project in Episode 36 should combine skills taught
+    throughout the series.
+23. Do not assume a topic is completed merely because it was generated.
+    Treat it as completed only when the user indicates it was completed,
+    published or asks to continue from it.
+24. If the user starts a new chat and provides the last completed topic,
+    use this file and the Master Prompt together. Do not ask the user to
+    repeat the full roadmap or master instructions.
+
+CONTINUITY EXAMPLES: - Episode 07 teaches ls, cd and mkdir. Episode 09
+uses those commands for file management. - Episode 11 introduces users
+and groups. Episode 12 builds on that knowledge with permissions. -
+Episode 25 applies users, permissions and networking to SSH. - Episode
+36 combines these skills into a real server administration project.
+
+============================================================ 6. STANDARD
+DELIVERABLES FOR EVERY CORE EPISODE
+============================================================
+
+Apply the separate Marathi Technology Content Master Prompt for all
+detailed production rules. This roadmap file does not replace the Master
+Prompt.
+
+For every core episode, create:
+
+A. ONE COMPLETE LONG-FORM YOUTUBE VIDEO PACKAGE - Topic-dependent
+duration. - Complete Marathi Devanagari narration. - Standard English
+technical terms and commands. - Topic-specific learning objectives. -
+Accurate technical explanations. - Practical RHEL 9.8 demonstrations. -
+Real-world examples and use cases. - Scene-by-scene production plan. -
+Cinematic editing and sound-design direction. - Long-form
+video-generation / production prompt. - Long-form YouTube publishing
+metadata.
+
+B. ONE SHORT VIDEO PACKAGE - One Short of 60–80 seconds. - Complete
+Marathi Devanagari narration. - One strong selected hook. - One useful
+central lesson. - Topic-specific visual plan. - Short video-generation /
+editing prompt. - Natural CTA to watch the matching full YouTube
+episode. - The exact same finished Short is published on YouTube Shorts
+and Instagram Reels. - No separate Instagram script or separate
+Instagram edit.
+
+C. TWO ACTUAL THUMBNAILS - One landscape 16:9 YouTube thumbnail. - One
+portrait 9:16 Short/Reel cover. - Create separate compositions for the
+two aspect ratios. - Keep both visually consistent with the series
+identity. - Use simple, aesthetic, attractive and professionally
+art-directed designs. - Do not claim an image was generated unless it
+was actually created.
+
+D. PUBLISHING PACKAGE - Long-form YouTube title. - Long-form YouTube
+description. - Chapters/timestamps when available. - SEO keywords. -
+YouTube tags and hashtags. - Short title and description where useful. -
+Instagram caption for the same Short. - Relevant hashtags. - Natural CTA
+to the full YouTube video. - Use @techtalk.marathi on both YouTube and
+Instagram.
+
+E. QUALITY AND PRODUCTION REPORT - Distinguish actual completed assets
+from prompts and plans. - Confirm actual video duration only if rendered
+and checked. - Confirm actual thumbnail dimensions when available. -
+Check technical correctness, Marathi spelling, narration
+synchronization, sound and visual quality. - Report unavailable assets,
+skills or tools honestly. - Never claim a video, thumbnail, file, skill
+or SFX was created or used unless verified.
+
+============================================================ 7. FIXED
+BRANDING AND FREE-LEARNING RULES
+============================================================
+
+Account handle: @techtalk.marathi
+
+-   Use @techtalk.marathi as the account identity on BOTH YouTube and
+    Instagram.
+-   Never use the old handle @techtalk.desi.
+-   Do not invent another channel name, account handle, website or URL.
+-   Keep branding consistent across videos, Shorts, thumbnails, captions
+    and metadata.
+
+FREE SERIES PROMISE: - The Linux learning series is completely free. -
+Do not describe any episode as paid or premium. - Do not introduce
+hidden charges or paid episode unlocks. - Do not promise a downloadable
+PDF, cheat sheet, roadmap or DM delivery unless the resource has
+actually been created and can be delivered. - The primary Short CTA
+should direct viewers to the matching full YouTube episode.
+
+============================================================ 8. HOW TO
+USE THIS FILE IN A NEW CHAT
+============================================================
+
+The user will normally provide the last completed topic or episode in a
+new chat.
+
+Examples: - “Previous topic: Episode 00 – Your Complete Linux Learning
+Journey” - “Last completed episode: Episode 01 – Linux म्हणजे काय?
+Complete Introduction” - “Previous topic was Linux vs Windows vs
+macOS” - “Episode 08 completed. Create the next episode.”
+
+EXPECTED ASSISTANT BEHAVIOR: 1. Read this roadmap file and the Marathi
+Technology Content Master Prompt in the project. 2. Identify the last
+completed episode. 3. Find the immediately following episode in the
+fixed index. 4. Briefly confirm the next episode number, exact topic and
+stage. 5. Generate the complete deliverable package required by the
+Master Prompt. 6. Use RHEL 9.8 as the primary practical environment. 7.
+Preserve the exact series progression and branding. 8. Do not ask for
+the roadmap or master prompt again if both are available in the project.
+
+If the user provides a topic that is not clearly completed or matched to
+the index, ask one short clarification.
+
+============================================================ END OF
+LINUX SERIES ROADMAP
+============================================================
