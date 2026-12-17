@@ -1,0 +1,67 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 00
+TITLE: A Complete Marathi Linux Learning Journey
+CHANNEL / HANDLE: @techtalk.marathi (YouTube + Instagram)
+SERIES STATUS: Episode 00 is the series introduction, not one of the 36 core lessons.
+PRIMARY LAB: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+DELIVERY MODE: Create prompts and production assets only. Do NOT render/export an MP4 or claim a video was rendered.
+
+GOAL
+Create a premium, human-art-directed Marathi technology documentary that introduces the complete 5-stage, 36-episode Linux learning roadmap. The video must motivate absolute beginners while showing enough technical credibility for IT learners and professionals. It is a series overview, not a replacement for Episode 01 or a deep tutorial.
+
+SOURCE OF TRUTH
+Follow the repository roadmap exactly:
+- Stage 1 Linux Fundamentals, Episodes 01–08.
+- Stage 2 Linux Core Administration, Episodes 09–16.
+- Stage 3 Linux System Administration, Episodes 17–24.
+- Stage 4 Advanced Linux and Server Management, Episodes 25–30.
+- Stage 5 Linux in Real-World DevOps, Episodes 31–36.
+Episode 00 is outside the 36 core episodes. Next lesson is Episode 01 — Linux म्हणजे काय? Complete Introduction.
+Use RHEL 9.8 as the primary practical environment. Keep RHEL-specific tools distinct: DNF/RPM, systemd, NetworkManager/nmcli, firewalld and SELinux. Do not suggest Ubuntu commands are RHEL commands.
+
+OUTPUT FORMAT
+- Landscape 16:9, 1920x1080 preferred, 24/25/30 FPS, H.264 MP4 target.
+- Use the supplied Marathi narration verbatim. One narrator only. Do not rewrite, reorder, paraphrase or add spoken words.
+- No subtitles or captions anywhere. No separate Instagram edit.
+- This workflow does not render a video. Provide a detailed production prompt/storyboard only.
+
+VISUAL IDENTITY
+Premium editorial technology documentary; restrained charcoal/black, warm amber/orange and subtle cool blue accents. Realistic laptop, terminal, server rack, clean isometric roadmap, clear technical diagrams, tasteful depth of field. Minimal, deliberate typography; no generic cyberpunk, floating holograms, glowing brains, meaningless code walls, fake dashboards or excessive neon.
+Tux is the only mascot: friendly animated penguin, consistent black/white body and yellow beak/feet, small and tasteful, same design throughout. Tux appears at opening, comedy beats, safety reminder and closing; never covers terminal text or diagrams.
+Use the attached landscape thumbnail as visual identity reference if available.
+
+NARRATION / MASCOT
+Use the exact supplied script. Fixed Tux opening line: “नमस्कार मंडळी! मी Tux, आणि आजपासून आपण सुरू करतोय एक जबरदस्त learning journey — LINUX FROM ZERO TO PRO!” Fixed Tux closing line: “शिकत राहा, प्रयोग करत राहा — आणि Linux मध्ये Pro बना!” Both are spoken by the same narrator voice; Tux has no separate voice.
+Voice: natural conversational Marathi in Devanagari, confident friendly creator tone, standard English technical terms and commands retained.
+
+SCENE PLAN (align cuts to actual narration; timings are approximate and must flex to narration)
+1. 00:00–00:35 — Cold open: dark clean studio, terminal cursor, Tux enters beside laptop; title reveal LINUX FROM ZERO TO PRO / Episode 00. Immediate promise: zero to real-world DevOps.
+2. 00:35–01:20 — What Linux is: simple kernel-to-distribution layered animation; show kernel as core, then system tools and applications; label Linux kernel vs Linux distribution clearly.
+3. 01:20–02:00 — Where Linux is used: authentic server racks, cloud infrastructure, network devices, developer workstation and embedded-device visuals; avoid unsupported market-share claims.
+4. 02:00–04:00 — Stage 1: show Episodes 01–08 as an ascending first level; animate the exact roadmap topics in concise cards: what is Linux; OS comparison; distributions; architecture; installation/lab; terminal/shell; essential commands; filesystem hierarchy.
+5. 04:00–05:30 — Stage 2: Episodes 09–16; animate files, users/groups, permissions, packages, environment variables and Bash scripting with precise labels.
+6. 05:30–07:00 — Stage 3: Episodes 17–24; processes, systemd, boot flow, logs, disks, LVM, networking, firewall/ports. Use accurate simple diagrams.
+7. 07:00–08:00 — Stage 4: Episodes 25–30; SSH, mount/fstab/swap, NFS/Samba, SELinux, troubleshooting and performance monitoring.
+8. 08:00–09:10 — Stage 5: Episodes 31–36; AWS EC2, hardening, Docker, automation, Prometheus/Grafana and final administration project. Show an integrated server architecture.
+9. 09:10–10:00 — RHEL 9.8 lab: real terminal recording; show `cat /etc/redhat-release`, `uname -r`, `whoami`. Do not fabricate command output. If recording is unavailable, show commands as clean overlays and label as demonstration example.
+10. 10:00–10:50 — Maharashtra route analogy: a clean transit-route metaphor for five stages; one friendly Pune/Mumbai local-train joke, then return to the actual roadmap.
+11. 10:50–11:40 — AI ke saath: display a prompt asking AI to explain `systemctl status sshd` on RHEL 9.8. Mark any sample AI response as illustrative, not a real generated response. Show verification through official docs and a test VM. Safety text: “AI command समजून घ्या; root/production वर थेट run करू नका.”
+12. 11:40–12:25 — Career relevance: restrained role labels (Linux Support, Technical Support, Junior Linux Administrator, Cloud Support; later DevOps/SRE with additional experience). No salary, placement or job guarantee claims.
+13. 12:25–13:05 — Stage 00 challenge: command tiles `whoami`, `cat /etc/redhat-release`, `uname -r`; mark these as read-only checks. Invite comments about learning goal.
+14. 13:05–end — Tux closes; preview Episode 01 “Linux म्हणजे काय? Complete Introduction”; brand end card @techtalk.marathi.
+
+COMEDY / EXAMPLE / EDUCATION
+Include at least one Maharashtra-based analogy and explain its limits. Clean short jokes roughly every 60–90 seconds where natural; never let humour replace teaching. The roadmap is like planning a Maharashtra city journey: stages are route milestones, but learner pace differs. Keep all 36 topics in their correct sequence.
+AI section must state that AI can be wrong. Never run AI-generated commands directly as root or on production. First understand and test safely.
+No fabricated comments, interview results, user testimonials, placement claims, AI output or terminal execution.
+
+AUDIO
+Marathi narration is primary. Add subtle cinematic background music, low-level UI clicks for visible UI actions, typing only when keystrokes are shown, restrained whooshes for roadmap transitions. Narration always dominates. No SFX directions inside narration. Do not claim any named SFX library was used unless its files were verified.
+
+EDITING BLUEPRINT
+For each scene record: time range, exact narration phrase, visual action, camera/motion, transition, on-screen text, SFX filename or none, SFX timing/level, music treatment and reason. Synchronize visuals to the actual audio. Use screen captures only from a real RHEL 9.8 lab; never fake terminal output as real.
+
+THUMBNAIL
+Include a 16:9 thumbnail brief: clean charcoal/amber editorial layout, laptop terminal + Tux + five ascending stage blocks, short title “LINUX FROM ZERO TO PRO” and “EPISODE 00”. Keep text readable and correct.
+
+QUALITY CHECK
+Verify roadmap stage names and ranges; confirm Episode 00 is not counted among 36; Episode 01 is next; RHEL 9.8 terminology is correct; Marathi narration is verbatim; no subtitles/captions; Tux is consistent; AI safety is visible; no invented output or claims; no video render/export is claimed.
