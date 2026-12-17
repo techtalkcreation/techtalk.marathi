@@ -1,0 +1,14 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 00 SHORT
+Use the exact supplied Short_Script.txt narration. Create ONE vertical video for both YouTube Shorts and Instagram Reels. Do not make a separate Instagram version.
+FORMAT: 9:16, 1080x1920, 30 FPS preferred, final duration 60–80 seconds inclusive, H.264 MP4 target. Do not render/export the MP4 in this workflow; this is a production prompt only.
+STYLE: Premium minimal tech editorial, charcoal background, amber/orange progression line, subtle blue highlights, authentic laptop/terminal/server imagery. Tux is a friendly consistent penguin mascot, small and tasteful. No generic AI look, no cyberpunk city, no fake UI, no random holograms, no unreadable text.
+HOOK: “Linux शिकायचंय, पण सुरुवात कुठून करायची हेच समजत नाहीये?”
+VISUAL SEQUENCE (timings flex to narration):
+0–5s: Tux beside a terminal; strong title “LINUX FROM ZERO TO PRO”.
+5–14s: Beginner sees a simple terminal; show “ZERO → PRO”.
+14–35s: Five stages animate as a clean vertical roadmap: Fundamentals; Core Administration; System Administration; Advanced Server Management; Real-World DevOps.
+35–47s: Real RHEL 9.8 terminal and commands as overlays: `cat /etc/redhat-release`, `uname -r`, `whoami`. Do not fabricate output.
+47–57s: AI prompt card with a clear safety cue: verify AI answers; never run unknown commands as root or on production.
+57–end: “FREE LINUX LEARNING SERIES”, Episode 00, next Episode 01 teaser and @techtalk.marathi CTA.
+Keep all essential text within platform-safe areas. No subtitles/captions. Use one clean focal point per shot, brisk but understandable cuts, purposeful transitions and sound synced to visible actions. Narration is dominant; subtle music and restrained SFX only. End CTA points to the full YouTube series and asks viewers to follow @techtalk.marathi.
+QUALITY: Confirm exact script sync, 60–80 sec target, vertical safe areas, correct stage labels, correct handle and same master Short used on both platforms.
