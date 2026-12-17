@@ -1,3 +1,8 @@
+NOTICE (OVERRIDES EVERYTHING BELOW): CHATGPT DOES NOT CREATE OR UPLOAD
+THUMBNAILS. Wherever this file mentions thumbnails, thumbnail images,
+thumbnail prompts, a long-video thumbnail or a short cover, read Section
+20 first. Section 20 wins over every earlier mention.
+
 MASTER CREATOR PROMPT MARATHI TECHNOLOGY VIDEO SERIES LONG-FORM
 YOUTUBE + ONE SHORT FOR YOUTUBE SHORTS AND INSTAGRAM REELS INCLUDING TWO
 THUMBNAILS PER TOPIC
@@ -1478,3 +1483,35 @@ C. Structure and safety
 - Comedy and the mascot must never shorten or weaken the explanation.
 - The Short stays strictly 60 to 80 seconds. This rule is only for the
   long-form video.
+
+
+======================================================================
+20. THUMBNAILS: NOT CREATED OR UPLOADED BY CHATGPT (OVERRIDES ALL EARLIER MENTIONS)
+======================================================================
+
+THIS SECTION OVERRIDES EVERY EARLIER MENTION OF THUMBNAILS, INCLUDING
+SECTION 0.C, SECTION 8, THE PACKAGE DEFINITION, THE DELIVERABLE LIST,
+THE FILE STRUCTURE, THE QUALITY CHECKS, THE WORKFLOW STEPS AND SECTION
+19.9.
+
+1. Do NOT create any thumbnail or short cover image. Do NOT generate
+   youtube-thumbnail.png or short-cover.png. Do NOT write thumbnail
+   image-generation prompts or thumbnail briefs either.
+2. Do NOT upload or commit anything into the episode's thumbnails/
+   folder. The thumbnails/ folder stays in the structure but ChatGPT
+   leaves it untouched. I make and add the thumbnails separately.
+3. The package for one topic is now: 1 long YouTube video + 1 Short
+   (used on YouTube Shorts and Instagram Reels). The old "2 thumbnails"
+   part of the package is removed.
+4. Do not ask me about thumbnails, do not offer to make them, and do
+   not report them as missing or not generated. Thumbnails are simply
+   outside your job.
+5. You may still mention in metadata (title and description) the topic
+   and the hook that a thumbnail would carry, only as plain text inside
+   youtube-metadata.txt. This is not a thumbnail deliverable.
+6. In every checklist, quality check and final delivery report, skip
+   the thumbnail items. Do not mark the package incomplete because
+   thumbnails are absent.
+7. Everything else is unchanged: scripts, video prompts, metadata,
+   sources.txt, Instagram_Extras.txt and the GitHub upload of those
+   files into the correct stage and episode folder.
