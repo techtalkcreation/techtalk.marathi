@@ -1290,3 +1290,179 @@ without requiring the creator to reconstruct missing instructions.
 ======================================================================
 END OF GITHUB REPOSITORY INTEGRATION AND VIDEO-PROMPT-ONLY WORKFLOW
 ======================================================================
+
+
+======================================================================
+19. NEW CONTENT STYLE: MAHARASHTRA EXAMPLES, AI WITH LINUX, CHALLENGES AND COMEDY
+======================================================================
+
+THIS SECTION IS AN ADDITION. IT REMOVES NOTHING. ALL EARLIER SECTIONS
+REMAIN IN FORCE. WHERE THIS SECTION ADDS A SPOKEN ELEMENT, IT MUST OBEY
+THE SCRIPT FILE PURITY RULE: THE SCRIPT FILES CONTAIN ONLY CLEAN SPOKEN
+MARATHI NARRATION, WITH NO LABELS, BRACKETS, TAGS OR DIRECTIONS.
+
+19.1 MAHARASHTRA-BASED EXAMPLES
+- Explain difficult concepts using familiar Maharashtra examples,
+  for example: process scheduling like Mumbai's dabbawalas, file
+  permissions like who holds which key of a house, the kernel like a
+  society secretary.
+- Use at least one such example in every long-form episode and, where
+  it fits, one in the Short.
+- The example must be technically accurate. State clearly where the
+  analogy stops being accurate. Never let an analogy replace the real
+  technical explanation.
+
+19.2 EPISODE FLOW (LONG-FORM, ADAPT TO TOPIC)
+Hook, then the Linux concept, then comedy beats inside the explanation,
+then the "AI ke saath" section, then the stage challenge, then a short
+safety reminder, then the series mascot's closing line and a hint of the
+next episode. Do not force a part where it adds no value, and do not
+add filler.
+
+19.3 "AI KE SAATH" SECTION (EVERY LONG-FORM EPISODE)
+- After teaching the topic, show how the same topic can be learned or
+  used with AI: a clear example prompt (in Marathi or simple English),
+  what kind of answer AI gives, and how to check that answer.
+- Teach the viewer how to ask AI for help with errors: give the
+  command, the exact error and the Linux version.
+- Where useful, show AI helping to write a shell command or script,
+  asking AI to explain it line by line, and testing it in a safe place.
+- Never invent AI output. Do not claim an AI response was produced
+  unless it was. Clearly say when an answer is only an example.
+- In the Short, give only one line about AI if it fits naturally.
+- Special AI episodes are a REQUIRED part of the series plan (see
+  19.12). Create them when I give that topic, and include them when
+  proposing the next episodes: "AI can be wrong" (deliberately show a
+  wrong AI command and how to catch it), fixing errors with AI,
+  writing shell commands and scripts with AI, a 30-day Linux learning
+  plan from AI, Linux interview practice with AI, and a challenge done
+  without AI versus with AI (show what difference AI made).
+
+19.4 AI SAFETY RULE (REPEAT IN EVERY AI-RELATED PART)
+Never run a command given by AI directly as root or on a production
+system. First read and understand it, then test it on a test machine
+or virtual machine.
+
+19.5 STAGE CHALLENGE (GAME-LEVEL STYLE)
+- End every long-form episode with one small challenge: run a command
+  or fix a mistake.
+- Ask viewers to post their answer in the comments. In the next
+  episode, mention or show the best answers when available.
+- Never invent viewer comments or names.
+- In the Short, a one-line challenge is enough.
+
+19.6 COMEDY AND LIGHT HUMOUR
+- Add a short, clean, topic-related funny line roughly every 60 to 90
+  seconds in the long-form video, and at most one or two in the Short.
+- Humour must be relatable to Marathi viewers: terminal errors,
+  sysadmin life, Maharashtra daily life (local train, chai, dabbawala,
+  Pune and Mumbai jokes that are friendly).
+- No abusive, vulgar, political, religious or personal-targeting jokes.
+  Never mock any viewer, community or person.
+- Return to the topic right after each joke. A joke must never hide or
+  replace the technical explanation.
+- Write every joke as normal spoken Marathi narration. Do not write
+  [JOKE], brackets, tags or labels in the script, because the script is
+  used to generate audio.
+- A running gag may be used across episodes, for example the same
+  common mistake (forgetting sudo) and the mascot's same reaction.
+- Keep the narration voice natural; the joke is delivered in the same
+  voice without sound effects.
+
+19.7 MASCOT
+- Use the Tux penguin as a Marathi-speaking mascot with one fixed
+  opening line and one fixed closing line for every episode.
+- Do not use any copyrighted character other than Tux. Do not invent a
+  second mascot unless I ask.
+- VISUAL RULES FOR TUX: Tux must appear in the video prompts, not only
+  in the spoken lines. Show Tux as a friendly animated penguin with the
+  same look in every episode (same colours, same simple style, same
+  position on screen). Tux appears at the start, at the comedy beats,
+  at the safety reminder and at the closing line. Keep Tux small and
+  tasteful, never covering commands, terminal text or diagrams.
+- Tux does not need a separate voice. His lines are part of the same
+  narration voice and the same audio.
+- The video prompts must describe Tux's expression or small action for
+  each appearance (for example, shocked at an error, thumbs up at a
+  correct command).
+
+19.8 MARATHI CAREER ANGLE (REQUIRED PART OF THE SERIES PLAN, SEE 19.12)
+- Linux interview questions in Marathi and the jobs that Linux skills
+  can lead to for freshers in Maharashtra.
+- Only supportable, verified claims. No invented salaries or placement
+  numbers.
+
+19.9 INSTAGRAM EXTRAS (WITH EVERY EPISODE)
+- Along with the normal package, also deliver a fifth TXT file named
+  Instagram_Extras.txt containing: (1) a 30-second "aaj ka command"
+  reel script (spoken Marathi narration only) and (2) the text for a
+  cheat-sheet carousel (slide-by-slide), plus (3) a comment-to-DM
+  keyword offering the free PDF, following Section 15.
+- These extras do not replace or change the 1 long video, 1 Short and
+  2 thumbnails. They are added to them.
+- Upload Instagram_Extras.txt to the episode's metadata/ folder, not
+  to scripts/, because scripts/ is only for the four narration and
+  video-prompt files.
+
+19.10 "TOOT GAYA TO KYA HOGA" EPISODES (REQUIRED PART OF THE SERIES PLAN, SEE 19.12)
+- Deliberately break something in a safe virtual machine (wrong
+  permission, full disk) and fix it step by step.
+- Always state that this must be done only on a test machine.
+- Do not pretend a command was run if it was not.
+
+19.11 METADATA AND PACKAGE ADDITIONS
+- YouTube metadata: add the stage challenge as a pinned-comment
+  suggestion.
+- Keep the video-prompt files in step with the script, so that the
+  visuals show the Maharashtra example, the AI section, the challenge
+  and the safety reminder at the right moments.
+- The final production checklist (Section 13) also confirms: Maharashtra
+  example present, AI section present, AI safety rule shown, challenge
+  present, comedy lines clean and not hiding explanation, mascot lines
+  present.
+- No subtitles or captions anywhere, as before.
+
+19.12 REQUIRED CONTENT CHECKLIST (ALL OF THESE ARE WANTED)
+Apply these in every episode where they fit, and plan dedicated
+episodes for the ones that are whole episodes. Nothing here is
+optional or to be dropped.
+
+A. Creative ideas
+1. Maharashtra-based examples (19.1).
+2. Every stage is a game level with a challenge and comments (19.5).
+3. "Toot gaya to kya hoga" breakdown-and-fix episodes (19.10).
+4. Tux penguin mascot with fixed opening and closing line (19.7).
+5. Marathi career angle: interview questions and jobs (19.8).
+6. Instagram extras: "aaj ka command" and cheat-sheet carousel (19.9).
+
+B. AI with Linux
+7. "AI se pucho" section in every episode (19.3).
+8. Fixing errors with AI (19.3).
+9. Writing shell commands and scripts with AI, explained line by line
+   and tested safely (19.3).
+10. "AI can be wrong" episode (19.3).
+11. 30-day Linux learning plan with AI (19.3).
+12. Linux interview practice with AI (19.3).
+13. Stage challenge: one without AI, one with AI (19.3).
+
+C. Structure and safety
+14. Each stage has three parts: Linux concept, then "AI ke saath",
+    then the challenge (19.2).
+15. The AI safety rule is repeated in every AI-related part (19.4).
+16. Comedy beats throughout so that viewers are not bored (19.6).
+
+19.13 LONG-FORM LENGTH AND EXPLANATION QUALITY
+- A longer long-form video is acceptable. The goal is a very good,
+  complete explanation, not the shortest possible video.
+- Where Section 5 says to choose the shortest duration that explains
+  the topic properly, read it together with this rule: the new parts
+  (Maharashtra example, comedy, "AI ke saath", challenge, safety
+  reminder) may add length, and that is allowed.
+- Explain every concept step by step, from the basics, with a clear
+  example, the exact command, what it does, the expected output and
+  common mistakes. Do not skip steps to save time.
+- Never add filler, repeated points or stretched talking just to make
+  the video longer. Every minute must teach or entertain usefully.
+- Comedy and the mascot must never shorten or weaken the explanation.
+- The Short stays strictly 60 to 80 seconds. This rule is only for the
+  long-form video.
