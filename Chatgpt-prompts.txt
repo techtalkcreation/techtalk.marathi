@@ -1124,29 +1124,30 @@ techtalk.marathi/
 |-- content/
 |   |
 |   |-- linux-from-zero-to-pro/
-|   |   |-- 00-linux-series-introduction/
-|   |   |-- 01-<episode-slug>/
-|   |   |   |-- scripts/
-|   |   |   |   |-- Long_Form_Script.txt
-|   |   |   |   |-- Short_Script.txt
+|   |   |-- stages/
+|   |   |   |-- 00-linux-series-introduction/
+|   |   |   |-- 01-<episode-slug>/
+|   |   |   |   |-- scripts/
+|   |   |   |   |   |-- Long_Form_Script.txt
+|   |   |   |   |   |-- Short_Script.txt
+|   |   |   |   |
+|   |   |   |   |-- prompts/
+|   |   |   |   |   |-- Long_Form_Video_Prompt.txt
+|   |   |   |   |   |-- Short_Video_Prompt.txt
+|   |   |   |   |
+|   |   |   |   |-- thumbnails/
+|   |   |   |   |   |-- youtube-thumbnail.png
+|   |   |   |   |   |-- short-cover.png
+|   |   |   |   |
+|   |   |   |   |-- metadata/
+|   |   |   |   |   |-- youtube-metadata.txt
+|   |   |   |   |   |-- instagram-metadata.txt
+|   |   |   |   |   |-- sources.txt
+|   |   |   |   |
+|   |   |   |   |-- README.md
 |   |   |   |
-|   |   |   |-- prompts/
-|   |   |   |   |-- Long_Form_Video_Prompt.txt
-|   |   |   |   |-- Short_Video_Prompt.txt
-|   |   |   |
-|   |   |   |-- thumbnails/
-|   |   |   |   |-- youtube-thumbnail.png
-|   |   |   |   |-- short-cover.png
-|   |   |   |
-|   |   |   |-- metadata/
-|   |   |   |   |-- youtube-metadata.txt
-|   |   |   |   |-- instagram-metadata.txt
-|   |   |   |   |-- sources.txt
-|   |   |   |
-|   |   |   |-- README.md
-|   |   |
-|   |   |-- 02-<episode-slug>/
-|   |   |-- ...
+|   |   |   |-- 02-<episode-slug>/
+|   |   |   |-- ...
 |   |
 |   |-- docker-series/
 |   |   |-- 01-<episode-slug>/
