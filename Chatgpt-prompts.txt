@@ -1124,9 +1124,10 @@ techtalk.marathi/
 |-- content/
 |   |
 |   |-- linux-from-zero-to-pro/
-|   |   |-- stages/
+|   |   |-- stage-00-series-introduction/
 |   |   |   |-- 00-linux-series-introduction/
-|   |   |   |-- 01-<episode-slug>/
+|   |   |-- stage-01-linux-fundamentals/            (Episodes 01-08)
+|   |   |   |-- <NN>-<episode-slug>/
 |   |   |   |   |-- scripts/
 |   |   |   |   |   |-- Long_Form_Script.txt
 |   |   |   |   |   |-- Short_Script.txt
@@ -1135,6 +1136,7 @@ techtalk.marathi/
 |   |   |   |   |   |-- Long_Form_Video_Prompt.txt
 |   |   |   |   |   |-- Short_Video_Prompt.txt
 |   |   |   |   |
+|   |   |   |   |-- audio/
 |   |   |   |   |-- thumbnails/
 |   |   |   |   |   |-- youtube-thumbnail.png
 |   |   |   |   |   |-- short-cover.png
@@ -1143,11 +1145,14 @@ techtalk.marathi/
 |   |   |   |   |   |-- youtube-metadata.txt
 |   |   |   |   |   |-- instagram-metadata.txt
 |   |   |   |   |   |-- sources.txt
+|   |   |   |   |   |-- Instagram_Extras.txt
 |   |   |   |   |
 |   |   |   |   |-- README.md
-|   |   |   |
-|   |   |   |-- 02-<episode-slug>/
 |   |   |   |-- ...
+|   |   |-- stage-02-linux-core-administration/     (Episodes 09-16)
+|   |   |-- stage-03-linux-system-administration/   (Episodes 17-24)
+|   |   |-- stage-04-advanced-linux-and-server-management/  (Episodes 25-30)
+|   |   |-- stage-05-linux-in-real-world-devops/    (Episodes 31-36)
 |   |
 |   |-- docker-series/
 |   |   |-- 01-<episode-slug>/
@@ -1170,6 +1175,13 @@ techtalk.marathi/
 |           |-- README.md
 
 FOLDER RULES:
+- Linux episodes live inside a stage folder named stage-<two-digit
+  number>-<stage-name-in-kebab-case>, for example
+  linux-from-zero-to-pro/stage-01-linux-fundamentals/01-linux-what-is-linux/.
+  There is no single "stages" folder. Use the stage names and episode
+  ranges from the Roadmap (Stage 1: 01-08, Stage 2: 09-16, Stage 3:
+  17-24, Stage 4: 25-30, Stage 5: 31-36). Episode 00, the series
+  introduction, lives in stage-00-series-introduction.
 - Use the exact Linux episode numbering and sequence from the companion
   Linux roadmap. Do not renumber or invent episodes.
 - Use clear, consistent, lowercase kebab-case folder names.
