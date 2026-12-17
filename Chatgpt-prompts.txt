@@ -761,8 +761,8 @@ LONG-FORM QUALITY CHECK: - Does the video teach the promised topic
 completely? - Is the explanation technically accurate and logically
 ordered? - Are commands and demonstrations correct? - Are diagrams
 consistent with the actual architecture? - Is the pace appropriate
-without filler? - Are narration and visuals synchronized? - Are captions
-and on-screen labels readable and correctly spelled? - Is the audio
+without filler? - Are narration and visuals synchronized? - Are
+on-screen labels readable and correctly spelled? - Is the audio
 clear throughout? - Does the final duration suit the topic?
 
 SHORT QUALITY CHECK: - Is the final duration between 60 and 80 seconds

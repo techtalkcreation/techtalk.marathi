@@ -33,14 +33,14 @@ VISUAL SEQUENCE — TARGET ABOUT 70 SECONDS
 VISUAL STYLE
 Dark charcoal/navy background with restrained Linux-green accent, clean typography, large readable labels and clear five-stage roadmap. Use realistic laptop/server footage and simple motion graphics. Avoid excessive neon, fake dashboards, unreadable code and decorative particles. Keep text within vertical safe areas away from platform interface overlays.
 
-AUDIO AND CAPTIONS
-Use the approved Marathi voiceover as primary audio. Add subtle background music and restrained UI/transition sound effects without overpowering speech. Accurate Marathi Devanagari captions; preserve Linux, RHEL 9.8, AWS, Docker, Prometheus and Grafana in English. Keep voice clear on phone speakers.
+AUDIO
+Use the approved Marathi voiceover as primary audio. Add subtle background music and restrained UI/transition sound effects without overpowering speech. Keep voice clear on phone speakers.
 
 ACCURACY
 There are 36 core episodes across five stages. Episode 00 is an introduction, not one of the 36. Stage ranges are 01–08, 09–16, 17–24, 25–30 and 31–36. RHEL 9.8 is the primary lab. Episode 05 separately demonstrates Ubuntu installation on VirtualBox/VMware.
 
 FINAL CHECK
-Verify final duration is 60–80 seconds, visuals match narration, spelling/captions are accurate, text stays within safe areas, audio is balanced and CTA is present. Export one vertical MP4 usable unchanged on YouTube Shorts and Instagram Reels. Do not claim a render exists until actually rendered and checked.
+Verify final duration is 60–80 seconds, visuals match narration, spelling is accurate, text stays within safe areas, audio is balanced and CTA is present. Export one vertical MP4 usable unchanged on YouTube Shorts and Instagram Reels. Do not claim a render exists until actually rendered and checked.
 
 SHORT COVER BRIEF
 Portrait 9:16 cover, simple and aesthetic, dark navy/charcoal background, restrained Linux-green accent, readable “EPISODE 00” and “Your Complete Linux Learning Journey”, minimal terminal/Tux visual cue, no clutter or extra text.

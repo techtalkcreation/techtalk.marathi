@@ -58,7 +58,6 @@ AUDIO AND EDITING
 - Synchronize every stage transition to the supplied narration.
 - Use low-volume cinematic ambient music and restrained UI clicks/transition sounds only when motivated by on-screen actions.
 - Keep speech clear; do not mask Marathi consonants.
-- Add accurate Marathi Devanagari captions, retaining standard English technical terms.
 - Avoid filler shots and abrupt transitions.
 
 TECHNICAL ACCURACY
@@ -69,7 +68,7 @@ TECHNICAL ACCURACY
 - Do not invent episode titles or imply that watching alone guarantees professional competency.
 
 FINAL QUALITY CHECK
-Confirm complete narration coverage, correct stage names/ranges, accurate Marathi captions, readable safe margins, voice/music balance and visual continuity. Export one 16:9 H.264 MP4 for YouTube. Do not create an Instagram-specific long-form edit. Do not claim a render exists until the external tool has rendered and verified it.
+Confirm complete narration coverage, correct stage names/ranges, readable safe margins, voice/music balance and visual continuity. Export one 16:9 H.264 MP4 for YouTube. Do not create an Instagram-specific long-form edit. Do not claim a render exists until the external tool has rendered and verified it.
 
 THUMBNAIL BRIEF
 Landscape 16:9 YouTube thumbnail. Simple, aesthetic, attractive and clean. Dark navy/charcoal background, restrained Linux-green accent, strong readable headline “Your Complete Linux Learning Journey”, “EPISODE 00”, small terminal/Tux visual cue, no clutter, no fake badges or extra text. Keep important text away from edges.
