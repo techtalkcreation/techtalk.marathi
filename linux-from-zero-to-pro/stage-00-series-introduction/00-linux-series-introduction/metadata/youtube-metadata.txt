@@ -1,0 +1,50 @@
+LINUX FROM ZERO TO PRO — Episode 00 | संपूर्ण Linux Learning Roadmap | Marathi
+
+DESCRIPTION
+Linux अगदी Zero पासून शिकायचं आहे? या free Marathi learning series मध्ये आपण Linux Fundamentals पासून Linux System Administration, Server Management आणि Real-World DevOps पर्यंत step by step शिकणार आहोत.
+
+या Episode 00 मध्ये संपूर्ण 5-stage roadmap, 36 core episodes, RHEL 9.8 practical lab, AI-assisted learning safety, career relevance आणि पुढील learning journey समजून घ्या.
+
+या series मध्ये:
+Stage 1 — Linux Fundamentals (Episodes 01–08)
+Stage 2 — Linux Core Administration (Episodes 09–16)
+Stage 3 — Linux System Administration (Episodes 17–24)
+Stage 4 — Advanced Linux and Server Management (Episodes 25–30)
+Stage 5 — Linux in Real-World DevOps (Episodes 31–36)
+
+Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+The series is free. Episode 00 is the introduction; Episode 01 begins the 36 core lessons.
+
+NEXT EPISODE
+Episode 01 — Linux म्हणजे काय? Complete Introduction
+
+Follow/subscribe: @techtalk.marathi
+
+CHAPTERS (estimated; update to match final edit)
+00:00 Welcome to Linux From Zero To Pro
+00:35 Linux and the Linux kernel
+01:20 Where Linux is used
+02:00 Stage 1 — Linux Fundamentals
+04:00 Stage 2 — Linux Core Administration
+05:30 Stage 3 — Linux System Administration
+07:00 Stage 4 — Advanced Linux and Server Management
+08:00 Stage 5 — Linux in Real-World DevOps
+09:10 RHEL 9.8 practical lab
+10:00 Maharashtra learning-roadmap analogy
+10:50 Learning with AI safely
+11:40 Career relevance
+12:25 Stage 00 challenge
+13:05 Episode 01 preview
+
+SEO KEYWORDS
+Linux Marathi, Linux course Marathi, Linux for beginners Marathi, Linux From Zero To Pro, RHEL 9.8 Marathi, Linux system administration, Linux commands, Linux server, DevOps Marathi, Linux learning roadmap
+
+YOUTUBE TAGS / HASHTAGS
+#Linux #LinuxMarathi #RHEL9 #LinuxForBeginners #SystemAdministration #DevOps #TechTalkMarathi #LinuxLearning #CloudComputing
+
+SHORT
+Title: Linux शिकायचंय? Zero ते Pro हा पूर्ण Roadmap पाहा! | Episode 00
+Description: Linux Fundamentals ते Real-World DevOps — पाच stages आणि 36 lessons चा free Marathi learning roadmap. Full series: @techtalk.marathi
+
+PINNED COMMENT SUGGESTION
+तुम्ही Linux कोणत्या goal साठी शिकत आहात — Linux Support, System Administration, Cloud की DevOps? तुमचं goal comments मध्ये सांगा. Episode 01 मध्ये भेटूया!
