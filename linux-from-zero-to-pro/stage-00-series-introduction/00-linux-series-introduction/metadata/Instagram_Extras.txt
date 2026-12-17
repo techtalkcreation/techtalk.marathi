@@ -1,0 +1,45 @@
+INSTAGRAM EXTRAS — EPISODE 00
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT
+आजचा command आहे `whoami`. Linux terminal मध्ये `whoami` लिहून Enter दाबा. हा command सध्या तुम्ही कोणत्या user account ने login आहात ते दाखवतो. Linux server वर काम करताना command कोणत्या user म्हणून चालतोय हे समजणं महत्त्वाचं आहे. हा command read-only आहे आणि system मध्ये बदल करत नाही. स्वतःच्या Linux lab मध्ये try करा. अशाच Linux tips साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL — SLIDE-BY-SLIDE TEXT
+Slide 1 — LINUX FROM ZERO TO PRO
+Episode 00: तुमचा complete Linux learning roadmap
+5 stages • 36 core lessons • Free Marathi series
+
+Slide 2 — STAGE 1: LINUX FUNDAMENTALS
+Episodes 01–08
+Linux basics • OS comparison • Distributions • Architecture • Installation/Lab • Terminal/Shell • Essential commands • Filesystem hierarchy
+
+Slide 3 — STAGE 2: LINUX CORE ADMINISTRATION
+Episodes 09–16
+Files/directories • Viewing/editing • Users/groups • Permissions • Special permissions • APT/DNF/RPM • Environment variables • Bash scripting
+
+Slide 4 — STAGE 3: LINUX SYSTEM ADMINISTRATION
+Episodes 17–24
+Processes • systemd • Boot process • Logs • Disk management • LVM • Networking • Firewall/ports
+
+Slide 5 — STAGE 4: ADVANCED LINUX & SERVER MANAGEMENT
+Episodes 25–30
+SSH • Mount/fstab/swap • NFS/Samba • SELinux • Troubleshooting • Performance monitoring
+
+Slide 6 — STAGE 5: LINUX IN REAL-WORLD DEVOPS
+Episodes 31–36
+AWS EC2 • Server hardening • Docker • Bash automation • Prometheus/Grafana • Final server administration project
+
+Slide 7 — OUR PRACTICAL LAB
+Primary environment: RHEL 9.8
+RHEL tools: DNF/RPM • systemd • NetworkManager/nmcli • firewalld • SELinux
+Practice in an isolated test VM. Never experiment on production.
+
+Slide 8 — START HERE
+Episode 00 = roadmap
+Episode 01 = Linux म्हणजे काय?
+Series is FREE.
+YouTube + Instagram: @techtalk.marathi
+
+3) COMMENT-TO-DM KEYWORD — OPTIONAL FREE RESOURCE
+Keyword: ROADMAP
+Resource offered: Linux_From_Zero_To_Pro_Roadmap.pdf (available in the local episode package; not included in this GitHub upload).
+Only offer/send this resource if the creator separately uploads and makes the actual PDF available. Do not claim automatic DM delivery or that a DM automation is configured.
