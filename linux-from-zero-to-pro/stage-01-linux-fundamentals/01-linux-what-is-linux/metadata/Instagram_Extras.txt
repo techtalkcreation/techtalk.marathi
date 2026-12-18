@@ -1,0 +1,51 @@
+INSTAGRAM EXTRAS — EPISODE 01
+LINUX FROM ZERO TO PRO — Linux म्हणजे काय?
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT
+आजचा Linux command आहे `uname -r`. Terminal मध्ये हा command run केला की सध्या तुमच्या system वर चालू असलेल्या Linux kernel ची release माहिती दिसते. लक्षात ठेवा, हा RHEL version दाखवत नाही; तो running kernel release दाखवतो. RHEL system वर release तपासण्यासाठी `cat /etc/redhat-release` वापरू शकता. दोन्ही commands वेगवेगळी माहिती देतात. स्वतःच्या test lab मध्ये try करा आणि @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL — SLIDE-BY-SLIDE TEXT
+Slide 1 — LINUX FROM ZERO TO PRO
+Episode 01: Linux म्हणजे काय?
+Stage 01 — Linux Fundamentals
+
+Slide 2 — OPERATING SYSTEM
+User आणि hardware यांच्यामधला resource manager.
+CPU • Memory • Storage • Network • Devices
+
+Slide 3 — LINUX KERNEL
+Linux technically म्हणजे kernel.
+Hardware आणि software processes यांच्यामधला core interface.
+
+Slide 4 — LINUX DISTRIBUTION
+Kernel + system libraries + utilities + shell + package tools + services (+ optional desktop environment).
+प्रत्येक distribution ची रचना सारखीच असेल असं नाही.
+
+Slide 5 — EXAMPLES
+Red Hat Enterprise Linux (RHEL)
+Ubuntu
+Fedora
+Debian
+
+Slide 6 — USE CASES
+Servers • Cloud VMs • Containers • Android kernel • Routers • Embedded systems
+
+Slide 7 — RHEL 9.8 LAB COMMANDS
+`cat /etc/redhat-release` — RHEL release information
+`uname -r` — running kernel release
+`uname -m` — machine architecture
+`whoami` — current user
+
+Slide 8 — REMEMBER
+Kernel version ≠ RHEL release version
+Terminal ≠ Shell
+Linux is Unix-like, not copied Unix source.
+
+Slide 9 — CHALLENGE
+`uname -r` आणि `cat /etc/redhat-release` मधला फरक comments मध्ये सांगा.
+Full Episode 01: YouTube @techtalk.marathi
+
+3) COMMENT-TO-DM KEYWORD
+No PDF / cheat-sheet DM offer is made in this episode. Use a truthful engagement prompt instead:
+“COMMENT करा: KERNEL किंवा DISTRO — तुम्हाला कोणता फरक आधी माहित होता?”
+Do not claim an automated DM or downloadable PDF exists.
