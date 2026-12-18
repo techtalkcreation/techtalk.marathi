@@ -1,0 +1,16 @@
+LINUX FROM ZERO TO PRO — EPISODE 01
+
+Linux म्हणजे फक्त terminal नाही! 🐧
+
+Linux technically म्हणजे Kernel — जो CPU, memory, devices आणि processes manage करतो. पण आपण रोज Linux म्हणतो तेव्हा बहुतेक वेळा पूर्ण Linux Distribution बद्दल बोलत असतो.
+
+या Reel मध्ये Kernel vs Distribution हा basic पण महत्त्वाचा फरक समजून घ्या. आपला practical lab: RHEL 9.8.
+
+आजचा challenge:
+`uname -r` आणि `cat /etc/redhat-release` मधून कोणती वेगवेगळी माहिती मिळते?
+
+पूर्ण explanation आणि practical learning साठी YouTube वर @techtalk.marathi चा Episode 01 पाहा. पुढील Linux lessons साठी follow करा!
+
+#Linux #LinuxMarathi #LinuxForBeginners #RHEL98 #LinuxKernel #LinuxDistribution #LinuxLearning #DevOpsMarathi #TechTalkMarathi #MarathiTech
+
+ही series पूर्णपणे FREE आहे.
