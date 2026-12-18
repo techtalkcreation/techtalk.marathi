@@ -1,0 +1,34 @@
+TECHTALK MARATHI — LINUX FROM ZERO TO PRO
+EPISODE 01 SHORT: Linux म्हणजे काय?
+
+Create ONE vertical short video from Short_Script.txt. Use the supplied Marathi Devanagari narration verbatim. This exact same finished short is intended for YouTube Shorts and Instagram Reels; do not create a second edit or separate narration.
+
+FORMAT
+- 9:16 vertical, 1080x1920, 30 fps.
+- Target final duration: 60–80 seconds; fit the narration naturally, do not rush it.
+- No subtitles or captions. Short graphic labels and technical diagram labels are allowed.
+- Premium clean cinematic tech aesthetic: graphite/charcoal, warm amber highlights, restrained blue system diagrams.
+- Single narrator. Original subtle electronic music and restrained SFX; narration remains dominant.
+- Tux penguin mascot appears at opening, one playful beat, safety reminder and ending. Keep the same design and small placement; never cover text.
+- No thumbnails, cover art, thumbnail prompts or thumbnail files.
+
+VISUAL SEQUENCE — MATCH EXACT NARRATION
+0–5s: Strong hook. Terminal cursor expands into a glowing Linux kernel core. Tux points to “LINUX = KERNEL?”.
+5–17s: Animate CPU, memory, devices and processes around the kernel. Show the kernel coordinating resources.
+17–29s: Kernel block remains central; assemble a Linux distribution around it with utilities, libraries, shell and applications. Show examples as simple text: RHEL, Ubuntu, Fedora.
+29–39s: Pune housing-society resource analogy: residents share common facilities; transition back to kernel managing system resources. Tux gives a light comic reaction. Add small “Analogy” label.
+39–50s: RHEL 9.8 VM terminal; show exact commands `uname -r` and `cat /etc/redhat-release` as static overlays. Do not fabricate outputs. Label first as kernel release, second as RHEL release.
+50–60s: AI safety visual: inspect command, verify documentation, test VM. Display “Never run unknown AI commands as root / production”.
+60–end: Stage challenge prompt and CTA: “Full Episode 01 — @techtalk.marathi”. End card points to the full YouTube episode.
+
+EDITING
+Use quick but readable cuts, clean parallax, purposeful punch-ins and a strong first 2 seconds. Avoid random code rain, excessive glitch, tiny text and stock footage. Keep all essential graphic text inside platform-safe areas. No captions/subtitles.
+
+AUDIO
+Synchronize every visual change to the actual narration. Subtle original music; restrained keyboard/UI SFX only. Do not place SFX over important words. No copyrighted music.
+
+ACCURACY
+Linux is technically the kernel; common usage also refers to complete Linux distributions. Keep kernel and distribution distinct. RHEL 9.8 is the practical lab. Do not invent terminal output or AI output. Commands shown are read-only. The safety reminder must remain clear.
+
+FINAL CHECK
+Confirm actual duration is 60–80 seconds after editing; narration is verbatim Marathi; technical terms are correct; challenge and full-episode CTA are present; no separate Instagram version; no subtitles/captions; no thumbnail; do not claim a render was created by this prompt.
