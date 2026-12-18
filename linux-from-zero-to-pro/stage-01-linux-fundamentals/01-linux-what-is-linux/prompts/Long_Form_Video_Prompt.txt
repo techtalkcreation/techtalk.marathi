@@ -1,0 +1,77 @@
+TECHTALK MARATHI — LINUX FROM ZERO TO PRO
+EPISODE 01: Linux म्हणजे काय? Complete Introduction
+
+ROLE
+Create a premium cinematic Marathi technology documentary using the supplied Long_Form_Script.txt verbatim as the only narration source. One narrator only. Marathi Devanagari narration; keep technical terms, commands, product names and acronyms in standard English. Do not rewrite, shorten, paraphrase or add spoken lines. Do not render or export an MP4 in this workflow; create a production-ready storyboard/editing plan only.
+
+SERIES CONTINUITY
+Previous: Episode 00 — series introduction and roadmap.
+Current: Episode 01 — Linux म्हणजे काय? Complete Introduction.
+Next: Episode 02 — Linux vs Windows vs macOS.
+Stage 01 — Linux Fundamentals (Beginner), Episodes 01–08.
+Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+Brand: @techtalk.marathi on YouTube and Instagram.
+Series is completely free.
+
+OUTPUT SPECIFICATION
+- Long-form landscape 16:9, target 12–15 minutes; adjust to the exact narration without filler.
+- 1920x1080 master, 30 fps, H.264 delivery specification for the external editor.
+- Single narrator, clean Marathi Devanagari voice; no subtitles or captions anywhere.
+- Cinematic but restrained technology-documentary visual language: charcoal/graphite environment, warm amber highlights, cool neutral system diagrams, clean typography.
+- Use original 3D assets, motion graphics and diagrams. No copied creator footage, logos, music or proprietary visuals.
+- Tux mascot: friendly animated penguin, consistent design, same colors, small tasteful placement. Tux appears at opening, comedy beats, safety reminder and closing. Never cover terminal text or diagrams.
+- No thumbnail, thumbnail prompt, short cover or thumbnail folder output. Section 20 of the creator master prompt excludes thumbnails entirely.
+- Do not generate the actual video or claim any footage was rendered.
+
+VISUAL STORYBOARD — SYNCHRONIZE TO THE EXACT SCRIPT PARAGRAPHS
+1. OPENING HOOK: Black screen, faint server-room ambience; a terminal cursor appears. Pull back to reveal a modern server rack, laptop and mobile device connected by subtle network lines. Tux enters from lower corner and gestures toward the title: “LINUX FROM ZERO TO PRO — EPISODE 01”.
+2. EVERYDAY TECHNOLOGY: Fast cinematic montage of browser request, mobile app, cloud console, payment terminal and server rack. Overlay labels only as graphic callouts, not subtitles. Show OS as the coordination layer between apps and hardware.
+3. OPERATING SYSTEM DEFINITION: Build a layered 3D stack: User → Applications → Operating System → Hardware. Animate CPU, RAM, storage and network icons being coordinated. Keep the diagram technically clear.
+4. KERNEL VS DISTRIBUTION: Show a glowing central “Linux Kernel” block. Then assemble a larger “Linux Distribution” package around it: libraries, utilities, shell, package tools, services and optional desktop environment. Explicitly show the kernel is one component, not the whole distribution.
+5. HISTORY: Minimal timeline beginning in 1991, Linus Torvalds name as factual text, then branching lines to global contributors and modern device classes. Avoid invented archival footage or fabricated quotes.
+6. OPEN SOURCE: Show source-code repository metaphor with inspect, modify and share pathways. Include “GNU GPL v2” as a small factual label. Do not imply every component in every distribution has identical licensing.
+7. UNIX-LIKE CLARIFICATION: Visual comparison of Unix-like design lineage and Linux kernel development. On-screen note: “Unix-like ≠ copied Unix source”.
+8. WHERE LINUX IS USED: Montage of data center, cloud virtual machine, Android device silhouette, router, embedded device and supercomputer. Avoid claiming every device/website uses Linux.
+9. WHY LINUX / LIMITATIONS: Split visual: flexibility, automation, ecosystem, community, server tooling on one side; hardware/application compatibility and distribution differences on the other. Balanced, not promotional hype.
+10. REAL-WORLD REQUEST FLOW: Animate browser → network → Linux server application → database. Inside server, show kernel coordinating CPU, memory, filesystem and networking. Distinguish application processes from kernel responsibilities.
+11. MAHARASHTRA ANALOGY: Pune housing society common-resource scene; residents share lift, water and parking. Transition to kernel resource management. Display a subtle note “Analogy only — kernel is software”. Tux gives a playful knowing look during the joke beat.
+12. SYSTEM COMPONENTS: Layered diagram: Hardware; Linux Kernel; System Libraries and Utilities; Shell; Services and Applications; User. Use clean labels, avoid oversimplified implication that all distributions have identical stacks.
+13. TERMINAL VS SHELL: Show terminal window as interface, Bash shell as command interpreter inside it. Animate typed command passing to shell and then a utility. Add “Terminal ≠ Shell”.
+14. RHEL 9.8 LAB: Show a clearly labeled RHEL 9.8 VM. Use genuine screen recording only if captured from a real RHEL 9.8 machine. Do not fabricate terminal output. Show the commands as overlays in exact syntax:
+    cat /etc/redhat-release
+    uname -r
+    uname -m
+    whoami
+Explain visually that first reports RHEL release, second running kernel release, third machine architecture, fourth current user. Mark them as read-only information checks. Note that /etc/redhat-release is RHEL-family-specific, not universal.
+15. VERSION CLARIFICATION: Side-by-side cards: “RHEL release” vs “Kernel release”. Make clear they are different version identifiers. Do not invent output strings.
+16. AI KE SAATH: Display the exact example prompt from narration. Show AI response as a clearly labeled illustrative mockup, never claim a real response was generated. Add verification path to kernel.org and Red Hat documentation. Then show a second prompt with a placeholder for a real pasted error; preserve the bracketed placeholder visibly as instructional placeholder, not actual error.
+17. AI SAFETY: Strong but calm visual: pause icon before command execution; inspect command, understand impact, test VM. Red warning: “Never run unverified AI commands as root or on production.” Tux holds a small stop sign.
+18. CAREER ANGLE: Show a progression map from Linux fundamentals to Linux Support, Junior System Administrator, Cloud Support, DevOps and SRE skill pathways. Do not show salaries, placement claims or guarantee employment.
+19. STAGE CHALLENGE: Clean terminal command cards for uname -r and cat /etc/redhat-release. Ask viewers to explain the difference and kernel vs distribution in comments. Show “Try first without AI; then verify with documentation”.
+20. SAFETY RECAP AND NEXT EPISODE: Return to lab VM; emphasize test machine and no blind copy-paste. Preview comparison silhouettes for Linux, Windows and macOS with title “EPISODE 02”. Tux delivers fixed closing line as part of narration. End with @techtalk.marathi.
+
+EDITING / MOTION
+- Use purposeful cuts, slow parallax, subtle camera push-ins, macro details, clean diagram builds and restrained glitch transitions only where motivated.
+- Avoid generic stock montage, excessive neon, random code rain and unreadable terminal text.
+- Every on-screen command must exactly match the script. Use monospaced font and sufficient contrast.
+- No captions/subtitles. Short graphic labels and diagram labels are allowed.
+- Keep Tux's design, scale and screen position consistent.
+
+AUDIO
+- Narration is always dominant and intelligible on phone speakers.
+- Subtle original ambient electronic bed; no copyrighted songs.
+- Restrained SFX: terminal key taps, soft UI confirmations, server ambience, transitions. Do not add sound effects over important spoken technical terms.
+- Duck music under narration; avoid abrupt cuts and clipping.
+
+TECHNICAL ACCURACY / SAFETY
+- Linux strictly refers to the kernel; colloquially it often refers to a complete Linux-based OS/distribution. Explain both usages.
+- A distribution packages the kernel with userspace components; exact composition differs by distribution.
+- Linux is Unix-like, not a copy of Unix source.
+- Kernel manages resources and mediates hardware/software interaction.
+- Do not conflate terminal and shell.
+- RHEL 9.8 is the primary lab. Keep Ubuntu-specific behavior out of RHEL demonstrations.
+- Do not fabricate terminal output, AI output, benchmark data, adoption statistics or employment outcomes.
+- Commands in this episode are read-only information checks. Do not add destructive commands.
+
+QUALITY CHECK BEFORE HANDOFF
+Verify narration is verbatim; every visual matches its paragraph; kernel/distribution distinction is clear; terminal/shell distinction is clear; commands are accurate; RHEL 9.8 context is consistent; Maharashtra analogy is labeled as analogy; AI verification and root/production safety are visible; challenge and next-episode teaser are present; Tux is consistent; no subtitles/captions; no thumbnails; no video render/export is claimed.
