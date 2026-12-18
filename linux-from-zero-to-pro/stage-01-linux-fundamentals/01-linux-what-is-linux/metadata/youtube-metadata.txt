@@ -1,0 +1,65 @@
+LONG-FORM YOUTUBE TITLE
+Linux म्हणजे काय? Kernel vs Distribution Explained | Linux From Zero To Pro Ep. 01 | Marathi
+
+DESCRIPTION
+Linux शिकण्याची सुरुवात योग्य पायापासून करूया! या Episode 01 मध्ये Linux म्हणजे काय, Linux Kernel आणि Linux Distribution यांच्यातला फरक, Linux चा थोडक्यात इतिहास, Linux कुठे वापरतात, system मधले प्रमुख components आणि RHEL 9.8 lab ची ओळख करून घेऊ.
+
+या episode मध्ये तुम्ही शिकाल:
+- Operating System ची भूमिका
+- Linux technically म्हणजे kernel; सामान्य वापरात Linux distribution साठीही हा शब्द वापरला जातो
+- Kernel vs Distribution
+- Linux चा 1991 पासूनचा विकास आणि open-source model
+- Servers, cloud, Android आणि embedded systems मधील Linux use cases
+- Kernel resource management आणि real-world request flow
+- Terminal vs Shell ची प्राथमिक ओळख
+- RHEL 9.8 मधील सुरक्षित information commands
+- AI कडून मदत घेताना उत्तर verify कसं करायचं
+
+PRACTICAL COMMANDS
+cat /etc/redhat-release
+uname -r
+uname -m
+whoami
+
+हे commands माहिती वाचण्यासाठी आहेत. `cat /etc/redhat-release` ही RHEL-family systems साठी आहे; ती प्रत्येक Linux distribution वर उपलब्ध असेलच असं नाही. `uname -r` running kernel release दाखवतो; तो RHEL release number पेक्षा वेगळा आहे.
+
+LAB
+Primary environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8). पुढील episodes मध्ये DNF/RPM, systemd, NetworkManager/nmcli, firewalld आणि SELinux यांसारखी RHEL tools वापरू.
+
+STAGE CHALLENGE — PINNED COMMENT SUGGESTION
+तुमच्या RHEL 9.8 lab मध्ये `uname -r` आणि `cat /etc/redhat-release` run करा. दोन्ही outputs मधून कोणती वेगवेगळी माहिती मिळते? तसेच Linux Kernel आणि Linux Distribution यांच्यातला फरक एका वाक्यात सांगा. आधी स्वतः उत्तर द्या; नंतर documentation वापरून verify करा.
+
+SAFETY
+AI ने दिलेली command समजून न घेता root म्हणून किंवा production server वर run करू नका. आधी वाचा, समजून घ्या आणि test VM मध्ये तपासा.
+
+NEXT EPISODE
+Episode 02 — Linux vs Windows vs macOS
+
+Follow/subscribe: @techtalk.marathi
+ही संपूर्ण Linux learning series free आहे.
+
+CHAPTERS (ESTIMATED — FINAL TIMESTAMPS MUST BE ADJUSTED TO THE ACTUAL EDIT)
+00:00 Introduction — Linux म्हणजे काय?
+00:45 Operating System ची भूमिका
+02:00 Linux Kernel vs Linux Distribution
+03:30 Linux चा इतिहास आणि Open Source
+04:45 Linux कुठे वापरतात?
+06:00 Linux का वापरतात आणि मर्यादा
+07:15 Real-world request flow आणि kernel
+08:30 Linux system components
+09:30 Terminal vs Shell
+10:15 RHEL 9.8 lab आणि commands
+11:30 AI के साथ आणि safe troubleshooting
+12:45 Career angle आणि Stage Challenge
+
+SEO KEYWORDS
+Linux Marathi, Linux म्हणजे काय, Linux kernel explained Marathi, Linux distribution, Linux for beginners Marathi, RHEL 9.8 Marathi, Red Hat Enterprise Linux, Linux system administration, Linux basics, Linux server, Linux tutorial Marathi, TechTalk Marathi
+
+YOUTUBE TAGS / HASHTAGS
+#Linux #LinuxMarathi #LinuxForBeginners #RHEL9 #RHEL98 #LinuxKernel #LinuxDistribution #SystemAdministration #DevOps #TechTalkMarathi
+
+SHORT TITLE
+Linux म्हणजे काय? Kernel vs Distribution in 60 Seconds! #Shorts
+
+SHORT DESCRIPTION
+Linux म्हणजे kernel की पूर्ण Operating System? Kernel आणि Linux Distribution मधला फरक सोप्या Marathi example सह समजून घ्या. Full Episode 01 on @techtalk.marathi.
