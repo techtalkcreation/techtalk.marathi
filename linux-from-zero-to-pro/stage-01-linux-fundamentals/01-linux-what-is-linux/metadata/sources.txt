@@ -1,0 +1,37 @@
+EPISODE 01 — RESEARCH SOURCES
+Topic: Linux म्हणजे काय? Complete Introduction
+Research scope: Linux kernel definition, Linux distribution distinction, history/open-source context, kernel responsibilities, Bash shell and RHEL 9.8 lab context.
+
+OFFICIAL / PRIMARY SOURCES
+1. Linux Kernel Organization — About Linux Kernel
+   https://www.kernel.org/linux.html
+   Used for: Linux kernel background, Unix-like positioning, broad kernel capabilities and the distinction between kernel and distribution.
+
+2. Linux Kernel Documentation — Introduction
+   https://www.kernel.org/doc/html/latest/process/1.Intro.html
+   Used for: Kernel project history and its role across device classes.
+
+3. Red Hat Documentation — RHEL 9: The Linux Kernel
+   https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_monitoring_and_updating_the_kernel/assembly_the-linux-kernel_managing-monitoring-and-updating-the-kernel
+   Used for: Kernel role, resource management and Red Hat kernel packaging/context.
+
+4. Red Hat Documentation — RHEL 9.8 Release Notes
+   https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html-single/9.8_release_notes/index
+   Used for: RHEL 9.8 environment context and release-specific reference.
+
+5. GNU Project — Bash Reference Manual
+   https://www.gnu.org/software/bash/manual/bash.html
+   Used for: Shell as command interpreter and Bash terminology.
+
+6. Canonical — What is the Linux Kernel?
+   https://canonical.com/knowledge/ubuntu-and-linux/what-is-linux-kernel
+   Used as supplementary explanation of kernel vs operating-system components and kernel responsibilities.
+
+FACT-CHECK NOTES
+- Technically, “Linux” names the kernel; common usage also uses “Linux” to refer to complete Linux-based operating systems/distributions. The script explicitly distinguishes both usages.
+- A Linux distribution packages the kernel with userspace components; exact composition differs by distribution.
+- Linux is Unix-like; do not describe it as copied Unix source code.
+- `uname -r` reports the running kernel release. It is not the RHEL product release number.
+- `/etc/redhat-release` is a Red Hat-family release identification file, not a universal Linux file.
+- The practical commands shown are informational/read-only checks. No live command execution or output capture is claimed.
+- No adoption percentages, salary figures, benchmark numbers or placement guarantees are used.
