@@ -1,0 +1,63 @@
+TECHTALK MARATHI — LINUX FROM ZERO TO PRO
+EPISODE 03 SHORT: Linux Distributions Explained
+
+Create ONE vertical 9:16 short, 1080x1920, 30 fps, H.264 delivery specification. Target 60–80 seconds and synchronize exactly to scripts/Short_Script.txt. Use that supplied narration verbatim; do not add or rewrite spoken lines. This same finished Short is used for YouTube Shorts and Instagram Reels. Do not create a separate Instagram edit. Claude renders the MP4 in its own workflow; ChatGPT only prepares this prompt.
+
+LANGUAGE / VOICE
+One confident, friendly Marathi narrator. Spoken narration in Marathi Devanagari with standard English technical terms and distro names. No subtitles, captions or burned-in text track. Narration must remain clear and dominant.
+
+VISUAL STYLE
+Premium minimal technology motion design. Graphite background, restrained amber accent, cool neutral cards, clean typography, readable labels and purposeful transitions. Tux appears in the same consistent design as the long-form episode. Avoid generic AI imagery, excessive neon and copied distro logos/UI.
+
+SHOT PLAN — FOLLOW THE SUPPLIED SCRIPT
+0–6s: Five clean distro cards snap into frame: Ubuntu, Debian, Fedora, RHEL, Kali. Hook text: “सगळे Linux… उपयोग वेगळे!” Tux reacts with curiosity.
+6–18s: Show the distribution stack: Linux kernel + tools + package manager + configuration. Keep the message clear: distro is a complete usable system, not just a wallpaper.
+18–31s: Rapid but readable role cards: Ubuntu — desktop/server/cloud; Debian — community and stable release approach; Fedora — newer technologies; RHEL — enterprise support/lifecycle; Kali — specialized security testing.
+31–43s: Package family split: APT for Ubuntu/Debian and DNF for Fedora/RHEL. Show exact simple labels only; do not show fake command output. Kali card remains in Debian/APT family.
+43–54s: Kali caution: “Security testing — authorized lab only”. Tux holds a small stop sign. Make clear it is not the default beginner desktop.
+54–65s: Choice matrix: your work + support + stability + hardware + applications. Message: no single best distro for everyone.
+65–end: Challenge question: “तुम्ही कोणती distro निवडाल?” Comment CTA and full Episode 03 CTA. End @techtalk.marathi.
+
+AUDIO
+Use supplied Marathi narration unchanged. Add restrained original electronic bed and minimal transition/UI SFX only where synchronized. Music and SFX duck under narration. No copyrighted music; no SFX over technical names or safety line.
+
+QUALITY AND ACCURACY
+- Final rendered short must be 60–80 seconds inclusive. Do not claim actual duration until rendered and checked.
+- One central lesson, one strong hook, genuine educational value and a natural CTA to the matching full YouTube Episode 03.
+- Keep all important text and Tux inside vertical safe areas.
+- No subtitles/captions, no separate Instagram edit. The exact same MP4 is used for YouTube Shorts and Instagram Reels.
+- Do not imply Kali is a beginner daily-driver distro or that every distro is interchangeable.
+- Do not invent terminal output, AI output, statistics or benchmark claims.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library. Record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the library cannot be found, say so and use restrained original alternatives instead. Do not claim a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State whether the ZIP was found, its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
