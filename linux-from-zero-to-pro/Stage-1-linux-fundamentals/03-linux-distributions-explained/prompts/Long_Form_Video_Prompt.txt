@@ -1,0 +1,121 @@
+TECHTALK MARATHI — LINUX FROM ZERO TO PRO
+EPISODE 03: Linux Distributions Explained — Ubuntu, Debian, Fedora, RHEL, Kali
+
+ROLE AND NARRATION SOURCE
+Create a premium, technically accurate Marathi technology documentary using the supplied scripts/Long_Form_Script.txt verbatim as the only narration source. One narrator only. Spoken narration is natural Marathi in Devanagari; retain standard English technical terms, distribution names, commands and package names. Do not rewrite, shorten, paraphrase, reorder or add spoken lines. The script is authoritative. Claude renders the MP4 in its own workflow; ChatGPT only prepares this prompt and does not render a video.
+
+SERIES CONTINUITY
+Previous: Episode 02 — Linux vs Windows vs macOS.
+Current: Episode 03 — Linux Distributions Explained — Ubuntu, Debian, Fedora, RHEL, Kali.
+Next: Episode 04 — Linux Architecture — Kernel, Shell and Hardware.
+Stage-1 — Linux Fundamentals (Beginner), Episodes 01–08.
+Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+Brand: @techtalk.marathi on YouTube and Instagram. This entire learning series is free.
+
+OUTPUT SPECIFICATION
+- Landscape 16:9, 1920x1080 master, 30 fps, H.264 MP4 delivery specification.
+- Duration follows the complete narration; target approximately 16–20 minutes as an editorial estimate, never pad or cut explanation to force a duration.
+- One Marathi narrator. Use the supplied narration audio unchanged once provided.
+- No subtitles, captions or burned-in text track anywhere. Diagram labels and short explanatory graphic callouts are allowed; they are not subtitles.
+- Premium, minimal documentary art direction: graphite/charcoal base, restrained warm amber accents, cool neutral diagrams, precise typography and generous negative space.
+- Use authentic generic hardware, clean distro identity cards, original diagrams and real terminal captures only when actually supplied/recorded. Do not fabricate terminal output, AI output, live command execution or benchmarks.
+- Tux is a friendly animated penguin. Match the same simple design, colours, scale and screen position used in Episodes 01–02. Tux appears at opening, selected comedy beats, AI safety reminder, challenge and closing. Tux must never cover technical labels or terminal content.
+
+CORE VISUAL STORYBOARD — SYNC TO SCRIPT PARAGRAPHS
+1. OPENING HOOK: A clean wall of five distribution cards: Ubuntu, Debian, Fedora, RHEL and Kali. Ask visually “Linux चे इतके प्रकार का?” Tux enters with a curious expression. Brief continuity card: Episode 02 comparison → today’s distro ecosystem.
+2. KERNEL VS DISTRIBUTION: Animate one Linux kernel block, then build a complete usable system around it: libraries, user-space tools, services, package manager, installer, configuration and optional desktop. Label “Linux kernel ≠ complete distribution”.
+3. ENGINE ANALOGY: One abstract engine surrounded by distinct vehicle silhouettes. Keep the metaphor simple; return immediately to the accurate technical diagram. Do not imply distributions are just themes or skins.
+4. WHAT DIFFERS: Five clean cards: package management, defaults, release model, support, target use case. Animate each with a concise icon and short label.
+5. UBUNTU: Show generic desktop and server/cloud contexts, community documentation, a developer workstation and a package flow. Identify Ubuntu as Debian-based. Display APT and dpkg. Show command cards exactly:
+   sudo apt update
+   sudo apt install package-name
+   Explain visually that apt update refreshes repository package metadata; it does not itself upgrade installed packages. Mark package-name as a placeholder. Do not run commands or invent output.
+6. UBUNTU LTS: Timeline showing predictable long-term support concept. Avoid hardcoding support duration or a current version unless the source is verified immediately before production. Add small note: check the official lifecycle for the exact release and support coverage.
+7. DEBIAN: Community project visual, stable server and desktop contexts, package repository metaphor. Show .deb, dpkg, APT. Show Stable / Testing / Unstable as distinct development/release branches, not as a simplistic good/bad ranking. Emphasize production choices require testing and policy awareness.
+8. DEBIAN VS UBUNTU: Family relationship diagram: Debian → Ubuntu. Add note: shared APT ecosystem does not mean identical releases, package versions, defaults or support policies.
+9. FEDORA: Developer workstation and modern Linux technology visuals. Identify Fedora as a community distribution in the Red Hat ecosystem. Show RPM and DNF. Commands:
+   dnf search package-name
+   dnf info package-name
+   sudo dnf install package-name
+   Label package-name as a placeholder. Do not fabricate terminal output.
+10. FEDORA ↔ RHEL: A relationship diagram showing Fedora as an important upstream/community project in the broader Red Hat ecosystem and RHEL as an enterprise-focused product with separate engineering, testing, lifecycle and support processes. Explicitly avoid a one-to-one “Fedora release equals next RHEL release” claim.
+11. RHEL 9.8 — OUR LAB: Hero card “Primary Practical Lab: RHEL 9.8”. Show server VM, enterprise workloads, lifecycle/support, certifications and support options. Mention subscription models and developer options vary; never label RHEL universally free or universally paid. Show the RHEL administration ecosystem: DNF/RPM, systemd, NetworkManager/nmcli, firewalld, SELinux.
+12. KALI: Clearly differentiated security-testing workstation. Show legal, isolated lab, security assessment workflow and categories such as penetration testing, security research and forensics. Explain Debian-based. Do not show exploit steps, attack targets, real credentials or unauthorized activity. Prominent visual: “Specialized security distro — not the default beginner desktop”.
+13. FIVE-WAY COMPARISON: A balanced matrix with distro, family/relationship, package ecosystem, common fit and support model. Ubuntu: Debian-based, APT/dpkg, desktop/server/cloud. Debian: community, APT/dpkg, stable general-purpose systems. Fedora: Red Hat ecosystem, DNF/RPM, newer technologies/developer workstation. RHEL: enterprise-focused, DNF/RPM, lifecycle/support/certification needs. Kali: Debian-based, APT, specialized security assessment. Do not rank “best” or invent market-share numbers.
+14. PACKAGE-MANAGER COMPARISON: Split screen showing sudo apt install tree on Debian/Ubuntu family and sudo dnf install tree on Fedora/RHEL family. Kali uses APT where package is available. Label as examples, not guaranteed availability. Explain repositories, package names, versions and configuration can differ.
+15. RHEL LAB IDENTIFICATION: RHEL 9.8 terminal scene with exact read-only commands:
+   cat /etc/redhat-release
+   cat /etc/os-release
+   uname -r
+   Clearly explain: /etc/redhat-release is RHEL-family-specific; /etc/os-release provides OS identification on many distributions; uname -r reports running kernel release, not distro release. Do not fabricate terminal output. Use a real capture only if one is supplied and verified; otherwise show command text without output.
+16. MAHARASHTRA COMPANY SCENARIO: Illustrative Pune IT company with teams evaluating Ubuntu, Debian/RHEL and Kali for distinct purposes. Keep the scenario generic and label it illustrative, not a real named company. Show selection driven by application compatibility, lifecycle, support, team skills and compliance.
+17. COMEDY BEAT: Tux reacts to a learner downloading five ISO files before installing one. Light, friendly Marathi humour. Return to the practical lesson: choose one suitable distro and learn fundamentals instead of endless distro hopping.
+18. CHOOSING FRAMEWORK: Decision tree: desktop/server? stable/newer packages? hardware/app support? community/commercial support? general-purpose/specialized security? Show no universal best distro.
+19. CAREER ANGLE: Role cards: Linux Support Engineer, Junior Linux System Administrator, Cloud Support Engineer, DevOps Engineer, SRE. Label as possible career paths where Linux skills are useful, not job guarantees. Display interview prompts: distro definition; Ubuntu/Debian relationship; Fedora/RHEL distinction; APT vs DNF; Kali purpose; distro version vs kernel version.
+20. AI KE SAATH: Display the exact example prompt from narration. Visualize an AI comparison as an illustrative answer only, never fabricate a real AI response. Add verification checklist: official release lifecycle, package docs, vendor support matrix, hardware and application compatibility. Then show how to ask AI about a package command using the exact distro/version.
+21. AI SAFETY: Stop animation before command execution. Tux holds a stop sign. Text: “Read → Understand → Test VM → Verify”. Explicitly state never run AI-suggested commands directly as root or on production. No live execution is claimed.
+22. STAGE 1 CHALLENGE: Four cards matching the spoken questions: Ubuntu vs Debian; Fedora vs RHEL; Kali’s intended purpose; commands/files for distro and kernel identification on RHEL 9.8. Ask viewers to answer without AI first, then verify with official docs and comment.
+23. SAFETY REMINDER: Official distro websites, checksum/signature verification, backup before installation, authorized security labs only. Tux gives a small serious nod.
+24. NEXT EPISODE: Transition from five distro identities into an exploded architecture diagram. Tease Episode 04 — Linux Architecture: Kernel, Shell and Hardware. Tux delivers the fixed closing line from the script. End with @techtalk.marathi.
+
+EDITING AND GRAPHICS
+- Use purposeful cuts, subtle parallax, precise typography and clean diagrams. Keep each distro recognizable by its name and role, not copied logos or fabricated desktop UI.
+- Use family/relationship arrows only where accurate. Debian → Ubuntu; Fedora and RHEL in the broader Red Hat ecosystem; Kali based on Debian.
+- Package format and command overlays must be exact. Avoid mixing APT and DNF commands in one terminal.
+- No random code rain, generic cyberpunk city, excessive neon, glowing brains, fake dashboards or meaningless holograms.
+- Avoid implying that all distros share identical kernel versions, package versions, defaults or support windows.
+- Every scene must reinforce a spoken concept; no filler montage.
+
+AUDIO AND MIX
+- Use the supplied Marathi narration unchanged and keep it dominant.
+- Music and SFX must be ducked under speech. No sound effect over a package name, command, technical distinction or important safety line.
+- Use restrained whoosh for distro cards, subtle UI clicks for package-family labels, soft typing only if keystrokes are visibly animated, and a gentle low reveal for RHEL 9.8. No random SFX.
+- No copyrighted music. No clipping, abrupt cuts or audible pops.
+
+TECHNICAL ACCURACY / SAFETY CHECK
+- A distribution combines the Linux kernel with user-space software, package management, configuration and release/support practices.
+- Ubuntu is Debian-based; Debian is a community distribution; Fedora is a community project in the broader Red Hat ecosystem; RHEL is enterprise-focused; Kali is Debian-based and specialized for security assessment.
+- Debian/Ubuntu use APT and dpkg with DEB packages. Fedora/RHEL use DNF and RPM. Package availability and exact commands can vary.
+- apt update refreshes package metadata; it is not the same as upgrading installed packages.
+- Fedora and RHEL are not the same release or product. Do not imply a direct one-to-one release mapping.
+- RHEL subscription and developer program terms vary; verify current official terms.
+- Kali is not recommended as a general-purpose beginner desktop by its own documentation. Use security tools only in authorized environments.
+- cat /etc/redhat-release, cat /etc/os-release and uname -r report different information. Do not conflate distro release and running kernel release.
+- Do not invent live terminal output, AI output, command execution, benchmarks, statistics, support dates or career outcomes.
+- Use official sources in the companion metadata/sources.txt.
+
+HANDOFF CHECKLIST
+Narration verbatim; all five distributions covered; distro vs kernel distinction clear; Debian→Ubuntu relationship accurate; Fedora/RHEL distinction accurate; package tools correct; LTS/support caveats present; Kali safety and purpose clear; Maharashtra example present; AI example and safety present; clean comedy; career angle; stage challenge; Tux consistent and visible; Episode 04 teaser; no subtitles/captions; video not reported rendered until Claude has actually rendered and checked it.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library. Record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the library cannot be found, say so and use restrained original alternatives instead. Do not claim a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State whether the ZIP was found, its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
