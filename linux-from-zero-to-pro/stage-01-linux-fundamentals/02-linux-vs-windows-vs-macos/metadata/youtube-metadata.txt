@@ -1,0 +1,61 @@
+YOUTUBE LONG-FORM METADATA
+
+Title:
+Linux vs Windows vs macOS 🔥 कोणती Operating System Best? | Marathi
+
+Description:
+Linux, Windows आणि macOS — कोणती Operating System कोणत्या कामासाठी योग्य आहे? या Episode मध्ये आपण तिन्ही OS ची balanced comparison मराठीत समजून घेणार आहोत.
+
+या व्हिडिओमध्ये:
+- Operating System ची भूमिका
+- Windows, macOS आणि Linux ची ओळख
+- Ownership, licensing आणि cost considerations
+- Hardware आणि application compatibility
+- Command line: PowerShell, zsh आणि Bash
+- Security, updates आणि performance factors
+- Office, Apple development आणि Cloud/DevOps use cases
+- AI वापरून OS निवडताना माहिती verify कशी करावी
+- Stage 1 challenge
+
+महत्त्वाचं: एकच OS प्रत्येकासाठी best नसते. तुमचं hardware, applications, budget आणि काम यानुसार निवड करा.
+
+PRACTICAL SERIES ENVIRONMENT
+या Linux learning journey मध्ये आपला primary lab Red Hat Enterprise Linux 9.8 (RHEL 9.8) आहे.
+
+NEXT EPISODE
+Episode 03 — Linux Distributions Explained – Ubuntu, Debian, Fedora, RHEL, Kali
+
+Follow/subscribe: @techtalk.marathi
+ही संपूर्ण Linux learning series free आहे.
+
+CHAPTERS (ESTIMATED — EDIT TIMESTAMPS TO MATCH FINAL VIDEO)
+00:00 Hook — कोणती OS Best?
+00:45 Operating System म्हणजे काय?
+01:45 Windows Explained
+03:15 macOS Explained
+04:45 Linux Explained
+06:15 Licensing आणि ownership
+07:15 Hardware आणि application compatibility
+08:30 Command line आणि automation
+09:30 Security आणि updates
+10:30 Performance
+11:15 Real-world company scenario
+12:15 AI ke saath
+13:15 Career angle आणि challenge
+
+SEO KEYWORDS
+Linux vs Windows vs macOS Marathi, Linux in Marathi, Windows vs Linux, macOS explained Marathi, Operating System comparison, Linux fundamentals, RHEL 9.8, Cloud DevOps Marathi, Linux learning series
+
+YOUTUBE TAGS
+linux vs windows, linux vs macos, windows vs macos, linux in marathi, operating system in marathi, linux fundamentals, linux tutorial marathi, red hat enterprise linux, rhel 9.8, cloud devops marathi, techtalk marathi
+
+HASHTAGS
+#Linux #Windows #macOS #OperatingSystem #LinuxInMarathi #DevOps #CloudComputing #TechTalkMarathi
+
+PINNED COMMENT SUGGESTION
+तुमच्या मते Cloud आणि DevOps शिकण्यासाठी कोणती OS निवडाल आणि का? तसेच macOS Unix-like आहे म्हणून ते Linux आहे का? तुमचं उत्तर comments मध्ये द्या. आधी स्वतः विचार करा, नंतर documentation वापरून verify करा.
+
+SHORT METADATA
+Short title: Linux vs Windows vs macOS 🔥 Best OS कोणतं?
+Short description: Windows, macOS आणि Linux — प्रत्येक OS ची वेगळी ताकद आहे. तुमच्या कामासाठी योग्य OS कोणतं? Full Episode 02 पाहा आणि @techtalk.marathi follow करा.
+Short hashtags: #Linux #Windows #macOS #TechShorts #MarathiTech #DevOps
