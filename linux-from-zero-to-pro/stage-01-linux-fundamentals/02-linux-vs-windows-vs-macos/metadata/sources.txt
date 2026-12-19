@@ -1,0 +1,44 @@
+RESEARCH REFERENCES — EPISODE 02
+
+The episode uses high-level, non-benchmark comparisons. Verify product editions, hardware support and licensing for the exact device and organization before making deployment decisions.
+
+1. Microsoft — Windows documentation
+https://learn.microsoft.com/en-us/windows/
+Purpose: Windows features, administration and PowerShell ecosystem.
+
+2. Microsoft — PowerShell documentation
+https://learn.microsoft.com/en-us/powershell/
+Purpose: Windows command-line and automation capabilities.
+
+3. Apple — macOS User Guide
+https://support.apple.com/guide/mac-help/welcome/mac
+Purpose: macOS user experience and system features.
+
+4. Apple — Xcode
+https://developer.apple.com/xcode/
+Purpose: Apple platform development tooling.
+
+5. Apple — Platform Security
+https://support.apple.com/guide/security/welcome/web
+Purpose: macOS security architecture and protections.
+
+6. The Linux Kernel Archives
+https://www.kernel.org/
+Purpose: Linux kernel project and releases.
+
+7. Red Hat — Red Hat Enterprise Linux documentation
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9
+Purpose: RHEL 9 administration, DNF, systemd, networking, firewalld and SELinux.
+
+8. GNU — GPL version 2
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Purpose: Linux kernel licensing context. Do not generalize this license to every component in every distribution.
+
+EDITORIAL NOTES
+- No market-share statistics or benchmark rankings are used.
+- Performance is described as workload/hardware/configuration dependent.
+- Windows/macOS/Linux licensing and availability vary by edition, region, hardware and agreement.
+- macOS is described as Unix-like and not Linux.
+- Linux is technically the kernel; colloquially it often refers to a complete Linux distribution.
+- The Maharashtra company scenario is illustrative, not a factual claim about a named company.
+- AI responses, terminal outputs and command execution are not represented as real events.
