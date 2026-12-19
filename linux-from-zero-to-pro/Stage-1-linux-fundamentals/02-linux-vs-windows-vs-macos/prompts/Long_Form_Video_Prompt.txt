@@ -2,7 +2,7 @@ TECHTALK MARATHI — LINUX FROM ZERO TO PRO
 EPISODE 02: Linux vs Windows vs macOS
 
 ROLE
-Create a premium cinematic Marathi technology documentary using the supplied Long_Form_Script.txt verbatim as the only narration source. One narrator only. Marathi Devanagari narration; retain standard English technical terms, OS names, product names and commands. Do not rewrite, shorten, paraphrase or add spoken lines. Production plan only: do not render/export an MP4.
+Create a premium cinematic Marathi technology documentary using the supplied Long_Form_Script.txt verbatim as the only narration source. One narrator only. Marathi Devanagari narration; retain standard English technical terms, OS names, product names and commands. Do not rewrite, shorten, paraphrase or add spoken lines. Claude renders the MP4 in this workflow, following the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block at the end of this file.
 
 SERIES CONTINUITY
 Previous: Episode 01 — Linux म्हणजे काय? Complete Introduction.
@@ -19,7 +19,7 @@ OUTPUT SPECIFICATION
 - Cinematic technology-documentary look: charcoal/graphite environments, warm amber highlights, cool neutral system diagrams, precise typography.
 - Original 3D assets and diagrams only. Do not use copied creator footage, proprietary logos or unlicensed music.
 - Tux: friendly animated penguin, same consistent design/colors/scale/position as Episode 01. Tux appears at opening, comedy beat, safety reminder and closing; never obscure key labels.
-- No thumbnails, thumbnail prompts, short covers or thumbnail-folder outputs. Do not render video.
+- Claude renders the video in this workflow; see the mandatory block at the end of this file.
 
 VISUAL STORYBOARD — SYNCHRONIZE TO SCRIPT PARAGRAPHS
 1. OPEN: Three distinct workstation silhouettes appear around “WHICH OS FOR WHICH JOB?” Tux welcomes viewers. Brief Episode 01 recap: kernel vs distribution.
@@ -67,4 +67,37 @@ TECHNICAL ACCURACY / SAFETY
 - AI suggestions must be checked; never run unknown commands as root or on production.
 
 HANDOFF CHECKLIST
-Narration verbatim; comparison balanced; all three CLI environments represented; macOS ≠ Linux clearly stated; licensing nuance present; security/performance caveats present; Maharashtra example included; AI verification and safety included; challenge and Episode 03 teaser included; Tux consistent; no subtitles/captions; no thumbnails; no video render/export claim.
+Narration verbatim; comparison balanced; all three CLI environments represented; macOS ≠ Linux clearly stated; licensing nuance present; security/performance caveats present; Maharashtra example included; AI verification and safety included; challenge and Episode 03 teaser included; Tux consistent; no subtitles/captions; the rendered MP4 is checked before it is reported.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library. Record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the library cannot be found, say so and use restrained original alternatives instead. Do not claim a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State whether the ZIP was found, its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.

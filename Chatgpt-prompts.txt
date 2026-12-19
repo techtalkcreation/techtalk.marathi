@@ -833,6 +833,7 @@ Provide the following deliverables in this order.
     -   Include narration synchronization and audio design.
     -   Include the long-form rendering requirements and quality checks.
     -   Include the 16:9 thumbnail brief.
+    -   End the prompt with the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block from 18.8, and name the video file <Topic-Name>_Long_Form_Video.mp4.
 5.  LONG-FORM YOUTUBE THUMBNAIL
     -   Generate the actual 16:9 thumbnail image.
     -   Provide the verified headline and a short design rationale.
@@ -867,6 +868,7 @@ Provide the following deliverables in this order.
     -   State clearly that this ONE short is used for both YouTube
         Shorts and Instagram Reels. Do not create a separate Instagram
         version.
+    -   End the prompt with the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block from 18.8, and name the video file <Topic-Name>_Short_Video.mp4.
 9.  SHORT THUMBNAIL / COVER
     -   Generate the actual 9:16 cover image for the same short.
     -   Provide the verified headline and a short design rationale.
@@ -1029,10 +1031,10 @@ channel must be organized into the GitHub repository named
 content library for the channel.
 
 IMPORTANT VIDEO-GENERATION SCOPE:
-- Do NOT generate, render, edit, assemble or export the actual long-form
-  or short-form MP4 videos.
-- The creator will use the video-generation prompts in external AI video
-  tools to create the videos.
+- ChatGPT does NOT generate, render, edit, assemble or export the actual
+  long-form or short-form MP4 videos. Claude renders them (see 18.8).
+- Claude renders the videos from these prompts in its production workflow
+  (see 18.8).
 - Your responsibility is to create complete, detailed, topic-specific,
   ready-to-use video-generation/production prompts.
 - The existing cinematic direction, scene planning, storyboard,
@@ -1192,8 +1194,8 @@ FOLDER RULES:
 - Keep each topic's deliverables together in its own episode/topic folder.
 - Keep scripts, prompts, thumbnails and publishing metadata in their
   respective subfolders.
-- Do not create an MP4/video folder because actual video files are not
-  generated in this workflow.
+- Do not create an MP4/video folder in this ChatGPT workflow. Claude creates
+  the video/ folder when it renders the MP4 (see 18.8).
 - If the existing repository uses a different but clear structure,
   follow that structure rather than forcing this example onto it.
 - Do not upload the companion roadmap or replace it unless the creator
@@ -1289,7 +1291,7 @@ follows:
     available.
 19. Provide the final delivery report.
 
-DO NOT perform these video-rendering tasks in this workflow:
+DO NOT perform these video-rendering tasks in this ChatGPT workflow (see 18.8):
 - Do not produce the long-form MP4.
 - Do not produce the short-form MP4.
 - Do not assemble a video timeline.
@@ -1299,9 +1301,49 @@ DO NOT perform these video-rendering tasks in this workflow:
   These specifications belong in the external video-generation prompts.
 - Do not claim that external AI video tools have completed the work.
 
-The creator will use the generated prompts in external AI video tools.
+Claude renders the videos from the generated prompts (see 18.8).
 The prompts must therefore be self-contained, detailed and ready to use
 without requiring the creator to reconstruct missing instructions.
+
+18.8 CLAUDE RENDERING: SKILLS, AUDIO EFFECTS AND FILE NAMES
+
+- ChatGPT writes the prompts only. Claude renders the long-form and short-form MP4 files from them, into the episode's video/ folder.
+- Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must end with the block below, copied word for word, so Claude follows the same rules every time.
+- Name the finished files <Topic-Name>_Long_Form_Video.mp4 and <Topic-Name>_Short_Video.mp4 (for example Linux-vs-Windows-vs-macOS_Long_Form_Video.mp4). Keep Long or Short in the name so the progress tracker counts them correctly.
+- Existing Long_Form_Video.mp4 and Short_Video.mp4 files are not renamed unless the creator asks.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library. Record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the library cannot be found, say so and use restrained original alternatives instead. Do not claim a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State whether the ZIP was found, its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
 
 ======================================================================
 END OF GITHUB REPOSITORY INTEGRATION AND VIDEO-PROMPT-ONLY WORKFLOW

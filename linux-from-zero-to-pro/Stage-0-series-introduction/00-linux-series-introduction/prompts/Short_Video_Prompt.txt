@@ -1,6 +1,6 @@
 PROJECT: LINUX FROM ZERO TO PRO — EPISODE 00 SHORT
 Use the exact supplied Short_Script.txt narration. Create ONE vertical video for both YouTube Shorts and Instagram Reels. Do not make a separate Instagram version.
-FORMAT: 9:16, 1080x1920, 30 FPS preferred, final duration 60–80 seconds inclusive, H.264 MP4 target. Do not render/export the MP4 in this workflow; this is a production prompt only.
+FORMAT: 9:16, 1080x1920, 30 FPS preferred, final duration 60–80 seconds inclusive, H.264 MP4 target. Claude renders the MP4 in this workflow, following the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block at the end of this file.
 STYLE: Premium minimal tech editorial, charcoal background, amber/orange progression line, subtle blue highlights, authentic laptop/terminal/server imagery. Tux is a friendly consistent penguin mascot, small and tasteful. No generic AI look, no cyberpunk city, no fake UI, no random holograms, no unreadable text.
 HOOK: “Linux शिकायचंय, पण सुरुवात कुठून करायची हेच समजत नाहीये?”
 VISUAL SEQUENCE (timings flex to narration):
@@ -12,3 +12,36 @@ VISUAL SEQUENCE (timings flex to narration):
 57–end: “FREE LINUX LEARNING SERIES”, Episode 00, next Episode 01 teaser and @techtalk.marathi CTA.
 Keep all essential text within platform-safe areas. No subtitles/captions. Use one clean focal point per shot, brisk but understandable cuts, purposeful transitions and sound synced to visible actions. Narration is dominant; subtle music and restrained SFX only. End CTA points to the full YouTube series and asks viewers to follow @techtalk.marathi.
 QUALITY: Confirm exact script sync, 60–80 sec target, vertical safe areas, correct stage labels, correct handle and same master Short used on both platforms.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library. Record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the library cannot be found, say so and use restrained original alternatives instead. Do not claim a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State whether the ZIP was found, its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
