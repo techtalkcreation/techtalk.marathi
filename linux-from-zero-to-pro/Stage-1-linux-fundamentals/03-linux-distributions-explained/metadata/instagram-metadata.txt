@@ -1,0 +1,17 @@
+INSTAGRAM REEL CAPTION — SAME SHORT FOR YOUTUBE SHORTS + INSTAGRAM REELS
+
+Ubuntu, Debian, Fedora, RHEL की Kali? 🐧
+सगळे Linux ecosystem मधले आहेत, पण प्रत्येकाचा purpose वेगळा!
+
+🐧 Ubuntu — Desktop, Server आणि Cloud
+🌀 Debian — Community-driven आणि Stable release approach
+🚀 Fedora — नवीन Linux technologies
+🏢 RHEL — Enterprise Linux आणि support lifecycle
+🔐 Kali — Specialized security testing (authorized lab only!)
+
+APT आणि DNF मधला फरकही समजून घ्या. तुमच्या कामासाठी योग्य distro कोणती?
+
+Comments मध्ये सांगा! संपूर्ण explanation साठी YouTube वरील Episode 03 पाहा.
+Follow @techtalk.marathi
+
+#Linux #Ubuntu #Debian #Fedora #RHEL #KaliLinux #LinuxInMarathi #MarathiTech #DevOps #CloudComputing #LinuxLearning #TechTalkMarathi
