@@ -1,0 +1,25 @@
+TECHTALK MARATHI — LINUX FROM ZERO TO PRO
+EPISODE 02 SHORT: Linux vs Windows vs macOS
+
+Create ONE vertical 9:16 short, 1080x1920, 30 fps, H.264 delivery specification. Target 60–80 seconds; synchronize exactly to supplied Short_Script.txt and do not add narration. This same finished Short is used for YouTube Shorts and Instagram Reels. Do not create a second Instagram edit. Do not render/export MP4 in this workflow.
+
+LANGUAGE / VOICE
+One confident, friendly Marathi narrator. Spoken narration in Marathi Devanagari with standard English technical terms. No subtitles or captions. Narration must remain clear and dominant.
+
+VISUAL STYLE
+Premium minimal technology motion design: charcoal/graphite background, warm amber highlights, cool neutral system cards, crisp large labels, fast but readable transitions. Original generic workstation silhouettes only; avoid copied proprietary UI and unlicensed logos. Tux penguin appears consistently at opening, joke beat, challenge and closing; small and tasteful.
+
+SHOT PLAN — FOLLOW THE SCRIPT
+0–5s: Three OS identity cards appear: Linux, Windows, macOS. Strong hook: “Best कोणतं?”
+5–18s: Windows workstation, commercial apps/gaming, PowerShell. Label “Windows”.
+18–30s: Apple Mac silhouette, Xcode and Terminal/zsh. Label “macOS”.
+30–44s: Linux server rack, cloud, containers, terminal. Label “Linux”.
+44–54s: Myth-buster graphic: “macOS ≠ Linux” and “Windows has PowerShell”. Tux reacts.
+54–65s: Security/update visual; show all systems require updates and correct configuration.
+65–end: Challenge card: “Cloud & DevOps साठी कोणती OS?” Comments CTA, full Episode 02 CTA, @techtalk.marathi.
+
+AUDIO
+Original subtle electronic bed and restrained transition/UI SFX. No copyrighted music. Never mask narration.
+
+QUALITY
+Use supplied narration verbatim. Confirm final edit is 60–80 seconds; do not claim duration before rendering and checking. Keep all essential graphics inside vertical safe areas. No subtitles/captions, no thumbnail/cover, no separate Instagram edit, no MP4 rendering in this workflow.
