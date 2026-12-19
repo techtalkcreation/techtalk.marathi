@@ -1,0 +1,58 @@
+AAJ KA COMMAND — 30-SECOND REEL SCRIPT
+
+आजचा command आहे `cat /etc/os-release`. हा file अनेक Linux distributions वर operating system ची ओळख आणि version-related माहिती दाखवतो. पण लक्षात ठेवा, `uname -r` हा वेगळा command आहे — तो सध्या चालू असलेल्या Linux kernel ची release दाखवतो. Distribution release आणि kernel release एकच नसतात. तुमच्या test VM मध्ये हे commands run करून फरक समजून घ्या. Follow @techtalk.marathi!
+
+CHEAT-SHEET CAROUSEL COPY
+
+Slide 1 — LINUX DISTRIBUTIONS
+एक Linux kernel, पण वेगवेगळे goals, packages, releases आणि support models.
+
+Slide 2 — UBUNTU
+- Debian-based distribution
+- Desktop, Server आणि Cloud options
+- APT + dpkg ecosystem
+- Beginner learning साठी लोकप्रिय पर्याय
+
+Slide 3 — DEBIAN
+- Community-driven distribution
+- Stable, Testing आणि Unstable branches
+- APT + dpkg ecosystem
+- अनेक distributions साठी base
+
+Slide 4 — FEDORA
+- Community distribution in Red Hat ecosystem
+- नवीन technologies तुलनेने लवकर
+- RPM + DNF
+- Workstation आणि developer use cases
+
+Slide 5 — RED HAT ENTERPRISE LINUX
+- Enterprise-focused Linux platform
+- Predictable lifecycle आणि support options
+- RPM + DNF
+- आपल्या series चा primary lab: RHEL 9.8
+
+Slide 6 — KALI LINUX
+- Debian-based
+- Penetration testing आणि security research साठी
+- APT ecosystem
+- Beginner general-purpose desktop म्हणून पहिली निवड नाही
+- Tools फक्त authorized lab मध्ये वापरा
+
+Slide 7 — PACKAGE MANAGERS
+Ubuntu / Debian: `apt`
+Fedora / RHEL: `dnf`
+Package format: `.deb` vs `.rpm`
+Exact package availability distro/version नुसार तपासा.
+
+Slide 8 — HOW TO CHOOSE?
+तुमचा use case, hardware, applications, support, release model आणि team skills तपासा.
+एकच distro प्रत्येकासाठी best नसते.
+Full Episode 03 YouTube वर पाहा.
+@techtalk.marathi
+
+ENGAGEMENT KEYWORD
+Comment keyword: DISTRO
+
+Reply honestly: “Episode 03 मध्ये Ubuntu, Debian, Fedora, RHEL आणि Kali यांची तुलना केली आहे. Full free learning episode YouTube वर @techtalk.marathi येथे पाहा.”
+
+No PDF or DM-delivered resource is promised or claimed to be created.
