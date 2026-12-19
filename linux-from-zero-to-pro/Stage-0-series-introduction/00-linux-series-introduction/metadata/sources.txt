@@ -3,8 +3,8 @@ EPISODE 00 — RESEARCH REFERENCES
 PRIMARY SERIES SOURCES
 1. Linux_From_Zero_To_Pro_Series_Roadmap.txt — repository roadmap, fixed episode sequence and RHEL 9.8 lab rules.
    https://github.com/techtalkcreation/techtalk.marathi/blob/main/Linux_From_Zero_To_Pro_Series_Roadmap.txt
-2. Chatgpt-prompts.txt — current master content-production prompt.
-   https://github.com/techtalkcreation/techtalk.marathi/blob/main/Chatgpt-prompts.txt
+2. Marathi_Technology_Content_Master_Prompt_Linux_Compatible_Pure_Scripts_GitHub_Updated.txt — current master content-production prompt.
+   https://github.com/techtalkcreation/techtalk.marathi/blob/main/Marathi_Technology_Content_Master_Prompt_Linux_Compatible_Pure_Scripts_GitHub_Updated.txt
 
 OFFICIAL TECHNICAL REFERENCES
 3. Linux Kernel Organization — About Linux Kernel.
