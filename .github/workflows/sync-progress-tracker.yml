@@ -1,0 +1,342 @@
+name: Sync Progress Tracker
+
+# Keeps the "Progress Tracker" issue (#1) in step with the files in this repo.
+# It runs on every push to main, and can also be started by hand from the Actions tab.
+# It only reads the repo and edits the issue body, so it never starts itself again.
+#
+# What it does:
+#   - ticks a checklist item when its folder has a real file (empty files, .gitkeep and README do not count);
+#   - adds a section for every new episode or topic folder it finds;
+#   - never unticks anything and never deletes a line a person wrote;
+#   - only manages the text between the <!-- auto-start --> and <!-- auto-end --> markers.
+# The rules are explained at the top of the script below.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sync-progress-tracker
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Sync the Progress Tracker issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -I - <<'PY'
+          # Keeps the "Progress Tracker" issue (#1) in sync with the files in this repo.
+          #
+          # Runs on every push to main (and by hand). It only reads the repo contents,
+          # so it does not matter who pushed the files. For every episode or topic
+          # folder it finds:
+          #   - a checklist item is ticked when its folder holds a real file
+          #     (empty files, .gitkeep and README files do not count);
+          #   - a folder that is not in the issue yet gets a new section at the end;
+          #   - ticks are never removed, and no line a person wrote is deleted.
+          # Only the part of the issue between the <!-- auto-start --> and
+          # <!-- auto-end --> markers is managed. Text outside the markers is kept.
+          # The issue is edited only when its text really changes, so repeated runs
+          # stay quiet and nothing loops.
+          #
+          # Repo layouts it understands:
+          #   Marathi: linux-from-zero-to-pro/stage-NN-name/NN-slug/{scripts,audio,thumbnails,video,metadata}
+          #   Desi:    topics/<topic>/ with files in the folder itself and in scripts/, audio/, metadata/, video/
+          #
+          # Usage:
+          #   Actions: GITHUB_TOKEN and GITHUB_REPOSITORY are set; reads and edits issue #1.
+          #   Local:   python3 -I sync_progress_tracker.py --root DIR --body-file FILE --out FILE
+          import argparse
+          import json
+          import os
+          import re
+          import sys
+          import urllib.error
+          import urllib.request
+
+          START = "<!-- auto-start -->"
+          END = "<!-- auto-end -->"
+          CHECK_RE = re.compile(r"^\s*[-*]\s*\[([ xX])\]\s*(.*?)\s*$")
+          EP_HEADING_RE = re.compile(r"^##\s+Episode\s+(\d+)\b", re.I)
+          HEADING_RE = re.compile(r"^##\s+(.*?)\s*$")
+          PLACEHOLDER_NAMES = {".gitkeep", ".ds_store"}
+
+
+          def top_level(rel):
+              return "/" not in rel
+
+
+          def under(rel, *dirs):
+              return "/" in rel and rel.split("/", 1)[0] in dirs
+
+
+          def name_has(rel, pattern):
+              return top_level(rel) and re.search(pattern, rel, re.I) is not None
+
+
+          # Each item: (label as written in the issue, predicate on a repo-relative path, optional)
+          MARATHI_ITEMS = [
+              ("Script", lambda r: under(r, "scripts"), False),
+              ("Audio", lambda r: under(r, "audio"), False),
+              ("Thumbnail", lambda r: under(r, "thumbnails"), False),
+              ("Video (long and short)", lambda r: under(r, "video"), False),
+              ("Metadata", lambda r: under(r, "metadata"), False),
+          ]
+          DESI_ITEMS = [
+              ("Script", lambda r: under(r, "scripts") or name_has(r, r"script"), False),
+              ("Audio", lambda r: under(r, "audio"), False),
+              ("Thumbnail/Cover", lambda r: under(r, "thumbnails", "cover") or name_has(r, r"thumbnail|cover"), False),
+              ("Reel video", lambda r: r.lower().endswith(".mp4"), False),
+              ("Metadata", lambda r: under(r, "metadata") or name_has(r, r"seo|caption|hashtag|metadata"), False),
+              ("PDF resource", lambda r: r.lower().endswith(".pdf"), True),  # shown only when a PDF exists
+          ]
+
+
+          def is_real_file(name, size):
+              low = name.lower()
+              return size > 0 and low not in PLACEHOLDER_NAMES and not low.startswith("readme")
+
+
+          def list_real_files(folder):
+              found = []
+              for dirpath, dirnames, filenames in os.walk(folder):
+                  dirnames[:] = [d for d in dirnames if d != ".git"]
+                  for fn in filenames:
+                      full = os.path.join(dirpath, fn)
+                      try:
+                          size = os.stat(full).st_size
+                      except OSError:
+                          continue
+                      if is_real_file(fn, size):
+                          found.append(os.path.relpath(full, folder).replace(os.sep, "/"))
+              return found
+
+
+          def title_from_slug(slug):
+              words = slug.replace("-", " ").strip()
+              return words[:1].upper() + words[1:]
+
+
+          def find_units(root):
+              units = []
+              seen = set()
+
+              def add(unit):
+                  if unit["key"] in seen:
+                      print("warning: duplicate folder for %s, using the first one" % (unit["key"],), file=sys.stderr)
+                      return
+                  seen.add(unit["key"])
+                  units.append(unit)
+
+              marathi = os.path.join(root, "linux-from-zero-to-pro")
+              if os.path.isdir(marathi):
+                  for stage in sorted(os.listdir(marathi)):
+                      sdir = os.path.join(marathi, stage)
+                      if not (stage.startswith("stage-") and os.path.isdir(sdir)):
+                          continue
+                      for ep in sorted(os.listdir(sdir)):
+                          m = re.match(r"^(\d+)-(.+)$", ep)
+                          edir = os.path.join(sdir, ep)
+                          if m and os.path.isdir(edir):
+                              num = m.group(1)
+                              add({
+                                  "key": ("ep", int(num)),
+                                  "heading": "## Episode %s: %s" % (num, title_from_slug(m.group(2))),
+                                  "items": MARATHI_ITEMS,
+                                  "files": list_real_files(edir),
+                              })
+
+              topics = os.path.join(root, "topics")
+              if os.path.isdir(topics):
+                  for t in sorted(os.listdir(topics)):
+                      tdir = os.path.join(topics, t)
+                      if os.path.isdir(tdir) and not t.startswith("."):
+                          add({
+                              "key": ("topic", t),
+                              "heading": "## %s" % t,
+                              "items": DESI_ITEMS,
+                              "files": list_real_files(tdir),
+                          })
+              return units
+
+
+          def key_for_heading(line):
+              m = EP_HEADING_RE.match(line)
+              if m:
+                  return ("ep", int(m.group(1)))
+              m = HEADING_RE.match(line)
+              if m:
+                  return ("topic", m.group(1))
+              return None
+
+
+          def done_map(unit):
+              return {label: any(pred(f) for f in unit["files"]) for label, pred, _opt in unit["items"]}
+
+
+          def fill_section(lines, unit):
+              """lines[0] is the heading. Tick what has files, add missing items, keep everything else."""
+              items = unit["items"]
+              done = done_map(unit)
+              label_by_lower = {label.lower(): label for label, _p, _o in items}
+              seen = set()
+              out = [lines[0]]
+              for line in lines[1:]:
+                  m = CHECK_RE.match(line)
+                  label = label_by_lower.get(m.group(2).lower()) if m else None
+                  if label:
+                      seen.add(label)
+                      if done[label] and m.group(1) == " ":
+                          line = line.replace("[ ]", "[x]", 1)
+                  out.append(line)
+              missing = [
+                  "- [%s] %s" % ("x" if done[label] else " ", label)
+                  for label, _p, optional in items
+                  if label not in seen and (done[label] or not optional)
+              ]
+              if missing:
+                  last = max(i for i, x in enumerate(out) if x.strip())
+                  out[last + 1:last + 1] = missing
+              return out
+
+
+          def strip_blank_edges(lines):
+              start, end = 0, len(lines)
+              while start < end and not lines[start].strip():
+                  start += 1
+              while end > start and not lines[end - 1].strip():
+                  end -= 1
+              return lines[start:end]
+
+
+          def sort_key(unit):
+              kind, val = unit["key"]
+              return (0, val, "") if kind == "ep" else (1, 0, val)
+
+
+          def update_region(region, units):
+              preamble, sections = [], []
+              for line in region:
+                  if HEADING_RE.match(line):
+                      sections.append([line])
+                  elif sections:
+                      sections[-1].append(line)
+                  else:
+                      preamble.append(line)
+
+              by_key = {u["key"]: u for u in units}
+              present = set()
+              blocks = []
+              for sec in sections:
+                  k = key_for_heading(sec[0])
+                  if k in by_key:
+                      present.add(k)
+                      blocks.append(strip_blank_edges(fill_section(sec, by_key[k])))
+                  else:
+                      blocks.append(strip_blank_edges(sec))
+              for u in sorted((u for u in units if u["key"] not in present), key=sort_key):
+                  blocks.append(fill_section([u["heading"]], u))
+
+              out = strip_blank_edges(preamble)
+              for block in blocks:
+                  if out:
+                      out.append("")
+                  out += block
+              return out
+
+
+          def rebuild_body(body, units):
+              lines = body.replace("\r\n", "\n").split("\n")
+              starts = [i for i, l in enumerate(lines) if l.strip() == START]
+              if starts:
+                  s = starts[0]
+                  ends = [i for i, l in enumerate(lines) if l.strip() == END and i > s]
+                  if not ends:
+                      raise SystemExit("issue body has a start marker but no end marker; not touching it")
+                  e = ends[0]
+                  header, region, footer = lines[:s], lines[s + 1:e], lines[e + 1:]
+              else:
+                  s = next((i for i, l in enumerate(lines) if HEADING_RE.match(l)), len(lines))
+                  header, region, footer = lines[:s], lines[s:], []
+              header = strip_blank_edges(header)
+              if header:
+                  header.append("")
+              region = update_region(region, units)
+              return "\n".join(header + [START] + region + [END] + footer)
+
+
+          def summarize(units):
+              for u in units:
+                  done = done_map(u)
+                  print("%s: %d of %d items ticked by files" % (u["heading"][3:], sum(done.values()), len(done)))
+
+
+          def api(method, url, token, payload=None):
+              data = json.dumps(payload).encode() if payload is not None else None
+              req = urllib.request.Request(url, data=data, method=method, headers={
+                  "Authorization": "Bearer " + token,
+                  "Accept": "application/vnd.github+json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "Content-Type": "application/json",
+                  "User-Agent": "progress-tracker-sync",
+              })
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      return json.loads(resp.read().decode())
+              except urllib.error.HTTPError as e:
+                  raise SystemExit("GitHub API call failed with HTTP %d (%s %s)" % (e.code, method, url.split("/repos/")[-1]))
+
+
+          def main():
+              ap = argparse.ArgumentParser()
+              ap.add_argument("--root", default=os.environ.get("GITHUB_WORKSPACE", "."))
+              ap.add_argument("--body-file", help="test mode: read the issue body from this file")
+              ap.add_argument("--out", help="test mode: write the new body here")
+              ap.add_argument("--dry-run", action="store_true", help="do not edit the issue")
+              args = ap.parse_args()
+
+              units = find_units(args.root)
+              summarize(units)
+
+              if args.body_file:
+                  with open(args.body_file, encoding="utf-8") as f:
+                      old = f.read()
+                  new = rebuild_body(old, units)
+                  if args.out:
+                      with open(args.out, "w", encoding="utf-8") as f:
+                          f.write(new)
+                  changed = new.strip() != old.replace("\r\n", "\n").strip()
+                  print("body would change" if changed else "body unchanged")
+                  return
+
+              token = os.environ["GITHUB_TOKEN"]
+              repo = os.environ["GITHUB_REPOSITORY"]
+              number = os.environ.get("ISSUE_NUMBER", "1")
+              url = "https://api.github.com/repos/%s/issues/%s" % (repo, number)
+              issue = api("GET", url, token)
+              old = issue.get("body") or ""
+              new = rebuild_body(old, units)
+              if new.strip() == old.replace("\r\n", "\n").strip():
+                  print("issue #%s is already up to date, no edit" % number)
+                  return
+              if args.dry_run:
+                  print("dry run: issue #%s would be updated" % number)
+                  return
+              api("PATCH", url, token, {"body": new})
+              print("issue #%s updated" % number)
+
+
+          if __name__ == "__main__":
+              main()
+          PY
