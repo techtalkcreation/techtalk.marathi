@@ -1,7 +1,8 @@
 name: Sync Progress Tracker
 
 # Keeps the "Progress Tracker" issue (#1) in step with the files in this repo.
-# It runs on every push to main, and can also be started by hand from the Actions tab.
+# It runs on every push to main, when someone edits the issue (so ticking the last box in a section
+# removes that section at once), and can also be started by hand from the Actions tab.
 # It only reads the repo and edits the issue body, so it never starts itself again.
 #
 # What it does:
@@ -9,12 +10,16 @@ name: Sync Progress Tracker
 #   - adds a section for every new episode or topic folder it finds;
 #   - adds the manual "uploaded" items unticked: they are never ticked from files, a person ticks them;
 #   - never unticks anything and never deletes a line a person wrote;
+#   - a section whose checkboxes are all ticked leaves the issue, and its folder is remembered in a hidden
+#     <!-- done: ... --> line so it is never added back;
 #   - only manages the text between the <!-- auto-start --> and <!-- auto-end --> markers.
 # The rules are explained at the top of the script below.
 
 on:
   push:
     branches: [main]
+  issues:
+    types: [edited]
   workflow_dispatch:
 
 permissions:
@@ -27,6 +32,11 @@ concurrency:
 
 jobs:
   sync:
+    # Issue edits only count for the Progress Tracker (#1) body, and never for edits made by a bot
+    # (the sync's own edit), so a sync never starts another sync for nothing.
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.number == 1 && github.event.sender.type != 'Bot' && github.event.changes.body)
     runs-on: ubuntu-latest
     steps:
       - name: Check out the repo
@@ -46,6 +56,9 @@ jobs:
           #     (empty files, .gitkeep and README files do not count);
           #   - a folder that is not in the issue yet gets a new section at the end;
           #   - ticks are never removed, and no line a person wrote is deleted.
+          #   - a section whose checkboxes are all ticked (manual and file items alike) leaves the issue.
+          #     Its folder name goes into a hidden line <!-- done: ... -->, so the folder is never added back.
+          #     Text a person wrote inside that section is kept. A section with no checkbox never counts as complete.
           #   - "uploaded" items are manual: a file cannot show an upload, so they are never ticked from
           #     files. They are added unticked to every section when missing; a person ticks them by hand
           #     and a tick is kept.
@@ -79,6 +92,7 @@ jobs:
           EP_HEADING_RE = re.compile(r"^##\s+Episode\s+(\d+)\b", re.I)
           HEADING_RE = re.compile(r"^##\s+(.*?)\s*$")
           PLACEHOLDER_NAMES = {".gitkeep", ".ds_store"}
+          DONE_RE = re.compile(r"^\s*<!--\s*done:\s*(.*?)\s*-->\s*$", re.I)
 
 
           def top_level(rel):
@@ -189,6 +203,7 @@ jobs:
                               num = m.group(1)
                               add({
                                   "key": ("ep", int(num)),
+                                  "slug": ep,
                                   "heading": "## Episode %s: %s" % (num, title_from_slug(m.group(2))),
                                   "items": MARATHI_ITEMS,
                                   "legacy": MARATHI_LEGACY,
@@ -202,6 +217,7 @@ jobs:
                       if os.path.isdir(tdir) and not t.startswith("."):
                           add({
                               "key": ("topic", t),
+                              "slug": t,
                               "heading": "## %s" % t,
                               "items": DESI_ITEMS,
                               "files": list_real_files(tdir),
@@ -283,7 +299,28 @@ jobs:
               return (0, val, "") if kind == "ep" else (1, 0, val)
 
 
+          def read_done(region):
+              """Folder names already finished, from the hidden <!-- done: ... --> line in the managed part."""
+              done = []
+              for line in region:
+                  m = DONE_RE.match(line)
+                  if m:
+                      for name in m.group(1).split(","):
+                          name = name.strip()
+                          if name and name not in done:
+                              done.append(name)
+              return done
+
+
+          def is_complete(lines):
+              """True when the section has at least one checkbox and every checkbox is ticked. lines[0] is the heading."""
+              boxes = [m for m in (CHECK_RE.match(line) for line in lines[1:]) if m]
+              return bool(boxes) and all(m.group(1) != " " for m in boxes)
+
+
           def update_region(region, units):
+              done = read_done(region)
+              region = [line for line in region if not DONE_RE.match(line)]
               preamble, sections = [], []
               for line in region:
                   if HEADING_RE.match(line):
@@ -296,17 +333,38 @@ jobs:
               by_key = {u["key"]: u for u in units}
               present = set()
               blocks = []
+
+              def settle(lines, unit):
+                  # A finished section leaves the issue; its folder is remembered so it is never added again.
+                  # Text a person wrote (lines that are not checkboxes) is kept in place.
+                  if is_complete(lines):
+                      if unit["slug"] not in done:
+                          done.append(unit["slug"])
+                      print("completed: %s" % unit["heading"][3:])
+                      return [line for line in lines[1:] if line.strip() and not CHECK_RE.match(line)]
+                  return strip_blank_edges(lines)
+
               for sec in sections:
                   k = key_for_heading(sec[0])
                   if k in by_key:
                       present.add(k)
-                      blocks.append(strip_blank_edges(fill_section(sec, by_key[k])))
+                      block = settle(fill_section(sec, by_key[k]), by_key[k])
                   else:
-                      blocks.append(strip_blank_edges(sec))
-              for u in sorted((u for u in units if u["key"] not in present), key=sort_key):
-                  blocks.append(fill_section([u["heading"]], u))
+                      block = strip_blank_edges(sec)
+                  if block:
+                      blocks.append(block)
 
-              out = strip_blank_edges(preamble)
+              for u in sorted((u for u in units if u["key"] not in present), key=sort_key):
+                  if u["slug"] in done:
+                      continue  # finished before: never add it back
+                  block = settle(fill_section([u["heading"]], u), u)
+                  if block:
+                      blocks.append(block)
+
+              out = []
+              if done:
+                  out.append("<!-- done: %s -->" % ", ".join(done))
+              out += strip_blank_edges(preamble)
               for block in blocks:
                   if out:
                       out.append("")
