@@ -31,7 +31,7 @@ whoami
 These are informational checks. `/etc/redhat-release` is specific to Red Hat-family systems; `uname -r` reports the running kernel release, not the RHEL product release.
 
 ## Asset exclusions and production status
-- Thumbnail images, short covers and thumbnail prompts are intentionally excluded under the creator's current Master Prompt Section 20. The `thumbnails/` folder is left untouched.
+- Thumbnails are created with the audio and go in the `thumbnails/` folder (not added yet for this episode).
 - No long-form or short-form MP4 was rendered or exported.
 - No live RHEL command execution, real terminal output capture, external AI response or final audio/video quality check is claimed.
 - Estimated chapters in YouTube metadata must be adjusted to the actual edit.
