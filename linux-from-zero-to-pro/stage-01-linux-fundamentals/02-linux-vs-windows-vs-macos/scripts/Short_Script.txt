@@ -1,14 +1,14 @@
-Linux, Windows आणि macOS — यापैकी best कोणतं? उत्तर आहे: तुमच्या कामावर depend करतं!
+Linux, Windows आणि macOS — यापैकी best कोणतं? हा प्रश्न खूप जण विचारतात. पण खरं उत्तर आहे: तुमच्या कामावर depend करतं!
 
-Windows — office applications, PC gaming आणि अनेक commercial software साठी लोकप्रिय पर्याय. PowerShell वापरून automation सुद्धा करता येतं.
+Windows हा office applications, PC gaming आणि अनेक commercial software साठी लोकप्रिय पर्याय आहे. त्यात PowerShell वापरून command line आणि automation सुद्धा करता येतं.
 
-macOS — Apple Mac hardware सोबत integrated. Xcode आणि Apple ecosystem मध्ये काम करणाऱ्या developers साठी महत्त्वाचं.
+macOS हा Apple च्या Mac computers साठी बनवलेला आहे. Apple ecosystem, creative workflows आणि Xcode वापरून iPhone किंवा Mac apps develop करणाऱ्यांसाठी तो महत्त्वाचा पर्याय आहे. त्यात Terminal आणि zsh सुद्धा उपलब्ध आहेत.
 
-Linux — servers, cloud, containers, programming आणि DevOps workflows मध्ये खूप उपयोगी. Flexibility आणि command-line tools हा मोठा फायदा.
+Linux चा वापर servers, cloud, containers, programming आणि DevOps workflows मध्ये मोठ्या प्रमाणावर होतो. Flexibility, shell tools आणि automation हा त्याचा मोठा फायदा आहे.
 
-पण लक्षात ठेवा — macOS Unix-like आहे, Linux नाही. आणि Windows मध्ये command line नाही हा गैरसमज आहे; PowerShell आहे!
+पण दोन myths लक्षात ठेवा — macOS Unix-like आहे, पण Linux नाही. आणि Windows मध्ये command line नाही असं नाही; PowerShell आहे!
 
-Security तिन्हीमध्ये configuration आणि updates वर अवलंबून असते. कोणतीही OS automatically secure नसते.
+Security तिन्हीमध्ये updates, configuration आणि योग्य वापरावर अवलंबून असते. कोणतीही OS automatically secure नसते.
 
 तुमचा challenge: Cloud आणि DevOps शिकण्यासाठी तुम्ही कोणती OS निवडाल आणि का? Comments मध्ये सांगा!
 
