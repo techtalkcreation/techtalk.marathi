@@ -1,0 +1,49 @@
+AAJ KA COMMAND — 30-SECOND REEL SCRIPT
+
+आजचा command आहे uname -r. हा command Linux system वर सध्या चालू असलेल्या kernel ची release माहिती दाखवतो. लक्षात ठेवा, हा तुमच्या Linux distribution चा पूर्ण version number नाही. RHEL system वर release तपासण्यासाठी cat /etc/redhat-release वापरू शकता. दोन्ही commands वेगवेगळी माहिती देतात. तुमच्या test lab मध्ये run करून output समजून घ्या. Follow @techtalk.marathi!
+
+CHEAT-SHEET CAROUSEL COPY
+
+Slide 1 — LINUX vs WINDOWS vs macOS
+एकच OS सर्वांसाठी best नसते. कामानुसार निवड करा.
+
+Slide 2 — WINDOWS
+- Microsoft proprietary OS family
+- Broad PC hardware ecosystem
+- Commercial desktop apps आणि gaming compatibility
+- PowerShell automation
+
+Slide 3 — macOS
+- Apple Mac computers साठी
+- Apple hardware/software integration
+- Xcode आणि Apple platform development
+- Terminal आणि zsh उपलब्ध
+
+Slide 4 — LINUX
+- Linux kernel + distribution ecosystem
+- Servers, cloud, containers, development
+- Flexibility आणि automation tools
+- Distributions चे support आणि licensing वेगवेगळे
+
+Slide 5 — COMMAND LINE
+- Windows: PowerShell
+- macOS: Terminal / zsh
+- Linux: Bash आणि इतर shells
+तीन्ही platforms वर automation शक्य आहे.
+
+Slide 6 — SECURITY & PERFORMANCE
+- कोणतीही OS automatically secure नसते.
+- Updates आणि configuration महत्त्वाचे.
+- Performance hardware आणि workload वर अवलंबून.
+
+Slide 7 — WHICH ONE SHOULD YOU CHOOSE?
+तुमचं काम, hardware, required apps आणि budget तपासा.
+Cloud/DevOps शिकताय? Linux lab तयार करा.
+Full comparison साठी YouTube Episode 02 पाहा.
+@techtalk.marathi
+
+ENGAGEMENT KEYWORD
+Comment keyword: OS-COMPARE
+
+Reply honestly: “Episode 02 मध्ये OS comparison दिलं आहे. हा free learning series चा भाग आहे. Full video YouTube वर @techtalk.marathi येथे पाहा.”
+Do not promise a PDF or DM-delivered resource; no PDF asset is created for this episode.
