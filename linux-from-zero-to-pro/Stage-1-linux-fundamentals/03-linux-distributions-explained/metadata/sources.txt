@@ -1,0 +1,67 @@
+RESEARCH REFERENCES — EPISODE 03: LINUX DISTRIBUTIONS EXPLAINED
+
+Official documentation and project pages used to verify distribution purpose, package management, release/support context and safety guidance. Version-specific release details should be checked again before recording or publishing if the narration is updated.
+
+1. Ubuntu — About the Ubuntu project
+https://ubuntu.com/about
+Purpose: Ubuntu project structure, desktop/server/cloud positioning and relationship with Canonical and community.
+
+2. Ubuntu — Download / editions
+https://ubuntu.com/download
+Purpose: Ubuntu Desktop, Server and WSL options; official download information.
+
+3. Ubuntu — Release list and lifecycle
+https://ubuntu.com/project/docs/release-team/list-of-releases/
+Purpose: Time-based release information and current release lifecycle. Do not hardcode support duration without checking the exact release and coverage.
+
+4. Debian — Debian Reference: Package Management
+https://www.debian.org/doc/manuals/debian-reference/ch02
+Purpose: APT-based package management and repository operations.
+
+5. Debian — Debian FAQ
+https://www.debian.org/doc/manuals/debian-faq/
+Purpose: Debian distribution and project background.
+
+6. Fedora Project — Workstation
+https://fedoraproject.org/workstation/
+Purpose: Fedora Workstation positioning and official project context.
+
+7. Fedora Project — Comparison to other distributions
+https://fedoraproject.org/wiki/Comparison_to_other_distributions
+Purpose: Broad ecosystem comparison, including DEB/APT and RPM/DNF differences. Used as secondary clarification; prefer current Fedora documentation for version-specific behavior.
+
+8. Red Hat — Red Hat Enterprise Linux
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
+Purpose: Enterprise platform, lifecycle, security and management positioning.
+
+9. Red Hat — RHEL subscription guide
+https://www.redhat.com/en/resources/Linux-rhel-subscription-guide
+Purpose: Subscription and support model context. Exact entitlements depend on current program and agreement.
+
+10. Kali Linux — What is Kali Linux?
+https://www.kali.org/docs/introduction/what-is-kali-linux/
+Purpose: Debian-based distribution focused on penetration testing and security auditing.
+
+11. Kali Linux — Should I Use Kali Linux?
+https://www.kali.org/docs/introduction/should-i-use-kali-linux/
+Purpose: Official caution that Kali is not recommended as a general-purpose beginner desktop distribution.
+
+12. Kali Linux — FAQ
+https://www.kali.org/faq/
+Purpose: Security-focused use cases and supported environments.
+
+13. Microsoft Learn — How to download and install Linux
+https://learn.microsoft.com/linux/install
+Purpose: General guidance on choosing a distribution and install method; used as secondary context only.
+
+EDITORIAL / TECHNICAL NOTES
+- Linux is technically the kernel; “Linux distribution” refers to the complete installable operating system assembled around it.
+- Ubuntu is Debian-based. Debian is a community distribution. Fedora is a community project in the broader Red Hat ecosystem. RHEL is an enterprise-focused product. Kali is Debian-based and security-focused.
+- Debian/Ubuntu/Kali use APT and dpkg with DEB package ecosystems; Fedora/RHEL use DNF and RPM. Package availability and exact package names can vary.
+- `apt update` refreshes repository metadata; it is not the same as upgrading installed packages.
+- Fedora and RHEL are not identical distributions or a one-to-one release mapping.
+- RHEL subscription/developer entitlements vary; verify current official Red Hat terms.
+- Kali tools must be used only in owned or explicitly authorized environments.
+- `cat /etc/redhat-release`, `cat /etc/os-release` and `uname -r` report different information; distribution release and running kernel release are not interchangeable.
+- No benchmark figures, market-share numbers, actual AI response, terminal output or command execution are claimed.
+- The Pune IT company scenario is illustrative, not a factual claim about a named company.
