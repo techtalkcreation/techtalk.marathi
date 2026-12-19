@@ -8,7 +8,7 @@ SERIES CONTINUITY
 Previous: Episode 00 — series introduction and roadmap.
 Current: Episode 01 — Linux म्हणजे काय? Complete Introduction.
 Next: Episode 02 — Linux vs Windows vs macOS.
-Stage 01 — Linux Fundamentals (Beginner), Episodes 01–08.
+Stage-1 — Linux Fundamentals (Beginner), Episodes 01–08.
 Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
 Brand: @techtalk.marathi on YouTube and Instagram.
 Series is completely free.

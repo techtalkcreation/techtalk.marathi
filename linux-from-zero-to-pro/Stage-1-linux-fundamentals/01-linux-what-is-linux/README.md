@@ -1,7 +1,7 @@
 # Episode 01 — Linux म्हणजे काय? Complete Introduction
 
 **Series:** LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey  
-**Stage:** 01 — Linux Fundamentals (Beginner)  
+**Stage:** Stage-1 — Linux Fundamentals (Beginner)  
 **Episode:** 01 of 36 core lessons  
 **Previous:** Episode 00 — Series Introduction  
 **Next:** Episode 02 — Linux vs Windows vs macOS  

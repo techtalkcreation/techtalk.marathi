@@ -7,7 +7,7 @@ LINUX FROM ZERO TO PRO — Linux म्हणजे काय?
 2) CHEAT-SHEET CAROUSEL — SLIDE-BY-SLIDE TEXT
 Slide 1 — LINUX FROM ZERO TO PRO
 Episode 01: Linux म्हणजे काय?
-Stage 01 — Linux Fundamentals
+Stage-1 — Linux Fundamentals
 
 Slide 2 — OPERATING SYSTEM
 User आणि hardware यांच्यामधला resource manager.

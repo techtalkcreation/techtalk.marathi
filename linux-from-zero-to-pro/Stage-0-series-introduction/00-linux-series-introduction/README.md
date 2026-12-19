@@ -1,7 +1,7 @@
 # Episode 00 — Linux Series Introduction
 
 **Series:** LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey  
-**Stage:** 00 — Series Introduction  
+**Stage:** Stage-0 — Series Introduction  
 **Episode:** 00 (not counted among the 36 core lessons)  
 **Next episode:** Episode 01 — Linux म्हणजे काय? Complete Introduction  
 **Primary lab:** Red Hat Enterprise Linux 9.8 (RHEL 9.8)  

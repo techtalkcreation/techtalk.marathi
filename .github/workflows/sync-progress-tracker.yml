@@ -68,7 +68,7 @@ jobs:
           # stay quiet and nothing loops.
           #
           # Repo layouts it understands:
-          #   Marathi: linux-from-zero-to-pro/stage-NN-name/NN-slug/{scripts,audio,thumbnails,video,metadata}
+          #   Marathi: linux-from-zero-to-pro/Stage-N-name/NN-slug/{scripts,audio,thumbnails,video,metadata} (stage-NN-name folders are accepted too)
           #   Desi:    topics/<topic>/ with files in the folder itself and in scripts/, audio/, metadata/, video/
           #   Marathi video: "Long video" and "Short video" are separate items. A video file (mp4, mov, ...)
           #            in video/ counts for Long when its name or a video/ subfolder name says "long", and for
@@ -194,7 +194,7 @@ jobs:
               if os.path.isdir(marathi):
                   for stage in sorted(os.listdir(marathi)):
                       sdir = os.path.join(marathi, stage)
-                      if not (stage.startswith("stage-") and os.path.isdir(sdir)):
+                      if not (re.match(r"^stage-\d+-", stage, re.I) and os.path.isdir(sdir)):
                           continue
                       for ep in sorted(os.listdir(sdir)):
                           m = re.match(r"^(\d+)-(.+)$", ep)

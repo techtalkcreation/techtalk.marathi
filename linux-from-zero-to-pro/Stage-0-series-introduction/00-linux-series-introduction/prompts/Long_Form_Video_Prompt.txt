@@ -46,7 +46,7 @@ SCENE PLAN (align cuts to actual narration; timings are approximate and must fle
 10. 10:00–10:50 — Maharashtra route analogy: a clean transit-route metaphor for five stages; one friendly Pune/Mumbai local-train joke, then return to the actual roadmap.
 11. 10:50–11:40 — AI ke saath: display a prompt asking AI to explain `systemctl status sshd` on RHEL 9.8. Mark any sample AI response as illustrative, not a real generated response. Show verification through official docs and a test VM. Safety text: “AI command समजून घ्या; root/production वर थेट run करू नका.”
 12. 11:40–12:25 — Career relevance: restrained role labels (Linux Support, Technical Support, Junior Linux Administrator, Cloud Support; later DevOps/SRE with additional experience). No salary, placement or job guarantee claims.
-13. 12:25–13:05 — Stage 00 challenge: command tiles `whoami`, `cat /etc/redhat-release`, `uname -r`; mark these as read-only checks. Invite comments about learning goal.
+13. 12:25–13:05 — Stage-0 challenge: command tiles `whoami`, `cat /etc/redhat-release`, `uname -r`; mark these as read-only checks. Invite comments about learning goal.
 14. 13:05–end — Tux closes; preview Episode 01 “Linux म्हणजे काय? Complete Introduction”; brand end card @techtalk.marathi.
 
 COMEDY / EXAMPLE / EDUCATION

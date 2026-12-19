@@ -8,7 +8,7 @@ SERIES CONTINUITY
 Previous: Episode 01 — Linux म्हणजे काय? Complete Introduction.
 Current: Episode 02 — Linux vs Windows vs macOS.
 Next: Episode 03 — Linux Distributions Explained – Ubuntu, Debian, Fedora, RHEL, Kali.
-Stage 01 — Linux Fundamentals (Beginner), Episodes 01–08.
+Stage-1 — Linux Fundamentals (Beginner), Episodes 01–08.
 Primary practical environment: RHEL 9.8. This episode is a balanced conceptual comparison; do not turn it into a distro installation tutorial.
 Brand: @techtalk.marathi on YouTube and Instagram. Series is completely free.
 

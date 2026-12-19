@@ -1,4 +1,4 @@
-# Stage 00 - Series Introduction
+# Stage-0 - Series Introduction
 
 Episode 00 - Linux series introduction goes in a folder named 00-linux-series-introduction inside this stage folder.
 

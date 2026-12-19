@@ -1,7 +1,7 @@
 # Episode 02 — Linux vs Windows vs macOS
 
 **Series:** LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey  
-**Stage:** 01 — Linux Fundamentals (Beginner)  
+**Stage:** Stage-1 — Linux Fundamentals (Beginner)  
 **Episode:** 02 of 36 core lessons  
 **Previous:** Episode 01 — Linux म्हणजे काय? Complete Introduction  
 **Next:** Episode 03 — Linux Distributions Explained – Ubuntu, Debian, Fedora, RHEL, Kali  

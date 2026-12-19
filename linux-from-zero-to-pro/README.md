@@ -9,12 +9,12 @@ The series is split into stages. Each stage has its own folder. The folder name 
 ```
 linux-from-zero-to-pro/
   README.md
-  stage-00-series-introduction/
-  stage-01-linux-fundamentals/
-  stage-02-linux-core-administration/
-  stage-03-linux-system-administration/
-  stage-04-advanced-linux-and-server-management/
-  stage-05-linux-in-real-world-devops/
+  Stage-0-series-introduction/
+  Stage-1-linux-fundamentals/
+  Stage-2-linux-core-administration/
+  Stage-3-linux-system-administration/
+  Stage-4-advanced-linux-and-server-management/
+  Stage-5-linux-in-real-world-devops/
 ```
 
 Each stage folder holds its episodes. Each episode has its own folder named `<NN>-<episode-slug>`, for example `01-linux-what-is-linux`.
@@ -32,9 +32,9 @@ No subtitles or captions are used in the videos.
 
 ## Stages
 
-- Stage 00 - Series introduction
-- Stage 01 - Linux Fundamentals (Beginner), Episodes 01-08
-- Stage 02 - Linux Core Administration (Beginner to Intermediate), Episodes 09-16
-- Stage 03 - Linux System Administration (Intermediate), Episodes 17-24
-- Stage 04 - Advanced Linux and Server Management (Advanced), Episodes 25-30
-- Stage 05 - Linux in Real-World DevOps (Professional / DevOps), Episodes 31-36
+- Stage-0 - Series introduction
+- Stage-1 - Linux Fundamentals (Beginner), Episodes 01-08
+- Stage-2 - Linux Core Administration (Beginner to Intermediate), Episodes 09-16
+- Stage-3 - Linux System Administration (Intermediate), Episodes 17-24
+- Stage-4 - Advanced Linux and Server Management (Advanced), Episodes 25-30
+- Stage-5 - Linux in Real-World DevOps (Professional / DevOps), Episodes 31-36
