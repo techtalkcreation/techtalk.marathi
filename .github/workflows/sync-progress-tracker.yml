@@ -7,6 +7,7 @@ name: Sync Progress Tracker
 # What it does:
 #   - ticks a checklist item when its folder has a real file (empty files, .gitkeep and README do not count);
 #   - adds a section for every new episode or topic folder it finds;
+#   - adds the manual "uploaded" items unticked: they are never ticked from files, a person ticks them;
 #   - never unticks anything and never deletes a line a person wrote;
 #   - only manages the text between the <!-- auto-start --> and <!-- auto-end --> markers.
 # The rules are explained at the top of the script below.
@@ -45,6 +46,9 @@ jobs:
           #     (empty files, .gitkeep and README files do not count);
           #   - a folder that is not in the issue yet gets a new section at the end;
           #   - ticks are never removed, and no line a person wrote is deleted.
+          #   - "uploaded" items are manual: a file cannot show an upload, so they are never ticked from
+          #     files. They are added unticked to every section when missing; a person ticks them by hand
+          #     and a tick is kept.
           # Only the part of the issue between the <!-- auto-start --> and
           # <!-- auto-end --> markers is managed. Text outside the markers is kept.
           # The issue is edited only when its text really changes, so repeated runs
@@ -119,6 +123,10 @@ jobs:
               ("Long video", lambda r: video_kind(r) == "long", False),
               ("Short video", lambda r: video_kind(r) == "short", False),
               ("Metadata", lambda r: under(r, "metadata"), False),
+              # Manual uploaded items: no file rule (None), so they are never ticked by the sync.
+              ("Long video uploaded", None, False),
+              ("Short video uploaded", None, False),
+              ("Reel uploaded", None, False),
           ]
           # Old combined item -> the two items that replace it inside each episode section.
           MARATHI_LEGACY = {"video (long and short)": ("Long video", "Short video")}
@@ -212,7 +220,8 @@ jobs:
 
 
           def done_map(unit):
-              return {label: any(pred(f) for f in unit["files"]) for label, pred, _opt in unit["items"]}
+              # A manual item (pred is None) is never ticked from files.
+              return {label: pred is not None and any(pred(f) for f in unit["files"]) for label, pred, _opt in unit["items"]}
 
 
           def fill_section(lines, unit):
@@ -328,7 +337,8 @@ jobs:
           def summarize(units):
               for u in units:
                   done = done_map(u)
-                  print("%s: %d of %d items ticked by files" % (u["heading"][3:], sum(done.values()), len(done)))
+                  auto = [label for label, pred, _opt in u["items"] if pred is not None]
+                  print("%s: %d of %d items ticked by files" % (u["heading"][3:], sum(done[label] for label in auto), len(auto)))
 
 
           def api(method, url, token, payload=None):
