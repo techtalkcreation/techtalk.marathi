@@ -21,7 +21,7 @@ Introduce the five-stage, 36-episode roadmap, explain the RHEL 9.8 practical lab
 - `metadata/Instagram_Extras.txt` — 30-second command script and carousel copy.
 
 ## Asset exclusions
-Thumbnail images and the roadmap PDF are intentionally not included in this GitHub upload, as requested. The episode package's local thumbnail assets are not pushed.
+Thumbnails are created with the audio and are in the `thumbnails/` folder (YouTube and Instagram versions).
 
 ## Production status
 Scripts, prompts and metadata are included. Video MP4 files have not been rendered. No external AI video tool or audio asset library is claimed to have been used.
