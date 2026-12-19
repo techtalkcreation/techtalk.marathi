@@ -1,0 +1,11 @@
+Linux चे इतके वेगवेगळे प्रकार का आहेत? Ubuntu, Debian, Fedora, RHEL आणि Kali — सगळे Linux असूनही त्यांचा उपयोग वेगळा आहे!
+
+Ubuntu beginner desktop, server आणि cloud learning साठी लोकप्रिय पर्याय आहे. Debian community-driven आणि stable release approach साठी ओळखली जाते.
+
+Fedora नवीन technologies शिकण्यासाठी उपयोगी. RHEL enterprise servers, predictable lifecycle आणि vendor support गरजांसाठी महत्त्वाची.
+
+आणि Kali? ती specialized penetration testing आणि security research साठी आहे — beginner चा रोजचा desktop म्हणून नाही!
+
+Package manager पण वेगळे: Ubuntu आणि Debian मध्ये APT, तर Fedora आणि RHEL मध्ये DNF. म्हणून command copy करण्याआधी तुमची distro ओळखा.
+
+तुम्ही कोणती Linux distro निवडाल आणि का? Comment करा! Full comparison साठी YouTube वर Episode 03 पाहा आणि @techtalk.marathi follow करा!
