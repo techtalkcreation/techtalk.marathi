@@ -53,6 +53,10 @@ jobs:
           # Repo layouts it understands:
           #   Marathi: linux-from-zero-to-pro/stage-NN-name/NN-slug/{scripts,audio,thumbnails,video,metadata}
           #   Desi:    topics/<topic>/ with files in the folder itself and in scripts/, audio/, metadata/, video/
+          #   Marathi video: "Long video" and "Short video" are separate items. A video file (mp4, mov, ...)
+          #            in video/ counts for Long when its name or a video/ subfolder name says "long", and for
+          #            Short when it says "short". A file that says both or neither counts for neither.
+          #            The old combined "Video (long and short)" line is replaced by the two new lines.
           #
           # Usage:
           #   Actions: GITHUB_TOKEN and GITHUB_REPOSITORY are set; reads and edits issue #1.
@@ -86,13 +90,38 @@ jobs:
 
 
           # Each item: (label as written in the issue, predicate on a repo-relative path, optional)
+          VIDEO_EXTS = (".mp4", ".mov", ".m4v", ".mkv", ".webm", ".avi")
+
+
+          def video_kind(rel):
+              """'long' or 'short' for a video file in the video/ folder, otherwise None.
+
+              Looks at the file name and at any subfolder name below video/ (video/long/..., video/short/...).
+              A file that names both or neither is counted for neither: nothing is guessed.
+              """
+              parts = rel.split("/")
+              if parts[0] != "video" or not rel.lower().endswith(VIDEO_EXTS):
+                  return None
+              words = set()
+              for part in parts[1:]:
+                  words.update(w for w in re.split(r"[^a-z0-9]+", part.lower()) if w)
+              has_long = "long" in words
+              has_short = "short" in words or "shorts" in words
+              if has_long == has_short:
+                  return None
+              return "long" if has_long else "short"
+
+
           MARATHI_ITEMS = [
               ("Script", lambda r: under(r, "scripts"), False),
               ("Audio", lambda r: under(r, "audio"), False),
               ("Thumbnail", lambda r: under(r, "thumbnails"), False),
-              ("Video (long and short)", lambda r: under(r, "video"), False),
+              ("Long video", lambda r: video_kind(r) == "long", False),
+              ("Short video", lambda r: video_kind(r) == "short", False),
               ("Metadata", lambda r: under(r, "metadata"), False),
           ]
+          # Old combined item -> the two items that replace it inside each episode section.
+          MARATHI_LEGACY = {"video (long and short)": ("Long video", "Short video")}
           DESI_ITEMS = [
               ("Script", lambda r: under(r, "scripts") or name_has(r, r"script"), False),
               ("Audio", lambda r: under(r, "audio"), False),
@@ -154,6 +183,7 @@ jobs:
                                   "key": ("ep", int(num)),
                                   "heading": "## Episode %s: %s" % (num, title_from_slug(m.group(2))),
                                   "items": MARATHI_ITEMS,
+                                  "legacy": MARATHI_LEGACY,
                                   "files": list_real_files(edir),
                               })
 
@@ -186,15 +216,34 @@ jobs:
 
 
           def fill_section(lines, unit):
-              """lines[0] is the heading. Tick what has files, add missing items, keep everything else."""
+              """lines[0] is the heading. Tick what has files, add missing items, keep everything else.
+
+              An old combined line (unit["legacy"]) is replaced in place by its new items. The new
+              items are ticked only from files; a tick on the old line is not carried over.
+              """
               items = unit["items"]
+              legacy = unit.get("legacy", {})
               done = done_map(unit)
               label_by_lower = {label.lower(): label for label, _p, _o in items}
+              present = set()
+              for line in lines[1:]:
+                  m = CHECK_RE.match(line)
+                  if m and m.group(2).lower() in label_by_lower:
+                      present.add(label_by_lower[m.group(2).lower()])
               seen = set()
               out = [lines[0]]
               for line in lines[1:]:
                   m = CHECK_RE.match(line)
-                  label = label_by_lower.get(m.group(2).lower()) if m else None
+                  text = m.group(2).lower() if m else None
+                  if text in legacy:
+                      for label in legacy[text]:
+                          if label not in present and label not in seen:
+                              seen.add(label)
+                              out.append("- [%s] %s" % ("x" if done[label] else " ", label))
+                              if m.group(1) != " " and not done[label]:
+                                  print("note: %s: old combined video line was ticked but there is no file for %s" % (unit["heading"][3:], label), file=sys.stderr)
+                      continue
+                  label = label_by_lower.get(text) if m else None
                   if label:
                       seen.add(label)
                       if done[label] and m.group(1) == " ":
