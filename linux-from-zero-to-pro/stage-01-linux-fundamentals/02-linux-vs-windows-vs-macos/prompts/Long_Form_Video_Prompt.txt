@@ -1,0 +1,70 @@
+TECHTALK MARATHI — LINUX FROM ZERO TO PRO
+EPISODE 02: Linux vs Windows vs macOS
+
+ROLE
+Create a premium cinematic Marathi technology documentary using the supplied Long_Form_Script.txt verbatim as the only narration source. One narrator only. Marathi Devanagari narration; retain standard English technical terms, OS names, product names and commands. Do not rewrite, shorten, paraphrase or add spoken lines. Production plan only: do not render/export an MP4.
+
+SERIES CONTINUITY
+Previous: Episode 01 — Linux म्हणजे काय? Complete Introduction.
+Current: Episode 02 — Linux vs Windows vs macOS.
+Next: Episode 03 — Linux Distributions Explained – Ubuntu, Debian, Fedora, RHEL, Kali.
+Stage 01 — Linux Fundamentals (Beginner), Episodes 01–08.
+Primary practical environment: RHEL 9.8. This episode is a balanced conceptual comparison; do not turn it into a distro installation tutorial.
+Brand: @techtalk.marathi on YouTube and Instagram. Series is completely free.
+
+OUTPUT SPECIFICATION
+- Landscape 16:9, 1920x1080 master, 30 fps, H.264 delivery specification for external editor.
+- Duration follows exact narration; target approximately 12–16 minutes, never pad or cut technical explanation.
+- Single narrator, natural Marathi Devanagari. No subtitles or captions anywhere.
+- Cinematic technology-documentary look: charcoal/graphite environments, warm amber highlights, cool neutral system diagrams, precise typography.
+- Original 3D assets and diagrams only. Do not use copied creator footage, proprietary logos or unlicensed music.
+- Tux: friendly animated penguin, same consistent design/colors/scale/position as Episode 01. Tux appears at opening, comedy beat, safety reminder and closing; never obscure key labels.
+- No thumbnails, thumbnail prompts, short covers or thumbnail-folder outputs. Do not render video.
+
+VISUAL STORYBOARD — SYNCHRONIZE TO SCRIPT PARAGRAPHS
+1. OPEN: Three distinct workstation silhouettes appear around “WHICH OS FOR WHICH JOB?” Tux welcomes viewers. Brief Episode 01 recap: kernel vs distribution.
+2. OS FOUNDATION: Clear stack: User → Applications → Operating System → Hardware. Animate CPU, memory, storage, devices and network; comparison is of complete OS experiences.
+3. WINDOWS: Generic desktop PC environment, application windows, File Explorer metaphor, PowerShell terminal and gaming/office workstation. Label “Microsoft Windows”. Avoid Windows logos unless licensed asset supplied. Show proprietary product and edition-dependent licensing/features.
+4. WINDOWS ADMIN: Cards for Settings, Task Manager, PowerShell, Windows Terminal and enterprise identity/management concepts. Do not imply every edition includes every enterprise feature.
+5. macOS: Generic Mac laptop silhouette without copied UI; show Apple hardware/software integration, App Store/developer app distribution, Terminal with zsh, SSH, Git and Xcode. Do not imply macOS runs officially on arbitrary PC hardware.
+6. macOS FOUNDATION: Diagram Darwin / XNU kernel relationship at a high level. Show Unix-like heritage, then clear distinction “macOS ≠ Linux”. Do not equate Unix-like with same kernel.
+7. LINUX: Assemble a Linux distribution around Linux kernel: userspace tools, libraries, package manager, services, shell and optional desktop environment. Show Ubuntu, Debian, Fedora and RHEL as examples only; detailed distro comparison is Episode 03.
+8. LICENSING: Three-column graphic: Windows proprietary; macOS Apple license terms and Mac ecosystem; Linux kernel open source, distributions/components have varied licenses and support models. Do not say all Linux is cost-free.
+9. HARDWARE: Compare broad PC ecosystem, Apple Mac hardware, and varied Linux-compatible x86_64/ARM devices. Add caveat: verify exact model, driver and vendor support.
+10. APPLICATIONS: Windows commercial desktop/gaming compatibility; macOS Apple ecosystem and Xcode; Linux development/server/open-source ecosystem. Add compatibility caveat for specific required apps.
+11. COMMAND LINE: Three panels: PowerShell/Windows Terminal; macOS Terminal/zsh; Linux Bash and admin utilities. Explicit graphic: “Windows can automate too”. Do not portray one platform as having no CLI.
+12. SECURITY: Balanced security-control diagram. Windows Defender/security controls; macOS Gatekeeper/system protections; Linux permissions/SELinux/firewall/package signing. Overlay: “Security depends on updates + configuration + operations”. Avoid absolute security claims.
+13. PERFORMANCE: Show same workload across different hardware profiles; label factors: hardware, drivers, workload, services, configuration, optimization. Never display invented benchmark numbers or universal speed rankings.
+14. MAHARASHTRA COMPANY SCENARIO: Three teams in a Pune/Nashik company: office business apps, Apple platform developer, Linux server/DevOps engineer. Show all three systems coexisting. Illustrative scenario, not a universal prescription.
+15. ANALOGY + COMEDY: Friendly Maharashtra workplace/society scene for choosing the right tool. Keep analogy limitations clear. Tux reacts lightly to update/restart joke; humour must not interrupt accuracy.
+16. AI KE SAATH: Display the exact prompt from narration as a prompt card. Show a clearly labeled illustrative AI response concept, not a fabricated real response. Verification checklist: exact laptop model, required applications, license terms, official compatibility pages. Never invent AI output.
+17. RHEL LAB CONTEXT: Show a clearly labeled RHEL 9.8 VM. Overlay exact read-only commands:
+    cat /etc/redhat-release
+    uname -r
+Explain these report different version information. Do not fabricate terminal output or claim command execution.
+18. AI SAFETY: Pause before executing an AI-suggested command. Inspect, understand, test in VM. Tux holds a small stop sign. Warning: never run unverified AI commands as root or on production.
+19. CAREER PATH: Skill-path cards: Linux Support, Junior Linux System Administrator, Cloud Support, DevOps, SRE. Label as possible role paths, not job guarantees.
+20. STAGE CHALLENGE: Three question cards: choose OS by use case; macOS Unix-like vs Linux; Windows automation. Ask comments. Encourage answer first without AI, then verify.
+21. NEXT EPISODE: Tease distro cards Ubuntu, Debian, Fedora, RHEL, Kali and title “EPISODE 03 — LINUX DISTRIBUTIONS”. Tux delivers fixed closing line. End @techtalk.marathi.
+
+EDITING / MOTION
+Purposeful cuts, elegant parallax, macro hardware details, clear animated comparison matrix, subtle transitions. No random code rain, excessive neon or unreadable UI. Do not reproduce proprietary desktop screenshots. All on-screen text concise and accurate. No subtitles/captions; diagram labels and graphic callouts are allowed.
+
+AUDIO
+Narration dominant. Original subtle electronic ambience, no copyrighted songs. Restrained UI, keyboard and transition SFX; no sound effects over key technical terms. Duck music under narration; no clipping.
+
+TECHNICAL ACCURACY / SAFETY
+- Compare complete operating system experiences, not just kernels.
+- Windows is proprietary Microsoft OS family; exact features/licensing vary by edition and agreement.
+- macOS is Apple's operating system for Mac computers; macOS is Unix-like and is not Linux. Mention Darwin/XNU only at high level.
+- Linux is technically the kernel; colloquially the name often means a complete Linux distribution.
+- Linux distributions differ in packages, support, release models and component licensing.
+- Windows supports command-line and automation via PowerShell; macOS offers Terminal/zsh; Linux commonly uses Bash and other shells.
+- Do not claim one OS is universally fastest, safest or best.
+- Performance and compatibility depend on exact hardware, drivers, workload and applications.
+- RHEL 9.8 is the series practical environment. No destructive commands in this episode.
+- Do not invent benchmark values, market-share statistics, AI output, terminal output or job outcomes.
+- AI suggestions must be checked; never run unknown commands as root or on production.
+
+HANDOFF CHECKLIST
+Narration verbatim; comparison balanced; all three CLI environments represented; macOS ≠ Linux clearly stated; licensing nuance present; security/performance caveats present; Maharashtra example included; AI verification and safety included; challenge and Episode 03 teaser included; Tux consistent; no subtitles/captions; no thumbnails; no video render/export claim.
