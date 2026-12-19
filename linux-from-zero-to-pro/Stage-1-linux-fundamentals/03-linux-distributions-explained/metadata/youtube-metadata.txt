@@ -1,0 +1,71 @@
+YOUTUBE LONG-FORM METADATA — EPISODE 03
+
+Title:
+Linux Distributions Explained 🔥 Ubuntu vs Debian vs Fedora vs RHEL vs Kali | Marathi
+
+Description:
+Linux चे इतके वेगवेगळे प्रकार का आहेत? Ubuntu, Debian, Fedora, Red Hat Enterprise Linux (RHEL) आणि Kali Linux यांच्यातला फरक या Episode मध्ये सोप्या मराठीत समजून घ्या.
+
+या episode मध्ये:
+- Linux kernel आणि Linux distribution यातील फरक
+- Distribution मध्ये कोणते components असतात
+- Ubuntu आणि Debian यांचे नाते
+- Fedora आणि RHEL मधील फरक
+- Kali Linux चा योग्य उपयोग आणि safety
+- APT/dpkg आणि DNF/RPM package ecosystems
+- RHEL 9.8 हा आपल्या series चा primary practical lab का आहे
+- Distribution release आणि kernel release कसे वेगळे ओळखायचे
+- Maharashtra-based IT company scenario
+- AI वापरून distro निवडताना official documentation verify कसे करायचे
+- Stage 1 game-level challenge आणि Linux career angle
+
+COMMANDS DISCUSSED (EXAMPLES):
+Ubuntu/Debian/Kali (where package is available): sudo apt install package-name
+Fedora/RHEL: sudo dnf install package-name
+RHEL release: cat /etc/redhat-release
+OS identification: cat /etc/os-release
+Running kernel: uname -r
+
+महत्त्वाचे: package availability, exact package names, repositories आणि support terms distribution/version नुसार बदलतात. Kali security tools फक्त स्वतःच्या lab मध्ये किंवा स्पष्ट परवानगी असलेल्या environment मध्ये वापरा. AI ने दिलेली command समजल्याशिवाय root किंवा production system वर run करू नका.
+
+SERIES LAB
+या Linux learning journey मध्ये आपला primary practical environment Red Hat Enterprise Linux 9.8 (RHEL 9.8) आहे.
+
+NEXT EPISODE
+Episode 04 — Linux Architecture: Kernel, Shell and Hardware
+
+Follow/subscribe: @techtalk.marathi
+ही संपूर्ण Linux learning series free आहे.
+
+CHAPTERS (ESTIMATED — EDIT TIMESTAMPS TO MATCH FINAL VIDEO)
+00:00 Hook — Linux चे इतके प्रकार का?
+01:00 Linux kernel vs distribution
+02:30 Distribution मध्ये काय बदलते?
+03:30 Ubuntu explained
+05:30 Debian explained
+07:15 Fedora explained
+09:00 Fedora vs RHEL
+10:30 RHEL 9.8 — आपल्या series चा lab
+12:00 Kali Linux आणि security use case
+13:30 Five-way comparison
+14:30 APT vs DNF practical difference
+15:30 RHEL lab identification commands
+16:30 Maharashtra company scenario आणि distro selection
+18:00 AI ke saath, career angle आणि challenge
+
+SEO KEYWORDS
+Linux distributions explained Marathi, Ubuntu vs Debian Marathi, Fedora vs RHEL, Kali Linux explained Marathi, Linux distro comparison, Linux in Marathi, RHEL 9.8, APT vs DNF, Linux package management, Cloud DevOps Marathi, TechTalk Marathi
+
+YOUTUBE TAGS
+linux distributions, ubuntu, debian, fedora, red hat enterprise linux, rhel 9.8, kali linux, linux in marathi, linux distro explained, apt vs dnf, rpm vs deb, linux package management, cloud devops marathi, linux fundamentals, techtalk marathi
+
+HASHTAGS
+#Linux #Ubuntu #Debian #Fedora #RHEL #KaliLinux #LinuxInMarathi #DevOps #CloudComputing #TechTalkMarathi
+
+PINNED COMMENT SUGGESTION — STAGE 1 CHALLENGE
+Ubuntu आणि Debian यांच्यात काय नातं आहे? Fedora आणि RHEL दोन्ही DNF वापरतात, तरी त्या एकच distribution का नाहीत? Kali Linux कोणत्या कामासाठी बनवली आहे? आधी AI शिवाय उत्तर द्या, मग official documentation वापरून verify करा आणि comments मध्ये लिहा.
+
+SHORT METADATA
+Short title: Ubuntu vs Debian vs Fedora vs RHEL vs Kali 🔥
+Short description: सगळे Linux आहेत, पण उपयोग वेगळे! कोणती distro कशासाठी? Full Episode 03 पाहा आणि @techtalk.marathi follow करा.
+Short hashtags: #Linux #Ubuntu #Fedora #KaliLinux #MarathiTech #TechShorts
