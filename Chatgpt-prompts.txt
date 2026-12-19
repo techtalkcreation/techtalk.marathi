@@ -1310,7 +1310,7 @@ without requiring the creator to reconstruct missing instructions.
 - ChatGPT writes the prompts only. Claude renders the long-form and short-form MP4 files from them, into the episode's video/ folder.
 - Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must end with the block below, copied word for word, so Claude follows the same rules every time.
 - Name the finished files <Topic-Name>_Long_Form_Video.mp4 and <Topic-Name>_Short_Video.mp4 (for example Linux-vs-Windows-vs-macOS_Long_Form_Video.mp4). Keep Long or Short in the name so the progress tracker counts them correctly.
-- Existing Long_Form_Video.mp4 and Short_Video.mp4 files are not renamed unless the creator asks.
+- Existing episode videos were renamed to the topic-based names above on 2026-12-19, at the creator's request.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 

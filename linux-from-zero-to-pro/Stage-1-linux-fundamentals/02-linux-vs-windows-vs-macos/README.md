@@ -28,7 +28,7 @@ This episode is a conceptual comparison. The series primary practical environmen
 These report different version information. No live command execution or terminal output capture is claimed.
 
 ## Asset exclusions and production status
-- Thumbnail images, short covers and thumbnail prompts are intentionally excluded under the creator's current Master Prompt Section 20. The thumbnails/ folder is left untouched.
+- Thumbnails are included: for techtalk.marathi, thumbnails are always created together with the audio. The YouTube and Instagram thumbnail images are in the thumbnails/ folder.
 - No long-form or short-form MP4 was rendered or exported.
 - No live RHEL command execution, real terminal output capture, external AI response or final audio/video quality check is claimed.
 - Estimated chapters in YouTube metadata must be adjusted to the actual edit.
