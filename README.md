@@ -1,5 +1,7 @@
 # TechTalk Marathi: Linux From Zero To Pro, Progress Checklist
 
+**Tick progress here (clickable): https://github.com/techtalkcreation/techtalk.marathi/issues/1**
+
 **How to use:** when a topic or episode is fully done, change `[ ]` to `[x]` in the last column by editing this README.
 
 Last updated: 2026-12-19. The status columns reflect the repo as of this date and can be updated by asking your assistant.
