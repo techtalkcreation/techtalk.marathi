@@ -153,11 +153,9 @@ LINUX TECHNICAL ENVIRONMENT:
 - Verify version-specific commands and behavior.
 - Use RHEL-appropriate tools where relevant, including DNF/RPM,
   systemd, NetworkManager/nmcli, firewalld and SELinux.
-- Episode 05 in the roadmap explicitly covers Ubuntu installation
-  on VirtualBox/VMware. Preserve that episode topic, but distinguish
-  the Ubuntu installation demonstration from the ongoing RHEL 9.8
-  practical lab. Never describe Ubuntu-specific behavior as RHEL
-  behavior.
+- Episode 05 in the roadmap covers RHEL 9.8 installation on
+  VirtualBox/VMware. Use RHEL 9.8 for the installation demonstration;
+  do not use Ubuntu for it.
 - Where distributions differ, identify which behavior/commands apply
   to RHEL 9.8.
 - Do not change an episode title or scope without user approval.
@@ -188,8 +186,8 @@ CONFLICT HANDLING:
 - This Master Prompt controls how each content package is produced.
 - The Linux roadmap controls which Linux topic comes next and the
   fixed sequence.
-- Follow the RHEL 9.8 environment rule, while respecting the
-  explicit Ubuntu subject of Episode 05 as described above.
+- Follow the RHEL 9.8 environment rule everywhere, including
+  Episode 05 (RHEL 9.8 installation).
 - Do not silently resolve a genuine conflict by changing the user's
   roadmap. Explain it briefly and ask only if a decision is essential.
 

@@ -31,12 +31,9 @@ practical demonstration environment throughout the series. Use
 RHEL-specific tools and commands where appropriate, including DNF/RPM,
 systemd, NetworkManager/nmcli, firewalld and SELinux.
 
-EPISODE 05 ENVIRONMENT CLARIFICATION: The supplied episode title
-mentions Ubuntu installation on VirtualBox/VMware. Preserve the episode
-topic as listed. However, keep RHEL 9.8 as the main ongoing series
-server and practical environment. Clearly distinguish any
-Ubuntu-specific installation demonstration from the RHEL 9.8 lab. Never
-present Ubuntu-specific commands or behavior as RHEL behavior.
+EPISODE 05 ENVIRONMENT: Episode 05 covers RHEL 9.8 installation on
+VirtualBox / VMware. RHEL 9.8 is the installation target and the main
+series lab. Do not use Ubuntu for the installation demonstration.
 
 ============================================================ 2. COMPLETE
 LEARNING JOURNEY – FIVE STAGES
@@ -112,7 +109,7 @@ STAGE 1 – LINUX FUNDAMENTALS (BEGINNER)
 Episode 01 – Linux म्हणजे काय? Complete Introduction Episode 02 – Linux vs
 Windows vs macOS Episode 03 – Linux Distributions Explained – Ubuntu,
 Debian, Fedora, RHEL, Kali Episode 04 – Linux Architecture – Kernel,
-Shell and Hardware Episode 05 – Linux Installation – Ubuntu on
+Shell and Hardware Episode 05 – Linux Installation – RHEL 9.8 on
 VirtualBox / VMware Episode 06 – Linux Terminal and Shell Explained
 Episode 07 – Essential Linux Commands – pwd, ls, cd, mkdir, touch
 Episode 08 – Linux File System Hierarchy – /, /etc, /var, /home, /usr
