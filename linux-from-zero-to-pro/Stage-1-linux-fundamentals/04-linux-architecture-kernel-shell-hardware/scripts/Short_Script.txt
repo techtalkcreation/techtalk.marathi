@@ -1,0 +1,17 @@
+Linux मध्ये command टाकली की ती Hardware पर्यंत कशी पोहोचते? चला पटकन समजून घेऊया!
+
+Linux Architecture चे तीन भाग आहेत — Hardware, Kernel आणि User Space.
+
+Hardware म्हणजे CPU, RAM, Disk आणि Network devices.
+
+Kernel हा Linux चा core आहे. तो CPU, Memory, Files, Devices आणि Networking manage करतो. Applications ना Kernel ची service हवी असेल, तर त्या System Calls वापरतात.
+
+Shell हा command interpreter आहे. तुम्ही ls -l टाइप केलं, तर Shell command समजतो आणि program execute करतो. त्या program ला Kernel ची गरज पडली, तर तो System Call वापरतो.
+
+लक्षात ठेवा — Terminal म्हणजे input-output interface, Shell म्हणजे command interpreter आणि Kernel म्हणजे system चा core. तिघेही वेगळे आहेत!
+
+AI कडून हा flow समजून घ्या, पण official documentation मधून verify करा.
+
+Challenge: uname -r आणि echo "$SHELL" run करा. कोणती command Kernel आणि कोणती Shell बद्दल सांगते?
+
+Full explanation साठी YouTube वर Episode 04 पाहा. @techtalk.marathi — शिकत राहा, प्रयोग करत राहा!
