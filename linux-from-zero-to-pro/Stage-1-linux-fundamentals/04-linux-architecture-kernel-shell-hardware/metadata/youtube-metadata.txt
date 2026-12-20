@@ -1,0 +1,69 @@
+YOUTUBE METADATA — EPISODE 04
+
+LONG-FORM TITLE
+Linux Architecture Explained in Marathi | Kernel, Shell & Hardware | RHEL 9.8 | Episode 04
+
+DESCRIPTION
+Linux मध्ये command दिल्यानंतर ती Hardware पर्यंत कशी पोहोचते? या Episode मध्ये Linux Architecture अगदी basics पासून समजून घेऊया.
+
+या व्हिडिओमध्ये:
+- Hardware: CPU, RAM, Storage आणि I/O devices
+- Linux Kernel आणि त्याची मुख्य जबाबदारी
+- User Space vs Kernel Space
+- System Call Interface म्हणजे काय?
+- Shell आणि Terminal मधला फरक
+- Bash command execution flow
+- Device Drivers ची भूमिका
+- RHEL 9.8 मधील architecture ओळखण्यासाठी read-only commands
+- AI च्या मदतीने Linux शिकताना उत्तर verify कसं करायचं
+- Stage 1 practical challenge आणि Linux interview प्रश्न
+
+PRACTICAL COMMANDS
+uname -r
+cat /etc/redhat-release
+cat /etc/os-release
+echo "$SHELL"
+ps -p $$ -o comm=
+lscpu
+free -h
+lsblk
+
+Primary lab: Red Hat Enterprise Linux 9.8. Commands are for inspection; output varies by machine and installed updates. No live execution is claimed in this production package.
+
+NEXT EPISODE
+Episode 05 — Linux Installation: RHEL 9.8 on VirtualBox / VMware.
+
+SERIES
+LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey. This series is completely free. Follow @techtalk.marathi on YouTube and Instagram.
+
+CHAPTERS (ESTIMATED — ADJUST TO FINAL EDIT)
+00:00 — Linux च्या आत काय घडतं?
+00:45 — Linux Architecture चे तीन भाग
+01:40 — Hardware समजून घेऊ
+02:40 — Kernel म्हणजे काय?
+04:25 — Kernel ची मुख्य कामं
+06:00 — User Space आणि System Calls
+07:15 — Shell vs Terminal
+08:25 — Command Execution Flow
+09:35 — Maharashtra analogy
+10:15 — RHEL 9.8 practical commands
+11:45 — Kernel Space, drivers आणि security
+12:45 — AI के साथ: Architecture शिकूया
+13:40 — Interview questions आणि Stage Challenge
+
+PINNED COMMENT SUGGESTION
+Stage 1 Challenge: uname -r, echo "$SHELL", ps -p $$ -o comm= आणि lscpu run करा. कोणती command Kernel, Shell आणि Hardware बद्दल माहिती देते? आधी स्वतः उत्तर द्या, मग official documentation वापरून verify करा. तुमचं उत्तर comments मध्ये लिहा!
+
+SEO KEYWORDS
+Linux architecture in Marathi, Linux Kernel explained Marathi, Shell vs Kernel, Terminal vs Shell, Linux user space kernel space, system calls explained, Linux hardware interaction, RHEL 9.8, Bash shell, Linux fundamentals, Linux course Marathi, Linux for beginners, system administration Marathi
+
+TAGS
+Linux, Linux Architecture, Linux Kernel, Shell, Bash, Hardware, System Calls, User Space, Kernel Space, RHEL 9.8, Red Hat Enterprise Linux, Linux Marathi, Marathi Tech, System Administration, DevOps, TechTalk Marathi
+
+HASHTAGS
+#Linux #LinuxArchitecture #LinuxKernel #Shell #RHEL9 #LinuxMarathi #TechTalkMarathi #SystemAdministration #DevOps #LearnLinux
+
+EDITORIAL NOTES
+- Chapters are estimated; revise after Claude renders the final video.
+- Do not claim MP4 rendering, audio creation, live terminal execution or actual output until separately completed and checked.
+- No thumbnail asset or thumbnail prompt is part of ChatGPT's task, per Master Prompt Section 20.
