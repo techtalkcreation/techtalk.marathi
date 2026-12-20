@@ -1,0 +1,48 @@
+TECHTALK MARATHI — EPISODE 04 INSTAGRAM EXTRAS
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT (SPOKEN NARRATION ONLY)
+
+आजची command आहे uname -r. Linux मध्ये कोणता Kernel सध्या चालू आहे हे जाणून घ्यायचं असेल, तर Terminal मध्ये uname -r run करा. ही command running Kernel ची release string दाखवते. पण लक्षात ठेवा, ही तुमच्या पूर्ण Linux distribution ची version नाही. RHEL ची release माहिती पाहण्यासाठी cat /etc/redhat-release वापरा. म्हणजे Kernel version आणि distribution release यातला फरक clear होईल. शिकत राहा, प्रयोग करत राहा!
+
+2) CHEAT-SHEET CAROUSEL — SLIDE-BY-SLIDE COPY
+
+Slide 1 — Linux Architecture
+Hardware + Kernel + User Space
+
+Slide 2 — Hardware
+CPU: Executes instructions
+RAM: Holds active program data
+Storage: Stores files and operating system data
+I/O: Keyboard, display, network and other devices
+
+Slide 3 — Kernel
+Linux system चा core.
+Manages processes, memory, filesystems, device drivers, networking and system resources.
+
+Slide 4 — User Space
+Applications, utilities, services आणि Shell सामान्य user-space processes म्हणून चालतात.
+
+Slide 5 — System Calls
+User-space programs Kernel services मागण्यासाठी system-call interface वापरतात.
+
+Slide 6 — Shell vs Terminal
+Terminal: Input/output interface
+Shell: Command interpreter (उदा. Bash)
+Kernel: System resources आणि hardware access manage करतो
+
+Slide 7 — Useful RHEL 9.8 Commands
+uname -r                  # Running kernel release
+cat /etc/redhat-release   # RHEL release
+echo "$SHELL"             # SHELL environment variable
+ps -p $$ -o comm=         # Current shell process name
+lscpu                     # CPU information
+
+Slide 8 — Remember
+Terminal ≠ Shell ≠ Kernel
+AI output नेहमी official documentation मधून verify करा.
+
+3) COMMENT-TO-DM KEYWORD
+Keyword: ARCH
+Suggested reply: “Thanks! Episode 04 Linux Architecture quick-reference PDF साठी ARCH keyword पाठवल्याबद्दल धन्यवाद. हा free PDF episode resource म्हणून उपलब्ध आहे. खालील PDF link DM मध्ये share करा.”
+
+Creator note: Linux-Architecture-Quick-Reference.pdf was created locally. Share it with the viewer using the actual public/DM attachment link available to the creator; do not invent a public URL.
