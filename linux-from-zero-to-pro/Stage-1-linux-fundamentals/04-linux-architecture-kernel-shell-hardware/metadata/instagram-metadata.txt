@@ -1,0 +1,24 @@
+INSTAGRAM REEL — SAME SHORT AS YOUTUBE SHORTS
+
+CAPTION
+Linux मध्ये command टाकली की ती Hardware पर्यंत कशी पोहोचते? 🤔
+
+Hardware, Kernel आणि Shell — हे तीन concepts समजले की Linux चं internal working खूप clear होतं!
+
+या Reel मध्ये समजून घ्या:
+⚙️ Kernel काय manage करतो?
+💻 Shell command कसा interpret करतो?
+🔌 System Call म्हणजे काय?
+
+आजचा छोटा challenge:
+uname -r आणि echo "$SHELL" run करा. कोणती command Kernel आणि कोणती Shell बद्दल माहिती देते?
+
+पूर्ण explanation आणि RHEL 9.8 practical commands साठी YouTube वर Episode 04 पाहा.
+
+Follow @techtalk.marathi for the free Linux learning journey.
+
+HASHTAGS
+#Linux #LinuxArchitecture #LinuxKernel #Shell #Bash #RHEL9 #LinuxMarathi #MarathiTech #TechTalkMarathi #DevOps #SystemAdministrator #LearnLinux #LinuxForBeginners #ITCareer
+
+PUBLISHING NOTE
+Publish the exact same finished vertical Short on Instagram Reels and YouTube Shorts. Do not create a separate Instagram narration or edit. Add the matching full YouTube Episode 04 link when available.
