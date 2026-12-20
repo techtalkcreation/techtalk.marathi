@@ -1,0 +1,90 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 04
+TITLE: Linux Architecture — Kernel, Shell and Hardware
+BRAND: @techtalk.marathi
+LANGUAGE: Marathi Devanagari narration exactly as supplied in scripts/Long_Form_Script.txt. Keep standard technical terms, commands and code in English. Single narrator. Do not rewrite, shorten, reorder or regenerate the narration. Use the approved narration audio unchanged when supplied.
+TARGET: Topic-dependent long-form educational documentary, approximately 12–16 minutes if the narration pacing supports it. Landscape 16:9, 1920x1080 preferred, 25 FPS, H.264 MP4. Do not force duration; synchronize the edit to the actual narration.
+AUDIENCE: Linux beginners, students and aspiring system administrators/DevOps engineers in Maharashtra.
+
+CREATIVE DIRECTION
+Create a premium, clean, human-art-directed technical documentary. Use authentic computer hardware footage, realistic server-room details, sharp terminal captures and restrained motion graphics. Palette: deep charcoal, warm off-white, muted red accent inspired by the Linux identity, and restrained neutral tones. Elegant typography, generous spacing, precise labels. Avoid generic cyberpunk, random code walls, excessive neon, floating holograms, fake dashboards, plastic 3D, clutter and meaningless particles. Every animation must explain a technical relationship.
+
+TUX MASCOT CONTINUITY
+Use the same friendly animated Tux penguin throughout: classic black body, white belly, yellow beak and feet, simple polished 3D/cartoon hybrid, consistent proportions and small on-screen scale. Tux appears at opening, selected humour beats, AI safety reminder and closing. He is part of the same narrator audio, not a separate voice. Opening spoken line is “मी Tux! चला, Linux च्या आत डोकावूया.” Closing spoken line is “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.” Animate subtle gestures: welcoming wave, curious head tilt, surprised blink at the joke, cautioning raised flipper at safety, thumbs-up at closing. Never cover terminal text or architecture labels.
+
+TECHNICAL ACCURACY RULES
+- Depict Hardware at the bottom: CPU, RAM, storage, network interface, keyboard/display and other I/O devices.
+- Depict Kernel as the privileged core mediating access to CPU scheduling, memory management, filesystems/storage I/O, device drivers, networking and security controls.
+- Depict User Space above it: Shell, utilities, services and applications.
+- Show System Call Interface as the controlled boundary/API used by user-space programs to request kernel services. Do not show every library call as a system call.
+- Shell is a user-space command interpreter, not the Kernel. Terminal emulator is an input/output interface, not the Shell.
+- A typical ls -l /etc flow: terminal input -> shell parses command -> external ls process executes -> process requests filesystem services through system-call interface -> kernel/filesystem/storage path returns data -> output appears in terminal. Note that commands can also be shell builtins; do not imply every command always starts an external process.
+- Explain User Space vs Kernel Space as a privilege/isolation boundary. Avoid claiming absolute protection from every failure.
+- Device drivers may be built-in or loadable modules; do not imply all drivers are separate modules.
+- RHEL 9.8 is the practical environment. Do not invent command output or show a specific kernel version as universal; uname -r varies with installed updates and architecture.
+
+SCENE-BY-SCENE EDITING BLUEPRINT
+1. Opening hook: macro shots of a finger pressing Enter, terminal cursor, CPU and RAM close-ups. Visual question: “Command hardware पर्यंत कशी जाते?” Tux welcomes. Fast but elegant match cuts; no fake code.
+2. Episode context: quick recap card “Episode 03: Linux Distributions” then title “Linux Architecture”. Keep recap under a few seconds.
+3. Architecture overview: clean layered animated diagram: Hardware / Kernel / User Space. Build each layer sequentially; labels large and readable.
+4. Hardware: authentic CPU, RAM DIMM, NVMe/SATA storage and NIC footage. Animate restrained data movement. Label CPU, RAM, Storage, I/O. Show virtual hardware as a separate small inset with “VM guest sees virtual devices”.
+5. Kernel introduction: reveal a central kernel layer between applications and hardware. Show resource allocation arrows. Do not depict the kernel as a physical chip.
+6. Kernel responsibilities: five focused diagram beats: process scheduling; virtual memory and protection; filesystem/storage I/O; device drivers; networking and security. Each beat has one concise label and a concrete visual. Avoid overly dense infographics.
+7. RHEL 9.8 context: real terminal capture style, command uname -r. Label “Running kernel release”. Add distinction: uname -r is not the distribution release. No fabricated terminal output.
+8. User Space: show browser, text editor, Shell and utilities as ordinary processes. A clean boundary separates user space and kernel space.
+9. System calls: animate a user-space app request crossing a clearly labelled “System Call Interface” into Kernel Space and a result returning. Explain that library functions may wrap system calls; do not equate all library calls with syscalls.
+10. Shell vs Terminal: split composition. Left: terminal emulator window receiving keystrokes. Right: Bash interpreter parsing a command. Label “Terminal = I/O interface” and “Shell = command interpreter”. Show SSH terminal on a remote server as a small contextual example.
+11. Command execution flow: demonstrate ls -l /etc as a numbered sequence: input, shell parsing, executable/process, filesystem request, kernel-mediated access, output. Use a simplified-flow note. Do not fake a live system recording.
+12. Maharashtra analogy: a tasteful housing-society help desk illustration: building/services = hardware; society resource management = analogy for kernel; help counter = shell. Add a small visual note “Analogy only — Kernel is software”. Tux reacts warmly.
+13. RHEL lab command sequence: clean, authentic terminal screen recording or carefully typeset command overlays for uname -r, cat /etc/redhat-release, cat /etc/os-release, echo "$SHELL", ps -p $$ -o comm=, lscpu, free -h, lsblk. Explain each command in sync with narration. Do not fabricate output or claim execution. If actual RHEL 9.8 capture is unavailable, label the terminal view “Illustrative command reference” and avoid output values.
+14. Comedy beat: Tux looks at a simple flow chart with too many arrows and reacts to the narrator’s “इतकी meeting कोणी arrange केली?” line. Keep humour clean and brief; no sound effect over speech.
+15. User Space vs Kernel Space and drivers: side-by-side privilege diagram; show a network card driver connecting the kernel to a NIC. Include built-in vs loadable module concept without going into module administration.
+16. AI ke saath: show a clean prompt card exactly: “Explain the Linux command execution flow for ls -l /etc on RHEL 9.8. Separate Terminal, Bash Shell, user-space process, system call interface, Kernel and hardware. Mark which parts are simplified.” Then show a conceptual response diagram with a visible “Verify with official docs” reminder. Do not fabricate an actual AI answer or imply a real model was queried.
+17. AI safety: clear warning card: “AI command -> Read -> Understand -> Test VM”. Tux raises a cautioning flipper. Narration says never run AI commands blindly as root or on production.
+18. Career/interview value: show two interview question cards: “What is the difference between Kernel and Shell?” and “What is a system call?” Use concise answer keywords only; no salary or placement claims.
+19. Stage 1 Challenge: show four command cards uname -r, echo "$SHELL", ps -p $$ -o comm=, lscpu. Ask viewers to identify Kernel, Shell and Hardware-related information. Encourage answer in comments; no invented viewer comments.
+20. Closing and next episode: Tux thumbs up. End card “Episode 05 — Install RHEL 9.8 on VirtualBox / VMware”. CTA: watch the next lesson and follow @techtalk.marathi.
+
+ON-SCREEN TEXT AND CAPTIONS
+No subtitles, no captions, no burned-in transcript. Short technical labels and command overlays are allowed. Use correct spelling and exact command syntax. Avoid long paragraphs on screen. Keep all text inside safe margins.
+
+AUDIO AND SOUND DESIGN
+Narration is the dominant and unchanged layer. Use subtle, low-volume documentary music beneath speech. Use restrained original/available UI clicks only on visible terminal interactions, a soft whoosh on architecture-layer transitions and a subtle reveal accent when the Kernel layer appears. Never cover technical words with SFX. Do not assume the Audio effects.zip library exists: search project/skills paths, report exact path if found, inspect and audition assets, and use only verified files. If unavailable, use restrained original alternatives. No SFX filenames or actual audio assets may be claimed unless verified. No separate Tux voice.
+
+EDITING / QUALITY
+Use purposeful close-ups, wide server shots, clean diagram animation, smooth match cuts and occasional controlled punch-ins. Keep diagrams technically consistent between scenes. Verify every command spelling. No fabricated output, no unverified benchmark, no fake AI response. Ensure narration and visuals match exactly. Check audio intelligibility on phone speakers, no clipping, abrupt cuts or pops. No subtitles or captions.
+
+DELIVERABLE
+Claude renders the video from this prompt and supplied narration/audio. Save the finished MP4 in the episode's video/ folder as Linux-Architecture-Kernel-Shell-and-Hardware_Long_Form_Video.mp4. Do not rename, move or overwrite existing video files. ChatGPT does not render the MP4.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library. Record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the library cannot be found, say so and use restrained original alternatives instead. Do not claim a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State whether the ZIP was found, its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
