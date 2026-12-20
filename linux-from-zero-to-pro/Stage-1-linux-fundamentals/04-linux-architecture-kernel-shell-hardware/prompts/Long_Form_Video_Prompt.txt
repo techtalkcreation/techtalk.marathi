@@ -54,7 +54,7 @@ EDITING / QUALITY
 Use purposeful close-ups, wide server shots, clean diagram animation, smooth match cuts and occasional controlled punch-ins. Keep diagrams technically consistent between scenes. Verify every command spelling. No fabricated output, no unverified benchmark, no fake AI response. Ensure narration and visuals match exactly. Check audio intelligibility on phone speakers, no clipping, abrupt cuts or pops. No subtitles or captions.
 
 DELIVERABLE
-Claude renders the video from this prompt and supplied narration/audio. Save the finished MP4 in the episode's video/ folder as Linux-Architecture-Kernel-Shell-and-Hardware_Long_Form_Video.mp4. Do not rename, move or overwrite existing video files. ChatGPT does not render the MP4.
+Claude renders the video from this prompt and supplied narration/audio. Save the finished MP4 in the episode's video/ folder as Linux-Architecture-Kernel-Shell-Hardware_Long_Form_Video.mp4. Do not rename, move or overwrite existing video files. ChatGPT does not render the MP4.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 

@@ -27,7 +27,7 @@ QUALITY CHECK
 Confirm final duration 60–80 seconds. Check Marathi pronunciation and synchronization, command spelling, technical correctness, readable safe-area text, clean audio, no clipping and no abrupt ending. Same exported MP4 is used on both platforms; do not make a separate Instagram edit.
 
 OUTPUT FILE
-Save to the episode's video/ folder as Linux-Architecture-Kernel-Shell-and-Hardware_Short_Video.mp4. Do not overwrite or rename existing files. ChatGPT supplies the prompt only; Claude renders the MP4.
+Save to the episode's video/ folder as Linux-Architecture-Kernel-Shell-Hardware_Short_Video.mp4. Do not overwrite or rename existing files. ChatGPT supplies the prompt only; Claude renders the MP4.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
