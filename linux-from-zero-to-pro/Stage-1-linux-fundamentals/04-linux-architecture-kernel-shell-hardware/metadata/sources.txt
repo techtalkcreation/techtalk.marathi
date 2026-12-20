@@ -1,0 +1,35 @@
+EPISODE 04 — RESEARCH REFERENCES
+Topic: Linux Architecture — Kernel, Shell and Hardware
+Primary practical environment: RHEL 9.8
+
+OFFICIAL RED HAT DOCUMENTATION
+1. Red Hat Enterprise Linux 9 — Managing, monitoring, and updating the kernel
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_monitoring_and_updating_the_kernel/
+Used for: Kernel definition, resource management, hardware/software interface, RHEL kernel maintenance and kernel package context.
+
+2. Red Hat Enterprise Linux 9.8 Release Notes
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/9.8_release_notes/
+Used for: RHEL 9.8 release context and architecture compatibility. Do not treat a sample kernel build string as universal for every RHEL 9.8 installation.
+
+OFFICIAL LINUX KERNEL DOCUMENTATION
+3. The Linux Kernel Documentation
+https://docs.kernel.org/
+Used for: Kernel architecture documentation and user-oriented documentation structure.
+
+4. Linux Kernel User-Space API Guide
+https://docs.kernel.org/userspace-api/
+Used for: User-space APIs and system-call interface context.
+
+OFFICIAL GNU DOCUMENTATION
+5. GNU Bash Reference Manual — Introduction and What is a Shell?
+https://www.gnu.org/software/bash/manual/bash.html
+Used for: Bash as a shell/command language interpreter, interactive and non-interactive command execution, builtins and shell programming capabilities.
+
+EDITORIAL / TECHNICAL NOTES
+- Shell is a user-space command interpreter; it is not the Linux Kernel.
+- Terminal emulator provides the input/output interface; it is not synonymous with Shell.
+- User-space programs request kernel services through system calls. Some library functions wrap system calls; not every library function is itself a system call.
+- The ls -l /etc flow in the script is a simplified teaching model. Built-in shell commands can follow a different execution path from external executables.
+- uname -r reports the running kernel release; it does not report the complete distribution release.
+- echo "$SHELL" displays an environment variable. ps -p $$ -o comm= inspects the current shell process name and is a useful cross-check.
+- Commands and output depend on the host/VM. No command execution or terminal output capture is claimed in this package.
