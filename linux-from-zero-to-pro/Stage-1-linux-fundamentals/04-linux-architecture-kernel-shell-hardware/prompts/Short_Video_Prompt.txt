@@ -8,7 +8,7 @@ VISUAL STYLE
 Premium, clean and human-art-directed technology explainer. Authentic hardware macro shots, sharp terminal UI and minimal layered diagrams. Charcoal/off-white base with restrained red accent. Quick but controlled cuts, purposeful motion, clean typography. Avoid generic AI visuals, cyberpunk, neon overload, random code walls, fake dashboards and excessive particles. Keep key labels inside vertical safe areas.
 
 TUX CONTINUITY
-Use the same small friendly Tux penguin as the long-form episode: black body, white belly, yellow beak and feet, consistent design. Tux appears in the opening, one mid-video beat and closing. Opening line in narration: “मी Tux! चला, Linux च्या आत डोकावूया.” Closing line: “मी Tux! शिकत राहा, प्रयोग करत राहा!” Tux waves at the start, looks curious at the Kernel/Shell distinction and gives a thumbs-up at the end. Same narrator voice; no separate Tux voice.
+Use the same small friendly Tux penguin as the long-form episode: black body, white belly, yellow beak and feet, consistent design. Tux appears in the opening, one mid-video beat and closing. Opening line in narration: “मी Tux! चला, Linux च्या आत डोकावूया.” Closing line: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.” Tux waves at the start, looks curious at the Kernel/Shell distinction and gives a thumbs-up at the end. Same narrator voice; no separate Tux voice.
 
 TIMED STORYBOARD (adapt to actual voiceover)
 0–4s: Hook. Finger presses Enter; smash cut to CPU and terminal cursor. Large clean text: “Command Hardware पर्यंत कशी?”
