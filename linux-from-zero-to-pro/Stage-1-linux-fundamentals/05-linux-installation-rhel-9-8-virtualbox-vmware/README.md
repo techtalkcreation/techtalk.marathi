@@ -52,3 +52,8 @@ sudo dnf repolist
 - No live RHEL installation, AI response or external terminal output is claimed.
 - No thumbnails or thumbnail prompts were created or uploaded; Master Prompt Section 20 excludes them from ChatGPT's work.
 - YouTube chapter timestamps are estimates and must be adjusted to the final edit.
+
+## GitHub upload status
+- Verified on `main`: `README.md` and `scripts/Long_Form_Script.txt` are committed.
+- The remaining scripts, both production prompts, metadata files and the quick-reference PDF are created locally and included in the Episode 05 package ZIP; they are not yet committed to this repository folder.
+- No thumbnails or MP4 files are included. Claude is responsible for rendering the MP4 files from the prompts.
