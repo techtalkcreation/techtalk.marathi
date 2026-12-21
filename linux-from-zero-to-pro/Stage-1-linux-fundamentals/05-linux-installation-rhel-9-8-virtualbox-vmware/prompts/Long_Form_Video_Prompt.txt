@@ -1,0 +1,172 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 05
+TOPIC: Linux Installation — RHEL 9.8 on VirtualBox / VMware
+BRAND: @techtalk.marathi
+TARGET: Long-form YouTube educational documentary
+OUTPUT: 16:9 landscape, 1920x1080, 30 fps, high-bitrate H.264 MP4
+TARGET DURATION: Approximately 16–20 minutes, determined by the complete narration. Do not cut essential steps to hit a fixed duration.
+NARRATION SOURCE: Use the supplied Long_Form_Script.txt unchanged. The Marathi narration is the timing and content source of truth. Do not rewrite, reorder, shorten or generate replacement narration.
+
+CREATIVE DIRECTION
+Create a premium, cinematic, technically accurate Marathi Linux installation tutorial. It must feel like a polished technology documentary and hands-on lab walkthrough, not a generic slideshow. Use realistic computer hardware, a clean 3D virtualisation environment, precise UI capture/recreation, detailed motion graphics and readable terminal close-ups. Maintain consistent colour, lighting and typography throughout. Do not fabricate a successful install screen, terminal output, subscription state or AI response. If a screen cannot be captured from a real installation, use clearly illustrative UI recreation and do not present it as a live capture.
+
+SERIES CONTINUITY AND MASCOT
+- Previous lesson: Episode 04 — Linux Architecture: Kernel, Shell and Hardware.
+- This lesson creates the RHEL 9.8 lab used by later episodes.
+- Next lesson: Episode 06 — Linux Terminal and Shell Explained.
+- Tux is the same friendly animated penguin used in previous episodes: black body, white belly and face, yellow beak and feet, simple premium 3D cartoon style. Keep Tux small and in the same tasteful screen position. Never cover terminal commands, important controls or diagrams.
+- Tux appears at the opening, selected light-comedy beats, the AI safety reminder and closing. Use expressions/actions: curious at the opening, amused at the VM analogy, surprised at an installer error, approving thumbs-up after verification, serious at the safety reminder.
+- Use the fixed opening line in narration: “मी Tux! चला, Linux च्या आत डोकावूया.”
+- Use the fixed closing line in narration: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”
+
+TECHNICAL TRUTH AND SCOPE
+- Installation target is specifically Red Hat Enterprise Linux 9.8 x86_64. Do not substitute Ubuntu, Fedora, CentOS Stream or a newer RHEL minor release.
+- Demonstrate both VirtualBox and VMware setup paths, then one common RHEL installer walkthrough.
+- Distinguish Host OS, Hypervisor, Virtual Machine and Guest OS.
+- Explain that 4 GB RAM, 2 vCPUs and a 60 GB dynamically allocated virtual disk are recommended learning-lab settings, not official minimum requirements.
+- RHEL 9 documentation lists 1.5 GiB minimum RAM for local media installation on x86_64 and 10 GiB minimum available disk space. Explain that practical GUI learning needs more headroom.
+- Use the full Installation ISO / Binary DVD for the beginner walkthrough, not a minimal Boot ISO that needs network repositories.
+- RHEL 9.8 is an older minor release relative to newer 9.x updates. Tell the viewer to select the exact 9.8 release in the Red Hat Developer download portal. Do not use a guessed direct ISO URL.
+- Explain no-cost Red Hat Developer Subscription for Individuals carefully: individual-use offering, subject to current terms and eligibility; not an organization/team subscription. Do not claim that RHEL is universally free for every commercial use.
+- Show SHA-256 checksum verification, but never invent a checksum value.
+- Do not show passwords, personal account data, activation secrets or private credentials.
+- Do not claim any command was executed unless the supplied production workflow actually captures it. All terminal output must be captured from a real RHEL 9.8 VM or visibly marked as illustrative.
+- Use a virtual disk only. Do not guide viewers to repartition or erase their physical host disk.
+
+SCENE-BY-SCENE STORYBOARD (TIMINGS ARE EDITORIAL ESTIMATES; FOLLOW NARRATION)
+
+00:00–00:45 — HOOK: YOUR OWN LINUX LAB
+Open on a cinematic close-up of a laptop. Camera pushes through the screen into a glowing virtual computer floating inside the host machine. Show Windows/macOS/Linux host as an outer layer and RHEL 9.8 guest as an isolated VM. Tux enters with a curious expression. On-screen title: “RHEL 9.8 — स्वतःचा Linux Lab”. No long logo intro.
+
+00:45–02:00 — CONNECT FROM EPISODE 04
+Brief elegant recap: Hardware → Kernel → User Space from Episode 04, then transition into the practical computer. Show the lab as the next step after understanding architecture. Tux gestures toward the VM.
+
+02:00–03:20 — VIRTUAL MACHINE ANALOGY
+Use a tasteful 3D apartment/building metaphor based on a Pune PG room: physical building = host hardware; separate room = VM; resources allocated to room = virtual CPU/RAM/disk. Immediately transition to a technically accurate diagram. Label Host OS, Hypervisor, VM, Guest OS. Clarify that a VM is a virtual computer, not merely a window.
+
+03:20–04:40 — PREREQUISITES
+Show CPU virtualization VT-x / AMD-V, host RAM, available disk space, internet and ISO. Visual resource meter: recommended lab allocation 4 GB RAM, 2 vCPUs, 60 GB dynamic disk. Add a separate small note: RHEL local-media x86_64 minimums from official docs are 1.5 GiB RAM and 10 GiB available disk; recommended lab settings are higher. Show Windows Task Manager CPU Virtualization: Enabled as an illustrative host check. Do not fabricate the user's machine state.
+
+04:40–06:00 — DOWNLOAD RHEL 9.8 ISO
+Show official Red Hat Developer portal UI, sign-in flow with all personal details masked, release-specific downloads and selection of RHEL 9.8 x86_64 Installation ISO / Binary DVD. Explain Boot ISO vs Installation ISO with a simple size/content diagram. Show the official no-cost individual developer subscription note with terms caveat. Tux points to “RHEL 9.8 — exact version”.
+
+06:00–06:45 — VERIFY CHECKSUM
+Terminal close-up with exact command:
+sha256sum rhel-9.8-x86_64-dvd.iso
+Show a generic hash shape only, not a fake literal checksum. Animate comparison with the SHA-256 value on the Red Hat portal. If hashes differ, stop and redownload. Do not show a made-up hash.
+
+06:45–09:00 — VIRTUALBOX VM CREATION
+Capture/recreate the current VirtualBox Manager workflow. New VM name: RHEL-9.8-Lab. Select the downloaded ISO, Linux / Red Hat 64-bit, 4096 MB RAM, 2 vCPUs, 60 GB dynamically allocated VDI disk, NAT network. Show each setting in a clean floating callout. Explain host resource headroom. Keep UI labels true to the actual installed VirtualBox version; do not invent buttons.
+
+09:00–10:20 — VMWARE WORKSTATION VM CREATION
+Show Create a New Virtual Machine, ISO installer, Linux / Red Hat Enterprise Linux 9 64-bit, VM name, 4 GB RAM, 2 processors, 60 GB virtual disk, NAT networking. Explain that wizard labels vary by VMware version. Do not pretend both hypervisors are running simultaneously.
+
+10:20–13:30 — COMMON RHEL INSTALLER WALKTHROUGH
+Show the VM booting from the ISO. Select “Install Red Hat Enterprise Linux 9.8”. Choose language and keyboard. Installation Summary: Installation Destination → select the VM's virtual disk → Automatic Storage Configuration; Software Selection → Server with GUI if offered; Network & Host Name → enable adapter and set rhel98-lab; Time & Date → choose local time zone; Root Password → strong unique password; User Creation → create a normal password-protected user and select administrator/wheel only if needed. Never show typed passwords. Click Begin Installation and show a progress sequence without claiming a specific elapsed time.
+
+13:30–14:20 — REBOOT AND EJECT ISO
+Show reboot. In VirtualBox unmount the ISO from Devices → Optical Drives; in VMware disconnect CD/DVD. Boot from the virtual hard disk. Tux gives a small thumbs-up when the login screen appears. Explain that leaving the ISO connected may boot back into the installer.
+
+14:20–15:30 — FIRST BOOT AND VERIFICATION
+Show terminal capture from an actual RHEL 9.8 lab if available. Display commands one at a time:
+cat /etc/redhat-release
+cat /etc/os-release
+uname -r
+hostnamectl
+ip -br addr
+df -h
+free -h
+sudo -v
+sudo dnf repolist
+Explain each command and that output varies. Clarify uname -r reports kernel release, not the complete distribution version. If repositories are unavailable, explain registration/entitlement may be needed; do not display credentials. Optional registration command: sudo subscription-manager register. Never place passwords on the command line.
+
+15:30–16:30 — COMMON INSTALLATION PROBLEMS
+Create a clean troubleshooting board: VT-x/AMD-V disabled; No bootable medium; installer reboots repeatedly because ISO remains mounted; VM disk not attached; slow VM from insufficient host resources; repositories unavailable before registration. Show safe checks, not destructive fixes. Tux reacts with a brief surprised face at the boot error, then points to the relevant setting.
+
+16:30–17:30 — AI KE SAATH
+Show a prompt card containing the exact illustrative VirtualBox error and context: RHEL 9.8 x86_64, Windows host, VirtualBox. Make it explicit this is an example prompt, not an actual AI response. Show a neutral “AI suggests possible checks” flow, then official docs verification. Show the AI checklist prompt and visually distinguish “official minimum” from “recommended lab settings”. Include a clear safety card: read and understand every command; never run AI commands as root or on production; test only in a VM. Do not fabricate an AI answer.
+
+17:30–18:20 — CAREER / INTERVIEW TAKEAWAYS
+Show roles as examples only: Linux Support, Junior System Administrator, Cloud Support, DevOps Engineer. Do not show salary or placement statistics. Display three concise interview prompts: Host OS vs Guest OS; What is a Hypervisor?; What is an ISO image?
+
+18:20–19:20 — STAGE 1 CHALLENGE
+Show VM configuration challenge: 4 GB RAM, 2 vCPUs, 60 GB dynamic disk, NAT. Then command cards: cat /etc/redhat-release, uname -r, hostnamectl, ip -br addr, df -h. Split visual: “पहिले स्वतः” and “नंतर AI कडून verify”. Ask for VM configuration in comments; never invent comments or viewer names.
+
+19:20–END — SAFETY, MASCOT CLOSE AND NEXT EPISODE
+Safety reminder: use a test VM; do not alter host partitions casually; never run unverified AI commands as root or on production. Tux serious nod, then thumbs up. End card: “Episode 06 — Linux Terminal and Shell Explained” and @techtalk.marathi. Narration ends with the fixed Tux closing line.
+
+VISUAL LANGUAGE
+- Premium graphite/charcoal base, restrained red accents inspired by RHEL branding, clean white typography, subtle amber highlights for warnings.
+- Use detailed 3D computer hardware, virtualization layers, VM resource allocation diagrams and real installer UI. Do not use generic stock montage.
+- Use macro camera moves, controlled dolly-ins, parallax, clean match cuts, smooth diagram reveals and realistic terminal close-ups.
+- Terminal font must be crisp and correctly spaced. Commands must be exact. Never create gibberish UI or malformed Devanagari.
+- Use on-screen text only for short labels, commands and essential values. No subtitles, no captions and no burned-in narration transcript.
+- Use Maharashtra/Pune analogy briefly, then return to exact technical explanation.
+- Add a clean topic-related comedy beat roughly every 60–90 seconds in the narration, with no separate sound effect for jokes.
+- Tux is never larger than necessary and never obscures technical content.
+
+AUDIO / EDITING
+- Use the supplied Marathi narration unchanged and dominant.
+- Add subtle cinematic documentary music, ducked under speech.
+- Sync UI clicks to actual visible clicks, keyboard sounds to visible typing, and restrained whooshes to diagram/scene transitions. No SFX on technical terms or important spoken words.
+- Do not create a separate Tux voice. Tux's lines are part of the supplied narration.
+- No subtitles, no captions, no burned-in transcript.
+- Keep the narration clear on phone speakers; avoid clipping, abrupt cuts, audible pops and over-compression.
+
+QUALITY GATES
+1. Confirm the narration and visuals follow the same order and no step is omitted.
+2. Confirm RHEL 9.8 is the only installation target.
+3. Confirm recommended VM settings are not mislabeled as official minimums.
+4. Confirm all terminal commands are exact and outputs are real or marked illustrative.
+5. Confirm the correct ISO, virtual disk and ISO eject steps are shown.
+6. Confirm no passwords, secrets or private data appear.
+7. Confirm no subtitles/captions are present.
+8. Confirm Tux's look and fixed lines match earlier episodes.
+9. Confirm the AI section includes verification and the root/production safety rule.
+10. Confirm Stage 1 challenge and Episode 06 teaser.
+11. Render at 1920x1080, 30 fps, high-bitrate H.264. Aim for the repository's expected high-quality output (roughly 90–100 MB where duration/bitrate supports it); do not aggressively compress.
+12. Use ffprobe on the final MP4 and report actual file size, resolution, frame rate and bitrate. ChatGPT does not render or verify the MP4.
+
+OUTPUT FILE NAME
+Save the rendered file in this episode's video/ folder as:
+RHEL-9-8-Installation-on-VirtualBox-VMware_Long_Form_Video.mp4
+Do not rename, move or overwrite existing files.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.

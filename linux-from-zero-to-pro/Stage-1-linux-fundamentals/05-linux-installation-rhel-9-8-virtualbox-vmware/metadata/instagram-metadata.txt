@@ -1,0 +1,22 @@
+INSTAGRAM REELS METADATA — EPISODE 05
+
+CAPTION
+Windows delete न करता Linux शिकायचंय? 💻🐧
+
+VirtualBox किंवा VMware वापरून RHEL 9.8 ची स्वतःची Virtual Machine तयार करा!
+
+या Short मध्ये:
+✅ VM म्हणजे काय?
+✅ 4 GB RAM, 2 vCPUs, 60 GB dynamic disk — recommended lab setup
+✅ RHEL 9.8 ISO आणि checksum verification
+✅ Installation नंतर release आणि kernel तपासण्याच्या commands
+
+तुमचा RHEL 9.8 lab तयार करून challenge complete करा. Full step-by-step practical walkthrough YouTube वर Episode 05 मध्ये पाहा.
+
+अशाच practical Linux आणि DevOps content साठी @techtalk.marathi follow करा.
+
+HASHTAGS
+#RHEL98 #RedHatLinux #LinuxInstallation #VirtualBox #VMware #LinuxMarathi #MarathiTech #LinuxForBeginners #LinuxLab #TechTalkMarathi
+
+NOTE
+Same Short is published on Instagram Reels and YouTube Shorts. No separate Instagram narration or edit.

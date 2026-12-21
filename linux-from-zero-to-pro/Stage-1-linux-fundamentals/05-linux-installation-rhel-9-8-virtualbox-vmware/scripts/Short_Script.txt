@@ -1,0 +1,17 @@
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+Windows delete न करता laptop मध्ये Linux install करायचंय? Virtual Machine वापरा!
+
+VirtualBox किंवा VMware तुमच्या computer मधील CPU, RAM आणि Storage वापरून virtual computer तयार करतात. त्यात आपण RHEL 9.8 install करू शकतो.
+
+Learning lab साठी 4 GB RAM, 2 vCPUs, 60 GB dynamically allocated disk आणि NAT networking ठेवा. या recommended settings आहेत, official minimum नाहीत.
+
+Red Hat Developer portal वरून RHEL 9.8 x86_64 Installation ISO download करा आणि SHA-256 checksum verify करा. VM तयार करा, ISO attach करा, virtual disk select करा, user तयार करा आणि installation पूर्ण करा.
+
+Install झाल्यावर `cat /etc/redhat-release` ने RHEL version आणि `uname -r` ने Kernel release तपासा.
+
+AI कडून errors समजून घ्या; पण command आधी verify करा. AI ची command root किंवा production वर थेट run करू नका.
+
+Challenge: स्वतःचा RHEL 9.8 lab तयार करा. Full practical walkthrough साठी YouTube Episode 05 पाहा आणि @techtalk.marathi follow करा.
+
+मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.

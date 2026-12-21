@@ -1,0 +1,71 @@
+INSTAGRAM EXTRAS — EPISODE 05
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT (SPOKEN MARATHI ONLY)
+
+आजचा command आहे `cat /etc/redhat-release`. RHEL machine वर हा command run केला की installed Red Hat Enterprise Linux ची release माहिती दिसते. तुमच्या lab मध्ये RHEL 9.8 install केलं असेल, तर output मध्ये 9.8 release आहे का ते verify करा. लक्षात ठेवा, `uname -r` हा वेगळा command आहे — तो Kernel release दाखवतो, पूर्ण OS version नाही. Linux शिकताना version verify करणं ही sysadmin ची basic habit आहे. अशाच practical Linux tips साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL COPY — “RHEL 9.8 VM LAB CHECKLIST”
+
+SLIDE 1 — TITLE
+RHEL 9.8 VM LAB
+VirtualBox / VMware Setup Checklist
+
+SLIDE 2 — HOST REQUIREMENTS
+- 64-bit Intel / AMD CPU
+- VT-x / AMD-V enabled
+- Host machine वर पुरेशी free RAM
+- ISO आणि VM साठी पुरेशी disk space
+
+SLIDE 3 — RECOMMENDED LAB SETTINGS
+- RAM: 4 GB
+- vCPU: 2
+- Virtual Disk: 60 GB
+- Disk Allocation: Dynamically allocated
+- Network: NAT
+Note: हे learning-lab recommendations आहेत; official minimum requirements नाहीत.
+
+SLIDE 4 — DOWNLOAD THE RIGHT ISO
+- Red Hat Developer portal वर sign in करा
+- Exact release: RHEL 9.8
+- Architecture: x86_64
+- Media: Installation ISO / Binary DVD
+- Download portal वरील SHA-256 checksum verify करा
+
+SLIDE 5 — INSTALLER CHECKLIST
+- VM ला ISO attach करा
+- Install Red Hat Enterprise Linux 9.8 निवडा
+- योग्य virtual disk select करा
+- Automatic Storage Configuration निवडा (beginner lab)
+- Server with GUI उपलब्ध असल्यास निवडा
+
+SLIDE 6 — USER AND REBOOT
+- Strong root password set करा
+- Password-protected normal user तयार करा
+- गरज असल्यास administrator / wheel privilege द्या
+- Installation पूर्ण झाल्यावर reboot करा
+- ISO eject / disconnect करा
+
+SLIDE 7 — VERIFY THE LAB
+cat /etc/redhat-release
+cat /etc/os-release
+uname -r
+hostnamectl
+ip -br addr
+df -h
+free -h
+
+SLIDE 8 — SAFETY + CTA
+- फक्त test VM मध्ये प्रयोग करा
+- Host disk partitions बदलू नका
+- AI commands आधी समजून verify करा
+- AI command root किंवा production वर थेट run करू नका
+Full walkthrough: YouTube Episode 05
+@techtalk.marathi
+
+3) COMMENT-TO-DM RESOURCE KEYWORD
+Keyword: RHEL-LAB
+
+Suggested reply: “RHEL 9.8 VM Lab Quick Reference PDF इथे मिळेल. यात recommended VM settings, ISO checksum verification, installation checklist आणि post-install verification commands आहेत. वापरण्यापूर्वी तुमच्या hypervisor आणि Red Hat documentation शी settings verify करा.”
+
+RESOURCE STATUS
+A matching quick-reference PDF is created as a separate local deliverable for this episode. Do not claim an automated DM was configured or that the PDF was sent to any viewer. The creator must attach or share the actual PDF when replying to the keyword.

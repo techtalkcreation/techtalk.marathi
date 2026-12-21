@@ -1,0 +1,107 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 05
+TOPIC: Linux Installation — RHEL 9.8 on VirtualBox / VMware
+BRAND: @techtalk.marathi
+OUTPUT: One vertical 9:16 Short, 1080x1920, 30 fps, high-quality H.264
+DURATION: 60–80 seconds inclusive. Match the supplied narration exactly; do not speed-read or add filler.
+NARRATION SOURCE: Use Short_Script.txt unchanged. The same final Short is published to YouTube Shorts and Instagram Reels. Do not create a separate Instagram edit.
+
+CREATIVE GOAL
+A fast, cinematic, genuinely useful mini-tutorial that explains how to install RHEL 9.8 inside a VM without replacing the host OS. Strong first-second visual hook, clear step sequence, satisfying installation reveal and natural CTA to the full Episode 05. Avoid generic slideshow visuals.
+
+SERIES CONTINUITY
+- Previous episode: Episode 04 — Linux Architecture: Kernel, Shell and Hardware.
+- Current episode: Episode 05 — RHEL 9.8 Installation.
+- Next episode: Episode 06 — Linux Terminal and Shell Explained.
+- Tux is the same friendly 3D penguin from previous episodes: black body, white belly/face, yellow beak/feet. Keep him small and consistent, never covering the VM settings or terminal.
+- Tux appears at the opening, one comic beat, safety reminder and closing. Expressions: curious, playful, focused, then thumbs-up.
+- Keep the fixed opening and closing lines exactly as supplied in the narration.
+
+TIMED VISUAL PLAN (ADJUST TO THE ACTUAL NARRATION LENGTH)
+0–4s — HOOK
+A laptop screen splits visually: host OS stays untouched while a new glowing virtual computer appears inside it. Big clean label: “Windows delete न करता Linux?” Tux pops into frame with a curious look. Use a quick but smooth camera push.
+
+4–12s — WHAT A VM DOES
+Show Host OS → VirtualBox / VMware → VM → RHEL 9.8. Animate virtual CPU, RAM and disk being allocated. Keep the architecture accurate and labels minimal.
+
+12–22s — VM SETTINGS
+Show three clean floating cards: 4 GB RAM, 2 vCPUs, 60 GB dynamic virtual disk. Add small label “Recommended lab settings”. Show NAT networking. Do not call these official minimum requirements.
+
+22–31s — GET THE ISO
+Show official Red Hat Developer download portal, masked account details, RHEL 9.8 x86_64 Installation ISO selection and SHA-256 verification. No fake checksum; show a hash comparison animation without literal value.
+
+31–48s — INSTALLATION
+Quick clean sequence: create VM → attach ISO → boot “Install Red Hat Enterprise Linux 9.8” → select virtual disk → create user → Begin Installation. Show the virtual disk clearly, not a physical host drive. Never show passwords.
+
+48–57s — VERIFY
+Terminal close-up with:
+cat /etc/redhat-release
+uname -r
+Explain visually: first confirms RHEL release; second shows kernel release. Use real output only if captured from RHEL 9.8; otherwise do not fabricate output.
+
+57–65s — AI AND SAFETY
+Show AI prompt bubble “RHEL 9.8 + exact error + VirtualBox version”. Then official documentation check icon. Safety text: “AI command आधी verify करा”. Do not run AI commands as root or on production.
+
+65s–END — CHALLENGE AND CTA
+Show challenge: “तुमचा RHEL 9.8 VM lab तयार करा”. Tux gives thumbs-up. End card: “Full practical walkthrough — YouTube Episode 05” and @techtalk.marathi. No empty end-card padding.
+
+VISUAL AND AUDIO RULES
+- Premium dark graphite palette, clean white labels, restrained red highlights, crisp UI and detailed 3D virtualization visuals.
+- Use energetic cuts, purposeful camera movement, clear resource cards and precise installer visuals.
+- Keep important text away from platform UI safe zones. No subtitles, no captions and no burned-in narration transcript.
+- Narration is unchanged and dominant. Music and SFX are ducked under speech.
+- Use subtle whoosh for VM reveal, soft clicks only on visible UI actions and restrained keyboard sound only when keys are visibly typed. No SFX over technical terms or spoken commands.
+- No separate Tux voice. No fake AI output, fake terminal output, fake success state or invented metrics.
+- Same exported video is used on YouTube Shorts and Instagram Reels.
+
+QUALITY CHECK
+- Final duration 60–80 seconds.
+- RHEL 9.8 is the target; do not substitute another distribution or release.
+- 4 GB / 2 vCPU / 60 GB are shown as recommended lab settings, not minimum requirements.
+- Commands and UI labels are accurate.
+- Narration synchronization, Marathi spelling, phone-screen readability, safe-area layout and audio clarity are checked.
+- No subtitles, captions, password exposure or unsafe host-disk actions.
+
+OUTPUT FILE NAME
+Save the rendered file in this episode's video/ folder as:
+RHEL-9-8-Installation-on-VirtualBox-VMware_Short_Video.mp4
+Do not rename, move or overwrite existing files. ChatGPT supplies this prompt only; Claude renders the MP4.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.

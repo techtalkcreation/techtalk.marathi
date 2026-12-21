@@ -1,0 +1,49 @@
+EPISODE 05 — RESEARCH SOURCES
+Topic: RHEL 9.8 installation on VirtualBox / VMware
+Research date: 2026-12-21
+
+OFFICIAL RED HAT DOCUMENTATION
+1. RHEL 9 — Interactively installing RHEL from installation media
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/interactively_installing_rhel_from_installation_media/index
+Use: installer workflow, installation summary, destination disk, software selection, root password and user creation.
+
+2. RHEL 9 — System requirements and supported architectures
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/interactively_installing_rhel_from_installation_media/system-requirements-and-supported-architectures_rhel-installer
+Use: minimum RAM and disk requirements, supported architecture and display requirements.
+
+3. RHEL 9 — Customizing the system in the installer
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/interactively_installing_rhel_from_installation_media/customizing-the-system-in-the-installer_rhel-installer
+Use: partitioning guidance, root account, local user and administrator privileges.
+
+4. Red Hat Developer — Download RHEL
+https://developers.redhat.com/products/rhel/download
+Use: developer access and release-specific downloads.
+
+5. Red Hat Developer — No-cost RHEL Individual Developer Subscription FAQs
+https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux
+Use: no-cost individual developer subscription, individual eligibility, use cases and limits. Read current program terms before use.
+
+6. Red Hat Knowledgebase — Verify integrity of downloaded ISO
+https://access.redhat.com/kb/8367
+Use: SHA-256 checksum verification against the checksum displayed in the Customer Portal.
+
+7. Red Hat Knowledgebase — How to download RHEL CD/DVD images
+https://access.redhat.com/solutions/1198
+Use: Customer Portal ISO download process.
+
+8. Red Hat — RHEL release dates
+https://access.redhat.com/articles/3078
+Use: check RHEL 9 minor-release chronology and distinguish RHEL 9.8 from later minor releases.
+
+VIRTUALIZATION DOCUMENTATION
+9. Oracle VM VirtualBox User Manual — Creating a New Virtual Machine
+https://download.virtualbox.org/virtualbox/7.2.24/UserManual.pdf
+Use: VM creation workflow, ISO attachment, VM settings and virtual storage. UI labels may vary by release.
+
+EDITORIAL / TECHNICAL NOTES
+- Episode numbering and the RHEL 9.8 target come from Linux_From_Zero_To_Pro_Series_Roadmap.txt in the repository root.
+- 4 GB RAM, 2 vCPUs and 60 GB dynamically allocated storage are recommended teaching-lab settings, not Red Hat's official minimum requirements.
+- Red Hat's RHEL 9 system requirements page lists 1.5 GiB minimum RAM for local-media installation on x86_64 and 10 GiB minimum available disk space. A GUI lab benefits from more resources.
+- The exact RHEL 9.8 ISO download availability depends on account access and the Red Hat download portal. No direct ISO URL or checksum is invented.
+- VMware menu labels vary by Workstation version; the tutorial teaches equivalent VM configuration concepts and does not claim a specific current UI capture.
+- No live RHEL installation, terminal command execution, AI response, audio asset selection or MP4 render is claimed by this package.

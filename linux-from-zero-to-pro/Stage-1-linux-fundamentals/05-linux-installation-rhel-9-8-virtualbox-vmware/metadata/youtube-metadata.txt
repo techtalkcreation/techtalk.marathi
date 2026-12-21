@@ -1,0 +1,84 @@
+YOUTUBE METADATA — EPISODE 05
+
+LONG-FORM TITLE
+RHEL 9.8 Installation in Marathi | VirtualBox & VMware Linux Lab Setup | Episode 05
+
+DESCRIPTION
+Windows किंवा macOS delete न करता स्वतःचा Linux lab तयार करायचा आहे? या Episode मध्ये आपण Red Hat Enterprise Linux 9.8 (RHEL 9.8) VirtualBox किंवा VMware वर install करून practical Linux lab तयार करणार आहोत.
+
+या व्हिडिओमध्ये:
+- Host OS, Hypervisor, Virtual Machine आणि Guest OS
+- Virtualization म्हणजे काय आणि VT-x / AMD-V का आवश्यक आहे
+- RHEL 9.8 x86_64 Installation ISO कसं निवडायचं
+- SHA-256 checksum verify कसा करायचा
+- VirtualBox VM creation: 4 GB RAM, 2 vCPUs, 60 GB dynamic disk, NAT
+- VMware Workstation मध्ये VM तयार करण्याची equivalent प्रक्रिया
+- RHEL 9.8 installer: virtual disk, Server with GUI, network, root password आणि user creation
+- ISO eject करून virtual disk वरून boot कसं करायचं
+- Installation नंतर RHEL release, kernel, network, disk आणि memory verify करणाऱ्या commands
+- Common installation errors आणि safe troubleshooting
+- AI वापरून installation errors समजून घेणे आणि उत्तर verify करणे
+- Stage 1 practical challenge आणि Linux interview basics
+
+IMPORTANT LAB NOTE
+4 GB RAM, 2 vCPUs आणि 60 GB dynamically allocated virtual disk ही या learning lab साठी recommended settings आहेत; official minimum requirements नाहीत. RHEL 9 documentation नुसार x86_64 local-media installation साठी किमान 1.5 GiB RAM आणि 10 GiB available disk space नमूद आहे. GUI आणि पुढील labs साठी अधिक resources देणे उपयुक्त आहे.
+
+PRACTICAL COMMANDS
+sha256sum rhel-9.8-x86_64-dvd.iso
+cat /etc/redhat-release
+cat /etc/os-release
+uname -r
+hostnamectl
+ip -br addr
+df -h
+free -h
+sudo -v
+sudo dnf repolist
+sudo subscription-manager register
+subscription-manager status
+
+Commands फक्त योग्य context मध्ये वापरा. ISO checksum portal वरील value शी compare करा. Registration करताना credentials command मध्ये लिहू नका. Output machine आणि configuration नुसार बदलतो. या content package मध्ये live installation किंवा command execution झाल्याचा दावा नाही.
+
+RED HAT ACCESS
+Individual developers साठी Red Hat Developer Subscription for Individuals no-cost offering उपलब्ध आहे, पण eligibility आणि current terms लागू होतात. ही organization/team subscription नाही. Download करताना exact RHEL 9.8 release आणि x86_64 architecture निवडा.
+
+NEXT EPISODE
+Episode 06 — Linux Terminal and Shell Explained.
+
+SERIES
+LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey. ही series completely free आहे. YouTube आणि Instagram वर @techtalk.marathi follow करा.
+
+CHAPTERS (ESTIMATED — ADJUST TO FINAL EDIT)
+00:00 — Windows न हटवता Linux Lab तयार करूया
+00:45 — Virtual Machine म्हणजे काय?
+02:00 — Host OS, Hypervisor आणि Guest OS
+03:20 — Hardware prerequisites आणि VM resources
+04:40 — RHEL 9.8 ISO download
+06:00 — SHA-256 checksum verification
+06:45 — VirtualBox VM setup
+09:00 — VMware Workstation VM setup
+10:20 — RHEL 9.8 installation walkthrough
+13:30 — Reboot आणि ISO eject
+14:20 — First boot आणि verification commands
+15:30 — Common installation problems
+16:30 — AI के साथ: error troubleshooting
+17:30 — Career आणि interview basics
+18:20 — Stage 1 Challenge
+
+PINNED COMMENT SUGGESTION
+Stage 1 Challenge: RHEL 9.8 VM तयार करा — 4 GB RAM, 2 vCPUs, 60 GB dynamic disk आणि NAT. मग `cat /etc/redhat-release`, `uname -r`, `hostnamectl`, `ip -br addr` आणि `df -h` वापरून lab verify करा. तुमच्या VM ची configuration comments मध्ये सांगा. Passwords किंवा private details कधीही share करू नका!
+
+SEO KEYWORDS
+RHEL 9.8 installation Marathi, install Red Hat Enterprise Linux 9.8, RHEL 9.8 VirtualBox, RHEL 9.8 VMware, Linux installation in Marathi, Virtual Machine setup, VirtualBox Linux tutorial, VMware Workstation Linux, Red Hat Developer subscription, RHEL lab setup, Linux for beginners Marathi, Linux system administration Marathi, Linux course Marathi
+
+TAGS
+RHEL 9.8, Red Hat Enterprise Linux, RHEL Installation, VirtualBox, VMware Workstation, Linux Installation, Virtual Machine, Hypervisor, Linux Lab, Linux Marathi, Marathi Tech, Linux Fundamentals, System Administration, @techtalk.marathi
+
+HASHTAGS
+#RHEL98 #RedHatLinux #LinuxInstallation #VirtualBox #VMware #LinuxMarathi #LinuxForBeginners #TechTalkMarathi #LinuxLab
+
+SHORT TITLE
+RHEL 9.8 Install करा — Windows न हटवता! | Linux Marathi #Shorts
+
+SHORT DESCRIPTION
+VirtualBox किंवा VMware मध्ये RHEL 9.8 VM तयार करा. Recommended lab settings, ISO verification आणि install नंतरची commands जाणून घ्या. Full practical walkthrough YouTube वर Episode 05 मध्ये पाहा. @techtalk.marathi
