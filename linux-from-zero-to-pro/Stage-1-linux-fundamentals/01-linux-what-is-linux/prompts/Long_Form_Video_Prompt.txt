@@ -78,20 +78,20 @@ Verify narration is verbatim; every visual matches its paragraph; kernel/distrib
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
 A. SKILLS
-- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effect-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
 - Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
-- The skill named audio-effect-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
 - Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
 
 B. AUDIO EFFECTS
-- Use the audio-effect-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
 - Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
 - Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
 - Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
 - Audition the candidates and choose only the effects that fit the scene.
 - Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
 - Never place a sound effect over a key technical term or an important spoken word.
-- If the audio-effect-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
@@ -102,9 +102,9 @@ D. NO SUBTITLES OR CAPTIONS
 - Do not add subtitles, captions or a burned-in text track anywhere in the video.
 
 E. FINAL REPORT
-- List the skills actually invoked, by exact name. audio-effect-for-video must be in this list.
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
 - List the sound-effect files that are actually in the final mix, with their timings.
-- State which sound-effect source was used (the audio-effect-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
 
 F. FILE NAME
 - Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
