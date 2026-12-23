@@ -1,0 +1,49 @@
+INSTAGRAM EXTRAS — EPISODE 06
+
+1) 30-SECOND “AAJ KA COMMAND” SCRIPT
+आजचा command आहे tty. Linux Terminal मध्ये tty run करा. ही command तुमच्या current standard input शी जोडलेला terminal device दाखवते. GNOME Terminal किंवा SSH session मध्ये तुम्हाला /dev/pts/ सारखा pseudo-terminal path दिसू शकतो. Exact number प्रत्येक session मध्ये वेगळा असतो. म्हणजे तुम्ही कोणत्या terminal session मधून काम करत आहात हे समजायला मदत होते. अशाच Linux commands साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL COPY
+
+Slide 1 — TERMINAL ≠ SHELL
+Terminal = Input / Output Interface
+Shell = Command Interpreter
+
+Slide 2 — TERMINAL
+- Text input घेतो
+- Shell कडून आलेला output दाखवतो
+- GNOME Terminal हे terminal emulator चे उदाहरण
+
+Slide 3 — SHELL
+- Command line interpret करतो
+- Variables आणि shell syntax process करतो
+- Built-ins handle करतो
+- External programs सुरू करू शकतो
+
+Slide 4 — BASH
+Bash = Bourne Again Shell
+- RHEL 9 मध्ये typical default shell
+- Interactive commands
+- Shell scripting आणि automation
+
+Slide 5 — TERMINAL / SHELL / KERNEL
+Terminal Emulator → Shell (Bash) → Programs / System Calls → Kernel
+Terminal आणि Shell हे user-space programs आहेत.
+Kernel system resources manage करतो.
+
+Slide 6 — QUICK VERIFICATION
+echo "$SHELL"
+ps -p $$ -o comm=
+tty
+type cd
+
+Output तुमच्या machine आणि session नुसार बदलू शकतो.
+
+Slide 7 — REMEMBER
+Terminal command दाखवतो.
+Shell command समजतो.
+Kernel system resources manage करतो.
+Next: Episode 07 — Essential Linux Commands.
+
+3) COMMENT-TO-DM RESOURCE
+No free PDF or DM delivery is promised in this episode package. Do not activate a keyword automation or claim a resource is available unless the creator creates and verifies the actual resource and delivery workflow. Primary CTA remains the full YouTube Episode 06.
