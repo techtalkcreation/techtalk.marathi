@@ -1,0 +1,43 @@
+EPISODE 06 — RESEARCH SOURCES
+Topic: Linux Terminal and Shell Explained
+Primary practical environment: Red Hat Enterprise Linux 9.8
+Research date: 2026-12-23
+
+OFFICIAL / PRIMARY REFERENCES
+
+1. GNU Bash Reference Manual — Introduction: What is Bash? What is a shell?
+https://www.gnu.org/software/bash/manual/bash.html
+Used for: Bash definition, shell as command interpreter and programming language, interactive/non-interactive modes, built-ins, shell command execution and quoting.
+
+2. GNU Bash Reference Manual — Interactive Shells
+https://www.gnu.org/software/bash/manual/bash.html
+Relevant section: 6.3 Interactive Shells.
+Used for: interactive shell behavior, terminal-connected input/output and prompt behavior.
+
+3. Red Hat — What sysadmins need to know about using Bash
+https://www.redhat.com/en/blog/bash-navigation
+Used for: RHEL context and Bash as the default shell on RHEL; practical beginner framing.
+
+4. Red Hat Enterprise Linux 9 Documentation — Consoles and logging during installation
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/interactively_installing_rhel_from_installation_media/consoles-logging-during-install_rhel-installer
+Used only as a supporting reference for virtual consoles, terminal access and shell availability in RHEL installation environments; not as the primary source for GNOME Terminal.
+
+SUPPORTING TECHNICAL REFERENCES
+
+5. Red Hat Enterprise Linux 9 Administration (RH124) — Access the Command Line
+https://studylib.net/doc/28430209/red-hat-enterprise-linux-9.0--rh124----red-hat-system-adm...
+Used for supporting explanation of command-line access, terminal, shell prompt and RHEL 9 Bash defaults. This is a hosted copy of course material; prefer official Red Hat documentation where available.
+
+6. GNU Bash Reference Manual — Command execution and builtins
+https://tiswww.case.edu/php/chet/bash/bashref.html
+Used for: command parsing, expansions, redirections, built-ins and why cd is implemented inside the shell.
+
+TECHNICAL NOTES AND LIMITATIONS
+- RHEL 9 typically uses Bash as the default shell for user accounts, but the configured shell can differ by account or administrator choice.
+- echo "$SHELL" displays the SHELL environment variable and commonly indicates the configured login shell; it does not prove the exact currently running shell process.
+- ps -p $$ -o comm= is shown in a Bash context. $$ expands to the current Bash shell PID.
+- tty reports the terminal device associated with standard input. Device paths vary by session and system.
+- type output depends on shell and environment.
+- All command examples are intended for a user's own RHEL 9.8 test VM. No live command execution or output capture is claimed in this content package.
+- The Pune society counter analogy is an educational analogy, not a literal mapping of Linux components.
+- The AI prompt and error example are illustrative; no actual AI response is claimed.
