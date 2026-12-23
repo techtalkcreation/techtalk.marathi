@@ -1,0 +1,149 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 06
+TOPIC: Linux Terminal and Shell Explained
+SERIES: Stage-1 — Linux Fundamentals (Beginner), Episodes 01–08
+BRAND: @techtalk.marathi
+PRIMARY LAB: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+OUTPUT: Long-form YouTube video, 16:9 landscape, 1920x1080, 30 fps, high-bitrate H.264 MP4
+TARGET DURATION: Approximately 12–16 minutes, but follow the complete supplied narration naturally. Do not cut teaching points or add filler.
+NARRATION SOURCE: Use scripts/Long_Form_Script.txt unchanged. Marathi narration is the content and timing source of truth. Do not rewrite, reorder, shorten or generate replacement narration.
+VIDEO SCOPE: ChatGPT supplies this prompt only. Claude renders the MP4. Do not claim rendering or final video verification before it actually happens.
+
+SERIES CONTINUITY
+- Previous: Episode 05 — Linux Installation: RHEL 9.8 on VirtualBox / VMware.
+- Current: Episode 06 — Linux Terminal and Shell Explained.
+- Next: Episode 07 — Essential Linux Commands — pwd, ls, cd, mkdir, touch.
+- Stage: Stage-1 — Linux Fundamentals.
+- Reuse the RHEL 9.8 VM created in Episode 05.
+- Do not turn this lesson into Episode 07. Mention the next commands as a teaser only; do not teach pwd, ls, cd, mkdir or touch in depth.
+- Use the same Tux mascot as earlier episodes: friendly small penguin, black body, white belly and face, yellow beak and feet, same clean premium 3D cartoon style and consistent screen position.
+- Tux appears at opening, analogy/comedy beats, AI safety reminder and closing. Keep Tux small and never cover commands, labels or diagrams.
+- Fixed opening narration line: “मी Tux! चला, Linux च्या आत डोकावूया.”
+- Fixed closing narration line: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”
+
+TECHNICAL ACCURACY — NON-NEGOTIABLE
+- Terminal / terminal emulator: text input-output interface; a graphical terminal emulator provides a window connected to a shell or other process. Do not describe it as the command interpreter.
+- Shell: command interpreter and user-space program. It parses shell syntax, expands variables, handles built-ins, launches external programs and manages command input/output.
+- Bash: GNU Bourne Again Shell. RHEL 9 uses Bash as the default shell for typical user accounts, but user configuration can differ. Do not say every account must use Bash.
+- Kernel: core OS component managing resources and providing system-call interfaces. Shell and terminal emulator are user-space programs; neither is the kernel.
+- Distinguish Terminal, Shell, command line, prompt, TTY/pseudo-terminal and Kernel.
+- The command `echo "$SHELL"` displays the SHELL environment variable, commonly the configured login shell path; it is not definitive proof of the current process.
+- `ps -p $$ -o comm=` is Bash-context-sensitive: `$$` expands to the current shell PID in Bash; `ps` reports the process command name. Output varies.
+- `tty` reports the terminal device associated with standard input; graphical terminal sessions often use `/dev/pts/N`, but never hardcode an expected device number.
+- `type cd` and `type echo` demonstrate Bash command resolution; exact output depends on shell and environment.
+- `printf 'Hello from RHEL 9.8\n'` is a harmless output demonstration.
+- Explain built-ins vs external commands accurately. `cd` must affect the current shell process, which is why it is a shell builtin.
+- Do not invent terminal output. Prefer capture from an actual RHEL 9.8 VM. If unavailable, mark mock UI/output clearly as illustrative and avoid pretending a live command ran.
+- No destructive commands, no root-required demonstrations, no configuration edits.
+- Keep the analogy of a Pune society counter/coordinator/resources brief and explicitly explain that it is only an analogy.
+- AI example must be labelled illustrative, not a real AI response. Include exact example error `bash: xyztool: command not found` and context RHEL 9.8. Tell viewers to verify suggestions with official docs and test VM. Never run AI commands directly as root or on production.
+
+VISUAL DIRECTION
+Create a premium, cinematic but restrained technology documentary. Use authentic RHEL 9.8 GNOME desktop and terminal capture wherever possible, precise UI recreations only when clearly illustrative, readable terminal typography, realistic computer environment and carefully art-directed motion graphics. Avoid generic AI visuals, random neon, fake code walls, floating holograms and decorative HUDs. Palette: graphite/charcoal, warm off-white text, restrained RHEL-inspired red accents and subtle amber for safety callouts. No subtitles, no captions, no burned-in narration transcript.
+
+SCENE-BY-SCENE STORYBOARD (TIMINGS ARE ESTIMATES; FOLLOW NARRATION)
+00:00–00:45 — HOOK / TERMINAL CONFUSION
+Close-up of RHEL 9.8 VM desktop from Episode 05. Terminal window opens. Cursor blinks. Separate the words TERMINAL? SHELL? KERNEL? with a clean editorial reveal. Tux enters curious. Avoid long logo intro.
+
+00:45–02:10 — PUNE SOCIETY ANALOGY
+A clean, believable Pune housing-society office counter: user submits a request, counter/interface receives it, coordinator interprets and routes it, central resources are managed elsewhere. Map briefly to User → Terminal → Shell → Kernel. Immediately state visually and narratively that this is only an analogy, not literal Linux architecture. Tux gestures at the diagram.
+
+02:10–04:10 — WHAT IS A TERMINAL?
+Show GNOME Terminal opening in RHEL 9.8. Animate keyboard input moving into the terminal window and text output returning. Label “Terminal Emulator = Input / Output Interface”. Contrast a terminal window with the shell process inside it. Show a simple terminal window without fake UI text. Tux points to the input and output arrows.
+
+04:10–06:20 — WHAT IS A SHELL?
+Show Shell as a user-space interpreter parsing a command line. Use a clean flow: input line → parse/expand → builtin or external program → output. Show Bash name expansion only where relevant. Distinguish prompt from command. Show a Bash prompt as an example, clearly not a guaranteed exact prompt for every user.
+
+06:20–07:40 — TERMINAL VS SHELL VS KERNEL
+Create a crisp layered architecture diagram: User → Terminal Emulator → Shell (Bash) → system calls / launched program → Kernel → hardware/resources. Show output returning to terminal. Mark Terminal Emulator and Shell as user-space programs; Kernel as core OS component. Avoid implying every command necessarily makes a direct system call from the shell itself. Explain this is a simplified flow.
+
+07:40–09:00 — SHELL TYPES AND BASH
+Display Bash, Zsh, Fish and Dash as alternative shell examples. Highlight Bash for the RHEL 9.8 lab. Show interactive prompt vs script file as two modes. Do not teach shell scripting syntax beyond the high-level idea; scripting fundamentals are a later episode.
+
+09:00–11:20 — RHEL 9.8 PRACTICAL VERIFICATION
+Use a real RHEL 9.8 terminal capture if available. Show commands individually with no fabricated output:
+echo "$SHELL"
+ps -p $$ -o comm=
+tty
+type cd
+type echo
+printf 'Hello from RHEL 9.8\n'
+Explain each command precisely. Highlight `$$` as current Bash PID. Use variable output only if captured from the actual lab. If no capture is available, use clearly labelled illustrative output and keep paths/numbers generic. Do not display credentials or private host details.
+
+11:20–12:10 — COMMAND LINE STRUCTURE PREVIEW
+Use one safe example:
+ps -p $$ -o comm=
+Label command, options, and shell expansion/argument pieces. Do not expand into a full essential-command tutorial; Episode 07 covers that.
+
+12:10–13:10 — AI KE SAATH
+Show an illustrative prompt card with RHEL 9.8, Bash, exact error `bash: xyztool: command not found`, and request for read-only checks. Label it “Example prompt — not an actual AI response”. Show a verification checklist: inspect exact command spelling, check official docs/manual, understand the command, test in VM. Safety line: never run AI-suggested commands directly as root or on production. No fake AI chat response.
+
+13:10–14:00 — CAREER AND INTERVIEW TAKEAWAYS
+Minimal editorial cards for Linux Support, Junior System Administrator, Cloud Support and DevOps Engineer as possible career paths, not guaranteed outcomes. Show three interview prompts: Terminal vs Shell; What is Bash?; Can one terminal run different shells?
+
+14:00–15:00 — STAGE 1 CHALLENGE / SAFETY / NEXT EPISODE
+Show the five safe commands from the narration. Split screen “पहिले स्वतः” and “नंतर AI कडून verify”. Ask viewers to explain Terminal, Shell and Kernel in comments. Tux serious nod at safety reminder, then approving thumbs-up. End card: “Episode 07 — Essential Linux Commands” and @techtalk.marathi.
+
+AUDIO AND EDITING
+- Use supplied Marathi narration unchanged and as the dominant audio layer.
+- Cinematic background music should be subtle and ducked below narration.
+- Use soft keyboard sounds only when keys are visibly pressed; subtle UI click only when terminal opens; restrained whoosh for architecture diagram transition; small data-flow sound only where the diagram visibly moves.
+- No SFX over technical terms or important spoken words. No sound effect for jokes.
+- No clipping, abrupt cuts, pops or over-compression. Preserve narration intelligibility on phone speakers.
+- Do not add subtitles, captions or burned-in text track.
+
+QUALITY GATES
+1. Narration and visuals match exactly in sequence.
+2. Terminal, Shell, Bash, TTY and Kernel are distinguished correctly.
+3. All RHEL practical commands are exact and non-destructive.
+4. No fake command output, AI response, skill use or SFX library use.
+5. Tux appearance and fixed lines match prior episodes.
+6. Maharashtra analogy is clearly marked as analogy.
+7. AI safety reminder, Stage 1 challenge and Episode 07 teaser are present.
+8. No subtitles/captions.
+9. Export 1920x1080, 30 fps, high-bitrate H.264. Follow high-quality visual standards; do not use low-detail animation.
+10. Claude must inspect the final render with ffprobe and report actual size, resolution, frame rate and bitrate. ChatGPT does not render or verify the MP4.
+
+OUTPUT FILE NAME
+Save the rendered file in this episode's video/ folder as:
+Linux-Terminal-and-Shell-Explained_Long_Form_Video.mp4
+Do not rename, move or overwrite existing video files.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
