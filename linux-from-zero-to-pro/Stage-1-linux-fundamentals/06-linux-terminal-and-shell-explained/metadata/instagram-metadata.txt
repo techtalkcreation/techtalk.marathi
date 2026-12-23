@@ -1,0 +1,22 @@
+INSTAGRAM REELS METADATA — EPISODE 06
+
+CAPTION
+Linux मध्ये Terminal आणि Shell एकच नाहीत! 💻
+
+Terminal तुमचा input आणि output दाखवते, तर Shell command समजून execute करण्याची process handle करतो.
+
+RHEL 9.8 मध्ये हे commands स्वतः try करा:
+echo "$SHELL"
+ps -p $$ -o comm=
+tty
+
+Terminal, Shell आणि Kernel यांच्यातला फरक समजून घ्या आणि Linux fundamentals मजबूत करा.
+
+🎥 Complete practical explanation साठी YouTube वरील Episode 06 पाहा.
+अशाच practical Linux आणि DevOps lessons साठी @techtalk.marathi follow करा.
+
+HASHTAGS
+#Linux #LinuxMarathi #LinuxTerminal #LinuxShell #Bash #RHEL98 #DevOpsMarathi #LinuxForBeginners #TechTalkMarathi #LinuxAdministration
+
+PUBLISHING NOTE
+Publish the exact same finished vertical Short on Instagram Reels and YouTube Shorts. Do not create a separate Instagram narration or edit.
