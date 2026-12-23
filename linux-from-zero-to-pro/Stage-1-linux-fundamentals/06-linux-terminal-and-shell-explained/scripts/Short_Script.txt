@@ -1,0 +1,18 @@
+Linux मध्ये Terminal आणि Shell एकच आहेत असं वाटतं? पण दोघांचं काम वेगळं आहे!
+
+Terminal म्हणजे input-output interface. तुम्ही command type करता आणि output screen वर पाहता. पण command चा अर्थ कोण समजतो? Shell!
+
+Shell हा command interpreter आहे. RHEL 9.8 मध्ये default user shell साधारणपणे Bash असतो. Bash command समजतो, built-in commands handle करतो आणि गरजेनुसार programs सुरू करतो.
+
+हे verify करा:
+echo "$SHELL"
+ps -p $$ -o comm=
+tty
+
+पहिली command configured login shell दाखवते, दुसरी current shell process आणि तिसरी terminal device दाखवते.
+
+लक्षात ठेवा: Terminal म्हणजे counter, Shell म्हणजे request समजणारा coordinator आणि Kernel म्हणजे system resources manage करणारा core. हा फक्त analogy आहे!
+
+AI कडून commands समजून घ्या, पण आधी verify करा.
+
+अशाच practical Linux lessons साठी @techtalk.marathi follow करा आणि complete explanation साठी YouTube वरील Episode 06 नक्की पाहा!
