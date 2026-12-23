@@ -1,0 +1,80 @@
+YOUTUBE METADATA — EPISODE 06
+
+LONG-FORM TITLE
+Linux Terminal vs Shell Explained in Marathi | Bash on RHEL 9.8 | Episode 06
+
+DESCRIPTION
+Linux Terminal आणि Shell एकच आहेत का? या Episode मध्ये आपण Terminal, Terminal Emulator, Shell, Bash, Command Line, TTY आणि Kernel यांच्यातला फरक अगदी सोप्या भाषेत समजून घेणार आहोत.
+
+Episode 05 मध्ये तयार केलेल्या RHEL 9.8 VM वर practical verification करू:
+- echo "$SHELL"
+- ps -p $$ -o comm=
+- tty
+- type cd
+- type echo
+- printf 'Hello from RHEL 9.8\n'
+
+या commands मधून configured shell, current shell process, terminal device आणि Bash built-ins कसे ओळखायचे ते पाहू. Output प्रत्येक machine नुसार बदलू शकतो.
+
+या lesson मध्ये:
+- Terminal म्हणजे काय?
+- Shell म्हणजे काय?
+- Terminal vs Shell vs Kernel
+- Bash म्हणजे काय?
+- Bash आणि इतर shells
+- Shell prompt आणि TTY
+- Built-in vs external commands
+- AI कडून Linux errors समजून घेण्याची सुरक्षित पद्धत
+- Stage 1 practical challenge
+
+Primary lab: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+Series: LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey
+Brand: @techtalk.marathi
+
+ही Linux learning series completely free आहे. YouTube आणि Instagram वर @techtalk.marathi follow करा.
+
+NEXT EPISODE
+Episode 07 — Essential Linux Commands: pwd, ls, cd, mkdir, touch
+
+CHAPTERS (ESTIMATED — ADJUST AFTER FINAL EDIT)
+00:00 Terminal आणि Shell एकच आहेत का?
+00:45 Pune society analogy
+02:10 Terminal म्हणजे काय?
+04:10 Shell म्हणजे काय?
+06:20 Terminal vs Shell vs Kernel
+07:40 Bash आणि इतर Shells
+09:00 RHEL 9.8 Practical
+11:20 Command line structure
+12:10 AI के साथ
+13:10 Linux career आणि interview questions
+14:00 Stage 1 Challenge आणि next episode
+
+PINNED COMMENT SUGGESTION
+Stage 1 Challenge:
+echo "$SHELL"
+ps -p $$ -o comm=
+tty
+type cd
+printf 'Hello from RHEL 9.8\n'
+
+प्रत्येक command काय दाखवते ते comments मध्ये explain करा. Terminal, Shell आणि Kernel यांच्यातला फरक स्वतःच्या शब्दांत लिहा. आधी स्वतः प्रयत्न करा; नंतर official documentation वापरून verify करा. Passwords, tokens किंवा private server details share करू नका.
+
+SEO KEYWORDS
+Linux Terminal explained Marathi, Linux Shell explained Marathi, Terminal vs Shell, Bash shell Marathi, RHEL 9.8 terminal, Linux command line Marathi, Linux terminal emulator, what is Bash, Linux TTY explained, Linux Kernel vs Shell, Linux fundamentals Marathi, Linux for beginners, Linux system administration, TechTalk Marathi
+
+YOUTUBE TAGS
+Linux, Linux Marathi, Linux Terminal, Linux Shell, Bash, RHEL 9.8, Red Hat Enterprise Linux, Terminal vs Shell, Linux Command Line, Linux Tutorial Marathi, Linux for Beginners, Linux Administration, TechTalk Marathi
+
+HASHTAGS
+#Linux #LinuxMarathi #Bash #LinuxTerminal #LinuxShell #RHEL #DevOps #TechTalkMarathi #LinuxForBeginners
+
+SHORT TITLE
+Terminal vs Shell in Linux 🔥 | Difference Explained in Marathi #Shorts
+
+SHORT DESCRIPTION
+Terminal म्हणजे interface आणि Shell म्हणजे command interpreter! RHEL 9.8 मधील Bash practical commands सह समजून घ्या. Full Episode 06 YouTube वर पाहा आणि @techtalk.marathi follow करा.
+
+NOTES
+- Chapter timestamps are editorial estimates, not verified final-video timestamps.
+- No rendered MP4 is included in this package.
+- No thumbnail or thumbnail prompt is created; Master Prompt Section 20 excludes thumbnails from ChatGPT's work.
