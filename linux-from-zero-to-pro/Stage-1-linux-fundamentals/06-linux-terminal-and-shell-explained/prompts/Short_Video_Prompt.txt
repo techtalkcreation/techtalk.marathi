@@ -4,6 +4,8 @@ BRAND: @techtalk.marathi
 OUTPUT: One vertical 9:16 Short, 1080x1920, 30 fps, high-quality H.264
 DURATION: 60–80 seconds inclusive. Match the supplied narration naturally; do not speed-read or add filler.
 NARRATION SOURCE: Use scripts/Short_Script.txt unchanged. Do not rewrite, reorder or generate replacement narration.
+NARRATION AUDIO: audio/Short_Audio.mp3 is the recorded Marathi voice-over of this script (about 63 seconds). Use this file unchanged as the narration track.
+UPLOAD COVER (not video content): thumbnails/thumbnail-instagram-linux-terminal-and-shell-explained-2026-12-23.png for the Instagram Reels cover.
 DISTRIBUTION: This ONE finished vertical video is published to YouTube Shorts and Instagram Reels. Do not create a separate Instagram edit or script.
 VIDEO SCOPE: Claude renders the MP4 from this prompt. ChatGPT does not render or verify the video.
 

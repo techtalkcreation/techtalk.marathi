@@ -6,6 +6,8 @@ PRIMARY LAB: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
 OUTPUT: Long-form YouTube video, 16:9 landscape, 1920x1080, 30 fps, high-bitrate H.264 MP4
 TARGET DURATION: Approximately 12–16 minutes, but follow the complete supplied narration naturally. Do not cut teaching points or add filler.
 NARRATION SOURCE: Use scripts/Long_Form_Script.txt unchanged. Marathi narration is the content and timing source of truth. Do not rewrite, reorder, shorten or generate replacement narration.
+NARRATION AUDIO: audio/Long_Form_Audio.mp3 is the recorded Marathi voice-over of this script (about 13.6 minutes). Use this file unchanged as the narration track.
+UPLOAD THUMBNAILS (not video content): thumbnails/thumbnail-youtube-linux-terminal-and-shell-explained-2026-12-23.png for YouTube.
 VIDEO SCOPE: ChatGPT supplies this prompt only. Claude renders the MP4. Do not claim rendering or final video verification before it actually happens.
 
 SERIES CONTINUITY
