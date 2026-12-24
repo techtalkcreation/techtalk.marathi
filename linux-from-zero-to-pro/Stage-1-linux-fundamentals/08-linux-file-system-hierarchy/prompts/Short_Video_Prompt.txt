@@ -1,0 +1,104 @@
+EPISODE 08 SHORT: Linux File System Hierarchy — /, /etc, /var, /home, /usr
+
+ROLE
+Create one premium vertical Marathi technology Short using scripts/Short_Script.txt verbatim as the only narration source. One narrator only. Marathi Devanagari narration; keep technical terms and paths in standard English. Do not rewrite, shorten, paraphrase, reorder or add spoken lines.
+
+OUTPUT
+- Vertical 9:16, 1080x1920, 30 FPS preferred, high-quality H.264 MP4.
+- Final duration must be 60–80 seconds inclusive and aligned to the actual narration.
+- Output filename: Linux-File-System-Hierarchy_Short_Video.mp4
+- This ONE finished Short is used unchanged for YouTube Shorts and Instagram Reels. Do not create a separate Instagram version or narration.
+- Narration source: scripts/Short_Script.txt unchanged. Use supplied narration audio unchanged if provided; do not claim audio exists if it was not supplied.
+- No thumbnail or short-cover image/prompt is part of this workflow. Do not create or upload anything in thumbnails/.
+
+SELECTED HOOK
+Text hook: “/ आणि /root एकच आहेत?”
+Spoken hook: Use the opening question in the supplied narration exactly.
+Central lesson: `/` is the root of the whole filesystem tree; `/root` is the root administrator's home directory. Then quickly map `/etc`, `/var`, `/home` and `/usr` to their core purposes.
+
+TECHNICAL ACCURACY
+- `/` and `/root` are distinct paths with distinct meanings.
+- `/etc`: system-wide configuration.
+- `/var`: variable data such as logs, application state and cache.
+- `/home`: conventional normal-user home directories; actual location can vary.
+- `/usr`: programs, libraries and shared resources.
+- The Pune society analogy is only an analogy, not a literal mapping.
+- Do not imply that every directory is a separate partition.
+- Do not invent RHEL terminal output or AI output.
+- Never show unsafe edits or destructive commands.
+
+VISUAL STYLE
+Minimal, premium, human-art-directed editorial tech aesthetic. Charcoal/graphite background, white type, restrained RHEL-red accent and amber path highlights. Authentic terminal footage where available; otherwise use a precise, clearly illustrative directory-tree animation. Avoid generic AI imagery, random neon, cyberpunk, meaningless code walls, floating holograms and excessive VFX. Keep the main subject and text inside vertical safe areas.
+
+TUX MASCOT
+Use the same small friendly Tux penguin: classic black-and-white body, yellow beak and feet, consistent polished 2D/2.5D design. Tux appears at the opening question, points to `/` then `/root`, reacts at the Pune analogy, gives a caution gesture for AI safety and celebrates the challenge. No separate Tux voice; use the supplied narrator only. Never cover paths or text.
+
+SCENE-BY-SCENE TIMELINE — TARGET ABOUT 70 SECONDS
+00:00–00:05 — HOOK: Bold `/ ≠ /root` visual. Start with a clean terminal cursor and a tree rooted at `/`. Tux reacts with a quick “wait” gesture. Keep the visual synchronized to the spoken opening question.
+00:05–00:09 — MID-VIDEO NOTES CARD: Immediately after the hook, display the exact notes CTA for 3–4 seconds. Use a clean charcoal card, amber accent and one soft UI click. No narration is added or altered.
+00:09–00:20 — THE FIVE CORE DIRECTORIES: Animate five path cards: `/etc` configuration, `/var` variable data/logs, `/home` user homes, `/usr` software/resources. Use concise labels only.
+00:20–00:32 — PUNE SOCIETY ANALOGY: Show a simple, realistic society plan: main gate `/`, administration office `/etc`, maintenance records `/var`, residents' homes `/home`. Tux points to each. Add “ANALOGY ONLY” briefly; do not let analogy replace the actual meanings.
+00:32–00:45 — THE TAKEAWAY: Return to a clean Linux tree. Highlight `/etc/hostname`, `/var/log`, `/home/your-user`, `/usr/bin`. Keep paths exact. Briefly show `/proc/cpuinfo` as a virtual kernel-information path if the timing permits, without overloading the core lesson.
+00:45–00:54 — AI SAFETY: Show a prompt card: “Explain these paths on RHEL 9.8 using read-only commands.” Label it “example prompt”. Then show: read → understand → verify → test VM. Tux gives a caution gesture. Do not fabricate an AI answer.
+00:54–01:02 — CHALLENGE: Flash `/etc/hostname`, `/var/log`, `/proc/cpuinfo`; ask viewers to explain them in comments. Tux celebrates Stage 1 completion.
+01:02–01:10 — CTA: Use the supplied final narration line to direct viewers to the full Episode 08 on YouTube and follow @techtalk.marathi. No end card; keep visuals on the filesystem tree and full-episode cue.
+
+AUDIO
+- Narration is dominant and unchanged.
+- A subtle music bed is allowed for the Short, ducked well under narration.
+- Use restrained SFX: short whoosh for path reveal, soft UI click on the Notes card, subtle keyboard typing only if keystrokes are visible, gentle confirmation on the challenge.
+- No SFX over technical terms. No clipping or abrupt audio cuts.
+- Do not add subtitles, captions or burned-in transcript.
+
+SAFETY / QUALITY
+- No destructive commands, no file edits and no root-level changes.
+- Do not present illustrative terminal output as real capture.
+- Keep all text legible on phone screens and within Shorts/Reels safe areas.
+- Check actual duration is 60–80 seconds. Do not claim a render or skill use unless completed and verified.
+- No separate Instagram cut; same master vertical file for both platforms.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+- Short: show one on-screen card immediately after the hook, at about 5 to 8 seconds, for 3 to 4 seconds. There is no end card and no lower-third in a Short.
+- Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Use one soft UI sound effect from the audio-effects-for-video skill. The card is on-screen text only; it never adds narration or changes audio or scene timing. No subtitles or captions are added.
+- The Notes CTA is backed by metadata/Episode_08_Notes.txt and does not imply automatic DM delivery. The Short's main spoken CTA remains the full YouTube episode.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other skill relevant to video, animation, design, audio or rendering.
+- Use relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Short video: music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as Linux-File-System-Hierarchy_Short_Video.mp4.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
