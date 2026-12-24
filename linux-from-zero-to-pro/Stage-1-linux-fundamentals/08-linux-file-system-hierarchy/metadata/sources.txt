@@ -1,0 +1,30 @@
+EPISODE 08 — RESEARCH SOURCES AND TECHNICAL NOTES
+Topic: Linux File System Hierarchy
+Primary practical environment: Red Hat Enterprise Linux 9.8
+
+OFFICIAL / PRIMARY REFERENCES
+1. Filesystem Hierarchy Standard — Root filesystem requirements and directory roles:
+   https://specifications.freedesktop.org/fhs/latest/rootRequirements.html
+2. Filesystem Hierarchy Standard — Root filesystem, /etc, /home, /root, /run and /usr hierarchy:
+   https://specifications.freedesktop.org/fhs/latest-single/
+3. Filesystem Hierarchy Standard — /etc configuration hierarchy:
+   https://specifications.freedesktop.org/fhs/latest/etc.html
+4. Filesystem Hierarchy Standard — /var hierarchy and variable data:
+   https://specifications.freedesktop.org/fhs/latest/varHierarchy.html
+5. Red Hat Enterprise Linux 9 documentation — Customizing the system in the installer; recommended mount points and /boot notes:
+   https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/interactively_installing_rhel_from_installation_media/customizing-the-system-in-the-installer_rhel-installer
+6. Red Hat Enterprise Linux 9 documentation — Filesystem layout in image mode for RHEL (specialized image-mode context; not a universal description of every traditional RHEL installation):
+   https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_image_mode_for_rhel_to_build_deploy_and_manage_operating_systems/managing-file-systems-in-image-mode-for-rhel
+
+TECHNICAL NOTES / CAVEATS
+- The Filesystem Hierarchy Standard describes conventional directory purposes. Actual contents vary by distribution, installed packages and local configuration.
+- `/` is the root of the directory tree; `/root` is the conventional home directory for the root account.
+- `/etc` stores system configuration. `/var` stores variable data, including logs, cache, state and spool data. `/home` conventionally contains normal-user home directories. `/usr` contains a major hierarchy of programs, libraries and shared resources.
+- `/proc` and `/sys` are virtual filesystems exposing kernel/process/device information; they should not be presented as ordinary persistent disk directories.
+- A directory does not necessarily correspond to a separate partition. Filesystems may be mounted at directory paths.
+- RHEL 9 layouts can use compatibility symlinks from `/bin`, `/sbin`, `/lib` and `/lib64` into `/usr`. Verify the actual VM with `ls -ld` and `readlink -f`; do not assume all systems have identical links.
+- `/tmp` is temporary storage and cleanup behavior depends on system policy. Do not promise that its contents survive reboot.
+- The RHEL image-mode documentation describes a specialized deployment model. Do not generalize its immutable-image details to all RHEL 9.8 installations.
+
+COMMANDS IN THE EPISODE
+All demonstrated commands are intended as read-only inspection. Output is illustrative and system-dependent. No live command execution is claimed by this package.
