@@ -1,0 +1,27 @@
+OFFICIAL / PRIMARY REFERENCES
+1. Git official documentation and command reference: https://git-scm.com/docs
+   Used for command behavior and command categories including init, add, status, diff, commit, branch, switch, merge, fetch, pull, push, restore, reset, revert, rebase, stash, tag, worktree, submodule, bisect, clean and reflog.
+2. Pro Git Book (Scott Chacon and Ben Straub): https://git-scm.com/book/en/v2
+   Used for Version Control foundations, Git architecture, recording changes, branching, remotes, distributed workflows and collaboration concepts.
+3. Git official website: https://git-scm.com/
+   Used for Git definition and installation entry point.
+4. Git everyday reference: https://git-scm.com/docs/everyday
+   Used for practical command workflow examples.
+5. Git workflows documentation: https://git-scm.com/docs/gitworkflows
+   Used for branch management and merge/rebase trade-offs.
+6. GitHub Docs — About pull requests: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+   Used to distinguish Git commands from a hosting platform's Pull Request collaboration feature.
+7. GitHub Docs — Ignoring files: https://docs.github.com/en/get-started/git-basics/ignoring-files
+   Used for .gitignore behavior and ignoring files.
+8. Git LFS documentation: https://git-lfs.com/
+   Used for the purpose and workflow of tracking large binary files.
+
+FACT-CHECK NOTES
+- Git is a distributed version control system; GitHub is a hosting/collaboration platform, not Git itself.
+- Pull Request is a hosting-platform collaboration feature, not a Git command.
+- Git commands and configuration can vary by version and environment. The tutorial uses modern `git switch` and `git restore`; older workflows may use `git checkout` for overlapping tasks.
+- `git pull` fetches and integrates; merge/rebase behavior depends on options and configuration.
+- Rebase and amend can rewrite commit identities. Avoid rewriting shared history without team agreement.
+- `git reset --hard` and `git clean -fd` can discard work. Inspect status/diffs and use previews before destructive actions.
+- `git reflog` is local reference history, not a permanent backup.
+- Example outputs and repository URLs are illustrative unless a real terminal capture is made during production.
