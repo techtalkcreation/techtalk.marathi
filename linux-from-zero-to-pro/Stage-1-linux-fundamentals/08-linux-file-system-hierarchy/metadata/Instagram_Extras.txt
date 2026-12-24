@@ -43,4 +43,4 @@ Full Episode 08 on YouTube — @techtalk.marathi
 
 3) COMMENT-TO-DM RESOURCE
 Keyword: FILESYSTEM
-Resource: `Episode_08_Notes.txt` is included with this package and can be shared manually. Do not claim automatic DM delivery or activate any automation unless the creator separately configures and verifies it. Primary CTA remains the full YouTube Episode 08.
+Resource: `Episode_08_Notes.pdf` is included with this package and can be shared manually. Do not claim automatic DM delivery or activate any automation unless the creator separately configures and verifies it. Primary CTA remains the full YouTube Episode 08.

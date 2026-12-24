@@ -37,7 +37,7 @@ Examples and output paths are illustrative. Output depends on the account, files
 - `metadata/instagram-metadata.txt` — caption and hashtags for the same Short.
 - `metadata/sources.txt` — research references and technical notes.
 - `metadata/Instagram_Extras.txt` — 30-second “aaj ka command” script and carousel copy.
-- `metadata/Episode_07_Notes.txt` — concise command reference and safe lab notes, matching the Notes CTA.
+- `metadata/Episode_07_Notes.pdf` — concise command reference and safe lab notes, matching the Notes CTA.
 
 ## Production status and exclusions
 - ChatGPT created the scripts, prompts and metadata; no MP4 was rendered or exported. Claude renders the videos from the prompts.

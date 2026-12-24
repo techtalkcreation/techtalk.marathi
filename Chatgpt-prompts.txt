@@ -981,7 +981,7 @@ rules for every Marathi episode:
    metadata/ folder: metadata/Episode_NN_Notes.pdf
    Hyv does this when Kartik says the episode is added (the "added" trigger),
    together with the audio and thumbnails, and pushes the PDF to the same
-   folder. The txt stays in the folder as the source file.
+   folder. After the PDF is pushed, Hyv deletes the txt (see item 8).
 4. The PDF design (what Hyv produces, and what the text is prepared for): A4
    pages, a brand header band with the channel name, a big title and an
    episode/topic line, clear section headings, commands and code in monospace
@@ -997,7 +997,11 @@ rules for every Marathi episode:
    its notes PDF, because the video asks viewers to comment "Notes" (see 18.8).
    Use no other names for these files.
 7. Google Drive upload: Claude uploads the PDF (metadata/Episode_NN_Notes.pdf),
-   not the txt. The txt is only the source file on GitHub.
+   not the txt. The txt is deleted from GitHub after the PDF is pushed.
+8. Standing rule (Kartik's instruction): ChatGPT pushes the notes txt. Hyv makes
+   the PDF with the same base name, pushes it and then deletes the notes txt in
+   the same commit. After that only the PDF exists in the repo (git history keeps
+   the txt). The Drive upload uses the PDF.
 
 ======================================================================
 16. SERIES STRATEGY AND CONTENT FUNNEL
@@ -1709,7 +1713,8 @@ thumbnails, the PDF or the video files.
   or commit id.
 - metadata/<Topic-Name>_Notes.pdf: the DM resource PDF made by Hyv from that
   text (section 21.8). Same base name, same folder. Claude uploads this PDF to
-  Google Drive, not the txt.
+  Google Drive, not the txt. Hyv deletes the txt after the PDF is pushed
+  (section 21.8), so only the PDF stays in the repo.
 - Mid-video call to action: the same "Notes" line as the series (section
   18.8). In a standalone video it is only used when the topic has its notes
   PDF in metadata/.
@@ -1727,8 +1732,9 @@ thumbnails, the PDF or the video files.
   Git-Explained). If the video is kept on Google Drive (section 21.10), the
   same file name is used on Drive and GitHub gets only the pointer file
   video/VIDEO_ON_DRIVE_long.txt or video/VIDEO_ON_DRIVE_short.txt.
-- DM resource text (ChatGPT): metadata/<Topic-Name>_Notes.txt.
-- DM resource PDF (Hyv): metadata/<Topic-Name>_Notes.pdf, same base name.
+- DM resource text (ChatGPT, deleted after the PDF is pushed): metadata/<Topic-Name>_Notes.txt.
+- DM resource PDF (Hyv): metadata/<Topic-Name>_Notes.pdf, same base name, the only
+  notes file kept in the repo.
 - Thumbnail and video file names must match this table exactly.
 
 21.7 UPLOAD TO GITHUB (CHATGPT PART)
@@ -1748,7 +1754,8 @@ thumbnails, the PDF or the video files.
   says the topic is ready and asks Kartik to send "standalone topic added".
   When he says that, Hyv makes the audio, the two thumbnails and the notes
   PDF (from the notes text, same base name), and pushes them to the same topic
-  folder. The video files come later,
+  folder, and deletes the notes txt from that folder in the same commit. The video
+  files come later,
   from Claude with the STANDALONE command.
 
 21.9 REPLY FORMAT FOR THE STANDALONE JOB

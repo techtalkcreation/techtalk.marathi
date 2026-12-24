@@ -56,7 +56,7 @@ MID-VIDEO CALL TO ACTION (MANDATORY)
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable text. Add one soft UI sound effect on appearance using the audio-effects-for-video skill.
 - The card is on-screen text only; it adds no narration. There is no end card and no lower-third in a Short.
-- No subtitles or captions are added. The Notes CTA is backed by metadata/Episode_07_Notes.txt and does not imply automatic PDF delivery or DM automation.
+- No subtitles or captions are added. The Notes CTA is backed by metadata/Episode_07_Notes.pdf and does not imply automatic PDF delivery or DM automation.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 

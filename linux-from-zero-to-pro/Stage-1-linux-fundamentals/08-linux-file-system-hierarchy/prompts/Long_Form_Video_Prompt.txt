@@ -145,7 +145,7 @@ MID-VIDEO CALL TO ACTION (MANDATORY)
 - Long: show one on-screen card for about 5 seconds at about 04:45 (about 30% of the 946.5 s narration), at the natural scene break closest to the spoken Notes line in the script. Repeat the same line as a smaller lower-third for about 4 seconds at about 09:45 (about 62% of the narration), during the scene transition around the other directories. Keep both anchors in scene order; do not change narration or scene timing.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable size. Add one soft UI sound effect on each appearance using the audio-effects-for-video skill. On-screen text only; no narration and no timing changes.
-- No subtitles or captions. The Notes CTA is backed by metadata/Episode_08_Notes.txt and does not imply automatic PDF delivery or DM automation.
+- No subtitles or captions. The Notes CTA is backed by metadata/Episode_08_Notes.pdf and does not imply automatic PDF delivery or DM automation.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 

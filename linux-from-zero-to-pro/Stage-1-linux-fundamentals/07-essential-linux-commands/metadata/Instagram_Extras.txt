@@ -54,4 +54,4 @@ touch = Create an empty file / update timestamps.
 Next: Episode 08 — Linux File System Hierarchy.
 
 3) COMMENT-TO-DM RESOURCE
-The Episode_07_Notes.txt command reference is included with this package and can be shared manually. No automatic DM delivery is claimed. Do not activate a keyword automation unless the creator sets up and verifies that workflow. Primary CTA remains the full YouTube Episode 07.
+The Episode_07_Notes.pdf command reference is included with this package and can be shared manually. No automatic DM delivery is claimed. Do not activate a keyword automation unless the creator sets up and verifies that workflow. Primary CTA remains the full YouTube Episode 07.

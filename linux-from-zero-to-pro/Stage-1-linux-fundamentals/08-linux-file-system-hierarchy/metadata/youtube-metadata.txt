@@ -81,4 +81,4 @@ NOTES
 - Chapter timestamps are editorial estimates, not verified final-video timestamps.
 - No rendered MP4 is included in this package.
 - No thumbnail or thumbnail prompt is created; Master Prompt Section 20 excludes them from ChatGPT's work.
-- Episode_08_Notes.txt is included and can be shared manually; no automatic DM delivery is claimed.
+- Episode_08_Notes.pdf is included and can be shared manually; no automatic DM delivery is claimed.

@@ -62,7 +62,7 @@ MID-VIDEO CALL TO ACTION (MANDATORY)
 - Short: show one on-screen card right after the `/` vs `/root` explanation, at about 11 to 14 seconds (it covers the spoken Notes line, which starts at about 11.2 s), for 3 to 4 seconds. There is no end card and no lower-third in a Short.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use one soft UI sound effect from the audio-effects-for-video skill. The card is on-screen text only; it never adds narration or changes audio or scene timing. No subtitles or captions are added.
-- The Notes CTA is backed by metadata/Episode_08_Notes.txt and does not imply automatic DM delivery. The Short's main spoken CTA remains the full YouTube episode.
+- The Notes CTA is backed by metadata/Episode_08_Notes.pdf and does not imply automatic DM delivery. The Short's main spoken CTA remains the full YouTube episode.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
