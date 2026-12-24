@@ -1,0 +1,73 @@
+LINUX FROM ZERO TO PRO — EPISODE 07 NOTES
+Essential Linux Commands: pwd, ls, cd, mkdir, touch
+Primary lab: RHEL 9.8
+Brand: @techtalk.marathi
+
+1. pwd — PRINT WORKING DIRECTORY
+Purpose: Display the current working directory path.
+Command:
+pwd
+
+2. ls — LIST DIRECTORY ENTRIES
+Commands:
+ls       # list entries in the current directory
+ls -l    # long listing format
+ls -a    # include hidden dot-prefixed entries, plus . and ..
+ls -la   # combine long format and all entries
+
+3. cd — CHANGE DIRECTORY (BASH BUILTIN)
+Commands:
+cd Documents    # relative path
+cd /etc         # absolute path
+cd ..           # parent directory
+cd ~            # current user's home directory
+cd -            # previous working directory
+cd              # current user's home directory
+
+Absolute path starts from /. Relative path is interpreted from the current working directory. Quote paths containing spaces, for example:
+cd "Linux Practice"
+
+4. mkdir — MAKE DIRECTORY
+Commands:
+mkdir projects
+mkdir "Linux Practice"
+mkdir -p ~/linux-practice/episode07/demo
+
+The -p option creates missing parent directories and does not fail solely because an existing directory in the path is already present.
+
+5. touch — CREATE EMPTY FILE / UPDATE TIMESTAMPS
+Commands:
+touch notes.txt
+touch day1.txt day2.txt commands.txt
+
+If a file does not exist, touch creates an empty file. If it already exists, touch updates timestamps; it does not erase the file's contents.
+
+SAFE RHEL 9.8 PRACTICE LAB
+pwd
+mkdir -p ~/linux-practice/episode07
+cd ~/linux-practice/episode07
+pwd
+ls
+touch notes.txt day1.txt day2.txt commands.txt
+ls -la
+
+QUICK CHALLENGE
+mkdir -p ~/linux-level1/commands
+touch ~/linux-level1/commands/pwd-demo.txt ~/linux-level1/commands/ls-demo.txt ~/linux-level1/commands/cd-demo.txt
+cd ~/linux-level1/commands
+pwd
+ls -la
+
+IMPORTANT REMINDERS
+- Use your own RHEL 9.8 test VM and a normal user.
+- Output paths, usernames, timestamps and listing details vary by system.
+- / is the filesystem root; /root is the root account's home directory.
+- Linux filenames are case-sensitive on typical Linux filesystems.
+- Do not run commands suggested by AI as root or on production systems without understanding and safely testing them.
+- No deletion command is needed for this episode.
+
+Official references:
+https://www.gnu.org/software/coreutils/manual/coreutils.html
+https://www.gnu.org/software/bash/manual/bash.html#Bash-Builtins
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/index
+https://www.redhat.com/en/blog/create-delete-files-directories-linux
