@@ -1,0 +1,93 @@
+PROJECT: Git Explained — Zero to Hero in One Video
+CREATOR: TechTalk Marathi | Account: @techtalk.marathi
+CONTENT TYPE: Standalone Marathi technology tutorial. This is NOT part of the Linux From Zero to Pro episode series. Do not add episode numbers, stages, previous/next episode references or Linux-series branding.
+
+SOURCE SCRIPT
+Use the complete narration from scripts/Long_Form_Script.txt exactly as supplied. Do not rewrite, shorten, translate or reorder narration. Use one male narrator with the Achird voice. Keep spoken narration in Marathi Devanagari; retain English technical terms, command names and code exactly. Synchronize every visual to the corresponding spoken explanation.
+
+DURATION AND FORMAT
+Target 35–45 minutes, based on the full narration and a natural Marathi speaking pace. Do not pad with filler. 1920x1080, 16:9, 30 FPS, H.264 MP4. Keep the final file at or below 100 MB if possible while preserving clear text, diagrams and legible terminal footage; do not degrade the picture to meet the limit. If the final export exceeds 100 MB, do not upload it to GitHub. Report its exact size and leave it for the creator to place in Google Drive; do not claim Drive upload unless a real Drive upload action succeeds.
+
+VISUAL STYLE
+Premium technical documentary, cinematic but educational. Dark graphite/charcoal environment with restrained cyan/amber accents, realistic terminal footage, crisp UI, 3D data structures, clean motion graphics and precise typography. Avoid generic AI stock montage, random code rain, excessive neon, fake dashboards and unreadable terminal text. Use original visuals. Use real terminal capture for commands and outputs. Never fabricate command output as if it were captured; if an output is illustrative, label it as illustrative. Use large, readable terminal font and crop carefully.
+
+EDITING AND TEACHING RULES
+- Build the video around the narration, not around a fixed number of scenes.
+- Use chapter cards and short visual transitions, but do not add subtitles or captions.
+- No background music in the Long video. Only narration plus subtle, scene-appropriate sound effects.
+- Never place SFX over a command name, important explanation or spoken word.
+- Show every important command on screen and hold long enough for viewers to read it.
+- For practical demos, show the command, terminal output and a short visual explanation of what changed.
+- Keep commands technically correct. Use a clean temporary demo repository. Do not expose personal email, access tokens, credentials or private repository data. Use placeholders such as <repository-url>.
+- Demonstrate destructive commands only in a disposable test repository, with a visible caution before execution.
+- Make the distinction clear: Git is the version-control tool; GitHub is a hosting/collaboration platform; Pull Request is a platform feature, not a Git command.
+
+SUGGESTED CHAPTER / VISUAL TIMELINE (adjust exact timestamps to final narration without removing topics)
+00:00–01:30 — Hook: broken application, previous working version, team collaboration problem. Rapid visual of code changes and rollback concept.
+01:30–04:00 — What Git is; VCS and distributed VCS; Git vs GitHub vs Pull Request. Clean comparison diagram.
+04:00–06:00 — Working Directory, Staging Area, Repository. Animated three-stage flow; use packing analogy briefly, then clarify the technical boundary.
+06:00–09:00 — Install Git on RHEL/Fedora, Ubuntu/Debian, macOS and Windows; git --version; user.name/user.email and config scopes.
+09:00–14:00 — Create repository: mkdir, cd, git init -b main, git status, create README, git add, git commit, git log, git show. Real terminal demo.
+14:00–18:00 — git diff, git diff --staged, multiple add patterns, .gitignore, git rm --cached, git restore --staged, git restore. Emphasize secret hygiene.
+18:00–22:00 — Branching: git switch -c, git branch, merge, graph history, safe branch deletion. Visualize parallel work.
+22:00–25:00 — Merge conflict: intentionally create a simple conflict in a disposable repo; show conflict markers, manual resolution, git add, commit, git merge --abort.
+25:00–27:00 — MID-VIDEO CTA card at the natural break nearest 25–30% of runtime.
+27:00–31:00 — Remote workflow: remote add, remote -v, push -u, clone, fetch, pull, pull --ff-only, Pull Request review workflow. Use generic placeholder URL.
+31:00–36:00 — Advanced collaboration: stash, rebase, cherry-pick, reset soft/mixed/hard, revert, amend. Use diagrams to show history movement; warning before reset --hard.
+36:00–40:00 — Tags, reflog, blame, grep, bisect, clean dry-run, hooks, submodules, worktrees and Git LFS. Explain when to use each; do not imply every team needs every feature.
+40:00–42:00 — Git internals: .git, blob/tree/commit/tag objects, HEAD, detached HEAD, content-addressed storage. Use a simple layered diagram.
+42:00–44:00 — Practical team workflow, security checklist, AI-assisted learning prompt and safe verification.
+44:00–45:00 — Stage challenge, safety reminder and concise closing. If narration runtime is shorter, preserve natural pacing and do not stretch with filler.
+
+IMPORTANT DEMONSTRATION CHECKLIST
+Show these commands accurately and explain their purpose in context:
+`git --version`, `git config --global user.name`, `git config --global user.email`, `git config --show-origin --list`, `git init -b main`, `git status`, `git add`, `git diff`, `git diff --staged`, `git commit`, `git log --oneline`, `git show`, `git rm --cached`, `git restore --staged`, `git restore`, `git switch -c`, `git branch`, `git merge`, `git merge --abort`, `git branch -d`, `git remote add`, `git remote -v`, `git push -u`, `git clone`, `git fetch`, `git pull`, `git pull --ff-only`, `git stash`, `git rebase`, `git cherry-pick`, `git reset --soft`, `git reset --mixed`, `git reset --hard`, `git revert`, `git commit --amend`, `git tag`, `git push origin <tag>`, `git reflog`, `git blame`, `git grep`, `git bisect`, `git clean -n`, `git clean -fd`, `git worktree`, `git submodule`, `git lfs`, and `git bisect reset`.
+
+THUMBNAIL BRIEF
+Long-form 16:9 thumbnail, strong readable headline: “GIT ZERO TO HERO”. Visual: split composition with a developer terminal on one side and a clean branching commit graph on the other; one highlighted recovery path from a broken code state to a stable commit. Premium, sharp, uncluttered, high contrast. Avoid tiny text, fake logos and misspelled Marathi. Keep a clean brand-safe area for TechTalk Marathi.
+
+EXPORT AND QA
+Verify the complete rendered video from beginning to end. Confirm narration synchronization, technical command spelling, terminal readability, correct diagrams, no subtitles/captions, no background music, safe handling of destructive commands, and final 1920x1080 / 16:9 / 30 FPS output. Check with ffprobe. Report actual duration, resolution, frame rate, bitrate, file size and any unavailable assets or skills. Do not claim skills or effects were used unless they were actually invoked.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+At the natural scene break nearest 25–30% of the final runtime, display a clean on-screen card for about 5 seconds with exactly this text: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. Later, at the natural scene break nearest 60–65% of the final runtime, show the same line as a smaller lower-third for about 4 seconds. These are on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. Do not add narration, subtitles or captions, and do not change scene timing. The Notes PDF must exist in the package.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Long video: NO background music. Only the narration and sound effects are mixed; sound effects stay subtle, under the narration and never cover it.
+- Short video: music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the topic's video/ folder as Git-Explained_Long_Form_Video.mp4. Keep Long in the name.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
