@@ -1,0 +1,84 @@
+YOUTUBE METADATA — EPISODE 08
+
+LONG-FORM TITLE
+Linux File System Hierarchy Explained | /, /etc, /var, /home, /usr | RHEL 9.8 Marathi
+
+DESCRIPTION
+Linux मध्ये files, configuration, logs आणि user data नेमकं कुठे असतं? या Episode मध्ये आपण Linux File System Hierarchy अगदी basics पासून समजून घेणार आहोत.
+
+या Episode मध्ये:
+- `/` म्हणजे root directory आणि `/root` म्हणजे root user's home directory — दोन्हीमधला फरक
+- `/etc` — system configuration
+- `/var` — logs, cache आणि variable application data
+- `/home` — normal users' home directories
+- `/usr` — commands, libraries आणि shared resources
+- `/boot`, `/dev`, `/proc`, `/sys`, `/run`, `/tmp`, `/opt`, `/mnt`, `/media`, `/srv` यांची ओळख
+- Directory hierarchy आणि disk partitions / mount points यांच्यातला फरक
+- RHEL 9.8 वर safe, read-only filesystem inspection commands
+- AI कडून Linux paths शिकताना command verify कशी करायची
+
+PRACTICAL ENVIRONMENT
+Red Hat Enterprise Linux 9.8 (RHEL 9.8) test VM
+
+READ-ONLY COMMANDS
+cat /etc/redhat-release
+pwd
+ls -la /
+ls -ld /etc /var /home /usr /boot /dev /proc /sys /run /tmp /opt
+ls -ld /var/log /var/lib /var/cache
+ls -ld /usr/bin /usr/sbin /usr/lib /usr/share /usr/local
+ls -ld /bin /sbin /lib /lib64
+readlink -f /bin
+
+ही Linux learning series completely free आहे. YouTube आणि Instagram वर @techtalk.marathi follow करा.
+
+CHAPTERS (ESTIMATED — ADJUST AFTER FINAL EDIT)
+00:00 Linux filesystem hierarchy — why paths matter
+00:40 Learning goals and Pune society analogy
+02:35 Root directory / vs /root
+03:30 /etc — configuration files
+04:30 /var — logs and variable data
+05:30 /home — user directories
+06:15 /usr — programs and shared resources
+07:15 Other important directories
+09:00 Directory vs partition / mount point
+09:50 RHEL 9.8 read-only inspection lab
+10:45 AI ke saath — learn and verify safely
+11:35 Linux career and interview angle
+12:05 Stage 1 final challenge
+12:55 Stage 1 complete and Episode 09 preview
+
+PINNED COMMENT SUGGESTION
+STAGE 1 FINAL CHALLENGE:
+Explain these paths in one sentence each:
+/etc/hostname
+/var/log
+/home/your-user
+/usr/bin
+/boot
+/dev/null
+/proc/cpuinfo
+/tmp
+
+Then inspect the relevant paths on your own RHEL 9.8 test VM using `ls -ld`. First answer without AI, then compare with AI and verify using official documentation. Share your explanation in comments. Never share passwords, tokens or private server details.
+
+SEO KEYWORDS
+Linux file system hierarchy Marathi, Linux directory structure, Linux filesystem explained, root directory Linux, etc directory Linux, var directory Linux, home directory Linux, usr directory Linux, RHEL 9.8 filesystem, Linux directories explained, Linux for beginners Marathi, Linux system administration Marathi, Linux virtual filesystem proc sys, Linux directory vs partition, TechTalk Marathi
+
+YOUTUBE TAGS
+Linux, Linux Marathi, Linux File System, Linux Directory Structure, Linux Filesystem Hierarchy, root directory, etc, var, home, usr, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux for Beginners, Linux Administration, DevOps Marathi, TechTalk Marathi
+
+HASHTAGS
+#Linux #LinuxMarathi #LinuxFileSystem #LinuxDirectoryStructure #RHEL98 #LinuxForBeginners #LinuxAdministration #DevOpsMarathi #TechTalkMarathi
+
+SHORT TITLE
+Linux मध्ये / आणि /root Same नाहीत! | File System Hierarchy #Shorts
+
+SHORT DESCRIPTION
+Linux मधील /, /etc, /var, /home आणि /usr यांचा उपयोग सोप्या Marathi मध्ये समजून घ्या. Full practical Episode 08 YouTube वर पाहा आणि @techtalk.marathi follow करा.
+
+NOTES
+- Chapter timestamps are editorial estimates, not verified final-video timestamps.
+- No rendered MP4 is included in this package.
+- No thumbnail or thumbnail prompt is created; Master Prompt Section 20 excludes them from ChatGPT's work.
+- Episode_08_Notes.txt is included and can be shared manually; no automatic DM delivery is claimed.
