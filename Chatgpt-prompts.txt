@@ -942,7 +942,8 @@ deliver it to viewers.
 
 If a resource is promised: 1. Choose one topic-specific keyword. 2.
 Create the actual resource, not merely an outline. 3. Provide it as a
-verified file when file generation is available. 4. Clearly state what
+verified file: ChatGPT pushes the text, and Hyv makes the PDF
+(section 15.1). 4. Clearly state what
 it contains. 5. Do not claim it has already been sent to a viewer. 6. Do
 not invent a DM automation or claim that following is automatically
 verified. 7. If the resource cannot be created or delivered, change the
@@ -953,31 +954,50 @@ The main CTA for the short should remain the full YouTube episode.
 15.1 DM RESOURCE FILE NAMES FOR GOOGLE DRIVE AUTOMATION (MANDATORY)
 
 The Google Drive automation finds each episode's DM resources by fixed file
-names and fixed locations. Follow these rules for every Marathi episode:
+names and fixed locations. ChatGPT cannot push PDF or other binary files to
+GitHub. So ChatGPT writes the notes as a clean TEXT file and pushes it, and
+Hyv (the assistant) converts that text into the good-looking PDF. Follow these
+rules for every Marathi episode:
 
-1. Every DM resource is created by ChatGPT as a good-looking PDF (A4),
-   never as a plain .txt file. Notes for each episode go in the episode's
-   metadata folder with exactly this name: metadata/Episode_NN_Notes.pdf
-   NN is the two-digit episode number, for example Episode_08_Notes.pdf.
+1. ChatGPT never creates or pushes a PDF. The notes for each episode are
+   written as plain text and pushed to the episode's metadata folder with
+   exactly this name: metadata/Episode_NN_Notes.txt
+   NN is the two-digit episode number, for example Episode_08_Notes.txt.
    Example path: linux-from-zero-to-pro/Stage-1-linux-fundamentals/
-   08-linux-file-system-hierarchy/metadata/Episode_08_Notes.pdf
-2. The PDF must look good: A4 pages, a brand header band with the channel
-   name, a big title and an episode/topic line, clear section headings,
-   commands and code in monospace boxes with a light background, callout
-   boxes where the content has them, a footer "TechTalk Marathi |
-   @techtalk.marathi", page numbers, and Devanagari font wherever Marathi
-   text is used. Fonts must be embedded. The PDF text must be the same as
-   the episode notes content, with nothing added or dropped.
-3. The PDF must not contain any GitHub username, repository name, GitHub
-   link or path, or commit id. Brand handles are fine.
-4. Any extra DM resource for the episode is also a PDF in the same
-   metadata/ folder. Do not put a DM resource in any other folder, and do
-   not use any other file name for it.
-5. A .txt file is only a fallback. Create one only if ChatGPT cannot make
-   the PDF in that session, and then say so in the reply. The final PDF is
-   still required before upload.
-6. Every new episode must have this notes PDF, because the video asks
-   viewers to comment "Notes" (see 18.8). Use no other names for these files.
+   08-linux-file-system-hierarchy/metadata/Episode_08_Notes.txt
+2. Prepare the text so that it converts well to a PDF:
+   - First line: the title. Second line: the episode and topic line.
+   - Section headings in one consistent style, each on its own line, for
+     example "1. Heading".
+   - Short bullet lists: one item per line, starting with "- ".
+   - Commands and code in indented or fenced blocks, one command per line.
+   - Optional simple tables, written with | between the columns.
+   - Marathi text in Devanagari, English technical terms in English.
+   - The complete final content, with no placeholders and no notes to self.
+   - Last line: TechTalk Marathi | @techtalk.marathi
+   - No GitHub username, repository name, GitHub link or path, and no commit
+     id. Brand handles are fine.
+3. Hyv makes the PDF from that text, with the same base name, in the same
+   metadata/ folder: metadata/Episode_NN_Notes.pdf
+   Hyv does this when Kartik says the episode is added (the "added" trigger),
+   together with the audio and thumbnails, and pushes the PDF to the same
+   folder. The txt stays in the folder as the source file.
+4. The PDF design (what Hyv produces, and what the text is prepared for): A4
+   pages, a brand header band with the channel name, a big title and an
+   episode/topic line, clear section headings, commands and code in monospace
+   boxes with a light background, callout boxes where the content has them, a
+   footer "TechTalk Marathi | @techtalk.marathi", page numbers, Devanagari font
+   wherever Marathi text is used, and embedded fonts. The PDF text is the same
+   as the text file, with nothing added or dropped.
+5. Any extra DM resource for the episode follows the same pattern: ChatGPT
+   pushes <Name>.txt and Hyv makes <Name>.pdf with the same base name, both in
+   the same metadata/ folder. Do not put a DM resource in any other folder, and
+   do not use any other file name for it.
+6. Every new episode must have this notes text and, after the added trigger,
+   its notes PDF, because the video asks viewers to comment "Notes" (see 18.8).
+   Use no other names for these files.
+7. Google Drive upload: Claude uploads the PDF (metadata/Episode_NN_Notes.pdf),
+   not the txt. The txt is only the source file on GitHub.
 
 ======================================================================
 16. SERIES STRATEGY AND CONTENT FUNNEL
@@ -1666,7 +1686,7 @@ section changes the series rules.
 21.5 FILES PER VIDEO (SAME AS EPISODES, WITHOUT EPISODE NUMBERS)
 Folder: standalone-videos/<topic-slug>/ with scripts/, prompts/, audio/,
 thumbnails/, video/, metadata/. ChatGPT never creates the audio, the
-thumbnails or the video files.
+thumbnails, the PDF or the video files.
 - prompts/Long_Form_Video_Prompt.txt and prompts/Short_Video_Prompt.txt:
   self-contained production prompts. They include the mid-video call to
   action and the closing block of section 18.8 word for word (skills,
@@ -1683,12 +1703,15 @@ thumbnails or the video files.
 - metadata/instagram-metadata.txt: Instagram caption and hashtags for the
   Short.
 - metadata/sources.txt: the sources for every technical claim (section 4).
-- metadata/<Topic-Name>_Notes.pdf: the DM resource (section 15.1 PDF rules
-  apply, with the file name changed to this topic). It is always a
-  good-looking PDF. It must not contain any GitHub name, repository name,
-  GitHub link or path, or commit id.
+- metadata/<Topic-Name>_Notes.txt: the DM resource text, written and pushed by
+  ChatGPT in the section 15.1 text format (same rules, with this topic's name).
+  It must not contain any GitHub name, repository name, GitHub link or path,
+  or commit id.
+- metadata/<Topic-Name>_Notes.pdf: the DM resource PDF made by Hyv from that
+  text (section 21.8). Same base name, same folder. Claude uploads this PDF to
+  Google Drive, not the txt.
 - Mid-video call to action: the same "Notes" line as the series (section
-  18.8). In a standalone video it is only used when the topic has a notes
+  18.8). In a standalone video it is only used when the topic has its notes
   PDF in metadata/.
 - Video size: the Long and Short video prompts also carry the Google Drive
   fallback sentence of section 21.10, word for word.
@@ -1704,14 +1727,16 @@ thumbnails or the video files.
   Git-Explained). If the video is kept on Google Drive (section 21.10), the
   same file name is used on Drive and GitHub gets only the pointer file
   video/VIDEO_ON_DRIVE_long.txt or video/VIDEO_ON_DRIVE_short.txt.
-- DM resource: metadata/<Topic-Name>_Notes.pdf.
+- DM resource text (ChatGPT): metadata/<Topic-Name>_Notes.txt.
+- DM resource PDF (Hyv): metadata/<Topic-Name>_Notes.pdf, same base name.
 - Thumbnail and video file names must match this table exactly.
 
 21.7 UPLOAD TO GITHUB (CHATGPT PART)
 - The steps of section 18.4 apply, with the standalone folder path
   standalone-videos/<topic-slug>/ instead of the series path. Section 18.5
   hygiene applies: ChatGPT uploads only scripts, prompts, metadata and the
-  notes PDF, never audio, thumbnails or video files.
+  notes text (metadata/<Topic-Name>_Notes.txt), never a PDF, audio, thumbnails
+  or video files.
 - Use a commit message that names the topic, for example "Standalone: Git explained scripts and prompts".
 - Never overwrite an existing standalone file silently (section 18.4).
 
@@ -1721,8 +1746,9 @@ thumbnails or the video files.
   tracker is not edited by hand.
 - After ChatGPT has pushed the scripts, prompts and metadata, the reply
   says the topic is ready and asks Kartik to send "standalone topic added".
-  When he says that, the worker makes the audio and the two thumbnails,
-  and pushes them to the same topic folder. The video files come later,
+  When he says that, Hyv makes the audio, the two thumbnails and the notes
+  PDF (from the notes text, same base name), and pushes them to the same topic
+  folder. The video files come later,
   from Claude with the STANDALONE command.
 
 21.9 REPLY FORMAT FOR THE STANDALONE JOB
