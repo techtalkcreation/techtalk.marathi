@@ -955,15 +955,28 @@ The main CTA for the short should remain the full YouTube episode.
 The Google Drive automation finds each episode's DM resources by fixed file
 names and fixed locations. Follow these rules for every Marathi episode:
 
-1. Notes for each episode go in the episode's metadata folder with exactly
-   this name: metadata/Episode_NN_Notes.txt
-   NN is the two-digit episode number, for example Episode_08_Notes.txt.
+1. Every DM resource is created by ChatGPT as a good-looking PDF (A4),
+   never as a plain .txt file. Notes for each episode go in the episode's
+   metadata folder with exactly this name: metadata/Episode_NN_Notes.pdf
+   NN is the two-digit episode number, for example Episode_08_Notes.pdf.
    Example path: linux-from-zero-to-pro/Stage-1-linux-fundamentals/
-   08-linux-file-system-hierarchy/metadata/Episode_08_Notes.txt
-2. Any extra PDF resource for the episode goes in the same metadata/ folder.
-   Do not put a DM resource in any other folder, and do not use any other
-   file name for it.
-3. Every new episode must have this notes file, because the video asks
+   08-linux-file-system-hierarchy/metadata/Episode_08_Notes.pdf
+2. The PDF must look good: A4 pages, a brand header band with the channel
+   name, a big title and an episode/topic line, clear section headings,
+   commands and code in monospace boxes with a light background, callout
+   boxes where the content has them, a footer "TechTalk Marathi |
+   @techtalk.marathi", page numbers, and Devanagari font wherever Marathi
+   text is used. Fonts must be embedded. The PDF text must be the same as
+   the episode notes content, with nothing added or dropped.
+3. The PDF must not contain any GitHub username, repository name, GitHub
+   link or path, or commit id. Brand handles are fine.
+4. Any extra DM resource for the episode is also a PDF in the same
+   metadata/ folder. Do not put a DM resource in any other folder, and do
+   not use any other file name for it.
+5. A .txt file is only a fallback. Create one only if ChatGPT cannot make
+   the PDF in that session, and then say so in the reply. The final PDF is
+   still required before upload.
+6. Every new episode must have this notes PDF, because the video asks
    viewers to comment "Notes" (see 18.8). Use no other names for these files.
 
 ======================================================================
