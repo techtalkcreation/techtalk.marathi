@@ -1,0 +1,11 @@
+Linux मध्ये कुठे आहात, files कशा पाहायच्या आणि नवीन folder कसा बनवायचा? या पाच commands माहित असायलाच हव्यात!
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+पहिली command pwd — current directory चा पूर्ण path दाखवते. दुसरी ls — folder मधल्या files आणि directories दाखवते. Hidden files पाहण्यासाठी ls -a वापरा. तिसरी cd — directory बदलते. cd .. म्हणजे एक level वर, आणि cd ~ म्हणजे home directory.
+
+चौथी mkdir — नवीन directory तयार करते. Nested folders साठी mkdir -p वापरा. पाचवी touch — file नसल्यास रिकामी file तयार करते; existing file चा timestamp देखील update करू शकते.
+
+हे commands तुमच्या RHEL 9.8 test VM मध्ये try करा. AI ने दिलेली command समजून न घेता root किंवा production वर चालवू नका.
+
+आजचा challenge: linux-practice नावाचा folder आणि त्यात notes.txt तयार करा. Complete practical explanation साठी YouTube वरील Episode 07 पाहा आणि @techtalk.marathi follow करा!
