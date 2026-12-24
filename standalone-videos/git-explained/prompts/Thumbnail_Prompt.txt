@@ -1,0 +1,15 @@
+GIT EXPLAINED — THUMBNAIL PROMPTS
+
+Brand: TechTalk Marathi | @techtalk.marathi
+
+LONG-FORM YOUTUBE THUMBNAIL
+Canvas: 1920x1080, 16:9 landscape.
+Headline: GIT ZERO TO HERO
+Visual: premium technical-documentary composition. Show a realistic developer workstation/terminal on the left and a clean, luminous Git commit graph on the right. A broken-code state transitions visually to a highlighted stable commit, communicating version history and recovery. Strong focal hierarchy, crisp readable typography, restrained cyan and amber accents on a deep graphite background, high contrast, polished 3D depth, generous negative space, mobile-readable headline. No fake GitHub logo, no tiny text, no random code rain, no garbled Devanagari, no watermark. Keep a clean brand-safe area for TechTalk Marathi.
+
+SHORT / REEL COVER
+Canvas: 1080x1920, 9:16 portrait.
+Headline: GIT ZERO TO HERO
+Use the same visual identity but redesign for vertical composition. Place the headline in the upper-middle safe area; create a bold central branching commit graph with one highlighted feature branch and a clear merge path. A small terminal panel can anchor the lower third, but keep all key elements readable on a phone and away from platform UI overlays. Premium 3D technical documentary look, graphite background, restrained cyan/amber accents, sharp edges, strong contrast. No fake logos, no extra text, no watermark, no unreadable code.
+
+Create two distinct image files, not one cropped image. Verify exact dimensions and spelling before delivery.
