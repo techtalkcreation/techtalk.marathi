@@ -1,0 +1,174 @@
+GIT ZERO TO HERO — QUICK NOTES
+================================
+
+1. WHAT IS GIT?
+Git is a distributed version control system. It records changes, lets you compare versions, restore earlier work, and collaborate safely. Git is the version-control tool; GitHub is an online hosting and collaboration platform. Git works without GitHub.
+
+2. THREE LOCAL AREAS
+- Working Directory: files you edit.
+- Staging Area (Index): changes selected for the next commit.
+- Local Repository: committed snapshots and history.
+Flow: edit -> git add -> git commit -> git push (to remote).
+
+3. INSTALL AND CONFIGURE
+RHEL/Fedora: sudo dnf install git -y
+Ubuntu/Debian: sudo apt update && sudo apt install git -y
+macOS (Homebrew): brew install git
+Check: git --version
+Configure identity:
+  git config --global user.name "Your Name"
+  git config --global user.email "you@example.com"
+View: git config --global --list
+Use your own commit identity. This is not GitHub authentication.
+
+4. START A REPOSITORY
+  mkdir my-project && cd my-project
+  git init -b main
+  git status
+Older Git alternative: git init && git branch -M main
+
+5. TRACK, STAGE AND COMMIT
+  echo "My project" > README.md
+  git status
+  git add README.md
+  git diff --staged
+  git commit -m "Add project README"
+Useful history commands:
+  git log
+  git log --oneline
+  git show
+  git show <commit-hash>
+
+6. INSPECT CHANGES
+  git diff                 # unstaged changes
+  git diff --staged        # staged changes
+  git status               # current state
+Review staged changes before every commit.
+
+7. STAGE AND UNSTAGE
+  git add file1 file2
+  git add .
+  git restore --staged <file>   # unstage a file
+  git restore <file>            # discard unstaged file changes (careful!)
+Avoid blindly staging secrets, build output or unrelated files.
+
+8. .gitignore AND TRACKING
+Example .gitignore entries:
+  .env
+  node_modules/
+  dist/
+  *.log
+A .gitignore rule does not untrack a file already tracked by Git.
+  git rm --cached <file>
+This removes it from Git's index but keeps the local file. If a secret was pushed, revoke/rotate it; deleting the file alone is not enough.
+
+9. BRANCHES
+  git branch
+  git switch -c feature/login
+  git switch main
+  git branch -d feature/login
+Use branches to isolate work. -D force-deletes and can discard unmerged work.
+Visualize history:
+  git log --oneline --decorate --all --graph
+
+10. MERGE AND CONFLICTS
+  git switch main
+  git merge feature/login
+A conflict occurs when Git cannot automatically combine competing edits. Open conflicted files, decide the correct final content, remove conflict markers, then:
+  git add <resolved-file>
+  git commit
+Do not blindly accept one side without checking the code's intent.
+
+11. REMOTES, PUSH, CLONE, FETCH, PULL
+  git remote add origin <repository-url>
+  git remote -v
+  git push -u origin main
+  git clone <repository-url>
+  git fetch
+  git pull
+  git pull --ff-only
+Push sends local commits to a remote. Fetch downloads remote history without integrating it. Pull fetches and integrates (merge/rebase depends on configuration). Never paste passwords or tokens into command history.
+
+12. PULL REQUEST WORKFLOW
+Create a feature branch -> make and test changes -> commit -> push branch -> open a Pull Request -> review and CI checks -> address feedback -> merge. A Pull Request is a hosting-platform collaboration feature, not a Git command.
+
+13. STASH
+  git stash push -m "WIP description"
+  git stash list
+  git stash apply
+  git stash pop
+  git stash push -u
+Stash temporarily shelves changes. It is not a permanent backup; commit important work.
+
+14. REBASE AND CHERRY-PICK
+  git switch feature/login
+  git rebase main
+  git cherry-pick <commit-hash>
+Rebase replays commits on a new base and changes commit identities. Avoid rebasing shared published history unless the team explicitly agrees. Cherry-pick applies one selected commit as a new commit on the current branch.
+
+15. RESET VS REVERT
+  git reset --soft HEAD~1    # undo commit; keep changes staged
+  git reset --mixed HEAD~1   # undo commit; keep changes unstaged (default)
+  git reset --hard HEAD~1    # destructive: discard working-tree changes
+  git revert <commit-hash>   # create a new commit that reverses an earlier commit
+Reset moves history references; revert records a corrective commit. Revert is often safer for already-shared history. Be very careful with --hard.
+
+16. TAGS AND RECOVERY
+  git tag -a v1.0.0 -m "First stable release"
+  git tag
+  git push origin v1.0.0
+  git push origin --tags
+  git reflog
+  git branch recovery <hash>
+Annotated tags identify releases. Reflog records local reference movements and may help locate commits; it is not a permanent remote backup.
+
+17. DEBUGGING AND SEARCH
+  git blame <file>
+  git grep "TODO"
+  git bisect start
+  git bisect bad
+  git bisect good <known-good-hash>
+  # mark each tested revision with git bisect good/bad
+  git bisect reset
+Blame provides line history/context, not a tool for assigning blame. Bisect narrows down the commit that introduced a bug.
+
+18. CLEANUP — USE CAUTION
+  git clean -n       # dry run; preview untracked files
+  git clean -fd      # delete untracked files/directories
+  git clean -ndx     # preview including ignored files
+Always preview before deleting. Clean does not restore tracked-file edits.
+
+19. TEAM / ADVANCED TOOLS
+- Hooks: scripts triggered by Git events (e.g. pre-commit, commit-msg); local hooks are not automatically shared.
+- Submodules: reference another repository at a specific commit.
+    git submodule add <url> <path>
+    git submodule update --init --recursive
+- Worktrees: multiple working directories for one repository.
+    git worktree add ../hotfix-worktree <branch>
+    git worktree list
+    git worktree remove ../hotfix-worktree
+- Git LFS: stores large file contents outside normal Git blobs.
+    git lfs install
+    git lfs track "*.psd"
+Commit the generated .gitattributes file and check provider storage/bandwidth limits.
+
+20. SAFE DAILY WORKFLOW
+  git switch main
+  git pull --ff-only
+  git switch -c feature/short-description
+  # edit and test
+  git status
+  git diff
+  git add <intended-files>
+  git diff --staged
+  git commit -m "Describe the change"
+  git push -u origin feature/short-description
+Open a Pull Request, pass CI, request review, merge, then update local main.
+
+GOLDEN RULES
+- Run git status frequently.
+- Review git diff and git diff --staged before committing.
+- Keep secrets out of Git; rotate any secret that was exposed.
+- Prefer clear, small commits with meaningful messages.
+- Understand destructive commands before running them.
+- Do not rewrite shared history without team agreement.
