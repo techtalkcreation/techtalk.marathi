@@ -1,0 +1,187 @@
+EPISODE 08: Linux File System Hierarchy — /, /etc, /var, /home, /usr
+
+ROLE
+Create a premium cinematic Marathi technology documentary using the supplied scripts/Long_Form_Script.txt verbatim as the only narration source. One narrator only. Marathi Devanagari narration; keep technical terms, commands, product names and acronyms in standard English. Do not rewrite, shorten, paraphrase, reorder or add spoken lines. Claude renders the MP4 in its production workflow; create the production-ready storyboard/editing plan as well.
+
+SERIES CONTINUITY
+- Previous: Episode 07 — Essential Linux Commands — pwd, ls, cd, mkdir, touch.
+- Current: Episode 08 — Linux File System Hierarchy — /, /etc, /var, /home, /usr.
+- Next: Episode 09 — Linux File and Directory Management.
+- This is the final lesson in Stage 1 — Linux Fundamentals.
+- Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+- Do not teach Episode 09 file operations beyond a short teaser.
+
+OUTPUT
+- 16:9 landscape, 1920x1080 preferred, high-quality H.264 MP4, normally 24/25/30 FPS as appropriate.
+- Output filename: Linux-File-System-Hierarchy_Long_Form_Video.mp4
+- Estimated runtime: approximately 11–13 minutes; follow actual narration duration. Do not stretch or cut teaching to hit a runtime.
+- Narration source: scripts/Long_Form_Script.txt, unchanged. Use supplied narration audio unchanged if provided. Do not fabricate that audio exists.
+- No thumbnail or thumbnail prompt is part of this workflow. Do not create or upload anything in thumbnails/.
+- ChatGPT has not executed the RHEL commands or rendered the video. Any terminal visuals without supplied capture must be clearly illustrative, not presented as live output.
+
+LEARNING OUTCOMES
+Teach viewers to: understand `/` as the top of the Linux directory tree; distinguish `/` from `/root`; explain `/etc`, `/var`, `/home`, `/usr`; recognize `/boot`, `/dev`, `/proc`, `/sys`, `/run`, `/tmp`, `/opt`, `/mnt`, `/media` and `/srv`; distinguish directory hierarchy from disk partitions and mount points; and safely inspect a RHEL 9.8 filesystem using read-only commands.
+
+TECHNICAL ACCURACY — NON-NEGOTIABLE
+- `/` is the root directory and starting point of the directory tree. It is not the root user's home directory.
+- `/root` is normally the root account's home directory; normal users commonly have home directories below `/home`, but actual locations are configurable.
+- `/etc` contains system-wide configuration files.
+- `/var` contains variable data, including logs, application state, caches and spool data. `/var/log`, `/var/lib` and `/var/cache` have distinct purposes.
+- `/home` is a conventional location for normal users' home directories.
+- `/usr` contains a major hierarchy of programs, libraries and shared resources. Show `/usr/bin`, `/usr/sbin`, `/usr/lib`, `/usr/share` and `/usr/local` accurately.
+- `/boot` contains bootloader and kernel-related files needed for booting.
+- `/dev` contains device files and special device interfaces.
+- `/proc` and `/sys` are virtual filesystems exposing process/kernel and device/kernel information; do not depict them as ordinary persistent files on disk.
+- `/run` contains runtime data created since boot.
+- `/tmp` is temporary storage; do not imply guaranteed persistence.
+- `/opt` is used for add-on/third-party software packages; `/mnt` is a conventional temporary mount point; `/media` is commonly used for removable media mount points; `/srv` is for data served by services.
+- Directory hierarchy does not equal partition layout. A directory may be on the root filesystem or be a mount point for another filesystem. Never imply `/home` or `/var` is always a separate partition.
+- On RHEL 9, legacy paths such as `/bin`, `/sbin`, `/lib` and `/lib64` may be symbolic links into `/usr`; show a real `ls -ld` / `readlink -f` inspection and do not claim every installation is identical.
+- Use only read-only inspection commands from the narration. Do not add `rm`, editing, chmod/chown, mount changes, or root-only operations.
+- Example paths and output are illustrative. Do not invent a real username, hostname, package list or captured output.
+
+VISUAL IDENTITY
+Premium, minimal, human-art-directed technology documentary. Graphite/charcoal base, white typography, restrained RHEL-red accent and one warm amber highlight for directory labels. Authentic RHEL 9.8 workstation/terminal capture where available, natural screen reflections, clear directory-tree diagrams and elegant editorial typography. Avoid generic cyberpunk, random neon, fake dashboards, meaningless code walls, excessive particles, plastic-looking 3D and floating holograms.
+
+TUX MASCOT — CONSISTENCY
+Use the same small friendly Tux penguin in every appearance: classic black-and-white body, yellow beak and feet, consistent polished 2D/2.5D style and screen position. Never cover commands, paths or labels. No separate Tux voice; all lines use the supplied narrator.
+- Opening: welcoming wave on “मी Tux! चला, Linux च्या आत डोकावूया.”
+- Society analogy: points to a clean Pune housing-society map.
+- `/` vs `/root`: gestures to main gate vs administrator's private home; looks amused at the mix-up.
+- `/etc`: points to configuration desk; `/var`: carries a logbook; `/home`: points to individual home doors; `/usr`: presents a shared tools shelf.
+- Virtual filesystems: curious expression while transparent live-data panels appear.
+- Comedy beat: gently reacts to temporary files being treated like permanent storage.
+- AI safety: serious expression and caution gesture.
+- Stage challenge: celebrates the final Stage 1 level clear.
+- Closing: thumbs-up on the fixed Tux closing line.
+
+SCENE-BY-SCENE EDITING BLUEPRINT
+Use narration phrase boundaries to fine-tune timings. The timestamps below are editorial anchors; adjust to the actual narration audio without changing it.
+
+00:00–00:40 — HOOK / THE MYSTERY OF `/`
+Open on a clean RHEL terminal and a cursor. Show `ls -la /` as the root-level directory tree unfolds. Highlight etc, var, home and usr. Tux looks at the screen. Title: “LINUX FILE SYSTEM HIERARCHY — Episode 08”. Do not show fabricated output as live capture.
+
+00:40–01:35 — TUX INTRO / LEARNING PROMISE
+Tux waves on the fixed opening line. Display the learning outcome as five concise directory labels. Transition from Episode 07 command skills into filesystem navigation.
+
+01:35–02:35 — PUNE SOCIETY ANALOGY
+Show a believable Pune housing society entrance and a simple overhead plan: main gate, administration office, maintenance records, residents' homes and shared facilities. Map these briefly to `/`, `/etc`, `/var`, `/home` and `/usr`. Put “ANALOGY ONLY” on screen. Return to an accurate Linux directory tree; state visually that directories are not literal buildings.
+
+02:35–03:30 — ROOT `/` VS `/root`
+Animate one tree beginning at `/`. Contrast `/` with `/root` as two distinct paths. Show `ls -la /` and a simple path diagram. Do not depict Windows drive letters as equivalent Linux root directories. Tux points to the main gate, then to the administrator's home.
+
+03:30–04:30 — `/etc` CONFIGURATION
+Show `/etc` as a clean configuration cabinet. Highlight example names `/etc/hostname`, `/etc/passwd`, `/etc/group` as path labels only. Do not expose private content or show editing. Terminal commands: `ls -ld /etc` and `ls /etc`. A restrained UI click only when a file label is selected.
+
+04:30–05:30 — `/var` VARIABLE DATA
+Animate data flowing into `/var/log`, `/var/lib` and `/var/cache`, each with distinct labels: logs, application state, cache. Show `ls -ld /var /var/log /var/lib /var/cache` and `ls /var/log`. Make clear actual log entries vary by installed services. Tux carries a logbook.
+
+05:30–06:15 — `/home` USER DIRECTORIES
+Show generic home directory paths, never invent a real username. Use `ls -ld /home` and `ls /home`. Explain that actual home paths can be configured and system users need not use `/home`. Tux points to separate personal doors.
+
+06:15–07:15 — `/usr` SOFTWARE HIERARCHY
+Show `/usr/bin`, `/usr/sbin`, `/usr/lib`, `/usr/share`, `/usr/local` as a tidy software library. Explain their roles with concise labels. Show `ls -ld /usr /usr/bin /usr/sbin /usr/lib /usr/share /usr/local`. Then show `ls -ld /bin /sbin /lib /lib64` and `readlink -f /bin` as a RHEL 9 layout inspection. If no real capture is available, label it “illustrative example”; do not invent symlink output.
+
+07:15–08:35 — OTHER IMPORTANT DIRECTORIES
+Use a clean two-column directory tree and short labels: `/boot` boot files; `/dev` device interfaces; `/proc` process/kernel virtual data; `/sys` kernel/device interfaces; `/run` runtime data; `/tmp` temporary files; `/opt` add-on packages; `/mnt` temporary mount point; `/media` removable media; `/srv` service data. Make `/proc` and `/sys` visually distinct as virtual filesystems. Do not overload the screen.
+
+08:35–09:00 — COMEDY BEAT
+Tux reacts to a character placing all important belongings in `/tmp` as if it were permanent storage. Keep the joke warm and brief; return immediately to the technical explanation.
+
+09:00–09:50 — DIRECTORY VS PARTITION / MOUNT POINT
+Animate one directory tree with a second disk mounted at `/home` as an optional example. Label it “example only — not every server is configured this way”. Explain that a directory path does not prove a separate partition exists. Avoid a full storage lesson; Episode 21 covers disk management later.
+
+09:50–10:45 — RHEL 9.8 READ-ONLY INSPECTION LAB
+Use actual RHEL 9.8 test-VM capture if supplied. Show commands exactly:
+`cat /etc/redhat-release`
+`pwd`
+`ls -la /`
+`ls -ld /etc /var /home /usr /boot /dev /proc /sys /run /tmp /opt`
+`ls -ld /var/log /var/lib /var/cache`
+`ls -ld /usr/bin /usr/sbin /usr/lib /usr/share /usr/local`
+`ls -ld /bin /sbin /lib /lib64`
+`readlink -f /bin`
+All are inspection-only. Output varies by system. If no capture exists, use carefully designed illustrative terminal animation with a visible “उदाहरण — live capture नाही” label.
+
+10:45–11:35 — AI KE SAATH / SAFE VERIFICATION
+Show the exact example prompt from narration asking for RHEL 9.8 directory explanations and read-only commands. Label it “example prompt — no AI response claimed”. Show a checklist: read command; understand flags; check `man` page / official docs; test on VM; never run unknown AI command as root or on production. Tux raises a caution flipper. Do not fabricate AI output.
+
+11:35–12:05 — CAREER / INTERVIEW ANGLE
+Show restrained role labels: Linux Support Engineer, Junior Linux System Administrator, Cloud Support Engineer, DevOps Trainee. No salary, hiring or placement claims. Interview cards: `/etc` vs `/var`; `/` vs `/root`; `/proc` vs normal disk files; `/usr/bin` vs `/usr/sbin`; directory vs partition.
+
+12:05–12:55 — STAGE 1 FINAL CHALLENGE
+Display challenge paths one by one: `/etc/hostname`, `/var/log`, `/home/your-user`, `/usr/bin`, `/boot`, `/dev/null`, `/proc/cpuinfo`, `/tmp`. Ask viewers to categorize each and verify relevant paths using `ls -ld` on their own RHEL 9.8 test VM. Show “पहिले स्वतः → नंतर AI सोबत तुलना”. Do not invent viewer comments. Tux celebrates Stage 1 complete.
+
+12:55–END — SAFETY / STAGE 1 COMPLETE / NEXT EPISODE
+Tux gives a safety gesture. Recap the five core directories. Reveal “STAGE 1 COMPLETE”. Tease Episode 09 — Linux File and Directory Management. Tux delivers the fixed closing line. No long logo animation.
+
+ON-SCREEN TEXT AND GRAPHICS
+- Preserve exact path syntax, slash direction and command spelling.
+- No paragraphs of narration text on screen; use concise directory labels.
+- No subtitles, captions or burned-in transcript.
+- Use a Devanagari font that correctly renders matras and conjuncts.
+- Do not show private usernames, hostnames, logs or real user data.
+- Keep `/` and `/root` visually distinct.
+- Label analogies and illustrative terminal output clearly.
+
+AUDIO AND SOUND DESIGN
+- Supplied Marathi narration unchanged and dominant.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill.
+- Use subtle keyboard typing only when commands are visibly typed; soft UI clicks on directory selection; restrained whooshes for directory-tree transitions; one gentle confirmation sound on Stage 1 completion.
+- No SFX over technical terms or important spoken words. No loud risers, stacked impacts or separate Tux voice.
+- No subtitles or captions of any kind.
+
+SAFETY AND TECHNICAL REVIEW
+- Use only the creator's RHEL 9.8 test VM for practical examples.
+- Commands in the lab are read-only. Do not add destructive, editing or permission-changing commands.
+- Distinguish real screen recordings from illustrative terminal output.
+- Never invent filesystem contents, symlink targets, usernames or mount layouts.
+- Explain that directories and partitions are different concepts.
+- Do not imply `/tmp` is permanent or `/home` is always a separate partition.
+- No actual command execution, external AI response, audio effect or final render may be claimed unless completed and checked.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+- Long: show one on-screen card for about 5 seconds at approximately 03:25 (about 27% of the estimated runtime), at the natural scene break after the `/` vs `/root` explanation and before the `/etc` section. Repeat the same line as a smaller lower-third for about 4 seconds at approximately 07:45 (about 62% of the estimated runtime), during the transition from `/usr` to the other directories. Adjust both anchors proportionally to the final narration duration without changing narration or scene timing.
+- Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable size. Add one soft UI sound effect on each appearance using the audio-effects-for-video skill. On-screen text only; no narration and no timing changes.
+- No subtitles or captions. The Notes CTA is backed by metadata/Episode_08_Notes.txt and does not imply automatic PDF delivery or DM automation.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other skill relevant to video, animation, design, audio or rendering.
+- Use relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as Linux-File-System-Hierarchy_Long_Form_Video.mp4.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
