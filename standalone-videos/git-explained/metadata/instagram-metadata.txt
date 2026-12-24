@@ -1,0 +1,7 @@
+Git शिकायचंय पण कुठून सुरुवात करायची कळत नाहीये? हा Git Zero to Hero tutorial तुमच्यासाठी आहे! 🚀
+
+Git म्हणजे काय, Git vs GitHub, git init, status, diff, add, commit, branches, merge conflicts आणि real-world team workflow — सगळं practical Marathi explanation मध्ये.
+
+हा Short YouTube Shorts आणि Instagram Reels वर एकाच स्वरूपात publish करा. Complete practical tutorial पाहण्यासाठी YouTube वर @techtalk.marathi ला भेट द्या.
+
+#Git #GitHub #GitInMarathi #GitTutorial #DevOps #Programming #TechTalkMarathi #SoftwareDevelopment
