@@ -14,9 +14,10 @@ SERIES CONTINUITY
 OUTPUT
 - 16:9 landscape, 1920x1080 preferred, high-quality H.264 MP4, normally 24/25/30 FPS as appropriate.
 - Output filename: Linux-File-System-Hierarchy_Long_Form_Video.mp4
-- Estimated runtime: approximately 13–15 minutes; follow actual narration duration. Do not stretch or cut teaching to hit a runtime.
-- Narration source: scripts/Long_Form_Script.txt, unchanged. Use supplied narration audio unchanged if provided. Do not fabricate that audio exists.
-- No thumbnail or thumbnail prompt is part of this workflow. Do not create or upload anything in thumbnails/.
+- Runtime: about 15:47 (946.5 s), matching the supplied narration audio. Do not stretch or cut teaching to hit a runtime.
+- Narration source: scripts/Long_Form_Script.txt, unchanged.
+- NARRATION AUDIO: audio/Long_Form_Audio.mp3 (about 15:47, 946.5 s). Use this file as the narration track, unchanged.
+- THUMBNAIL: thumbnails/thumbnail-youtube-linux-file-system-hierarchy-2026-12-24.png (1920x1080 YouTube cover). It is not part of the video.
 - ChatGPT has not executed the RHEL commands or rendered the video. Any terminal visuals without supplied capture must be clearly illustrative, not presented as live output.
 
 LEARNING OUTCOMES
@@ -141,7 +142,7 @@ SAFETY AND TECHNICAL REVIEW
 - No actual command execution, external AI response, audio effect or final render may be claimed unless completed and checked.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Long: show one on-screen card for about 5 seconds at approximately 03:45 (about 27% of the estimated runtime), at the natural scene break after the `/` vs `/root` explanation and before the `/etc` section. Repeat the same line as a smaller lower-third for about 4 seconds at approximately 08:45 (about 62% of the estimated runtime), during the transition from `/usr` to the other directories. Adjust both anchors proportionally to the final narration duration without changing narration or scene timing.
+- Long: show one on-screen card for about 5 seconds at about 04:45 (about 30% of the 946.5 s narration), at the natural scene break closest to the spoken Notes line in the script. Repeat the same line as a smaller lower-third for about 4 seconds at about 09:45 (about 62% of the narration), during the scene transition around the other directories. Keep both anchors in scene order; do not change narration or scene timing.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable size. Add one soft UI sound effect on each appearance using the audio-effects-for-video skill. On-screen text only; no narration and no timing changes.
 - No subtitles or captions. The Notes CTA is backed by metadata/Episode_08_Notes.txt and does not imply automatic PDF delivery or DM automation.

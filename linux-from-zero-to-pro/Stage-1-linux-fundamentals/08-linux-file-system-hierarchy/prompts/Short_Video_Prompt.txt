@@ -5,11 +5,12 @@ Create one premium vertical Marathi technology Short using scripts/Short_Script.
 
 OUTPUT
 - Vertical 9:16, 1080x1920, 30 FPS preferred, high-quality H.264 MP4.
-- Final duration must be 60–80 seconds inclusive and aligned to the actual narration.
+- Final duration about 73 seconds (72–74 s), matching the narration audio: audio/Short_Audio.mp3 is 72.96 s.
 - Output filename: Linux-File-System-Hierarchy_Short_Video.mp4
 - This ONE finished Short is used unchanged for YouTube Shorts and Instagram Reels. Do not create a separate Instagram version or narration.
-- Narration source: scripts/Short_Script.txt unchanged. Use supplied narration audio unchanged if provided; do not claim audio exists if it was not supplied.
-- No thumbnail or short-cover image/prompt is part of this workflow. Do not create or upload anything in thumbnails/.
+- Narration source: scripts/Short_Script.txt unchanged.
+- NARRATION AUDIO: audio/Short_Audio.mp3 (1:13, 72.96 s). Use this file as the narration track, unchanged.
+- THUMBNAIL: thumbnails/thumbnail-instagram-linux-file-system-hierarchy-2026-12-24.png (1080x1920 Instagram cover). It is not part of the video.
 
 SELECTED HOOK
 Text hook: “/ आणि /root एकच आहेत?”
@@ -33,15 +34,15 @@ Minimal, premium, human-art-directed editorial tech aesthetic. Charcoal/graphite
 TUX MASCOT
 Use the same small friendly Tux penguin: classic black-and-white body, yellow beak and feet, consistent polished 2D/2.5D design. Tux appears at the opening question, points to `/` then `/root`, reacts at the Pune analogy, gives a caution gesture for AI safety and celebrates the challenge. No separate Tux voice; use the supplied narrator only. Never cover paths or text.
 
-SCENE-BY-SCENE TIMELINE — TARGET ABOUT 70 SECONDS
-00:00–00:05 — HOOK: Bold `/ ≠ /root` visual. Start with a clean terminal cursor and a tree rooted at `/`. Tux reacts with a quick “wait” gesture. Keep the visual synchronized to the spoken opening question.
-00:05–00:09 — MID-VIDEO NOTES CARD: Immediately after the hook, display the exact notes CTA for 3–4 seconds. Use a clean charcoal card, amber accent and one soft UI click. No narration is added or altered.
-00:09–00:20 — THE FIVE CORE DIRECTORIES: Animate five path cards: `/etc` configuration, `/var` variable data/logs, `/home` user homes, `/usr` software/resources. Use concise labels only.
-00:20–00:32 — PUNE SOCIETY ANALOGY: Show a simple, realistic society plan: main gate `/`, administration office `/etc`, maintenance records `/var`, residents' homes `/home`. Tux points to each. Add “ANALOGY ONLY” briefly; do not let analogy replace the actual meanings.
-00:32–00:45 — THE TAKEAWAY: Return to a clean Linux tree. Highlight `/etc/hostname`, `/var/log`, `/home/your-user`, `/usr/bin`. Keep paths exact. Briefly show `/proc/cpuinfo` as a virtual kernel-information path if the timing permits, without overloading the core lesson.
-00:45–00:54 — AI SAFETY: Show a prompt card: “Explain these paths on RHEL 9.8 using read-only commands.” Label it “example prompt”. Then show: read → understand → verify → test VM. Tux gives a caution gesture. Do not fabricate an AI answer.
-00:54–01:02 — CHALLENGE: Flash `/etc/hostname`, `/var/log`, `/proc/cpuinfo`; ask viewers to explain them in comments. Tux celebrates Stage 1 completion.
-01:02–01:10 — CTA: Use the supplied final narration line to direct viewers to the full Episode 08 on YouTube and follow @techtalk.marathi. No end card; keep visuals on the filesystem tree and full-episode cue.
+SCENE-BY-SCENE TIMELINE — TARGET ABOUT 73 SECONDS (AUDIO 72.96 S)
+00:00–00:11 — HOOK: Bold `/ ≠ /root` visual. Start with a clean terminal cursor and a tree rooted at `/`. Tux reacts with a quick “wait” gesture. Keep the visual synchronized to the spoken opening question and the `/` vs `/root` explanation.
+00:11–00:14 — MID-VIDEO NOTES CARD: Show the exact notes CTA card for 3–4 seconds, in step with the spoken Notes line (which starts at about 11.2 s). Use a clean charcoal card, amber accent and one soft UI click. No narration is added or altered.
+00:14–00:24 — THE FIVE CORE DIRECTORIES: Animate five path cards: `/etc` configuration, `/var` variable data/logs, `/home` user homes, `/usr` software/resources. Use concise labels only.
+00:24–00:35 — PUNE SOCIETY ANALOGY: Show a simple, realistic society plan: main gate `/`, administration office `/etc`, maintenance records `/var`, residents' homes `/home`. Tux points to each. Add “ANALOGY ONLY” briefly; do not let analogy replace the actual meanings.
+00:35–00:47 — THE TAKEAWAY: Return to a clean Linux tree. Highlight `/etc/hostname`, `/var/log`, `/home/your-user`, `/usr/bin`. Keep paths exact. Briefly show `/proc/cpuinfo` as a virtual kernel-information path if the timing permits, without overloading the core lesson.
+00:47–00:55 — AI SAFETY: Show a prompt card: “Explain these paths on RHEL 9.8 using read-only commands.” Label it “example prompt”. Then show: read → understand → verify → test VM. Tux gives a caution gesture. Do not fabricate an AI answer.
+00:55–01:03 — CHALLENGE: Flash `/etc/hostname`, `/var/log`, `/proc/cpuinfo`; ask viewers to explain them in comments. Tux celebrates Stage 1 completion.
+01:03–01:13 — CTA: Use the supplied final narration line to direct viewers to the full Episode 08 on YouTube and follow @techtalk.marathi. No end card; keep visuals on the filesystem tree and full-episode cue.
 
 AUDIO
 - Narration is dominant and unchanged.
@@ -54,11 +55,11 @@ SAFETY / QUALITY
 - No destructive commands, no file edits and no root-level changes.
 - Do not present illustrative terminal output as real capture.
 - Keep all text legible on phone screens and within Shorts/Reels safe areas.
-- Check actual duration is 60–80 seconds. Do not claim a render or skill use unless completed and verified.
+- Check actual duration is 72–74 seconds, matching audio/Short_Audio.mp3. Do not claim a render or skill use unless completed and verified.
 - No separate Instagram cut; same master vertical file for both platforms.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Short: show one on-screen card immediately after the hook, at about 5 to 8 seconds, for 3 to 4 seconds. There is no end card and no lower-third in a Short.
+- Short: show one on-screen card right after the `/` vs `/root` explanation, at about 11 to 14 seconds (it covers the spoken Notes line, which starts at about 11.2 s), for 3 to 4 seconds. There is no end card and no lower-third in a Short.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use one soft UI sound effect from the audio-effects-for-video skill. The card is on-screen text only; it never adds narration or changes audio or scene timing. No subtitles or captions are added.
 - The Notes CTA is backed by metadata/Episode_08_Notes.txt and does not imply automatic DM delivery. The Short's main spoken CTA remains the full YouTube episode.
