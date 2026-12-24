@@ -1,0 +1,43 @@
+EPISODE 07 — RESEARCH SOURCES
+Topic: Essential Linux Commands — pwd, ls, cd, mkdir, touch
+Primary practical environment: Red Hat Enterprise Linux 9.8
+Research date: 2026-12-24
+
+OFFICIAL / PRIMARY REFERENCES
+
+1. GNU Coreutils Manual
+https://www.gnu.org/software/coreutils/manual/coreutils.html
+Used for: GNU implementations and behavior of pwd, ls, mkdir and touch; options and command semantics. Verify the installed RHEL package's local man pages for exact platform behavior.
+
+2. GNU Bash Reference Manual — Bash Builtins
+https://www.gnu.org/software/bash/manual/bash.html#Bash-Builtins
+Used for: cd as a Bash builtin, HOME and OLDPWD behavior, and shell directory navigation.
+
+3. Red Hat Enterprise Linux 9 Documentation — Configuring Basic System Settings
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/index
+Used for: RHEL 9 administration context and filesystem permissions / directory access concepts that appear in long listings. The episode does not teach permission modification.
+
+4. Red Hat — Linux essentials: How to create and delete files and directories
+https://www.redhat.com/en/blog/create-delete-files-directories-linux
+Used for: practical explanation of touch creating an empty file when absent and updating timestamps when a file exists; mkdir and file/directory workflow.
+
+SUPPORTING REFERENCES
+
+5. Red Hat Enterprise Linux 9 Administration Student Workbook — Manage Files from the Command Line (hosted reference copy)
+https://studylib.net/doc/28430209/red-hat-enterprise-linux-9.0--rh124----red-hat-system-adm...
+Used as a supporting RHEL 9 learning reference for path navigation, pwd, ls and touch examples. This is a hosted copy of course material; prefer official Red Hat documentation where available.
+
+6. Ubuntu Command-line Cheat Sheet (cross-distribution reference only)
+https://ubuntu.com/os/docs/latest/reference/command-line/cli-cheatsheet/
+Used only as a secondary cross-distribution quick reference for common options such as ls -l, ls -a, cd .., cd ~, mkdir and touch. The primary lab remains RHEL 9.8.
+
+TECHNICAL NOTES AND LIMITATIONS
+- pwd reports the current working directory. Displayed paths depend on the logged-in account and current shell location.
+- ls lists directory entries. -l requests long format; -a includes dot-prefixed entries and the special . and .. entries.
+- cd is a Bash builtin. Absolute paths begin at /; relative paths are resolved from the current working directory. ~ expands to the current user's home directory in Bash; .. denotes the parent directory; - selects the previous working directory.
+- mkdir -p creates missing parent directories and avoids an error solely because an existing directory in the path is already present.
+- touch creates a zero-length file when the named file does not exist (subject to permissions and options). On an existing file it updates timestamps; it does not truncate the file's contents.
+- Filenames are case-sensitive on typical Linux filesystems. Paths containing spaces should be quoted or escaped.
+- All output paths in scripts/prompts are illustrative. No live RHEL command execution or output capture is claimed.
+- AI prompts and error examples are illustrative; no actual AI response is claimed.
+- No thumbnail, MP4, audio asset or final render is created in this package.
