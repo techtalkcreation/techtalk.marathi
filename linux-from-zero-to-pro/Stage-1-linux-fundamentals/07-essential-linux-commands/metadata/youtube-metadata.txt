@@ -1,0 +1,81 @@
+YOUTUBE METADATA — EPISODE 07
+
+LONG-FORM TITLE
+5 Essential Linux Commands for Beginners | pwd, ls, cd, mkdir, touch | RHEL 9.8 Marathi
+
+DESCRIPTION
+Linux शिकायला सुरुवात केली आहे? मग या पाच commands तुमच्या रोजच्या कामाचा पाया आहेत: pwd, ls, cd, mkdir आणि touch.
+
+या Episode मध्ये आपण RHEL 9.8 test VM वर:
+- pwd वापरून current working directory तपासणार
+- ls, ls -l, ls -a आणि ls -la ने files व hidden entries पाहणार
+- cd वापरून absolute आणि relative paths मधून navigate करणार
+- mkdir आणि mkdir -p वापरून folders तयार करणार
+- touch वापरून रिकाम्या files तयार करणार आणि timestamp behavior समजून घेणार
+
+PRACTICAL COMMANDS
+pwd
+ls
+ls -l
+ls -a
+ls -la
+cd ~
+cd ..
+cd -
+mkdir -p ~/linux-practice/episode07
+touch notes.txt day1.txt day2.txt
+
+Primary lab: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+Series: LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey
+Brand: @techtalk.marathi
+
+ही Linux learning series completely free आहे. YouTube आणि Instagram वर @techtalk.marathi follow करा.
+
+NEXT EPISODE
+Episode 08 — Linux File System Hierarchy: /, /etc, /var, /home, /usr
+
+CHAPTERS (ESTIMATED — ADJUST AFTER FINAL EDIT)
+00:00 Five essential Linux commands
+00:45 Learning goals and Pune office analogy
+02:15 pwd — current working directory
+03:10 ls — list files and hidden entries
+04:40 cd — navigate directories and paths
+06:25 mkdir — create directories
+07:20 RHEL 9.8 practical lab
+09:25 touch — create files and update timestamps
+10:25 Common mistakes and expected directory structure
+11:10 AI ke saath — prompts and safe verification
+12:05 Linux career and interview angle
+12:45 Stage 1 challenge
+13:45 Safety reminder and Episode 08 preview
+
+PINNED COMMENT SUGGESTION
+STAGE 1 CHALLENGE:
+mkdir -p ~/linux-level1/commands
+touch ~/linux-level1/commands/pwd-demo.txt ~/linux-level1/commands/ls-demo.txt ~/linux-level1/commands/cd-demo.txt
+cd ~/linux-level1/commands
+pwd
+ls -la
+
+तुम्ही कोणत्या commands वापरल्या? त्या comments मध्ये लिहा. आधी स्वतः प्रयत्न करा, नंतर AI च्या उत्तराशी तुलना करा. Passwords, tokens किंवा private server details share करू नका. हा सराव फक्त स्वतःच्या RHEL 9.8 test VM मध्ये करा.
+
+SEO KEYWORDS
+Linux commands Marathi, essential Linux commands, Linux commands for beginners, pwd command explained, ls command Linux, cd command Linux, mkdir command, touch command, RHEL 9.8 commands, Linux terminal tutorial Marathi, Linux directory navigation, absolute path vs relative path, Linux hidden files, Linux system administration Marathi, TechTalk Marathi
+
+YOUTUBE TAGS
+Linux, Linux Marathi, Linux Commands, pwd, ls, cd, mkdir, touch, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux for Beginners, Linux Terminal, Linux Administration, DevOps Marathi, TechTalk Marathi
+
+HASHTAGS
+#Linux #LinuxMarathi #LinuxCommands #RHEL98 #LinuxForBeginners #LinuxTerminal #DevOpsMarathi #TechTalkMarathi
+
+SHORT TITLE
+5 Linux Commands Every Beginner Must Know! | Marathi #Shorts
+
+SHORT DESCRIPTION
+pwd, ls, cd, mkdir आणि touch — Linux terminal मधल्या पाच essential commands सोप्या Marathi मध्ये. Full practical Episode 07 YouTube वर पाहा आणि @techtalk.marathi follow करा.
+
+NOTES
+- Chapter timestamps are editorial estimates, not verified final-video timestamps.
+- No rendered MP4 is included in this package.
+- No thumbnail or thumbnail prompt is created; Master Prompt Section 20 excludes thumbnails from ChatGPT's work.
+- The Episode_07_Notes.txt reference notes are included in metadata and can be shared manually; no automatic DM delivery is claimed.
