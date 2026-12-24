@@ -4,8 +4,9 @@ SERIES: Stage-1 — Linux Fundamentals (Beginner), Episodes 01–08
 BRAND: @techtalk.marathi
 PRIMARY LAB: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
 OUTPUT: One landscape 16:9 YouTube video, 1920x1080 preferred, 25 or 30 fps, high-quality H.264 MP4.
-ESTIMATED DURATION: 13–15 minutes. Follow the supplied narration exactly; do not stretch or cut meaningful teaching to hit a runtime.
-NARRATION SOURCE: Use scripts/Long_Form_Script.txt unchanged. Do not rewrite, reorder, shorten or generate replacement narration. The supplied narration is the source of truth.
+OUTPUT FILE: Essential-Linux-Commands_Long_Form_Video.mp4
+ESTIMATED DURATION: Approximately 13–15 minutes. Follow the supplied narration exactly; do not stretch or cut meaningful teaching to hit a runtime.
+NARRATION SOURCE: Use scripts/Long_Form_Script.txt unchanged. Do not rewrite, reorder, shorten or generate replacement narration.
 
 PREVIOUS / CURRENT / NEXT
 - Previous: Episode 06 — Linux Terminal and Shell Explained.
@@ -14,141 +15,125 @@ PREVIOUS / CURRENT / NEXT
 Do not introduce Episode 08 content beyond a brief teaser.
 
 LEARNING OUTCOMES
-Teach viewers to:
-1. Identify the current working directory with pwd.
-2. List directory contents with ls, ls -l, ls -a and ls -la.
-3. Navigate with cd using relative and absolute paths, ., .., ~ and -.
-4. Create directories with mkdir and nested directories with mkdir -p.
-5. Create empty files with touch and understand that touch also updates timestamps on existing files.
-6. Build and verify a safe practice directory in a RHEL 9.8 test VM.
+Teach viewers to identify the current working directory with pwd; list normal and hidden entries with ls, ls -l, ls -a and ls -la; navigate with cd using relative and absolute paths, ., .., ~ and -; create directories with mkdir and mkdir -p; create empty files with touch and understand timestamp updates on existing files; and complete a safe RHEL 9.8 test-VM practice workflow.
 
 TECHNICAL ACCURACY — NON-NEGOTIABLE
-- Use a genuine RHEL 9.8 GNOME Terminal / Bash screen recording when available. If no recording exists, use a carefully designed illustrative terminal animation, explicitly not presented as captured live output.
-- Never invent a user's real username, hostname, home path, date, file size or terminal output. If using illustrative output, label it “उदाहरण” or keep paths generic.
-- pwd prints the current working directory (logical path by default in common Bash usage; avoid deep PWD/physical-path edge cases).
+- Use genuine RHEL 9.8 GNOME Terminal / Bash capture when available. If no recording exists, use a carefully designed illustrative terminal animation, explicitly not presented as captured live output.
+- Never invent a user's real username, hostname, home path, date, file size or terminal output. Label illustrative output “उदाहरण” or keep paths generic.
+- pwd prints the current working directory.
 - ls lists directory entries. ls -l uses long format; ls -a includes dotfiles and the . and .. entries; ls -la combines these views.
-- cd is a shell builtin. cd .. moves to the parent directory; cd ~ or bare cd goes to the current user's home; cd - switches to the previous working directory. Explain absolute paths begin at /; relative paths are interpreted from the current directory.
+- cd is a Bash builtin. cd .. moves to the parent directory; cd ~ or bare cd goes to the current user's home; cd - switches to the previous working directory. Absolute paths begin at /; relative paths are interpreted from the current directory.
 - mkdir name creates a directory. mkdir -p path/to/dir creates missing parent directories and does not fail merely because an existing directory in the path is already present.
-- touch file creates an empty file if it does not exist; on an existing file it updates timestamps (normally access and modification times) without truncating file content. Do not imply touch always creates a new file.
+- touch file creates an empty file if it does not exist; on an existing file it updates timestamps without truncating file content. Do not imply touch always creates a new file.
 - Linux filenames are case-sensitive on typical Linux filesystems. Quote paths containing spaces, e.g. cd "Linux Practice".
 - / is the filesystem root; /root is the root account's home directory. Do not conflate them.
-- No sudo, destructive command or production-server operation is required for this episode.
-- Do not show deletion commands as a demonstration. No dangerous command-line pranks.
+- No sudo, destructive command or production-server operation is required. Do not show deletion commands as a demonstration.
 
 VISUAL IDENTITY
-Premium, minimal, human-art-directed technology documentary. Graphite / charcoal base, white typography, restrained RHEL-red accent with one warm amber highlight for important command labels. Authentic desk and monitor photography, natural screen reflections, clean terminal capture, precise motion graphics and elegant editorial typography. Use realistic terminal UI; avoid fabricated GUI elements, fake code walls, random neon, cyberpunk cityscapes, floating holograms, overdone particles and plastic-looking 3D. Keep the screen readable and the terminal font large enough for mobile viewing. No AI-looking imagery.
+Premium, minimal, human-art-directed technology documentary. Graphite / charcoal base, white typography, restrained RHEL-red accent and one warm amber highlight for command labels. Authentic desk and monitor photography, natural screen reflections, clean terminal capture, precise motion graphics and elegant editorial typography. Avoid fake code walls, random neon, cyberpunk cityscapes, floating holograms, overdone particles, plastic-looking 3D and generic AI imagery.
 
 TUX MASCOT — CONSISTENCY
-Use the same small, friendly Tux penguin design throughout: classic black-and-white body, yellow beak and feet, simple polished 2D/2.5D animation. Keep him at a consistent lower corner with clear safe margins; never cover commands or labels.
-- Opening: Tux enters with a welcoming wave on “मी Tux! चला, Linux च्या आत डोकावूया.”
-- Analogy: Tux points toward a clean office-room / location map.
-- Comedy beats: use small reactions (confused at wrong path, relieved when pwd confirms location, proud after folder creation); keep him tasteful.
-- Safety reminder: Tux becomes serious and raises one flipper in caution.
-- Closing: Tux gives a thumbs-up on the fixed closing line.
-No separate Tux voice. The narrator's supplied audio includes all spoken lines.
+Use the same small friendly Tux penguin throughout: classic black-and-white body, yellow beak and feet, consistent polished 2D/2.5D style and position. Never cover commands or labels.
+- Opening: welcoming wave on “मी Tux! चला, Linux च्या आत डोकावूया.”
+- Analogy: points toward a clean office-room / location map.
+- Comedy beats: small reactions (confused at wrong path, relieved when pwd confirms location, proud after folder creation).
+- Safety reminder: serious expression and caution gesture.
+- Closing: thumbs-up on the fixed closing line.
+No separate Tux voice; all lines use the supplied narration.
 
 SCENE-BY-SCENE EDITING BLUEPRINT
-Use narration phrase boundaries to fine-tune each time range. Scene times below are approximate planning anchors, not permission to change the script.
+Use narration phrase boundaries to fine-tune timings. These are approximate anchors, not permission to change narration.
 
 00:00–00:45 — HOOK / PROMISE
-Start with a real terminal window and a cursor. Rapid but clean cuts: location path, directory listing, folder creation, empty file icon. Reveal five command names one by one: pwd, ls, cd, mkdir, touch. Tux looks curious. Avoid showing any fabricated output as live capture.
+Real terminal window and cursor. Clean montage: location path, directory listing, folder creation, empty file icon. Reveal pwd, ls, cd, mkdir, touch one by one. Tux curious. No fabricated output presented as live capture.
 
 00:45–01:30 — TUX INTRO + LEARNING GOAL
-Tux appears with the fixed opening line. Show the five learning outcomes as restrained side labels. Transition from Episode 06 terminal/shell concept to the current hands-on command lesson.
+Tux enters with fixed opening line. Show five learning outcomes as restrained labels. Transition from Episode 06 terminal/shell concept to hands-on commands.
 
 01:30–02:15 — PUNE OFFICE / LOCATION ANALOGY
-A believable Pune office corridor with room numbers and a reception counter. Map the current room to current directory, room directory to ls, walking to another room to cd, adding a room to mkdir, and creating a blank document to touch. Show “ANALOGY ONLY” as a small label. Return quickly to the real Linux filesystem; do not let the analogy replace the technical explanation.
+Believable Pune office corridor, room numbers and reception counter. Map current room to current directory, room list to ls, walking to cd, adding a room to mkdir, blank document to touch. Label “ANALOGY ONLY”. Return quickly to Linux.
 
 02:15–03:10 — pwd
-Close-up terminal. Display exact command pwd. Show an example path with a persistent “उदाहरण — तुमच्या VM मध्ये path वेगळा असू शकतो” label. Animate the path hierarchy from / to /home to a generic user directory. Distinguish / from /root visually. Use a soft keyboard sound only during visible typing.
+Close-up terminal, exact command pwd. Show a generic example path with “उदाहरण — तुमच्या VM मध्ये path वेगळा असू शकतो”. Animate / → /home → generic user directory. Distinguish / from /root. Keyboard SFX only during visible typing.
 
 03:10–04:40 — ls AND COMMON OPTIONS
-Show ls, then ls -l, ls -a, ls -la. Use a clean split-screen to explain names, long listing fields and dotfiles. Highlight .bashrc as a hidden-name example without exposing private user data. Point out . and ... The joke about Pune traffic gets a brief tasteful visual beat; Tux looks mildly lost, then points back to the listing. Keep all option text exact.
+Show ls, ls -l, ls -a, ls -la. Explain names, long listing fields and dotfiles. Highlight .bashrc as an example without exposing private data. Point out . and ... Add the Pune traffic joke beat; Tux looks mildly lost, then points to the listing.
 
 04:40–06:25 — cd / PATHS
-Animate navigation through a directory tree. Show exact commands on separate beats:
-cd Documents
-cd /etc
-cd
-cd ~
-cd ..
-cd -
-Use one clear path diagram to distinguish absolute path (starts at /) from relative path (starts from current directory). Show quoted space example cd "Linux Practice". Tux points to .. and then looks back at the previous directory. Do not display a fabricated command error as a real capture.
+Animate a directory tree. Show cd Documents, cd /etc, cd, cd ~, cd .., cd -. Diagram absolute path (starts at /) vs relative path (starts from current directory). Show quoted path cd "Linux Practice". Tux points to .. and looks back at the previous directory.
 
 06:25–07:20 — mkdir
-Show mkdir linux-practice, then mkdir "Linux Practice", then mkdir -p linux-practice/episode07/demo. Animate nested directory creation layer by layer. Make clear -p creates missing parents. Use a restrained red outline on the new directory node.
+Show mkdir linux-practice, mkdir "Linux Practice", mkdir -p linux-practice/episode07/demo. Animate nested directory creation. Explain -p creates missing parents and does not delete or overwrite existing contents.
 
 07:20–09:25 — RHEL 9.8 HANDS-ON LAB
-Use a real RHEL 9.8 test VM capture if supplied. Start from normal-user login, not root. Show commands in order:
+Use real RHEL 9.8 test-VM capture if supplied. Start as a normal user, not root. Show:
 pwd
 mkdir -p ~/linux-practice/episode07
 cd ~/linux-practice/episode07
 pwd
 ls
-Use generic illustrative output only if real capture is unavailable and label it as an example. Do not invent a username or exact home path. Explain tilde as current user's home. Tux gives a small thumbs-up when pwd confirms the practice location.
+If real capture is unavailable, use generic illustrative output and label it. Do not invent username or exact home path. Explain tilde as current user's home. Tux gives a small thumbs-up when location is confirmed.
 
 09:25–10:25 — touch
-Show touch notes.txt, touch day1.txt day2.txt commands.txt, then ls -l. Illustrate zero-byte file only as a generic example. Show a clock icon subtly updating beside an already-existing file to explain timestamp behavior; do not suggest content is erased. Tux celebrates the empty notebook but looks amused that it still needs notes.
+Show touch notes.txt, touch day1.txt day2.txt commands.txt, then ls -l. Illustrate zero-byte file only as a generic example. Show a subtle clock icon updating beside an existing file to explain timestamp behavior; do not suggest content is erased. Tux celebrates the empty notebook.
 
-10:25–11:10 — EXPECTED DIRECTORY STRUCTURE + MISTAKES
-Show a clean tree graphic:
+10:25–11:10 — EXPECTED STRUCTURE + COMMON MISTAKES
+Show an illustrative tree:
 linux-practice/
 └── episode07/
     ├── notes.txt
     ├── day1.txt
     ├── day2.txt
     └── commands.txt
-Label as expected example, not actual capture. Brief visual cards for wrong path, case sensitivity, spaces requiring quotes, and touch timestamp caveat. Add one short comedy beat and return to teaching.
+Label as expected example, not actual capture. Brief cards: wrong path, case sensitivity, spaces need quotes, touch timestamp caveat. Include the empty-notebook joke and return to the explanation.
 
 11:10–12:05 — AI KE SAATH
-Show an AI prompt card asking for absolute vs relative path explanations on RHEL 9.8, with no deletion commands. Then show a second example prompt containing exact illustrative error File exists, command mkdir linux-practice, and context RHEL 9.8, Bash. Label both as example prompts; do not fabricate an AI response. Show verification through man pwd, man ls, man mkdir, man touch, and help cd. Display the safety rule prominently: “AI command समजून घ्या; test VM मध्ये verify करा; थेट root/production वर चालवू नका.” Tux looks serious and gestures to the test VM.
+Show an example prompt asking for absolute vs relative path explanations on RHEL 9.8, with no deletion commands. Then show an illustrative “File exists” error prompt with command mkdir linux-practice and context RHEL 9.8, Bash. Label prompts as examples; do not fabricate an AI response. Show verification with man pwd, man ls, man mkdir, man touch and help cd. Display safety rule: “AI command समजून घ्या; test VM मध्ये verify करा; थेट root/production वर चालवू नका.” Tux serious and gestures to the test VM.
 
 12:05–12:45 — CAREER / INTERVIEW ANGLE
-Show restrained role labels: Linux Support Engineer, Junior Linux System Administrator, Cloud Support, DevOps Trainee. No salary or placement statistics. Put interview questions on cards: pwd vs ls; absolute vs relative path; mkdir -p; touch on an existing file. Do not invent hiring claims.
+Show restrained role labels: Linux Support Engineer, Junior Linux System Administrator, Cloud Support, DevOps Trainee. No salary or placement statistics. Interview cards: pwd vs ls; absolute vs relative path; mkdir -p; touch on an existing file. Do not invent hiring claims.
 
 12:45–13:45 — STAGE 1 GAME-LEVEL CHALLENGE
-Show challenge steps clearly and sequentially:
+Show:
 1. Create ~/linux-level1/commands using mkdir -p.
-2. Create pwd-demo.txt, ls-demo.txt, cd-demo.txt inside it using touch.
+2. Create pwd-demo.txt, ls-demo.txt and cd-demo.txt inside it using touch.
 3. Verify with pwd and ls -la.
-Split screen: “पहिले स्वतः” and “नंतर AI सोबत तुलना”. Invite viewers to comment their commands. Do not fabricate viewer answers. Tux celebrates the challenge card.
+Split screen: “पहिले स्वतः” and “नंतर AI सोबत तुलना”. Invite viewers to comment their commands; do not fabricate viewer answers. Tux celebrates the challenge.
 
 13:45–END — SAFETY / NEXT EPISODE / CLOSE
-Tux raises caution flipper while the narrator reminds viewers to use only their own RHEL 9.8 test VM, a normal user, and avoid unknown paths or destructive commands. Preview Episode 08 filesystem hierarchy labels /, /etc, /var, /home, /usr without teaching them yet. Tux delivers the fixed closing line. End cleanly without a long logo animation.
+Tux raises a caution flipper. Remind viewers to use only their own RHEL 9.8 test VM and a normal user; avoid unknown paths and destructive commands. Preview Episode 08 labels /, /etc, /var, /home, /usr without teaching them yet. Tux delivers the fixed closing line. No long logo animation.
 
 ON-SCREEN TEXT AND GRAPHICS
-- Use exact command syntax, preserving case and punctuation.
+- Preserve exact command syntax, case and punctuation.
 - No paragraphs of narration text on screen.
 - No subtitles, captions or burned-in transcript.
-- Use concise labels: “Current directory”, “List”, “Change directory”, “Make directory”, “Create / update timestamp”.
-- Keep Devanagari typography correct, with a font supporting matras and conjuncts.
-- Never display fabricated usernames, hostnames, personal files, or supposedly live outputs.
+- Use concise labels: Current directory; List; Change directory; Make directory; Create / update timestamp.
+- Use a Devanagari font that renders matras and conjuncts correctly.
+- Never display fabricated usernames, hostnames, personal files or supposedly live outputs.
 - Use arrows and path diagrams only when they explain navigation.
 
 AUDIO AND SOUND DESIGN
-- Use the supplied Marathi narration unchanged and keep it dominant.
-- Use subtle, restrained cinematic background music, ducked below speech.
-- Keyboard typing only when keystrokes are visible; one soft UI click on terminal open; subtle whoosh on path-tree transitions; a light confirmation click when a directory node appears; no effect over technical terms.
-- Do not use glitch sounds as decoration. Avoid loud risers and stacked impacts. No separate Tux voice.
-- No subtitles/captions of any kind.
+- Supplied Marathi narration unchanged and dominant.
+- Subtle cinematic background music ducked below speech.
+- Keyboard typing only when keystrokes are visible; one soft UI click on terminal open; subtle whoosh on path-tree transitions; light confirmation click when a directory node appears.
+- Do not use glitch sounds as decoration. Avoid loud risers and stacked impacts. No effect over technical terms. No separate Tux voice.
+- No subtitles or captions of any kind.
 
 SAFETY AND TECHNICAL REVIEW
-- The only practical environment is the creator's RHEL 9.8 test VM.
-- All shown commands are non-destructive and intended for a normal user.
-- Never add rm, recursive deletion, permission changes, or sudo/root commands to the demonstrations.
+- Only the creator's RHEL 9.8 test VM; all commands are non-destructive and intended for a normal user.
+- Never add rm, recursive deletion, permission changes or sudo/root commands.
 - Distinguish examples from real screen recordings.
-- Verify that every command is spelled correctly and the visual path matches the narration.
-- Keep the Pune office analogy explicitly marked as an analogy.
-- Show touch timestamp behavior accurately.
-- Show / and /root as different locations.
-- No actual command execution, external AI response, audio effect or final render may be claimed unless actually completed and checked.
+- Verify commands and visual paths against narration.
+- Keep Pune office analogy clearly marked as an analogy.
+- Show touch timestamp behavior accurately and / vs /root as different locations.
+- No actual command execution, external AI response, audio effect or final render may be claimed unless completed and checked.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Long-form card 1: Show one on-screen card for about 5 seconds at approximately 03:30 (about 25–30% of the planned runtime), immediately after the opening explanation and at the nearest natural scene break in the ls section. Name the scene “ls and hidden files” and keep the narration and scene timing unchanged.
+- Long: show one on-screen card for about 5 seconds at approximately 03:30 (about 25–30% of the planned runtime), immediately after the opening explanation at the natural scene break in “ls and hidden files”. Keep narration and scene timing unchanged.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- Long-form card 2: Repeat the same line as a smaller lower-third for about 4 seconds at approximately 08:15 (about 60–65% of the planned runtime), during the transition from the RHEL practical lab to the touch demonstration. Name the scene “RHEL 9.8 practical lab → touch”.
-- Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable size. Add one soft UI sound effect on each appearance using the audio-effects-for-video skill. The card is on-screen text only; it adds no narration and must not change audio or scene timing.
-- No subtitles or captions are added. The Notes CTA does not imply automatic PDF delivery or DM automation; no PDF is promised in this package.
+- Repeat the same line as a smaller lower-third for about 4 seconds at approximately 08:15 (about 60–65% of the planned runtime), during the “RHEL 9.8 practical lab → touch” transition.
+- Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable size. Add one soft UI sound effect on each appearance using the audio-effects-for-video skill. On-screen text only; no narration and no timing changes.
+- No subtitles or captions. The Notes CTA is backed by metadata/Episode_07_Notes.txt and does not imply automatic PDF delivery or DM automation.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
@@ -182,14 +167,10 @@ E. FINAL REPORT
 - State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
 
 F. FILE NAME
-- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Save the finished MP4 in the episode's video/ folder as Essential-Linux-Commands_Long_Form_Video.mp4.
 - Do not rename, move or overwrite existing video files.
 
 G. VIDEO QUALITY AND FILE SIZE
 - The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
 - Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
 - Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
-
-OUTPUT FILE NAME
-Save as:
-Essential-Linux-Commands_Long_Form_Video.mp4
