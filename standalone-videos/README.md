@@ -22,6 +22,7 @@ standalone-videos/<topic-slug>/
   audio/        Long_Form_Audio.mp3, Short_Audio.mp3
   thumbnails/   thumbnail-youtube-<topic-slug>.png, thumbnail-instagram-<topic-slug>.png
   video/        <Topic-Name>_Long_Form_Video.mp4, <Topic-Name>_Short_Video.mp4
+                (or the pointer file VIDEO_ON_DRIVE_long.txt / VIDEO_ON_DRIVE_short.txt when the video is kept on Google Drive)
   metadata/     youtube-metadata.txt, instagram-metadata.txt, sources.txt, <Topic-Name>_Notes.pdf
 ```
 
@@ -40,8 +41,11 @@ The file names have no episode numbers and no dates. A Short and a Long video of
 GitHub refuses single files larger than 100 MB.
 
 - Every video (Long and Short) must stay under 100 MB. The aim is 95 MB or less. For long audio the bitrate is lowered a little to meet this; the picture stays sharp.
-- If a video cannot be made under 100 MB, it is not pushed to GitHub. The size is reported and the work stops there. Kartik then decides whether the video goes to Google Drive instead.
+- If a video still cannot be made under 100 MB after the bitrate is lowered, it is not pushed to GitHub. This is Kartik's rule (2026-12-25): the video goes to Google Drive instead, and the work does not stop to ask. The size, the duration and the destination are reported.
+- Drive folder: `TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/Video/`, with the same file name the video would have had on GitHub (for example `Git-Explained_Long_Form_Video.mp4`). `<Topic_Name>` is the topic slug in title case with underscores (for example `Git_Explained`). The DM PDF stays in the topic folder on Drive.
+- The video stays private on Drive (no public link). A public link is made only if Kartik explicitly asks for one.
+- GitHub gets a small pointer file instead: `video/VIDEO_ON_DRIVE_long.txt` (or `VIDEO_ON_DRIVE_short.txt`). It holds only the topic slug, Long or Short, the actual duration, the file size in MB, the Drive folder path, the date and the note "video stored on Google Drive because it exceeds GitHub's 100 MB limit". It has no link.
 
 ## Progress tracker
 
-The "Standalone Videos Progress Tracker" issue (#2) lists every topic folder. Its checklist is filled in from the files on every push to this folder: Script, Audio Long, Audio Short, Thumbnail YouTube, Thumbnail Instagram, Video Long, Video Short, Metadata and DM PDF. The workflow is `.github/workflows/sync-standalone-tracker.yml`.
+The "Standalone Videos Progress Tracker" issue (#2) lists every topic folder. Its checklist is filled in from the files on every push to this folder: Script, Audio Long, Audio Short, Thumbnail YouTube, Thumbnail Instagram, Video Long, Video Short, Metadata and DM PDF. Video Long and Video Short are ticked by the MP4 or by the pointer file (`video/VIDEO_ON_DRIVE_long.txt` or `VIDEO_ON_DRIVE_short.txt`); the label shows "(on Drive)" while only the pointer exists. The workflow is `.github/workflows/sync-standalone-tracker.yml`.

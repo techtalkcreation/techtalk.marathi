@@ -73,6 +73,8 @@ jobs:
           #   Video:      video/<Topic-Name>_Long_Form_Video.<ext> counts for Video Long,
           #               video/<Topic-Name>_Short_Video.<ext> for Video Short (only the end of the file name is read,
           #               so a topic name that contains "long" or "short" is not a problem).
+          #               A video kept on Google Drive has the pointer file video/VIDEO_ON_DRIVE_long.txt (or _short.txt)
+          #               instead; it also ticks the item, and the label shows "(on Drive)" while no MP4 is there.
           #   DM PDF:     a .pdf in metadata/.
           #
           # Usage:
@@ -94,6 +96,8 @@ jobs:
           DONE_RE = re.compile(r"^\s*<!--\s*done:\s*(.*?)\s*-->\s*$", re.I)
           SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
           VIDEO_EXTS = (".mp4", ".mov", ".m4v", ".mkv", ".webm", ".avi")
+          DRIVE_NOTE_RE = re.compile(r"^VIDEO_ON_DRIVE_(long|short)\.txt$", re.I)
+          DRIVE_SUFFIX_RE = re.compile(r"\s*\(on drive\)\s*$", re.I)
 
 
           def under(rel, *dirs):
@@ -117,6 +121,27 @@ jobs:
               if re.search(r"_short(_video)?$", stem):
                   return "short"
               return None
+
+
+          def drive_kind(rel):
+              """'long' or 'short' for the pointer file video/VIDEO_ON_DRIVE_<long|short>.txt (the video is kept on Google Drive)."""
+              if not under(rel, "video") or rel.count("/") != 1:
+                  return None
+              m = DRIVE_NOTE_RE.match(rel.rsplit("/", 1)[-1])
+              return m.group(1).lower() if m else None
+
+
+          def drive_only(files):
+              """For each kind: True when the only video for it is the Drive pointer (no MP4 in video/)."""
+              return {
+                  k: any(drive_kind(f) == k for f in files) and not any(video_kind(f) == k for f in files)
+                  for k in ("long", "short")
+              }
+
+
+          def label_suffix(unit, label):
+              kind = {"Video Long": "long", "Video Short": "short"}.get(label)
+              return " (on Drive)" if kind and unit["on_drive"][kind] else ""
 
 
           def audio_kind(rel):
@@ -148,8 +173,8 @@ jobs:
               ("Audio Short", lambda r: audio_kind(r) == "short", False),
               ("Thumbnail YouTube", lambda r: thumb_kind(r) == "youtube", False),
               ("Thumbnail Instagram", lambda r: thumb_kind(r) == "instagram", False),
-              ("Video Long", lambda r: video_kind(r) == "long", False),
-              ("Video Short", lambda r: video_kind(r) == "short", False),
+              ("Video Long", lambda r: video_kind(r) == "long" or drive_kind(r) == "long", False),
+              ("Video Short", lambda r: video_kind(r) == "short" or drive_kind(r) == "short", False),
               ("Metadata", lambda r: under(r, "metadata") and not r.lower().endswith(".pdf"), False),
               ("DM PDF", lambda r: under(r, "metadata") and r.lower().endswith(".pdf"), False),
           ]
@@ -196,12 +221,14 @@ jobs:
                   if not SLUG_RE.match(topic):
                       print("warning: skipped %s, the folder name must be lowercase words joined by hyphens" % topic, file=sys.stderr)
                       continue
+                  files = list_real_files(tdir)
                   units.append({
                       "key": ("standalone", topic),
                       "slug": topic,
                       "heading": "## %s" % title_from_slug(topic),
                       "items": STANDALONE_ITEMS,
-                      "files": list_real_files(tdir),
+                      "files": files,
+                      "on_drive": drive_only(files),
                   })
               return units
 
@@ -226,14 +253,19 @@ jobs:
               out = [lines[0]]
               for line in lines[1:]:
                   m = CHECK_RE.match(line)
-                  label = label_by_lower.get(m.group(2).lower()) if m else None
+                  label = label_by_lower.get(DRIVE_SUFFIX_RE.sub("", m.group(2)).lower()) if m else None
                   if label:
                       seen.add(label)
-                      if done[label] and m.group(1) == " ":
-                          line = line.replace("[ ]", "[x]", 1)
+                      box = m.group(1)
+                      if done[label] and box == " ":
+                          box = "x"
+                      text = label + label_suffix(unit, label)
+                      if box != m.group(1) or text != m.group(2):
+                          indent = line[: len(line) - len(line.lstrip())]
+                          line = "%s- [%s] %s" % (indent, box, text)
                   out.append(line)
               missing = [
-                  "- [%s] %s" % ("x" if done[label] else " ", label)
+                  "- [%s] %s%s" % ("x" if done[label] else " ", label, label_suffix(unit, label))
                   for label, _p, optional in items
                   if label not in seen and (done[label] or not optional)
               ]

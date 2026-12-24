@@ -1690,6 +1690,8 @@ thumbnails or the video files.
 - Mid-video call to action: the same "Notes" line as the series (section
   18.8). In a standalone video it is only used when the topic has a notes
   PDF in metadata/.
+- Video size: the Long and Short video prompts also carry the Google Drive
+  fallback sentence of section 21.10, word for word.
 
 21.6 FILE NAMES (NO EPISODE NUMBERS)
 - Audio: audio/Long_Form_Audio.mp3 and audio/Short_Audio.mp3 (made by
@@ -1699,7 +1701,9 @@ thumbnails or the video files.
 - Video: video/<Topic-Name>_Long_Form_Video.mp4 and
   video/<Topic-Name>_Short_Video.mp4, where <Topic-Name> is the topic slug
   with each word capitalised and hyphens kept (git-explained becomes
-  Git-Explained).
+  Git-Explained). If the video is kept on Google Drive (section 21.10), the
+  same file name is used on Drive and GitHub gets only the pointer file
+  video/VIDEO_ON_DRIVE_long.txt or video/VIDEO_ON_DRIVE_short.txt.
 - DM resource: metadata/<Topic-Name>_Notes.pdf.
 - Thumbnail and video file names must match this table exactly.
 
@@ -1728,6 +1732,29 @@ thumbnails or the video files.
   final audio, never from an estimate in the chat).
 - Do not claim that a video, audio file, thumbnail or PDF exists unless it
   has actually been created and checked (section 17).
+
+21.10 VIDEO SIZE AND GOOGLE DRIVE FALLBACK (KARTIK'S RULE, 2026-12-25)
+- Kartik's rule: if any standalone video crosses the 100 MB limit, it can be
+  uploaded to Google Drive with the proper folder structure.
+- Every standalone MP4 (Long and Short) must be under 100 MB, aim 95 MB or
+  less (section 18.8 G).
+- The Long and Short video prompts (prompts/Long_Form_Video_Prompt.txt and
+  prompts/Short_Video_Prompt.txt) must include this sentence word for word:
+  "If the final MP4 is still over 100 MB after the bitrate is lowered, or
+  Kartik says it is too long, do not push the MP4 to GitHub and do not use
+  Git LFS. Upload it to Google Drive instead, in
+  TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/Video/ with the same
+  file name, keep it private, and push only the small pointer file
+  video/VIDEO_ON_DRIVE_long.txt (or VIDEO_ON_DRIVE_short.txt) to GitHub. Do
+  not stop to ask Kartik. Report the size, the duration and the destination."
+- <Topic_Name> is the topic slug in title case with underscores (git-explained
+  becomes Git_Explained).
+- The pointer file holds only the topic slug, Long or Short, the actual
+  duration, the file size in MB, the Drive folder path, the date and the note
+  "video stored on Google Drive because it exceeds GitHub's 100 MB limit". It
+  has no link and no Drive id.
+- ChatGPT writes this rule into the prompts only. ChatGPT never uploads the
+  video, the Drive file or the pointer file.
 
 ======================================================================
 END OF STANDALONE VIDEOS SECTION
