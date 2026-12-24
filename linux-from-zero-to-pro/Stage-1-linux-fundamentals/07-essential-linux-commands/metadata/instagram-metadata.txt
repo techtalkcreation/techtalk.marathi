@@ -1,0 +1,21 @@
+INSTAGRAM REELS METADATA — EPISODE 07
+
+CAPTION
+Linux शिकताय? मग या 5 commands रोजच्या वापरासाठी नक्की शिका! 💻
+
+📍 `pwd` — सध्या कुठे आहात ते दाखवते
+📂 `ls` — files आणि folders दाखवते
+➡️ `cd` — directory बदलते
+🗂️ `mkdir` — नवीन folder तयार करते
+📄 `touch` — रिकामी file तयार करते किंवा existing file चा timestamp update करते
+
+हे commands तुमच्या RHEL 9.8 test VM मध्ये try करा. AI ने दिलेली command समजून न घेता root किंवा production server वर चालवू नका.
+
+🎥 Complete practical explanation साठी YouTube वरील Episode 07 पाहा.
+अशाच practical Linux आणि DevOps lessons साठी @techtalk.marathi follow करा.
+
+HASHTAGS
+#Linux #LinuxMarathi #LinuxCommands #pwd #ls #cd #mkdir #touch #RHEL98 #DevOpsMarathi #LinuxForBeginners #TechTalkMarathi
+
+PUBLISHING NOTE
+Publish the exact same finished vertical Short on Instagram Reels and YouTube Shorts. Do not create a separate Instagram narration or edit.
