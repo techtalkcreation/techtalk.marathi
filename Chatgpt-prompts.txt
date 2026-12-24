@@ -418,6 +418,8 @@ channel name, account handle or link. - Do not use the old account handle
 @techtalk.desi. - Do not create a separate Instagram script or separate
 Instagram edit.
 
+SCRIPT CTA NOTE (Notes call to action): Future Long and Short scripts may include a spoken Marathi line that invites viewers to subscribe and comment "Notes" to get notes, as part of the normal CTA. The on-screen end card for this is defined in 18.8 and is not part of the narration. Existing scripts and their recorded audio are NOT changed.
+
 ======================================================================
 7. VISUAL STORYTELLING AND CINEMATIC PRODUCTION
 ======================================================================
@@ -835,6 +837,7 @@ Provide the following deliverables in this order.
     -   Include narration synchronization and audio design.
     -   Include the long-form rendering requirements and quality checks.
     -   Include the 16:9 thumbnail brief.
+    -   Include the CALL TO ACTION END CARD (MANDATORY) paragraph from 18.8 near the end, immediately before the final block.
     -   End the prompt with the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block from 18.8, and name the video file <Topic-Name>_Long_Form_Video.mp4.
 5.  LONG-FORM YOUTUBE THUMBNAIL
     -   Generate the actual 16:9 thumbnail image.
@@ -870,6 +873,7 @@ Provide the following deliverables in this order.
     -   State clearly that this ONE short is used for both YouTube
         Shorts and Instagram Reels. Do not create a separate Instagram
         version.
+    -   Include the CALL TO ACTION END CARD (MANDATORY) paragraph from 18.8 near the end, immediately before the final block.
     -   End the prompt with the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block from 18.8, and name the video file <Topic-Name>_Short_Video.mp4.
 9.  SHORT THUMBNAIL / COVER
     -   Generate the actual 9:16 cover image for the same short.
@@ -1313,6 +1317,13 @@ without requiring the creator to reconstruct missing instructions.
 - Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must end with the block below, copied word for word, so Claude follows the same rules every time.
 - Name the finished files <Topic-Name>_Long_Form_Video.mp4 and <Topic-Name>_Short_Video.mp4 (for example Linux-vs-Windows-vs-macOS_Long_Form_Video.mp4). Keep Long or Short in the name so the progress tracker counts them correctly.
 - Existing episode videos were renamed to the topic-based names above on 2026-12-19, at the creator's request.
+
+CALL TO ACTION END CARD (MANDATORY, placed before the block below)
+- Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must include a paragraph headed "CALL TO ACTION END CARD (MANDATORY)" near the end of the scene and ending section, immediately before the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block. The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Long: the end card runs in the final 5 to 8 seconds, plus one short lower-third near the end. Short: the end card runs in the final 3 to 4 seconds, with no separate lower-third.
+- The end card is on-screen text only. It sits on top of the final seconds of the existing narration and never adds narration or changes audio or scene timing. No subtitles or captions are added.
+- ChatGPT-written video prompts must include this paragraph in the same place, so Claude renders the end card in every new Long and Short.
+- The "Notes" call to action promises a resource, so section 15 applies: the notes must actually exist and be delivered truthfully. Do not claim automatic delivery and do not invent DM automation. The Short's main CTA remains the full YouTube episode.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 

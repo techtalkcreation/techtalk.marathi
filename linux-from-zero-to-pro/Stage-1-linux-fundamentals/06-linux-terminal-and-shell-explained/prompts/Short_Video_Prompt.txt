@@ -68,6 +68,15 @@ Save the finished file in this episode's video/ folder as:
 Linux-Terminal-and-Shell-Explained_Short_Video.mp4
 Do not rename, move or overwrite existing video files.
 
+CALL TO ACTION END CARD (MANDATORY)
+- Add one on-screen end card in the final 3 to 4 seconds of the Short. It sits on top of the last seconds of the existing Marathi narration. Do not add any narration, do not extend or re-time the audio, and do not move any scene timing.
+- End card text, exactly as written (Marathi with simple English words): नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Keep the text large, bold and high-contrast on a clean charcoal panel with amber accents, readable on a phone. Use a Devanagari font that renders the matras and conjuncts correctly. Do not retype, translate or change the wording.
+- Keep the text inside the platform-safe area: away from the top 14 percent and bottom 20 percent of the 9:16 frame, with side margins. The same end card is used on both YouTube Shorts and Instagram Reels.
+- No separate lower-third for the Short. The end card alone carries this call to action.
+- The end card is added on top of the existing end CTA in the visual sequence. It does not replace the existing @techtalk.marathi line or the full-episode CTA.
+- This is an on-screen end card only. It is not subtitles or captions, and no other text track is added.
+
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
 A. SKILLS

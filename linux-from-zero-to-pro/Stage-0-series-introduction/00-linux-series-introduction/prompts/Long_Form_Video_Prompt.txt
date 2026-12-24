@@ -66,6 +66,14 @@ Include a 16:9 thumbnail brief: clean charcoal/amber editorial layout, laptop te
 QUALITY CHECK
 Verify roadmap stage names and ranges; confirm Episode 00 is not counted among 36; Episode 01 is next; RHEL 9.8 terminology is correct; Marathi narration is verbatim; no subtitles/captions; Tux is consistent; AI safety is visible; no invented output or claims; any rendered MP4 is checked before it is reported as done.
 
+CALL TO ACTION END CARD (MANDATORY)
+- Add one on-screen end card in the final 5 to 8 seconds of the video. It sits on top of the last seconds of the existing Marathi narration. Do not add any narration, do not extend or re-time the audio, and do not move any scene timing.
+- End card text, exactly as written (Marathi with simple English words): नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Keep the text large, bold and high-contrast on a clean charcoal panel with amber accents, readable on a phone. Use a Devanagari font that renders the matras and conjuncts correctly. Do not retype, translate or change the wording.
+- Keep all end-card text inside the title-safe area (about 5 percent margin on every side of the 16:9 frame).
+- Add a short lower-third with the same line once in the last 90 seconds, shown for about 5 seconds in the lower safe area. It must not cover diagrams, terminal output or the end card.
+- This is an on-screen end card and lower-third only. It is not subtitles or captions, and no other text track is added. All existing scene instructions and the existing end-card brand line stay as written.
+
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
 A. SKILLS
