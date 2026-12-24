@@ -12,7 +12,7 @@ pwd
 
 उदाहरणार्थ, तुमचा user account kartik असेल आणि तुम्ही home directory मध्ये असाल, तर output /home/kartik असू शकतो. पण तुमच्या machine वर username आणि path वेगळा असू शकतो. त्यामुळे video मध्ये दाखवलेला path हा example आहे; तुमच्या VM चा actual output म्हणून समजू नका.
 
-एक छोटी गोष्ट लक्षात ठेवा: Linux filesystem मध्ये root directory म्हणजे slash, म्हणजे /. आणि root user ची home directory साधारणपणे /root असते. या दोन्ही गोष्टी एकच नाहीत. Root directory संपूर्ण filesystem tree ची सुरुवात आहे; home directory ही एखाद्या user ची वैयक्तिक जागा आहे.
+एक छोटी गोष्ट लक्षात ठेवा: Linux filesystem मध्ये root directory म्हणजे slash, म्हणजे /. आणि root user ची home directory साधारणपणे /root असते. या दोन्ही गोष्टी एकच नाहीत. Root directory संपूर्ण filesystem tree ची सुरुवात आहे; home directory ही एखाद्या user ची वैयक्तिक जागा आहे. pwd न विचारता काम सुरू करणं म्हणजे पुण्यात पत्ता न तपासता रिक्षात बसण्यासारखं — कुठे पोहोचाल याची guarantee नाही!
 
 आता पुढची command ls. ls म्हणजे list. ही current directory मधील files आणि directories दाखवते.
 
@@ -22,7 +22,7 @@ ls
 
 ls -l
 
--l म्हणजे long listing format. यात permissions, links ची संख्या, owner, group, size, modification date आणि नाव अशी माहिती दिसते. आज permissions चा सखोल अभ्यास करायचा नाही; Episode 12 मध्ये chmod आणि ownership पाहताना त्यावर detail मध्ये बोलू.
+-l म्हणजे long listing format. यात permissions, links ची संख्या, owner, group, size, modification date आणि नाव अशी माहिती दिसते. आज permissions चा सखोल अभ्यास करायचा नाही; Episode 12 मध्ये chmod आणि ownership पाहताना त्यावर detail मध्ये बोलू. ls -l मध्ये इतकी माहिती दिसते की पहिल्यांदा पाहताना वाटतं, folder ची पूर्ण कुंडलीच काढली आहे!
 
 आता hidden files पाहण्यासाठी:
 
@@ -64,7 +64,7 @@ cd ..
 
 cd -
 
-cd - वापरल्यावर shell मागची directory निवडतो आणि अनेक Bash environments मध्ये त्या directory चा path output मध्येही दाखवतो. पण current location confirm करण्यासाठी pwd वापरणं ही चांगली सवय आहे.
+cd - वापरल्यावर shell मागची directory निवडतो आणि अनेक Bash environments मध्ये त्या directory चा path output मध्येही दाखवतो. पण current location confirm करण्यासाठी pwd वापरणं ही चांगली सवय आहे. cd - म्हणजे मागच्या ठिकाणी परत जाणं; जणू पुण्याच्या traffic मध्ये चुकीचा turn घेतल्यावर लगेच U-turn मिळाला!
 
 आता absolute आणि relative path मधला फरक व्यवस्थित समजून घेऊ. समजा तुमची current directory /home/kartik आहे. तुम्ही cd Documents लिहिलं तर shell current directory च्या आत Documents शोधतो. हा relative path. पण cd /var/log लिहिलं तर तो root पासूनचा पूर्ण path आहे. Absolute path हा ठराविक location दाखवतो; relative path हा current directory वर अवलंबून असतो.
 
@@ -82,7 +82,7 @@ mkdir "Linux Practice"
 
 mkdir -p linux-practice/episode07/demo
 
--p मुळे parent directories नसतील तर त्या तयार होतात. Directory आधीपासून असेल तरी -p वापरल्यावर सामान्यतः error न देता पुढे जाता येतं. पण याचा अर्थ existing directory मधील data delete किंवा overwrite होतो असा नाही.
+-p मुळे parent directories नसतील तर त्या तयार होतात. Directory आधीपासून असेल तरी -p वापरल्यावर सामान्यतः error न देता पुढे जाता येतं. पण याचा अर्थ existing directory मधील data delete किंवा overwrite होतो असा नाही. mkdir -p म्हणजे आधी रस्ता तयार करा, मग destination; मध्ये parent folder नाही म्हणून प्रवास cancel होत नाही!
 
 चला, आता practical lab एकत्र करूया. Episode 05 मध्ये install केलेला RHEL 9.8 VM start करा आणि normal user ने login करा. सुरुवातीला current location तपासा:
 
@@ -98,7 +98,7 @@ cd ~/linux-practice/episode07
 
 पुन्हा pwd चालवा. आता output चा शेवट /linux-practice/episode07 असा असायला हवा; सुरुवातीचा home path तुमच्या username नुसार बदलू शकतो.
 
-आता ls चालवा. नवीन folder रिकामा असल्यामुळे output रिकामा असू शकतो. घाबरू नका. रिकामी directory म्हणजे command fail झाली असं नाही. ती यशस्वीपणे तयार झाली असू शकते.
+आता ls चालवा. नवीन folder रिकामा असल्यामुळे output रिकामा असू शकतो. घाबरू नका. रिकामी directory म्हणजे command fail झाली असं नाही. ती यशस्वीपणे तयार झाली असू शकते. रिकामी directory पाहून घाबरू नका; नवीन घरात पहिल्या दिवशी furniture नसतं, घर चुकीचं नसतं!
 
 आता touch command शिकूया. touch चा उपयोग file नसल्यास रिकामी file तयार करण्यासाठी होतो. पण हीच command existing file चा access आणि modification timestamp update देखील करू शकते. म्हणून touch म्हणजे फक्त file create करणे एवढाच अर्थ नाही.
 
@@ -114,7 +114,7 @@ touch day1.txt day2.txt commands.txt
 
 ls -l
 
-इथे एक महत्त्वाची काळजी: आधीपासून अस्तित्वात असलेल्या file वर touch चालवल्यास तिचा timestamp बदलू शकतो. तो file चा content पुसत नाही, पण monitoring किंवा backup workflow मध्ये timestamp महत्त्वाचा असू शकतो. म्हणून production server वर कोणतीही command चालवण्याआधी तिचा परिणाम समजून घ्या.
+इथे एक महत्त्वाची काळजी: आधीपासून अस्तित्वात असलेल्या file वर touch चालवल्यास तिचा timestamp बदलू शकतो. तो file चा content पुसत नाही, पण monitoring किंवा backup workflow मध्ये timestamp महत्त्वाचा असू शकतो. म्हणून production server वर कोणतीही command चालवण्याआधी तिचा परिणाम समजून घ्या. touch ने timestamp बदलला म्हणजे file ला फक्त attendance mark झाली; content आपोआप लिहिला जात नाही!
 
 नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
 
@@ -126,11 +126,11 @@ ls -l
 
 आता AI ke saath. समजा तुम्हाला command आठवत नाही. AI ला असा prompt द्या: “I am using Red Hat Enterprise Linux 9.8. Explain the difference between absolute and relative paths, and give me safe examples using pwd, cd, ls, mkdir and touch. Do not include deletion commands.” AI कडून उत्तर आलं तर ते थेट copy-paste करू नका. प्रत्येक option official manual मधून verify करा. आपल्या lab मध्ये man pwd, man ls, man mkdir आणि man touch वापरून documentation वाचू शकता. cd ही Bash built-in असल्यामुळे help cd किंवा Bash manual पाहा.
 
-आता समजा mkdir वापरताना error आला: “File exists”. AI ला मदत मागताना exact command, exact error, आणि “RHEL 9.8, Bash” हा context द्या. उदाहरणार्थ: “I ran mkdir linux-practice and received ‘File exists’. Explain why this happens and show how to inspect the existing directory without deleting anything.” हे illustrative prompt आहे; आपण कोणताही actual AI response तयार झाल्याचा दावा करत नाही. AI चं उत्तर तपासा, कारण AI चुकीचा command देऊ शकतो.
+आता समजा mkdir वापरताना error आला: “File exists”. AI ला मदत मागताना exact command, exact error, आणि “RHEL 9.8, Bash” हा context द्या. उदाहरणार्थ: “I ran mkdir linux-practice and received ‘File exists’. Explain why this happens and show how to inspect the existing directory without deleting anything.” हे illustrative prompt आहे; आपण कोणताही actual AI response तयार झाल्याचा दावा करत नाही. AI चं उत्तर तपासा, कारण AI चुकीचा command देऊ शकतो. AI ला प्रश्न विचारणं सोपं आहे; पण त्याने दिलेला command तपासणं ही खरी sysadmin skill आहे — नाहीतर AI पण कधी कधी confidence मध्ये चुकीचं सांगतो!
 
 सुरक्षा नियम लक्षात ठेवा: AI ने दिलेली command समजून न घेता root म्हणून किंवा production server वर कधीही चालवू नका. आधी command वाचा, परिणाम समजून घ्या आणि test VM मध्ये तपासा. आजच्या पाच commands साठी root access लागत नाही. शक्यतो normal user वापरा.
 
-आता Linux career angle. Linux command line चं हे foundation Linux Support Engineer, Junior Linux System Administrator, Cloud Support आणि DevOps trainee अशा entry-level roles मध्ये उपयोगी पडतं. Interview मध्ये प्रश्न येऊ शकतो: pwd आणि ls मध्ये काय फरक? Absolute आणि relative path म्हणजे काय? mkdir -p कशासाठी? touch existing file वर काय करतो? उत्तर फक्त पाठ करू नका; RHEL VM मध्ये command run करून समजून घ्या.
+आता Linux career angle. Linux command line चं हे foundation Linux Support Engineer, Junior Linux System Administrator, Cloud Support आणि DevOps trainee अशा entry-level roles मध्ये उपयोगी पडतं. Interview मध्ये प्रश्न येऊ शकतो: pwd आणि ls मध्ये काय फरक? Absolute आणि relative path म्हणजे काय? mkdir -p कशासाठी? touch existing file वर काय करतो? उत्तर फक्त पाठ करू नका; RHEL VM मध्ये command run करून समजून घ्या. Interview मध्ये command चं नाव सांगणं छान; पण terminal उघडल्यावर command चालवता आली पाहिजे — नाहीतर keyboard पण विचारेल, “माझा उपयोग काय?”
 
 आता Stage 1 चा आजचा game-level challenge. AI न वापरता आधी स्वतः हे काम करा: home directory मध्ये linux-level1 नावाचा folder तयार करा. त्याच्या आत commands नावाचा subfolder तयार करा. commands मध्ये pwd-demo.txt, ls-demo.txt आणि cd-demo.txt या तीन रिकाम्या files तयार करा. नंतर pwd आणि ls -la वापरून तुमची location आणि files verify करा. Hint: mkdir -p आणि touch एकाच command line मध्ये वापरता येतात, पण आधी स्वतः प्रयत्न करा. तुमच्या commands comments मध्ये लिहा. मग AI ला हाच task द्या आणि त्याच्या उत्तराशी तुलना करा. कोणती पद्धत जास्त स्पष्ट होती ते सांगा.
 
