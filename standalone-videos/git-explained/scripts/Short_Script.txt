@@ -1,0 +1,9 @@
+समजा तुमचा code कालपर्यंत व्यवस्थित चालत होता, पण आजच्या changes मुळे application crash झाली. जुना working version परत मिळवायचा असेल, तर Git मदत करू शकतो!
+
+Git हे Version Control System आहे. ते project मधले बदल, commits आणि history track करतं. सुरुवात करा `git init` ने. बदल पाहण्यासाठी `git status`, नेमका फरक समजण्यासाठी `git diff`, files stage करण्यासाठी `git add`, आणि snapshot save करण्यासाठी `git commit -m "message"` वापरा.
+
+एकाच project वर वेगवेगळ्या features वर काम करायचं असेल, तर `git switch -c feature-name` ने branch तयार करा. काम पूर्ण झाल्यावर merge करा. Team सोबत code share करण्यासाठी GitHub सारखी platform वापरू शकता.
+
+लक्षात ठेवा — Git म्हणजे version control tool; GitHub म्हणजे repository hosting आणि collaboration platform. दोन्ही एकच नाहीत!
+
+Git चे commands पाठ करू नका; स्वतःच्या छोट्या project वर वापरून पाहा. Complete Git Zero to Hero practical tutorial साठी @techtalk.marathi चा full YouTube video नक्की पाहा!
