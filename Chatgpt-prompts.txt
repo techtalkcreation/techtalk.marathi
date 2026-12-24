@@ -950,6 +950,22 @@ CTA to a truthful question or engagement prompt.
 
 The main CTA for the short should remain the full YouTube episode.
 
+15.1 DM RESOURCE FILE NAMES FOR GOOGLE DRIVE AUTOMATION (MANDATORY)
+
+The Google Drive automation finds each episode's DM resources by fixed file
+names and fixed locations. Follow these rules for every Marathi episode:
+
+1. Notes for each episode go in the episode's metadata folder with exactly
+   this name: metadata/Episode_NN_Notes.txt
+   NN is the two-digit episode number, for example Episode_08_Notes.txt.
+   Example path: linux-from-zero-to-pro/Stage-1-linux-fundamentals/
+   08-linux-file-system-hierarchy/metadata/Episode_08_Notes.txt
+2. Any extra PDF resource for the episode goes in the same metadata/ folder.
+   Do not put a DM resource in any other folder, and do not use any other
+   file name for it.
+3. Every new episode must have this notes file, because the video asks
+   viewers to comment "Notes" (see 18.8). Use no other names for these files.
+
 ======================================================================
 16. SERIES STRATEGY AND CONTENT FUNNEL
 ======================================================================
