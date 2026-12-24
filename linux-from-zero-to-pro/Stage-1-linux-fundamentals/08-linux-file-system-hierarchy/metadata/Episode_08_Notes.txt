@@ -1,0 +1,57 @@
+LINUX FROM ZERO TO PRO — EPISODE 08 QUICK NOTES
+Topic: Linux File System Hierarchy
+Primary lab: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+
+CORE IDEA
+- `/` is the root directory and the starting point of the Linux directory tree.
+- `/root` is normally the home directory of the root administrator account. It is not the same as `/`.
+- A directory path does not tell you whether it is a separate disk or partition. Filesystems can be mounted at directories.
+
+IMPORTANT DIRECTORIES
+- `/etc` — system-wide configuration files.
+- `/var` — variable data such as logs, application state, caches and spool data.
+- `/var/log` — system and service logs.
+- `/var/lib` — persistent variable state used by applications and services.
+- `/var/cache` — reproducible cache data.
+- `/home` — home directories for normal users; exact location can vary by system configuration.
+- `/usr` — major hierarchy for system programs, libraries and shared resources.
+- `/usr/bin` — most user commands.
+- `/usr/sbin` — system-administration binaries.
+- `/usr/lib` — libraries and program support files.
+- `/usr/share` — architecture-independent shared data and documentation.
+- `/usr/local` — locally installed software and administrator-managed resources.
+- `/boot` — bootloader and kernel-related files needed for booting.
+- `/dev` — device files and special device interfaces.
+- `/proc` — virtual filesystem exposing process and kernel information.
+- `/sys` — virtual filesystem exposing kernel/device information and interfaces.
+- `/run` — runtime data created since boot, such as sockets and service state.
+- `/tmp` — temporary files; do not assume they persist across reboot or cleanup.
+- `/opt` — add-on or third-party application packages.
+- `/mnt` — conventional temporary mount point for administrator use.
+- `/media` — conventional mount points for removable media.
+- `/srv` — data served by services hosted on the system.
+
+SAFE RHEL 9.8 INSPECTION COMMANDS (READ-ONLY)
+```bash
+cat /etc/redhat-release
+pwd
+ls -la /
+ls -ld /etc /var /home /usr /boot /dev /proc /sys /run /tmp /opt
+ls -ld /var/log /var/lib /var/cache
+ls -ld /usr/bin /usr/sbin /usr/lib /usr/share /usr/local
+ls -ld /bin /sbin /lib /lib64
+readlink -f /bin
+```
+
+IMPORTANT NOTES
+- Output varies with installed packages, users, configuration and VM state.
+- On RHEL 9, legacy paths such as `/bin`, `/sbin`, `/lib` and `/lib64` may be symbolic links into `/usr`; inspect the actual system rather than assuming.
+- `/proc` and `/sys` are virtual filesystems, not ordinary collections of files on disk.
+- `/tmp` is temporary storage and may be cleaned. Do not store important data there.
+- Do not edit `/etc`, move files from `/boot`, create files under `/dev`, `/proc` or `/sys`, or run destructive commands for this lesson.
+- Never run AI-generated commands directly as root or on production. Read, understand and test safely in a VM.
+
+STAGE 1 CHALLENGE
+Explain these paths in one sentence each:
+`/etc/hostname`, `/var/log`, `/home/your-user`, `/usr/bin`, `/boot`, `/dev/null`, `/proc/cpuinfo`, `/tmp`.
+Then inspect the relevant paths with `ls -ld` on your own RHEL 9.8 test VM.
