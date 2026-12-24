@@ -2,6 +2,7 @@ PROJECT: LINUX FROM ZERO TO PRO — EPISODE 07
 TOPIC: Essential Linux Commands — pwd, ls, cd, mkdir, touch
 BRAND: @techtalk.marathi
 OUTPUT: One vertical 9:16 Short, 1080x1920, 30 fps, high-quality H.264 MP4.
+OUTPUT FILE: Essential-Linux-Commands_Short_Video.mp4
 DURATION: 60–80 seconds inclusive. Target approximately 70–75 seconds. Match the supplied narration naturally; do not speed-read or add filler.
 NARRATION SOURCE: Use scripts/Short_Script.txt unchanged. Do not rewrite, reorder or generate replacement narration.
 PUBLISHING: This ONE finished vertical Short is used unchanged for both YouTube Shorts and Instagram Reels. Do not create a second script, separate edit, platform-specific version or watermark.
@@ -15,14 +16,14 @@ Five commands:
 - touch — create an empty file if absent; update timestamps if it exists.
 
 TECHNICAL ACCURACY
-Use authentic RHEL 9.8 terminal capture if available. Otherwise use illustrative terminal visuals labelled as examples; never invent host-specific output. Keep command spelling exact. Do not show touch as truncating an existing file. Do not show destructive commands, sudo, or root access. The Pune office analogy may be a quick visual only if it fits the narration. No fake AI answer; AI mention is only the safety reminder in the script.
+Use authentic RHEL 9.8 terminal capture if available. Otherwise use illustrative terminal visuals labelled as examples; never invent host-specific output. Keep command spelling exact. Do not show touch as truncating an existing file. Do not show destructive commands, sudo or root access. The Pune office analogy may be a quick visual only if it fits the narration. No fake AI answer; AI mention is only the safety reminder in the script.
 
 TUX MASCOT
 Use the same small classic Tux penguin (black-and-white body, yellow beak and feet), same design and screen position as other episodes. Tux appears at opening, one comedy beat, safety reminder and closing; expressions/actions: curious at hook, pleased at successful directory creation, serious caution gesture for safety, thumbs-up at end. No separate Tux voice. Never cover terminal commands.
 
 SCENE PLAN — 60–80 SECONDS
 0–4s: Hook. Rapid clean montage of a terminal path, listing, directory navigation, new folder and blank file. Text: “5 COMMANDS EVERY LINUX BEGINNER NEEDS”. Tux looks curious.
-4–8s: Tux appears. Keep the supplied narration timing. Show a compact “pwd / ls / cd / mkdir / touch” command strip.
+4–8s: Tux appears. Keep supplied narration timing. Show a compact “pwd / ls / cd / mkdir / touch” command strip and the Notes card described below.
 8–18s: pwd and ls. Show current path then directory listing; briefly reveal hidden dotfiles with ls -a. Use generic illustrative content only if not using real capture.
 18–31s: cd. Animate a simple directory tree and movement to parent/home. Exact labels: cd .., cd ~. Use a clean path transition, not a sci-fi effect.
 31–44s: mkdir and touch. Show mkdir -p ~/linux-practice/episode07 and touch notes.txt as readable terminal actions. Tux gives a small thumbs-up.
@@ -53,12 +54,12 @@ MID-VIDEO CALL TO ACTION (MANDATORY)
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable text. Add one soft UI sound effect on appearance using the audio-effects-for-video skill.
 - The card is on-screen text only; it adds no narration. There is no end card and no lower-third in a Short.
-- No subtitles or captions are added. The Notes CTA does not promise a PDF or automatic DM delivery.
+- No subtitles or captions are added. The Notes CTA is backed by metadata/Episode_07_Notes.txt and does not imply automatic PDF delivery or DM automation.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
 A. SKILLS
-- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any skill relevant to video, animation, design, audio or rendering.
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other skill relevant to video, animation, design, audio or rendering.
 - Use relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
 - The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
 - Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
@@ -87,7 +88,7 @@ E. FINAL REPORT
 - State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
 
 F. FILE NAME
-- Save the finished MP4 in this episode's video/ folder as Essential-Linux-Commands_Short_Video.mp4.
+- Save the finished MP4 in the episode's video/ folder as Essential-Linux-Commands_Short_Video.mp4.
 - Do not rename, move or overwrite existing video files.
 
 G. VIDEO QUALITY AND FILE SIZE
