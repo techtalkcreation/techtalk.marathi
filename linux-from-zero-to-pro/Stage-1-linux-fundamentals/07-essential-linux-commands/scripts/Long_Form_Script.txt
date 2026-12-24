@@ -1,0 +1,141 @@
+नमस्कार मंडळी! मागच्या Episode मध्ये आपण Linux Terminal आणि Shell मधला फरक समजून घेतला. आता Terminal उघडली आहे, Bash prompt दिसतोय… पण रोजच्या Linux कामाची सुरुवात नेमकी कुठून करायची? कोणत्या directory मध्ये आहोत, files कशा पाहायच्या, दुसऱ्या folder मध्ये कसं जायचं आणि नवीन folder किंवा file कशी तयार करायची? आज या पाच essential commands शिकणार आहोत: pwd, ls, cd, mkdir आणि touch.
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+आजचा episode पूर्ण केल्यानंतर तुम्ही RHEL 9.8 terminal मध्ये स्वतःची practice directory तयार करू शकाल, files आणि folders पाहू शकाल, directory navigation करू शकाल आणि रिकामी practice files तयार करू शकाल. आजच्या पाच commands या पुढच्या file management lessons चा पाया आहेत.
+
+एक relatable example घेऊ. समजा पुण्यात तुम्ही एखाद्या मोठ्या office मध्ये काम करता. आधी तुम्ही कोणत्या मजल्यावर आणि कोणत्या room मध्ये आहात हे कळलं पाहिजे. मग त्या room मधल्या files ची यादी पाहायची, दुसऱ्या room मध्ये जायचं आणि गरज असेल तर नवीन room किंवा document तयार करायचं. Linux मध्ये हाच workflow या commands ने करता येतो. पण लक्षात ठेवा, directory म्हणजे प्रत्यक्ष office room नाही; ही फक्त location समजण्यासाठीची analogy आहे.
+
+सुरुवात करूया pwd पासून. pwd म्हणजे print working directory. ही command तुमच्या current working directory चा पूर्ण path दाखवते. म्हणजे terminal मधून तुम्ही filesystem मध्ये सध्या कुठे उभे आहात ते समजतं.
+
+pwd
+
+उदाहरणार्थ, तुमचा user account kartik असेल आणि तुम्ही home directory मध्ये असाल, तर output /home/kartik असू शकतो. पण तुमच्या machine वर username आणि path वेगळा असू शकतो. त्यामुळे video मध्ये दाखवलेला path हा example आहे; तुमच्या VM चा actual output म्हणून समजू नका.
+
+एक छोटी गोष्ट लक्षात ठेवा: Linux filesystem मध्ये root directory म्हणजे slash, म्हणजे /. आणि root user ची home directory साधारणपणे /root असते. या दोन्ही गोष्टी एकच नाहीत. Root directory संपूर्ण filesystem tree ची सुरुवात आहे; home directory ही एखाद्या user ची वैयक्तिक जागा आहे.
+
+आता पुढची command ls. ls म्हणजे list. ही current directory मधील files आणि directories दाखवते.
+
+ls
+
+फक्त नावांची यादी पाहायची असेल तर ls पुरेसं आहे. पण system administration मध्ये आपल्याला अधिक माहिती लागते. त्यासाठी काही common options पाहूया.
+
+ls -l
+
+-l म्हणजे long listing format. यात permissions, links ची संख्या, owner, group, size, modification date आणि नाव अशी माहिती दिसते. आज permissions चा सखोल अभ्यास करायचा नाही; Episode 12 मध्ये chmod आणि ownership पाहताना त्यावर detail मध्ये बोलू.
+
+आता hidden files पाहण्यासाठी:
+
+ls -a
+
+Linux मध्ये dot ने सुरू होणारी नावं साधारणपणे hidden म्हणून दाखवली जात नाहीत. उदाहरणार्थ .bashrc किंवा .config. ls -a वापरल्यावर hidden entries सुद्धा दिसतात. आणि दोन्ही हवे असतील तर:
+
+ls -la
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+इथे एक महत्त्वाचा फरक: ls -a मध्ये . आणि .. या special directory entries देखील दिसतात. Dot म्हणजे current directory आणि double dot म्हणजे parent directory. ही दोन चिन्हं पुढे cd मध्ये खूप उपयोगी पडतात.
+
+आता comedy break! तुम्ही ls न वापरता folder मध्ये काय आहे ते अंदाजाने शोधत बसलात, तर ते म्हणजे पुण्यात traffic न पाहता shortcut घेण्यासारखं आहे. कधी destination मिळेल, कधी परत त्याच signal वर याल!
+
+आता directory बदलण्यासाठी cd. cd म्हणजे change directory. ही Bash built-in command आहे आणि current shell चं working directory बदलते.
+
+cd Documents
+
+ही relative path आहे. म्हणजे current directory मध्ये Documents नावाची directory असेल तर तिथे जाल. पण जर ती directory तिथे नसेल तर command error देईल. म्हणून आधी ls वापरून नाव तपासणं उपयोगी ठरतं.
+
+आता absolute path चं example:
+
+cd /etc
+
+Absolute path नेहमी root directory slash पासून सुरू होतो. त्यामुळे तुम्ही सध्या कुठेही असलात तरी /etc हा full path वापरून तिथे जाता येतं. परत home directory मध्ये जाण्यासाठी:
+
+cd
+
+किंवा:
+
+cd ~
+
+Tilde म्हणजे current user ची home directory. एक level वर जायचं असेल तर:
+
+cd ..
+
+आणि मागच्या working directory मध्ये परत जायचं असेल तर:
+
+cd -
+
+cd - वापरल्यावर shell मागची directory निवडतो आणि अनेक Bash environments मध्ये त्या directory चा path output मध्येही दाखवतो. पण current location confirm करण्यासाठी pwd वापरणं ही चांगली सवय आहे.
+
+आता absolute आणि relative path मधला फरक व्यवस्थित समजून घेऊ. समजा तुमची current directory /home/kartik आहे. तुम्ही cd Documents लिहिलं तर shell current directory च्या आत Documents शोधतो. हा relative path. पण cd /var/log लिहिलं तर तो root पासूनचा पूर्ण path आहे. Absolute path हा ठराविक location दाखवतो; relative path हा current directory वर अवलंबून असतो.
+
+आता mkdir. mkdir म्हणजे make directory. नवीन folder तयार करण्यासाठी वापरतो.
+
+mkdir linux-practice
+
+ही command current directory मध्ये linux-practice नावाची directory तयार करते. नावात space असेल तर quotes वापरा:
+
+mkdir "Linux Practice"
+
+किंवा space escape करून लिहू शकता, पण beginners साठी quotes अधिक सोपे आहेत. Linux filenames case-sensitive असू शकतात. Linux-Practice आणि linux-practice ही दोन वेगळी नावं असू शकतात.
+
+कधी nested directories एकाच वेळी तयार करायच्या असतात. त्यासाठी -p option वापरू शकतो:
+
+mkdir -p linux-practice/episode07/demo
+
+-p मुळे parent directories नसतील तर त्या तयार होतात. Directory आधीपासून असेल तरी -p वापरल्यावर सामान्यतः error न देता पुढे जाता येतं. पण याचा अर्थ existing directory मधील data delete किंवा overwrite होतो असा नाही.
+
+चला, आता practical lab एकत्र करूया. Episode 05 मध्ये install केलेला RHEL 9.8 VM start करा आणि normal user ने login करा. सुरुवातीला current location तपासा:
+
+pwd
+
+आपण home directory मध्ये आहोत का ते output वरून verify करा. त्यानंतर practice folder तयार करा:
+
+mkdir -p ~/linux-practice/episode07
+
+इथे tilde तुमच्या home directory ला दर्शवतो. Slash नंतर linux-practice आणि episode07 या nested directories तयार होतील. आता त्या folder मध्ये जा:
+
+cd ~/linux-practice/episode07
+
+पुन्हा pwd चालवा. आता output चा शेवट /linux-practice/episode07 असा असायला हवा; सुरुवातीचा home path तुमच्या username नुसार बदलू शकतो.
+
+आता ls चालवा. नवीन folder रिकामा असल्यामुळे output रिकामा असू शकतो. घाबरू नका. रिकामी directory म्हणजे command fail झाली असं नाही. ती यशस्वीपणे तयार झाली असू शकते.
+
+आता touch command शिकूया. touch चा उपयोग file नसल्यास रिकामी file तयार करण्यासाठी होतो. पण हीच command existing file चा access आणि modification timestamp update देखील करू शकते. म्हणून touch म्हणजे फक्त file create करणे एवढाच अर्थ नाही.
+
+touch notes.txt
+
+आता ls -l वापरून notes.txt दिसते का ते तपासा. नवीन file ची size शून्य bytes असू शकते, कारण आपण त्यात content लिहिलेला नाही. तुमच्या filesystem आणि timing नुसार listing मधली तारीख वेगळी दिसू शकते.
+
+एकाच command मध्ये अनेक files तयार करू शकता:
+
+touch day1.txt day2.txt commands.txt
+
+आणि verify करा:
+
+ls -l
+
+इथे एक महत्त्वाची काळजी: आधीपासून अस्तित्वात असलेल्या file वर touch चालवल्यास तिचा timestamp बदलू शकतो. तो file चा content पुसत नाही, पण monitoring किंवा backup workflow मध्ये timestamp महत्त्वाचा असू शकतो. म्हणून production server वर कोणतीही command चालवण्याआधी तिचा परिणाम समजून घ्या.
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+आता आपल्या practice directory मध्ये episode07 नावाचा folder असेल. त्याच्या आत notes.txt, day1.txt, day2.txt आणि commands.txt या चार files असतील. ही अपेक्षित structure आहे; तुमच्या VM मध्ये स्वतः ls वापरून verify करा.
+
+एक छोटा comedy moment! mkdir ने folder तयार केला, touch ने file तयार केली… पण file मध्ये notes लिहिल्या नाहीत. म्हणजे वही विकत घेतली, पण अभ्यास अजून सुरूच नाही! पुढच्या episode मध्ये files view आणि edit करायला शिकू.
+
+आता एक महत्त्वाचा भाग: common mistakes. पहिली mistake म्हणजे चुकीचा path. mkdir Documents/linux लिहिताना Documents current directory मध्ये नसेल तर command fail होऊ शकते. आधी pwd आणि ls वापरा किंवा पूर्ण absolute path द्या. दुसरी mistake म्हणजे filename मधला case. Linux मध्ये Notes.txt आणि notes.txt वेगळे असू शकतात. तिसरी mistake म्हणजे spaces. cd Linux Practice लिहिलं तर shell दोन arguments समजू शकतो. म्हणून cd "Linux Practice" वापरा. चौथी mistake म्हणजे touch ने existing file चा timestamp बदलतो हे विसरणं.
+
+आता AI ke saath. समजा तुम्हाला command आठवत नाही. AI ला असा prompt द्या: “I am using Red Hat Enterprise Linux 9.8. Explain the difference between absolute and relative paths, and give me safe examples using pwd, cd, ls, mkdir and touch. Do not include deletion commands.” AI कडून उत्तर आलं तर ते थेट copy-paste करू नका. प्रत्येक option official manual मधून verify करा. आपल्या lab मध्ये man pwd, man ls, man mkdir आणि man touch वापरून documentation वाचू शकता. cd ही Bash built-in असल्यामुळे help cd किंवा Bash manual पाहा.
+
+आता समजा mkdir वापरताना error आला: “File exists”. AI ला मदत मागताना exact command, exact error, आणि “RHEL 9.8, Bash” हा context द्या. उदाहरणार्थ: “I ran mkdir linux-practice and received ‘File exists’. Explain why this happens and show how to inspect the existing directory without deleting anything.” हे illustrative prompt आहे; आपण कोणताही actual AI response तयार झाल्याचा दावा करत नाही. AI चं उत्तर तपासा, कारण AI चुकीचा command देऊ शकतो.
+
+सुरक्षा नियम लक्षात ठेवा: AI ने दिलेली command समजून न घेता root म्हणून किंवा production server वर कधीही चालवू नका. आधी command वाचा, परिणाम समजून घ्या आणि test VM मध्ये तपासा. आजच्या पाच commands साठी root access लागत नाही. शक्यतो normal user वापरा.
+
+आता Linux career angle. Linux command line चं हे foundation Linux Support Engineer, Junior Linux System Administrator, Cloud Support आणि DevOps trainee अशा entry-level roles मध्ये उपयोगी पडतं. Interview मध्ये प्रश्न येऊ शकतो: pwd आणि ls मध्ये काय फरक? Absolute आणि relative path म्हणजे काय? mkdir -p कशासाठी? touch existing file वर काय करतो? उत्तर फक्त पाठ करू नका; RHEL VM मध्ये command run करून समजून घ्या.
+
+आता Stage 1 चा आजचा game-level challenge. AI न वापरता आधी स्वतः हे काम करा: home directory मध्ये linux-level1 नावाचा folder तयार करा. त्याच्या आत commands नावाचा subfolder तयार करा. commands मध्ये pwd-demo.txt, ls-demo.txt आणि cd-demo.txt या तीन रिकाम्या files तयार करा. नंतर pwd आणि ls -la वापरून तुमची location आणि files verify करा. Hint: mkdir -p आणि touch एकाच command line मध्ये वापरता येतात, पण आधी स्वतः प्रयत्न करा. तुमच्या commands comments मध्ये लिहा. मग AI ला हाच task द्या आणि त्याच्या उत्तराशी तुलना करा. कोणती पद्धत जास्त स्पष्ट होती ते सांगा.
+
+आजचा safety reminder: हा सराव फक्त तुमच्या स्वतःच्या RHEL 9.8 test VM मध्ये करा. अनोळखी paths वर mkdir किंवा touch चालवू नका आणि कोणतीही destructive command जोडू नका. Output तुमच्या username आणि VM नुसार बदलू शकतो.
+
+आज आपण pwd, ls, cd, mkdir आणि touch या पाच essential Linux commands शिकलो. पुढच्या Episode 08 मध्ये Linux File System Hierarchy पाहणार आहोत — /, /etc, /var, /home आणि /usr या directories कशासाठी वापरतात ते समजून घेऊ.
+
+मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.
