@@ -1,0 +1,23 @@
+INSTAGRAM REELS METADATA — EPISODE 08
+
+CAPTION
+Linux मध्ये `/` आणि `/root` एकच नाहीत! 🐧
+
+Linux File System Hierarchy मधले हे paths लक्षात ठेवा:
+
+📁 /etc — Configuration
+📁 /var — Logs आणि variable data
+📁 /home — User home directories
+📁 /usr — Commands, libraries आणि shared resources
+
+आणि `/proc` व `/sys` सारख्या virtual filesystems सुद्धा आहेत.
+
+तुमचा challenge: `/etc/hostname`, `/var/log` आणि `/proc/cpuinfo` यांचा उपयोग comments मध्ये सांगा.
+
+पूर्ण explanation आणि RHEL 9.8 practical demo साठी YouTube वरील Episode 08 पाहा. अशाच Marathi tech content साठी @techtalk.marathi follow करा!
+
+HASHTAGS
+#Linux #LinuxMarathi #LinuxFileSystem #LinuxDirectoryStructure #RHEL98 #LinuxForBeginners #LinuxAdministration #DevOpsMarathi #TechTalkMarathi #LinuxLearning
+
+PUBLISHING NOTE
+Use the exact same finished vertical Short on YouTube Shorts and Instagram Reels. Do not create a separate Instagram narration or edit.
