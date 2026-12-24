@@ -1,0 +1,57 @@
+INSTAGRAM EXTRAS — EPISODE 07
+
+1) 30-SECOND “AAJ KA COMMAND” SCRIPT
+आजचा command आहे pwd. Linux terminal मध्ये pwd run करा. ही command तुमची current working directory म्हणजे तुम्ही filesystem मध्ये सध्या कुठे आहात ते full path मध्ये दाखवते. तुम्ही home directory मध्ये असाल तर तुमच्या username नुसार /home/username असा path दिसू शकतो. Exact output प्रत्येक user आणि session नुसार बदलतो. पुढची command कुठे चालवायची हे समजण्यासाठी pwd खूप उपयोगी आहे. अशाच Linux commands साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL COPY
+
+Slide 1 — 5 ESSENTIAL LINUX COMMANDS
+pwd | ls | cd | mkdir | touch
+RHEL 9.8 • Linux From Zero to Pro • Episode 07
+
+Slide 2 — pwd
+`pwd`
+Current working directory चा full path दाखवते.
+Use it before starting work when location is unclear.
+
+Slide 3 — ls
+`ls` — directory entries list
+`ls -l` — long listing details
+`ls -a` — hidden dotfiles सहित entries
+`ls -la` — long + all entries
+
+Slide 4 — cd
+`cd Documents` — relative path
+`cd /etc` — absolute path
+`cd ..` — parent directory
+`cd ~` — current user's home
+`cd -` — previous directory
+
+Slide 5 — mkdir
+`mkdir projects` — create one directory
+`mkdir -p lab/episode07/demo` — create missing parent directories
+Use quotes for spaces: `mkdir "Linux Practice"`
+
+Slide 6 — touch
+`touch notes.txt` — create an empty file if it does not exist
+`touch day1.txt day2.txt` — create multiple files
+Important: on an existing file, touch updates timestamps; it does not clear content.
+
+Slide 7 — SAFE PRACTICE
+`mkdir -p ~/linux-practice/episode07`
+`cd ~/linux-practice/episode07`
+`touch notes.txt`
+`pwd`
+`ls -la`
+Use your own RHEL 9.8 test VM and a normal user. Output varies by machine.
+
+Slide 8 — REMEMBER
+pwd = Where am I?
+ls = What is here?
+cd = Go somewhere else.
+mkdir = Create a directory.
+touch = Create an empty file / update timestamps.
+Next: Episode 08 — Linux File System Hierarchy.
+
+3) COMMENT-TO-DM RESOURCE
+The Episode_07_Notes.txt command reference is included with this package and can be shared manually. No automatic DM delivery is claimed. Do not activate a keyword automation unless the creator sets up and verifies that workflow. Primary CTA remains the full YouTube Episode 07.
