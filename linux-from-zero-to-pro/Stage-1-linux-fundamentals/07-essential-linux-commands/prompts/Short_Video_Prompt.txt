@@ -1,0 +1,96 @@
+PROJECT: LINUX FROM ZERO TO PRO — EPISODE 07
+TOPIC: Essential Linux Commands — pwd, ls, cd, mkdir, touch
+BRAND: @techtalk.marathi
+OUTPUT: One vertical 9:16 Short, 1080x1920, 30 fps, high-quality H.264 MP4.
+DURATION: 60–80 seconds inclusive. Target approximately 70–75 seconds. Match the supplied narration naturally; do not speed-read or add filler.
+NARRATION SOURCE: Use scripts/Short_Script.txt unchanged. Do not rewrite, reorder or generate replacement narration.
+PUBLISHING: This ONE finished vertical Short is used unchanged for both YouTube Shorts and Instagram Reels. Do not create a second script, separate edit, platform-specific version or watermark.
+
+CORE LESSON
+Five commands:
+- pwd — print current working directory.
+- ls — list directory entries; ls -a includes hidden entries.
+- cd — change directory; cd .. parent; cd ~ home.
+- mkdir — create directory; mkdir -p creates missing parent directories.
+- touch — create an empty file if absent; update timestamps if it exists.
+
+TECHNICAL ACCURACY
+Use authentic RHEL 9.8 terminal capture if available. Otherwise use illustrative terminal visuals labelled as examples; never invent host-specific output. Keep command spelling exact. Do not show touch as truncating an existing file. Do not show destructive commands, sudo, or root access. The Pune office analogy may be a quick visual only if it fits the narration. No fake AI answer; AI mention is only the safety reminder in the script.
+
+TUX MASCOT
+Use the same small classic Tux penguin (black-and-white body, yellow beak and feet), same design and screen position as other episodes. Tux appears at opening, one comedy beat, safety reminder and closing; expressions/actions: curious at hook, pleased at successful directory creation, serious caution gesture for safety, thumbs-up at end. No separate Tux voice. Never cover terminal commands.
+
+SCENE PLAN — 60–80 SECONDS
+0–4s: Hook. Rapid clean montage of a terminal path, listing, directory navigation, new folder and blank file. Text: “5 COMMANDS EVERY LINUX BEGINNER NEEDS”. Tux looks curious.
+4–8s: Tux appears. Keep the supplied narration timing. Show a compact “pwd / ls / cd / mkdir / touch” command strip.
+8–18s: pwd and ls. Show current path then directory listing; briefly reveal hidden dotfiles with ls -a. Use generic illustrative content only if not using real capture.
+18–31s: cd. Animate a simple directory tree and movement to parent/home. Exact labels: cd .., cd ~. Use a clean path transition, not a sci-fi effect.
+31–44s: mkdir and touch. Show mkdir -p ~/linux-practice/episode07 and touch notes.txt as readable terminal actions. Tux gives a small thumbs-up.
+44–55s: Explain touch timestamp caveat with a subtle clock icon. Show one short RHEL 9.8 test-VM safety reminder; no root prompt.
+55–end: One-line challenge “linux-practice + notes.txt” then natural CTA to watch full Episode 07 on YouTube and follow @techtalk.marathi. Tux thumbs-up.
+
+VISUAL STYLE
+Premium, minimal, realistic terminal close-ups, charcoal/graphite base, white type, restrained RHEL-red and warm amber accents. Purposeful cuts and clean transitions. Keep text and terminal within vertical safe areas, away from top 14% and bottom 20%. No random neon, floating holograms, fake UI, generic cyberpunk or overcrowding. No subtitles, captions or burned-in narration transcript.
+
+AUDIO
+Use supplied Marathi narration unchanged and dominant. Subtle background music ducked under speech. Soft keyboard sound only during visible typing, one quiet UI click when terminal opens, restrained whoosh on the directory-tree transition. Never place SFX over spoken commands or important words. No clipping or abrupt cuts. No separate Tux voice.
+
+QUALITY CHECK
+- Runtime 60–80 seconds inclusive.
+- Spoken narration matches the supplied Short_Script.txt exactly.
+- Five commands are shown accurately and legibly.
+- touch timestamp caveat is not omitted or misrepresented.
+- No invented live output, AI response, viewer comment or rendered asset claim.
+- One central lesson and one concise challenge.
+- CTA points to the matching full YouTube Episode 07.
+- Same finished Short is suitable for YouTube Shorts and Instagram Reels.
+- Tux is consistent and unobtrusive.
+- No subtitles/captions.
+- Inspect final render with ffprobe and report actual duration, resolution, frame rate, bitrate and file size. Do not claim completion before rendering and verification.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+- Show one on-screen card right after the hook, at approximately 5–8 seconds, for 3–4 seconds. Place it over the first command-explanation shot without changing narration, audio or scene timing.
+- Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable text. Add one soft UI sound effect on appearance using the audio-effects-for-video skill.
+- The card is on-screen text only; it adds no narration. There is no end card and no lower-third in a Short.
+- No subtitles or captions are added. The Notes CTA does not promise a PDF or automatic DM delivery.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any skill relevant to video, animation, design, audio or rendering.
+- Use relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in this episode's video/ folder as Essential-Linux-Commands_Short_Video.mp4.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
