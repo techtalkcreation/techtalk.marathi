@@ -7,6 +7,8 @@ OUTPUT: One landscape 16:9 YouTube video, 1920x1080 preferred, 25 or 30 fps, hig
 OUTPUT FILE: Essential-Linux-Commands_Long_Form_Video.mp4
 ESTIMATED DURATION: Approximately 13–15 minutes. Follow the supplied narration exactly; do not stretch or cut meaningful teaching to hit a runtime.
 NARRATION SOURCE: Use scripts/Long_Form_Script.txt unchanged. Do not rewrite, reorder, shorten or generate replacement narration.
+NARRATION AUDIO: audio/Long_Form_Audio.mp3 (the supplied Marathi narration, about 13:46). Use this file as the narration track, unchanged.
+THUMBNAIL: thumbnails/thumbnail-youtube-essential-linux-commands-2026-12-24.png (1920x1080 YouTube cover). It is not part of the video.
 
 PREVIOUS / CURRENT / NEXT
 - Previous: Episode 06 — Linux Terminal and Shell Explained.
@@ -129,9 +131,9 @@ SAFETY AND TECHNICAL REVIEW
 - No actual command execution, external AI response, audio effect or final render may be claimed unless completed and checked.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Long: show one on-screen card for about 5 seconds at approximately 03:30 (about 25–30% of the planned runtime), immediately after the opening explanation at the natural scene break in “ls and hidden files”. Keep narration and scene timing unchanged.
+- Long: show one on-screen card for about 5 seconds at approximately 03:25 (the spoken Notes line sits at about 25% of the 13:46 runtime), immediately after the opening explanation at the natural scene break in “ls and hidden files”. Keep narration and scene timing unchanged.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- Repeat the same line as a smaller lower-third for about 4 seconds at approximately 08:15 (about 60–65% of the planned runtime), during the “RHEL 9.8 practical lab → touch” transition.
+- Repeat the same line as a smaller lower-third for about 4 seconds at approximately 08:50 (the spoken Notes line sits at about 64% of the 13:46 runtime, inside the touch section).
 - Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable size. Add one soft UI sound effect on each appearance using the audio-effects-for-video skill. On-screen text only; no narration and no timing changes.
 - No subtitles or captions. The Notes CTA is backed by metadata/Episode_07_Notes.txt and does not imply automatic PDF delivery or DM automation.
 

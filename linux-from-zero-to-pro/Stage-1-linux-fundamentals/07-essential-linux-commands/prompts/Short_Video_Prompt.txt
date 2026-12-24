@@ -3,8 +3,10 @@ TOPIC: Essential Linux Commands — pwd, ls, cd, mkdir, touch
 BRAND: @techtalk.marathi
 OUTPUT: One vertical 9:16 Short, 1080x1920, 30 fps, high-quality H.264 MP4.
 OUTPUT FILE: Essential-Linux-Commands_Short_Video.mp4
-DURATION: 60–80 seconds inclusive. Target approximately 70–75 seconds. Match the supplied narration naturally; do not speed-read or add filler.
+DURATION: 60–80 seconds inclusive. Target approximately 63–65 seconds, matching the supplied narration (1:03). Match the supplied narration naturally; do not speed-read or add filler.
 NARRATION SOURCE: Use scripts/Short_Script.txt unchanged. Do not rewrite, reorder or generate replacement narration.
+NARRATION AUDIO: audio/Short_Audio.mp3 (the supplied Marathi narration, 1:03). Use this file as the narration track, unchanged.
+THUMBNAIL: thumbnails/thumbnail-instagram-essential-linux-commands-2026-12-24.png (1080x1920 Instagram cover). It is not part of the video.
 PUBLISHING: This ONE finished vertical Short is used unchanged for both YouTube Shorts and Instagram Reels. Do not create a second script, separate edit, platform-specific version or watermark.
 
 CORE LESSON
@@ -23,7 +25,7 @@ Use the same small classic Tux penguin (black-and-white body, yellow beak and fe
 
 SCENE PLAN — 60–80 SECONDS
 0–4s: Hook. Rapid clean montage of a terminal path, listing, directory navigation, new folder and blank file. Text: “5 COMMANDS EVERY LINUX BEGINNER NEEDS”. Tux looks curious.
-4–8s: Tux appears. Keep supplied narration timing. Show a compact “pwd / ls / cd / mkdir / touch” command strip and the Notes card described below.
+4–8s: Tux appears. Keep supplied narration timing. Show a compact “pwd / ls / cd / mkdir / touch” command strip and the Notes card at about 8 seconds (see below).
 8–18s: pwd and ls. Show current path then directory listing; briefly reveal hidden dotfiles with ls -a. Use generic illustrative content only if not using real capture.
 18–31s: cd. Animate a simple directory tree and movement to parent/home. Exact labels: cd .., cd ~. Use a clean path transition, not a sci-fi effect.
 31–44s: mkdir and touch. Show mkdir -p ~/linux-practice/episode07 and touch notes.txt as readable terminal actions. Tux gives a small thumbs-up.
@@ -50,7 +52,7 @@ QUALITY CHECK
 - Inspect final render with ffprobe and report actual duration, resolution, frame rate, bitrate and file size. Do not claim completion before rendering and verification.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Show one on-screen card right after the hook, at approximately 5–8 seconds, for 3–4 seconds. Place it over the first command-explanation shot without changing narration, audio or scene timing.
+- Show one on-screen card right after the hook, at approximately 8 seconds, for 4 seconds (the spoken Notes line runs from about 8 to 12.5 seconds). Place it over the first command-explanation shot without changing narration, audio or scene timing.
 - Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Use a clean charcoal panel with restrained amber accent, correct Devanagari font and phone-readable text. Add one soft UI sound effect on appearance using the audio-effects-for-video skill.
 - The card is on-screen text only; it adds no narration. There is no end card and no lower-third in a Short.
