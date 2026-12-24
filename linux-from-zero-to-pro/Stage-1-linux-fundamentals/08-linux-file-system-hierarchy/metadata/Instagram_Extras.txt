@@ -1,0 +1,46 @@
+INSTAGRAM EXTRAS — EPISODE 08
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT (SPOKEN MARATHI ONLY)
+आजचा Linux command आहे `ls -ld`. फक्त `ls` वापरलं तर directory मधल्या entries दिसतात. पण directory स्वतःची माहिती पाहायची असेल, तर `ls -ld /etc` चालवा. `-l` long listing दाखवतं आणि `-d` directory च्या आत न जाता directory entry बद्दल माहिती दाखवतं. `/var`, `/home` किंवा `/usr` साठीही हेच वापरू शकता. हा command read-only आहे. तुमच्या RHEL 9.8 test VM मध्ये try करा आणि output समजून घ्या. अशाच Linux tips साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL COPY (SLIDE BY SLIDE)
+
+Slide 1 — LINUX FILE SYSTEM HIERARCHY
+Linux मध्ये files कुठे असतात? `/`, `/etc`, `/var`, `/home`, `/usr` लक्षात ठेवा.
+
+Slide 2 — ROOT IS NOT ROOT HOME
+`/` = संपूर्ण filesystem tree ची सुरुवात.
+`/root` = root administrator account ची home directory.
+
+Slide 3 — CONFIGURATION + VARIABLE DATA
+`/etc` = system configuration.
+`/var` = logs, cache, application state आणि spool data.
+
+Slide 4 — USER + SOFTWARE
+`/home` = normal users' home directories.
+`/usr/bin` = most user commands.
+`/usr/sbin` = system administration binaries.
+`/usr/lib` = libraries and program support files.
+
+Slide 5 — SPECIAL DIRECTORIES
+`/boot` = boot files.
+`/dev` = device files.
+`/proc` = process/kernel virtual information.
+`/sys` = kernel/device interfaces.
+`/run` = runtime data.
+`/tmp` = temporary files.
+
+Slide 6 — SAFE INSPECTION
+`ls -la /`
+`ls -ld /etc /var /home /usr`
+`ls -ld /var/log /usr/bin`
+Output system नुसार बदलतो. Read-only inspection करा.
+
+Slide 7 — YOUR CHALLENGE
+Explain `/etc/hostname`, `/var/log` आणि `/proc/cpuinfo`.
+पहिले स्वतः उत्तर द्या, मग AI सोबत compare करा आणि verify करा.
+Full Episode 08 on YouTube — @techtalk.marathi
+
+3) COMMENT-TO-DM RESOURCE
+Keyword: FILESYSTEM
+Resource: `Episode_08_Notes.txt` is included with this package and can be shared manually. Do not claim automatic DM delivery or activate any automation unless the creator separately configures and verifies it. Primary CTA remains the full YouTube Episode 08.
