@@ -55,10 +55,10 @@ AI section must state that AI can be wrong. Never run AI-generated commands dire
 No fabricated comments, interview results, user testimonials, placement claims, AI output or terminal execution.
 
 AUDIO
-Marathi narration is primary. Add subtle cinematic background music, low-level UI clicks for visible UI actions, typing only when keystrokes are shown, restrained whooshes for roadmap transitions. Narration always dominates. No SFX directions inside narration. Do not claim any named SFX library was used unless its files were verified.
+NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill. Sound effects: low-level UI clicks for visible UI actions, typing only when keystrokes are shown, restrained whooshes for roadmap transitions. Narration always dominates; sound effects stay subtle and never cover it. No SFX directions inside narration. Do not claim any named SFX library was used unless its files were verified.
 
 EDITING BLUEPRINT
-For each scene record: time range, exact narration phrase, visual action, camera/motion, transition, on-screen text, SFX filename or none, SFX timing/level, music treatment and reason. Synchronize visuals to the actual audio. Use screen captures only from a real RHEL 9.8 lab; never fake terminal output as real.
+For each scene record: time range, exact narration phrase, visual action, camera/motion, transition, on-screen text, SFX filename or none, SFX timing/level and reason (no background music). Synchronize visuals to the actual audio. Use screen captures only from a real RHEL 9.8 lab; never fake terminal output as real.
 
 THUMBNAIL
 Include a 16:9 thumbnail brief: clean charcoal/amber editorial layout, laptop terminal + Tux + five ascending stage blocks, short title “LINUX FROM ZERO TO PRO” and “EPISODE 00”. Keep text readable and correct.
@@ -96,7 +96,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

@@ -106,7 +106,7 @@ VISUAL LANGUAGE
 
 AUDIO / EDITING
 - Use the supplied Marathi narration unchanged and dominant.
-- Add subtle cinematic documentary music, ducked under speech.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill.
 - Sync UI clicks to actual visible clicks, keyboard sounds to visible typing, and restrained whooshes to diagram/scene transitions. No SFX on technical terms or important spoken words.
 - Do not create a separate Tux voice. Tux's lines are part of the supplied narration.
 - No subtitles, no captions, no burned-in transcript.
@@ -161,7 +161,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

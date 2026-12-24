@@ -87,7 +87,7 @@ Show the five safe commands from the narration. Split screen “पहिले 
 
 AUDIO AND EDITING
 - Use supplied Marathi narration unchanged and as the dominant audio layer.
-- Cinematic background music should be subtle and ducked below narration.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill.
 - Use soft keyboard sounds only when keys are visibly pressed; subtle UI click only when terminal opens; restrained whoosh for architecture diagram transition; small data-flow sound only where the diagram visibly moves.
 - No SFX over technical terms or important spoken words. No sound effect for jokes.
 - No clipping, abrupt cuts, pops or over-compression. Preserve narration intelligibility on phone speakers.
@@ -140,7 +140,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

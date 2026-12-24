@@ -51,7 +51,7 @@ EDITING / MOTION
 Purposeful cuts, elegant parallax, macro hardware details, clear animated comparison matrix, subtle transitions. No random code rain, excessive neon or unreadable UI. Do not reproduce proprietary desktop screenshots. All on-screen text concise and accurate. No subtitles/captions; diagram labels and graphic callouts are allowed.
 
 AUDIO
-Narration dominant. Original subtle electronic ambience, no copyrighted songs. Restrained UI, keyboard and transition SFX; no sound effects over key technical terms. Duck music under narration; no clipping.
+NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill. Narration dominant. Restrained UI, keyboard and transition SFX; no sound effects over key technical terms. Sound effects stay under the narration; no clipping.
 
 TECHNICAL ACCURACY / SAFETY
 - Compare complete operating system experiences, not just kernels.
@@ -99,7 +99,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

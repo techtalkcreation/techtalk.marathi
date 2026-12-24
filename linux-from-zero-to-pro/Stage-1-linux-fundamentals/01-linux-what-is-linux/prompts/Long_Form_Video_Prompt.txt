@@ -58,9 +58,9 @@ EDITING / MOTION
 
 AUDIO
 - Narration is always dominant and intelligible on phone speakers.
-- Subtle original ambient electronic bed; no copyrighted songs.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill.
 - Restrained SFX: terminal key taps, soft UI confirmations, server ambience, transitions. Do not add sound effects over important spoken technical terms.
-- Duck music under narration; avoid abrupt cuts and clipping.
+- No music to duck: keep sound effects under the narration; avoid abrupt cuts and clipping.
 
 TECHNICAL ACCURACY / SAFETY
 - Linux strictly refers to the kernel; colloquially it often refers to a complete Linux-based OS/distribution. Explain both usages.
@@ -105,7 +105,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

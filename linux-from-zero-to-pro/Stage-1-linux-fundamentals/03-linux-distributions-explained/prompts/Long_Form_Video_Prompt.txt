@@ -68,9 +68,9 @@ EDITING AND GRAPHICS
 
 AUDIO AND MIX
 - Use the supplied Marathi narration unchanged and keep it dominant.
-- Music and SFX must be ducked under speech. No sound effect over a package name, command, technical distinction or important safety line.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill. Sound effects must stay under speech. No sound effect over a package name, command, technical distinction or important safety line.
 - Use restrained whoosh for distro cards, subtle UI clicks for package-family labels, soft typing only if keystrokes are visibly animated, and a gentle low reveal for RHEL 9.8. No random SFX.
-- No copyrighted music. No clipping, abrupt cuts or audible pops.
+- No music bed. No clipping, abrupt cuts or audible pops.
 
 TECHNICAL ACCURACY / SAFETY CHECK
 - A distribution combines the Linux kernel with user-space software, package management, configuration and release/support practices.
@@ -117,7 +117,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

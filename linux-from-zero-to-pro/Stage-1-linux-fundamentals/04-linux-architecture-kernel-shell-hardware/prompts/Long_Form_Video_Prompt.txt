@@ -48,7 +48,7 @@ ON-SCREEN TEXT AND CAPTIONS
 No subtitles, no captions, no burned-in transcript. Short technical labels and command overlays are allowed. Use correct spelling and exact command syntax. Avoid long paragraphs on screen. Keep all text inside safe margins.
 
 AUDIO AND SOUND DESIGN
-Narration is the dominant and unchanged layer. Use subtle, low-volume documentary music beneath speech. Use restrained original/available UI clicks only on visible terminal interactions, a soft whoosh on architecture-layer transitions and a subtle reveal accent when the Kernel layer appears. Never cover technical words with SFX. Do not assume the Audio effects.zip library exists: search project/skills paths, report exact path if found, inspect and audition assets, and use only verified files. If unavailable, use restrained original alternatives. No SFX filenames or actual audio assets may be claimed unless verified. No separate Tux voice.
+Narration is the dominant and unchanged layer. NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill. Use restrained original/available UI clicks only on visible terminal interactions, a soft whoosh on architecture-layer transitions and a subtle reveal accent when the Kernel layer appears. Never cover technical words with SFX. Do not assume the Audio effects.zip library exists: search project/skills paths, report exact path if found, inspect and audition assets, and use only verified files. If unavailable, use restrained original alternatives. No SFX filenames or actual audio assets may be claimed unless verified. No separate Tux voice.
 
 EDITING / QUALITY
 Use purposeful close-ups, wide server shots, clean diagram animation, smooth match cuts and occasional controlled punch-ins. Keep diagrams technically consistent between scenes. Verify every command spelling. No fabricated output, no unverified benchmark, no fake AI response. Ensure narration and visuals match exactly. Check audio intelligibility on phone speakers, no clipping, abrupt cuts or pops. No subtitles or captions.
@@ -86,7 +86,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

@@ -116,7 +116,7 @@ ON-SCREEN TEXT AND GRAPHICS
 
 AUDIO AND SOUND DESIGN
 - Supplied Marathi narration unchanged and dominant.
-- Subtle cinematic background music ducked below speech.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill.
 - Keyboard typing only when keystrokes are visible; one soft UI click on terminal open; subtle whoosh on path-tree transitions; light confirmation click when a directory node appears.
 - Do not use glitch sounds as decoration. Avoid loud risers and stacked impacts. No effect over technical terms. No separate Tux voice.
 - No subtitles or captions of any kind.
@@ -157,7 +157,7 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- NO background music in the Long video. Only the narration and sound effects are mixed; sound effects stay subtle, sit under the narration and never cover it.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS

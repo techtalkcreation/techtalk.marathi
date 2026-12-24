@@ -580,8 +580,10 @@ audio.
 -   Synchronize scenes, animations, transitions and visual emphasis with
     the actual spoken words.
 -   Match scene duration to the narration.
--   Add cinematic background music and synchronized sound effects
-    without overpowering speech.
+-   Long videos: NO background music. Mix only the supplied narration and
+    the sound effects from the audio-effects-for-video skill.
+-   Short videos: a subtle music bed is allowed, with synchronized sound
+    effects, without overpowering speech.
 -   Use audio-driven transitions where appropriate.
 -   Keep voice intelligible on phone speakers.
 -   Avoid clipping, distortion, abrupt cuts and excessive loudness.
@@ -758,7 +760,7 @@ Before rendering, create an editing blueprint with: - Scene/time
 range. - Narration phrase or beat. - Visual action. - Camera or motion
 treatment. - Transition/editing technique. - On-screen text or
 graphic. - Selected SFX filename, or “none”. - SFX in/out timing and
-relative level. - Music or ambience treatment. - Reason the technique
+relative level. - Music or ambience treatment (Long videos: none, no background music). - Reason the technique
 fits the scene.
 
 Implement the blueprint in the actual timeline or code. Use the
@@ -834,7 +836,7 @@ Provide the following deliverables in this order.
     -   Include technical explanation, examples, architecture and demos.
     -   Include 3D, VFX, motion graphics, diagrams and screen
         recordings.
-    -   Include narration synchronization and audio design.
+    -   Include narration synchronization and audio design (Long: narration and sound effects only, NO background music).
     -   Include the long-form rendering requirements and quality checks.
     -   Include the 16:9 thumbnail brief.
     -   Include the MID-VIDEO CALL TO ACTION (MANDATORY) paragraph from 18.8, with the card timing taken from this episode's own scene plan (Long: about 25 to 30 percent, repeated at about 60 to 65 percent; Short: right after the hook), immediately before the final block.
@@ -1317,6 +1319,7 @@ without requiring the creator to reconstruct missing instructions.
 - Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must end with the block below, copied word for word, so Claude follows the same rules every time.
 - Name the finished files <Topic-Name>_Long_Form_Video.mp4 and <Topic-Name>_Short_Video.mp4 (for example Linux-vs-Windows-vs-macOS_Long_Form_Video.mp4). Keep Long or Short in the name so the progress tracker counts them correctly.
 - Existing episode videos were renamed to the topic-based names above on 2026-12-19, at the creator's request.
+- NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill. Short videos keep their own music rules.
 
 MID-VIDEO CALL TO ACTION (MANDATORY, placed before the block below)
 - Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must include a paragraph headed "MID-VIDEO CALL TO ACTION (MANDATORY)" immediately before the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block. The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
@@ -1346,7 +1349,8 @@ B. AUDIO EFFECTS
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Music and sound effects are ducked under the narration.
+- Long video: NO background music. Only the narration and sound effects are mixed; sound effects stay subtle, under the narration and never cover it.
+- Short video: music and sound effects are ducked under the narration.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
 D. NO SUBTITLES OR CAPTIONS
