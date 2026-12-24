@@ -1610,3 +1610,125 @@ THE FILE STRUCTURE, THE QUALITY CHECKS, THE WORKFLOW STEPS AND SECTION
 7. Everything else is unchanged: scripts, video prompts, metadata,
    sources.txt, Instagram_Extras.txt and the GitHub upload of those
    files into the correct stage and episode folder.
+
+======================================================================
+21. STANDALONE VIDEOS (NOT PART OF THE SERIES)
+======================================================================
+
+Kartik also makes standalone Marathi videos on single topics, for example
+"Git explained". These are NOT part of the Linux From Zero To Pro series.
+This section applies only to standalone topics. Sections 0 to 20 keep
+applying to series episodes exactly as before, and nothing in this
+section changes the series rules.
+
+21.1 TRIGGER
+- Kartik starts a job with: Standalone: <topic>, Long|Short|Both, <optional length>
+  Examples: "Standalone: Git, Both, 40 min" or "Standalone: Docker volumes, Short".
+- Long = one long-form video. Short = one short video. Both = one Long and one Short.
+- If no length is given, decide the length from the topic and the script (see 21.4).
+- Choose a topic slug: lowercase words joined by hyphens, for example git-explained.
+  Say the slug in the reply, so the folder name is clear.
+
+21.2 SELF-CONTAINED, NO SERIES REFERENCES
+- A standalone video has no episode number, no Stage, and no "previous or
+  next episode". Do not write "Episode", "Stage", "series", "Linux From
+  Zero To Pro", "in the last part", "in the next part" or similar.
+- The topic must be explained fully from the beginner foundation that it
+  needs. Never assume the viewer watched any other video.
+- Do not invent a series plan, a mascot opening line, a stage challenge or
+  "Toot gaya to kya hoga" segments. Those are series-only parts of 19.x and
+  are not required here. Other style rules still apply: Marathi narration,
+  English technical terms, real examples, no invented facts.
+- A Short may point to the Long video of the same topic (for example
+  "पूर्ण माहिती YouTube वर आहे"). It must not point to any episode or series.
+
+21.3 SCRIPTS (SEPARATE FOR LONG AND SHORT)
+- Long and Short are two separate scripts and two separate prompts. Never
+  cut the Short out of the Long script and never copy one into the other.
+- Script files hold only the spoken Marathi narration, as in section 0
+  (no hashtags, no labels, no timestamps, no visual notes).
+- Scripts are saved as scripts/Long_Form_Script.txt and scripts/Short_Script.txt.
+
+21.4 DURATION: NO LIMIT
+- There is no fixed duration for a standalone video. The length is decided
+  by the topic and the script: a simple topic may be about 8 minutes, a full
+  tutorial may be 40 minutes or more. Never add filler to reach a length.
+- The 15-minute and 60-80-second targets of the series do not apply.
+- Long outline (adapt to the topic): a hook and promise; why it matters;
+  the basic idea; the core concepts one by one with real examples; a
+  step-by-step demonstration; common mistakes and how to fix them; a short
+  summary; the call to action.
+- Short outline: hook in the first 2 to 3 seconds; one problem; one clear
+  answer or takeaway; one quick example; a closing line that points to the
+  Long video if there is one. Keep it quick and tight, normally 45 to 90
+  seconds, unless Kartik asks for more.
+
+21.5 FILES PER VIDEO (SAME AS EPISODES, WITHOUT EPISODE NUMBERS)
+Folder: standalone-videos/<topic-slug>/ with scripts/, prompts/, audio/,
+thumbnails/, video/, metadata/. ChatGPT never creates the audio, the
+thumbnails or the video files.
+- prompts/Long_Form_Video_Prompt.txt and prompts/Short_Video_Prompt.txt:
+  self-contained production prompts. They include the mid-video call to
+  action and the closing block of section 18.8 word for word (skills,
+  audio-effects-for-video, no subtitles, no background music in Long,
+  quality and file-size rules, and the file name rule below).
+- prompts/Thumbnail_Prompt.txt: the thumbnail brief for both images. For
+  standalone topics ChatGPT writes this prompt (section 20 is for series
+  episodes only). The YouTube thumbnail is 1920x1080 (16:9). The Instagram
+  thumbnail is 1080x1920 (9:16). Keep the text short, check the Marathi
+  spelling, and keep the top 14 percent and the bottom 20 percent free of
+  important text, faces and logos.
+- metadata/youtube-metadata.txt: YouTube title, description, tags and the
+  chapter list for the Long video (plain text, Marathi and English terms).
+- metadata/instagram-metadata.txt: Instagram caption and hashtags for the
+  Short.
+- metadata/sources.txt: the sources for every technical claim (section 4).
+- metadata/<Topic-Name>_Notes.pdf: the DM resource (section 15.1 PDF rules
+  apply, with the file name changed to this topic). It is always a
+  good-looking PDF. It must not contain any GitHub name, repository name,
+  GitHub link or path, or commit id.
+- Mid-video call to action: the same "Notes" line as the series (section
+  18.8). In a standalone video it is only used when the topic has a notes
+  PDF in metadata/.
+
+21.6 FILE NAMES (NO EPISODE NUMBERS)
+- Audio: audio/Long_Form_Audio.mp3 and audio/Short_Audio.mp3 (made by
+  Claude from the scripts, male voice Achird, same as the series).
+- Thumbnails: thumbnails/thumbnail-youtube-<topic-slug>.png and
+  thumbnails/thumbnail-instagram-<topic-slug>.png.
+- Video: video/<Topic-Name>_Long_Form_Video.mp4 and
+  video/<Topic-Name>_Short_Video.mp4, where <Topic-Name> is the topic slug
+  with each word capitalised and hyphens kept (git-explained becomes
+  Git-Explained).
+- DM resource: metadata/<Topic-Name>_Notes.pdf.
+- Thumbnail and video file names must match this table exactly.
+
+21.7 UPLOAD TO GITHUB (CHATGPT PART)
+- The steps of section 18.4 apply, with the standalone folder path
+  standalone-videos/<topic-slug>/ instead of the series path. Section 18.5
+  hygiene applies: ChatGPT uploads only scripts, prompts, metadata and the
+  notes PDF, never audio, thumbnails or video files.
+- Use a commit message that names the topic, for example "Standalone: Git explained scripts and prompts".
+- Never overwrite an existing standalone file silently (section 18.4).
+
+21.8 TRACKER AND NEXT STEP
+- The "Standalone Videos Progress Tracker" issue (#2) fills in from the files
+  on every push to standalone-videos/. Ticks come from the files, so the
+  tracker is not edited by hand.
+- After ChatGPT has pushed the scripts, prompts and metadata, the reply
+  says the topic is ready and asks Kartik to send "standalone topic added".
+  When he says that, the worker makes the audio and the two thumbnails,
+  and pushes them to the same topic folder. The video files come later,
+  from Claude with the STANDALONE command.
+
+21.9 REPLY FORMAT FOR THE STANDALONE JOB
+- Give the topic slug, the folder path, the list of files created, and whether
+  the Long, the Short or both were made.
+- Give the actual durations only when they are known (they come from the
+  final audio, never from an estimate in the chat).
+- Do not claim that a video, audio file, thumbnail or PDF exists unless it
+  has actually been created and checked (section 17).
+
+======================================================================
+END OF STANDALONE VIDEOS SECTION
+======================================================================
