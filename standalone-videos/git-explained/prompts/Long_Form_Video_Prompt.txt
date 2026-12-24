@@ -1,12 +1,12 @@
 PROJECT: Git Explained — Zero to Hero in One Video
 CREATOR: TechTalk Marathi | Account: @techtalk.marathi
-CONTENT TYPE: Standalone Marathi technology tutorial. This is NOT part of the Linux From Zero to Pro episode series. Do not add episode numbers, stages, previous/next episode references or Linux-series branding.
+CONTENT TYPE: Standalone Marathi technology tutorial. This is a standalone topic, not part of any numbered course. Do not add episode numbers, stage labels, previous/next references or any other series branding.
 
 SOURCE SCRIPT
-Use the complete narration from scripts/Long_Form_Script.txt exactly as supplied. Do not rewrite, shorten, translate or reorder narration. Use one male narrator with the Achird voice. Keep spoken narration in Marathi Devanagari; retain English technical terms, command names and code exactly. Synchronize every visual to the corresponding spoken explanation.
+Use the supplied narration audio audio/Long_Form_Audio.mp3 (male voice gemini:Achird, already generated, 30:20 long) unchanged; it is the dominant layer and must not be re-voiced. The script it was made from is scripts/Long_Form_Script.txt, which must not be rewritten, shortened, translated or reordered. Keep spoken narration in Marathi Devanagari; retain English technical terms, command names and code exactly. Synchronize every visual to the corresponding spoken explanation.
 
 DURATION AND FORMAT
-Target 35–45 minutes, based on the full narration and a natural Marathi speaking pace. Do not pad with filler. 1920x1080, 16:9, 30 FPS, H.264 MP4. Keep the final file at or below 100 MB if possible while preserving clear text, diagrams and legible terminal footage; do not degrade the picture to meet the limit. If the final export exceeds 100 MB, do not upload it to GitHub. Report its exact size and leave it for the creator to place in Google Drive; do not claim Drive upload unless a real Drive upload action succeeds.
+Target 30 min 20 s, matching the narration audio (1820 s). Do not pad with filler. 1920x1080, 16:9, 30 FPS, H.264 MP4. Keep the final file under GitHub's 100 MB limit: target about 90–100 MB and aim at or below 95 MB, while preserving clear text, diagrams and legible terminal footage; do not degrade the picture to meet the limit. If the final MP4 is still over 100 MB after the bitrate is lowered, or Kartik says it is too long, do not push the MP4 to GitHub and do not use Git LFS. Upload it to Google Drive instead, in TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/Video/ with the same file name, keep it private, and push only the small pointer file video/VIDEO_ON_DRIVE_long.txt (or VIDEO_ON_DRIVE_short.txt) to GitHub. Do not stop to ask Kartik. Report the size, the duration and the destination. For this topic, <Topic_Name> is Git_Explained.
 
 VISUAL STYLE
 Premium technical documentary, cinematic but educational. Dark graphite/charcoal environment with restrained cyan/amber accents, realistic terminal footage, crisp UI, 3D data structures, clean motion graphics and precise typography. Avoid generic AI stock montage, random code rain, excessive neon, fake dashboards and unreadable terminal text. Use original visuals. Use real terminal capture for commands and outputs. Never fabricate command output as if it were captured; if an output is illustrative, label it as illustrative. Use large, readable terminal font and crop carefully.
@@ -22,7 +22,7 @@ EDITING AND TEACHING RULES
 - Demonstrate destructive commands only in a disposable test repository, with a visible caution before execution.
 - Make the distinction clear: Git is the version-control tool; GitHub is a hosting/collaboration platform; Pull Request is a platform feature, not a Git command.
 
-SUGGESTED CHAPTER / VISUAL TIMELINE (adjust exact timestamps to final narration without removing topics)
+SUGGESTED CHAPTER / VISUAL TIMELINE (adjust exact timestamps to final narration without removing topics; this was drafted for a 45-minute cut, so scale every time by about 0.67 to fit the real 30:20 narration)
 00:00–01:30 — Hook: broken application, previous working version, team collaboration problem. Rapid visual of code changes and rollback concept.
 01:30–04:00 — What Git is; VCS and distributed VCS; Git vs GitHub vs Pull Request. Clean comparison diagram.
 04:00–06:00 — Working Directory, Staging Area, Repository. Animated three-stage flow; use packing analogy briefly, then clarify the technical boundary.
@@ -31,20 +31,20 @@ SUGGESTED CHAPTER / VISUAL TIMELINE (adjust exact timestamps to final narration 
 14:00–18:00 — git diff, git diff --staged, multiple add patterns, .gitignore, git rm --cached, git restore --staged, git restore. Emphasize secret hygiene.
 18:00–22:00 — Branching: git switch -c, git branch, merge, graph history, safe branch deletion. Visualize parallel work.
 22:00–25:00 — Merge conflict: intentionally create a simple conflict in a disposable repo; show conflict markers, manual resolution, git add, commit, git merge --abort.
-25:00–27:00 — MID-VIDEO CTA card at the natural break nearest 25–30% of runtime.
+about 07:35–09:06 (25–30% of 1820 s = 455–546 s) — MID-VIDEO CTA card at the natural break nearest that window. The repeat lower-third is at about 18:12–19:43 (60–65% = 1092–1183 s).
 27:00–31:00 — Remote workflow: remote add, remote -v, push -u, clone, fetch, pull, pull --ff-only, Pull Request review workflow. Use generic placeholder URL.
 31:00–36:00 — Advanced collaboration: stash, rebase, cherry-pick, reset soft/mixed/hard, revert, amend. Use diagrams to show history movement; warning before reset --hard.
 36:00–40:00 — Tags, reflog, blame, grep, bisect, clean dry-run, hooks, submodules, worktrees and Git LFS. Explain when to use each; do not imply every team needs every feature.
 40:00–42:00 — Git internals: .git, blob/tree/commit/tag objects, HEAD, detached HEAD, content-addressed storage. Use a simple layered diagram.
 42:00–44:00 — Practical team workflow, security checklist, AI-assisted learning prompt and safe verification.
-44:00–45:00 — Stage challenge, safety reminder and concise closing. If narration runtime is shorter, preserve natural pacing and do not stretch with filler.
+44:00–45:00 — Practice challenge, safety reminder and concise closing. If narration runtime is shorter, preserve natural pacing and do not stretch with filler.
 
 IMPORTANT DEMONSTRATION CHECKLIST
 Show these commands accurately and explain their purpose in context:
 `git --version`, `git config --global user.name`, `git config --global user.email`, `git config --show-origin --list`, `git init -b main`, `git status`, `git add`, `git diff`, `git diff --staged`, `git commit`, `git log --oneline`, `git show`, `git rm --cached`, `git restore --staged`, `git restore`, `git switch -c`, `git branch`, `git merge`, `git merge --abort`, `git branch -d`, `git remote add`, `git remote -v`, `git push -u`, `git clone`, `git fetch`, `git pull`, `git pull --ff-only`, `git stash`, `git rebase`, `git cherry-pick`, `git reset --soft`, `git reset --mixed`, `git reset --hard`, `git revert`, `git commit --amend`, `git tag`, `git push origin <tag>`, `git reflog`, `git blame`, `git grep`, `git bisect`, `git clean -n`, `git clean -fd`, `git worktree`, `git submodule`, `git lfs`, and `git bisect reset`.
 
 THUMBNAIL BRIEF
-Long-form 16:9 thumbnail, strong readable headline: “GIT ZERO TO HERO”. Visual: split composition with a developer terminal on one side and a clean branching commit graph on the other; one highlighted recovery path from a broken code state to a stable commit. Premium, sharp, uncluttered, high contrast. Avoid tiny text, fake logos and misspelled Marathi. Keep a clean brand-safe area for TechTalk Marathi.
+Ready file: thumbnails/thumbnail-youtube-git-explained.png (1920x1080). Use it as the cover and do not regenerate it. Long-form 16:9 thumbnail, strong readable headline: “GIT ZERO TO HERO”. Visual: split composition with a developer terminal on one side and a clean branching commit graph on the other; one highlighted recovery path from a broken code state to a stable commit. Premium, sharp, uncluttered, high contrast. Avoid tiny text, fake logos and misspelled Marathi. Keep a clean brand-safe area for TechTalk Marathi.
 
 EXPORT AND QA
 Verify the complete rendered video from beginning to end. Confirm narration synchronization, technical command spelling, terminal readability, correct diagrams, no subtitles/captions, no background music, safe handling of destructive commands, and final 1920x1080 / 16:9 / 30 FPS output. Check with ffprobe. Report actual duration, resolution, frame rate, bitrate, file size and any unavailable assets or skills. Do not claim skills or effects were used unless they were actually invoked.
@@ -85,9 +85,9 @@ E. FINAL REPORT
 - State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
 
 F. FILE NAME
-- Save the finished MP4 in the topic's video/ folder as Git-Explained_Long_Form_Video.mp4. Keep Long in the name.
+- Save the finished MP4 at standalone-videos/git-explained/video/Git-Explained_Long_Form_Video.mp4 (the topic's video/ folder). Keep Long in the name.
 
 G. VIDEO QUALITY AND FILE SIZE
-- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Aim at or below 95 MB, and never above GitHub's 100 MB limit. Do not shrink the file or compress it hard to make it smaller.
 - Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
 - Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.

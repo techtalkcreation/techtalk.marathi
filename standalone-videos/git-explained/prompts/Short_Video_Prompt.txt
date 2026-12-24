@@ -1,9 +1,9 @@
 PROJECT: Git Explained — Zero to Hero Short
 CREATOR: TechTalk Marathi | @techtalk.marathi
-FORMAT: One 60–80-second vertical video, used unchanged for YouTube Shorts and Instagram Reels. Do not create a separate Instagram edit or narration. This is a standalone topic, not a numbered Linux-series episode.
+FORMAT: One vertical video of about 62–64 seconds (inside the 60–80 s range), used unchanged for YouTube Shorts and Instagram Reels. Do not create a separate Instagram edit or narration. This is a standalone topic, not part of any numbered course.
 
 NARRATION
-Use scripts/Short_Script.txt exactly as supplied. One male Achird voice. Marathi Devanagari narration with standard English technical words and commands. Do not rewrite, shorten or add spoken words. Aim for 65–75 seconds; final duration must be 60–80 seconds inclusive.
+Use the supplied narration audio audio/Short_Audio.mp3 (male voice gemini:Achird, 60.08 s) unchanged; it is the dominant layer. The script it was made from is scripts/Short_Script.txt. Marathi Devanagari narration with standard English technical words and commands. Do not rewrite, shorten or add spoken words. Final video length: the narration (60.08 s) plus a small margin, about 62–64 seconds; it must stay within 60–80 seconds inclusive.
 
 VISUAL DIRECTION
 9:16 vertical, 1080x1920, 30 FPS. Premium, fast-paced technical motion design with clean dark interface, restrained cyan/amber accents, sharp type and original 3D commit graph. Start with a broken app / red error state, then rewind visually to a stable commit. Show only a few large, readable commands: `git init`, `git status`, `git diff`, `git add`, `git commit`, `git switch -c`. Explain Git vs GitHub with a quick two-column visual. No clutter, no fake terminal output, no tiny labels, no subtitles or captions.
@@ -11,20 +11,20 @@ VISUAL DIRECTION
 TIMING PLAN
 0–5s: Immediate hook — app breaks after a code change; visual rewind to the previous stable commit.
 5–9s: Mid-video Notes card appears immediately after the hook for 3–4 seconds; on-screen text only.
-9–25s: Git definition and version history; show commit nodes appearing on a clean timeline.
-25–43s: Commands appear in sequence with terminal-style demonstration: init, status, diff, add, commit. Keep each command readable.
-43–55s: Branch concept; show feature branch splitting from main and later merging.
-55–68s: Git vs GitHub distinction; Git local version control, GitHub hosting/collaboration. Make clear they are not the same product.
-68–75s: Close with full YouTube tutorial CTA. Do not add an end card or extra Notes lower-third.
+9–22s: Git definition and version history; show commit nodes appearing on a clean timeline.
+22–40s: Commands appear in sequence with terminal-style demonstration: init, status, diff, add, commit. Keep each command readable.
+40–50s: Branch concept; show feature branch splitting from main and later merging.
+50–58s: Git vs GitHub distinction; Git local version control, GitHub hosting/collaboration. Make clear they are not the same product.
+58–62s: Close with full YouTube tutorial CTA. Do not add an end card or extra Notes lower-third.
 
 AUDIO
 Narration is always dominant. Use restrained, original sound effects and short music bed ducked well below narration. No SFX over technical terms. No clipping or abrupt audio cuts. No subtitles/captions.
 
 THUMBNAIL / COVER
-9:16 cover, headline “GIT ZERO TO HERO”. Strong central commit-graph visual and one highlighted branch. High contrast, clean hierarchy, readable on a phone, no tiny text or fake logos.
+Ready file: thumbnails/thumbnail-instagram-git-explained.png (1080x1920). Use it as the cover and do not regenerate it. 9:16 cover, headline “GIT ZERO TO HERO”. Strong central commit-graph visual and one highlighted branch. High contrast, clean hierarchy, readable on a phone, no tiny text or fake logos.
 
 QUALITY CHECK
-Confirm 60–80 seconds, 1080x1920, 9:16, 30 FPS, natural Marathi pronunciation, command spelling, narration synchronization, readable mobile-safe text, no subtitles/captions, and identical final file for both platforms. Report actual duration, bitrate and file size. If the MP4 exceeds 100 MB, do not upload it to GitHub; report the size and leave it for Google Drive transfer by the creator unless a real Drive upload action is available.
+Confirm 60–80 seconds, 1080x1920, 9:16, 30 FPS, natural Marathi pronunciation, command spelling, narration synchronization, readable mobile-safe text, no subtitles/captions, and identical final file for both platforms. Report actual duration, bitrate and file size. If the final MP4 is still over 100 MB after the bitrate is lowered, or Kartik says it is too long, do not push the MP4 to GitHub and do not use Git LFS. Upload it to Google Drive instead, in TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/Video/ with the same file name, keep it private, and push only the small pointer file video/VIDEO_ON_DRIVE_long.txt (or VIDEO_ON_DRIVE_short.txt) to GitHub. Do not stop to ask Kartik. Report the size, the duration and the destination. For this topic, <Topic_Name> is Git_Explained.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
 Immediately after the hook, around 5–8 seconds, display one clean on-screen card for about 3–4 seconds with exactly this text: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. Do not add narration, subtitles or captions. Do not add a second Notes card, lower-third or end card. The Notes PDF must exist in the package.
@@ -62,9 +62,9 @@ E. FINAL REPORT
 - State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
 
 F. FILE NAME
-- Save the finished MP4 in the topic's video/ folder as Git-Explained_Short_Video.mp4. Keep Short in the name.
+- Save the finished MP4 at standalone-videos/git-explained/video/Git-Explained_Short_Video.mp4 (the topic's video/ folder). Keep Short in the name.
 
 G. VIDEO QUALITY AND FILE SIZE
-- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Aim at or below 95 MB, and never above GitHub's 100 MB limit. Do not shrink the file or compress it hard to make it smaller.
 - Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
 - Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
