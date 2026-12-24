@@ -1,1 +1,113 @@
-The requested file reference is not currently visible. Use files.search or files.list to rediscover the file, then retry with a returned ref_id or file_id.
+मागच्या Episode मध्ये आपण pwd, ls, cd, mkdir आणि touch या essential Linux commands शिकलो. आता एकदा terminal उघडून फक्त ls / चालवा. स्क्रीनवर अनेक directories दिसतील — bin, boot, dev, etc, home, root, usr, var आणि अजून बरेच. पण प्रश्न असा आहे की Linux मध्ये प्रत्येक गोष्ट कुठे ठेवली जाते? Configuration files कुठे असतात? Logs कुठे जमा होतात? User चा personal data कुठे असतो? आणि एखादा program कुठे install झालेला असतो? आज आपण Linux File System Hierarchy समजून घेणार आहोत.
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+आजचा Episode पूर्ण झाल्यावर तुम्हाला root directory म्हणजे काय, /etc, /var, /home आणि /usr यांची भूमिका काय, तसेच /boot, /dev, /proc, /sys, /run, /tmp, /opt आणि /root यांचा basic उपयोग काय हे समजेल. आपण हे सगळं Red Hat Enterprise Linux 9.8 म्हणजे RHEL 9.8 test VM मध्ये पाहणार आहोत. आज कोणतीही file edit किंवा delete करायची नाही. फक्त filesystem ची रचना समजून घ्यायची आणि read-only commands वापरून निरीक्षण करायचं आहे.
+
+एक सोपी Maharashtra-based analogy घेऊ. समजा पुण्यात एक मोठी housing society आहे. Society चा main entrance म्हणजे root directory. प्रत्येक building किंवा section ला वेगवेगळं काम दिलेलं आहे. एका ठिकाणी रहिवाशांची माहिती, दुसरीकडे maintenance records, तिसरीकडे security office आणि दुसरीकडे रोजच्या operations ची नोंद. Linux मध्येही directories ची कामं वेगवेगळी असतात. पण लक्षात ठेवा, ही फक्त समजण्यासाठीची analogy आहे. Linux directory म्हणजे प्रत्यक्ष society building नाही; filesystem मधील प्रत्येक path ला ठरलेली technical भूमिका आणि software conventions असतात.
+
+सर्वात आधी एक मूलभूत गोष्ट. Linux मध्ये filesystem ची सुरुवात slash या चिन्हाने होते — /. याला root directory म्हणतात. Windows मध्ये अनेकदा C: किंवा D: सारखे drive letters दिसतात. Linux मध्ये मात्र संपूर्ण directory tree एका root, म्हणजे / पासून सुरू होते. वेगवेगळे disks, partitions किंवा network filesystems या tree मधील वेगवेगळ्या directories वर mount केले जाऊ शकतात. त्यामुळे एखादा folder दिसतो म्हणून तो स्वतंत्र disk किंवा partition आहे असं समजू नका.
+
+आणखी एक महत्त्वाचा फरक: / आणि /root एकच नाहीत. / ही संपूर्ण filesystem tree ची सुरुवात आहे. /root ही root नावाच्या administrator account ची home directory आहे. सामान्य user ची home directory बहुतेक वेळा /home मध्ये असते. म्हणजे society चा main gate आणि chairman चं घर एकच नसतं!
+
+चला, आता RHEL 9.8 VM मध्ये terminal उघडूया. आधी OS version verify करण्यासाठी cat /etc/redhat-release वापरू शकता. हा command फक्त version information दाखवतो. त्यानंतर filesystem च्या top-level entries पाहण्यासाठी:
+
+ls -la /
+
+इथे / नंतर लगेच असलेल्या directories आणि files दिसतील. ls -l मुळे permissions, owner, group, size आणि modification information दिसू शकते. आज permissions चा detail अभ्यास नाही; तो पुढच्या episodes मध्ये येईल. आज आपलं लक्ष directory names आणि त्यांची भूमिका यावर आहे. तुमच्या VM मध्ये output थोडा वेगळा असू शकतो, कारण installed packages आणि system configuration नुसार काही entries बदलू शकतात.
+
+आता सर्वात महत्त्वाच्या directories पासून सुरुवात करूया.
+
+पहिली directory आहे /etc. इथे system-wide configuration files असतात. उदाहरणार्थ network, users, services आणि इतर system components शी संबंधित configuration इथे असू शकते. RHEL मध्ये /etc/passwd, /etc/group आणि /etc/hostname सारखी files परिचित आहेत. पण लक्षात ठेवा, /etc मध्ये configuration असते म्हणून प्रत्येक file मनाने edit करायची नाही. चुकीची configuration system किंवा service चं behavior बदलू शकते. आज फक्त पाहायचं आहे:
+
+ls -ld /etc
+ls /etc
+
+या commands directory बद्दल माहिती आणि तिच्यातील entries दाखवतात. /etc म्हणजे society चं administration office — नियम, नोंदी आणि व्यवस्थापनासाठी लागणारी माहिती. ही analogy मर्यादित आहे; Linux मधील प्रत्येक configuration file चा format आणि उपयोग वेगळा असतो.
+
+पुढची महत्त्वाची directory /var. इथं variable data म्हणजे system चालू असताना बदलत राहणारा data साठतो. यामध्ये logs, caches, application state आणि spool data यांचा समावेश होऊ शकतो. उदाहरणार्थ /var/log मध्ये system आणि services चे logs असतात. Troubleshooting करताना administrator अनेकदा /var/log किंवा systemd journal तपासतो. /var/lib मध्ये applications चा persistent state data असू शकतो. /var/cache मध्ये पुन्हा तयार करता येण्यासारखा cache data असतो.
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+चला, पाहूया:
+
+ls -ld /var /var/log /var/lib /var/cache
+ls /var/log
+
+इथे प्रत्येक machine वर एकसारख्या log files असतीलच असं नाही. कोणत्या services install आणि active आहेत त्यावर entries अवलंबून असतात. /var ला society च्या maintenance आणि daily operations register सारखं समजू शकता — रोज काही ना काही बदल नोंदवला जातो. पण प्रत्येक file log असते असं नाही; /var मध्ये वेगवेगळ्या प्रकारचा variable data असतो.
+
+आता /home. ही सामान्य users च्या personal home directories साठीची जागा आहे. उदाहरणार्थ user kartik असेल तर त्याची home directory /home/kartik असू शकते. पण actual path system configuration नुसार बदलू शकतो. म्हणून कोणत्याही user चा home path नेहमी /home/username असेलच असं गृहीत धरू नका. तो तपासण्यासाठी पुढे आपण getent passwd किंवा user database tools शिकू; आज फक्त directory ची भूमिका समजून घेऊ.
+
+ls -ld /home
+ls /home
+
+इथे तुमच्या VM मध्ये वेगळे usernames दिसू शकतात किंवा directory रिकामीही असू शकते. /home म्हणजे society मधील प्रत्येक रहिवाशाची स्वतःची जागा — personal files आणि user-specific settings ठेवण्यासाठी. मात्र system users ची home directory नेहमी /home मध्येच असेल असं नाही.
+
+आता /usr. नाव पाहून काही लोकांना वाटतं की इथे फक्त users च्या personal files असतील. पण तसं नाही. /usr ही software आणि system resources ची मोठी hierarchy आहे. /usr/bin मध्ये बहुतांश सामान्य user commands असतात. /usr/sbin मध्ये system administration संबंधित binaries असतात. /usr/lib मध्ये libraries आणि program support files असतात. /usr/share मध्ये architecture-independent data, जसं documentation किंवा shared resources, असू शकतात. /usr/local हा administrator ने locally install केलेल्या software साठी वापरला जाऊ शकतो.
+
+पाहूया:
+
+ls -ld /usr /usr/bin /usr/sbin /usr/lib /usr/share /usr/local
+
+RHEL 9 मध्ये /bin, /sbin आणि /lib सारख्या जुन्या top-level paths पैकी काही paths /usr मधील corresponding locations कडे symbolic links असू शकतात. तुमच्या machine वर हे verify करण्यासाठी:
+
+ls -ld /bin /sbin /lib /lib64
+
+काही output symbolic link दाखवू शकतो. पण प्रत्येक distribution आणि installation मध्ये layout सारखाच असेल असं नाही. म्हणून अंदाज बांधण्याऐवजी ls -ld आणि readlink -f सारख्या read-only commands ने तपासा. /usr ला society मधील common facilities आणि tools room सारखं समजू शकता — अनेक users आणि programs ना लागणारी tools इथे असतात. ही फक्त analogy आहे; /usr मधील प्रत्येक वस्तू executable नसते.
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+आता काही इतर महत्त्वाच्या directories झटपट समजून घेऊ.
+
+/boot मध्ये boot process साठी लागणाऱ्या files असतात. Linux kernel आणि bootloader संबंधित files इथे असू शकतात. System boot होताना या files महत्त्वाच्या असतात. त्यामुळे /boot मधील files मनाने हलवू किंवा delete करू नयेत.
+
+/dev मध्ये device files असतात. Linux मध्ये अनेक devices files सारख्या interfaces द्वारे represent होतात. उदाहरणार्थ /dev/null आणि /dev/zero हे special device files आहेत. /dev/null कडे पाठवलेला output discard होतो. पण आज आपण कोणताही data redirect करून discard करणार नाही; फक्त directory चं काम समजून घेतोय.
+
+/proc ही process आणि kernel information दाखवणारी virtual filesystem आहे. उदाहरणार्थ /proc/cpuinfo मध्ये CPU बद्दल माहिती मिळू शकते आणि /proc/meminfo मध्ये memory information दिसते. हे सामान्य disk वर साठवलेले static documents नाहीत; kernel runtime मध्ये ही माहिती expose करतो.
+
+/sys हीसुद्धा kernel आणि devices शी संबंधित माहिती व interfaces expose करणारी virtual filesystem आहे. /proc आणि /sys दोन्ही directories दिसतात म्हणून त्यांना normal folders समजू नका. त्यांच्यामागे kernel interfaces असतात.
+
+/run मध्ये system boot झाल्यापासूनच्या runtime data साठी जागा असते. Services चे काही runtime files, sockets किंवा process-related information इथे असू शकते. Reboot नंतर /run मधील transient data पुन्हा तयार होतो.
+
+/tmp मध्ये temporary files ठेवले जातात. पण इथे file ठेवली म्हणजे ती कायम राहील याची guarantee नसते. System cleanup policy किंवा reboot नंतर temporary files हटवल्या जाऊ शकतात. Sensitive data किंवा महत्त्वाचे documents /tmp मध्ये ठेवू नका.
+
+/opt मध्ये काही third-party किंवा add-on software packages install होऊ शकतात. /mnt हा administrator कडून temporary filesystem mount करण्यासाठी वापरला जाणारा mount point आहे. /media मध्ये removable media साठी mount points असू शकतात. /srv मध्ये system ने पुरवलेल्या services शी संबंधित data ठेवला जाऊ शकतो.
+
+आता एक छोटा comedy break! Linux filesystem मध्ये /etc configuration, /var logs आणि /home personal files… पण जर तुम्ही सगळं /tmp मध्ये ठेवलं, तर ते म्हणजे पुण्यात घराचं सामान parking मध्ये ठेवून म्हणण्यासारखं — जागा मिळाली म्हणून कायमचं घर होत नाही!
+
+आता एक खूप महत्त्वाचा technical concept: directory hierarchy आणि disk partitioning या दोन वेगळ्या गोष्टी आहेत. /home ही directory आहे. काही servers मध्ये /home स्वतंत्र filesystem किंवा partition वर mount केलेली असू शकते; काही systems मध्ये ती root filesystem चाच भाग असते. हाच मुद्दा /var, /boot किंवा इतर mount points साठीही लागू होतो. Directory path पाहून partition कुठे आहे हे कळत नाही. ते तपासण्यासाठी पुढच्या storage lessons मध्ये आपण mount आणि filesystem tools शिकू. आज फक्त हा फरक लक्षात ठेवा.
+
+चला, आता RHEL 9.8 मध्ये एक छोटा read-only inspection lab करूया. सुरुवातीला:
+
+pwd
+ls -la /
+
+यानंतर मुख्य directories चे details पाहा:
+
+ls -ld /etc /var /home /usr /boot /dev /proc /sys /run /tmp /opt
+
+पुढे /var मधील काही subdirectories पाहा:
+
+ls -ld /var/log /var/lib /var/cache
+
+आणि /usr मधील common locations:
+
+ls -ld /usr/bin /usr/sbin /usr/lib /usr/share /usr/local
+
+ही सर्व निरीक्षणासाठीची commands आहेत. Output तुमच्या RHEL 9.8 VM मध्ये installed packages, permissions आणि configuration नुसार बदलू शकतो. या lab मध्ये sudo लागत नाही आणि कोणतीही file बदलली जात नाही. एखादी directory तुमच्या VM मध्ये नसल्यास error येऊ शकतो; तो लगेच system खराब झाल्याचा पुरावा नाही. आधी त्या component ची गरज आहे का ते समजून घ्या.
+
+आता AI ke saath. समजा तुम्हाला /etc आणि /var मधला फरक लक्षात राहत नाही. AI ला असा prompt द्या: “I am using Red Hat Enterprise Linux 9.8. Explain the purpose of /, /etc, /var, /home and /usr with safe read-only commands to inspect them. Clearly separate standard filesystem conventions from RHEL-specific behavior. Do not suggest editing or deleting files.” हा एक example prompt आहे; इथे आपण कोणताही external AI response generate केल्याचा दावा करत नाही.
+
+AI ने एखादी command दिली तर आधी ती काय करते ते समजून घ्या. त्यानंतर `man ls`, `man readlink` किंवा संबंधित official documentation वापरून verify करा. AI कडून आलेली command थेट root म्हणून किंवा production server वर चालवू नका. आधी वाचा, मग test VM मध्ये तपासा. विशेषतः `rm`, `mv`, `chmod`, `chown` किंवा configuration overwrite करणाऱ्या commands बाबतीत जास्त काळजी घ्या. आजच्या lab साठी आपल्याला फक्त read-only निरीक्षण पुरेसं आहे.
+
+Career आणि interview angle सुद्धा पाहूया. Linux Support Engineer, Junior Linux System Administrator, Cloud Support Engineer आणि DevOps Trainee अशा entry-level roles मध्ये filesystem paths समजणं उपयोगी पडतं. Interview मध्ये प्रश्न येऊ शकतो: /etc आणि /var मध्ये काय फरक? /root आणि / यांच्यात काय फरक? /proc ही normal disk directory आहे का? /usr/bin आणि /usr/sbin कशासाठी वापरतात? /home स्वतंत्र partition असेलच का? उत्तर देताना फक्त definition न सांगता एखादं practical example द्या — जसं logs साठी /var/log आणि configuration साठी /etc.
+
+आता Stage 1 चा final game-level challenge! AI न वापरता आधी स्वतः उत्तर द्या. खालील paths योग्य category मध्ये ठेवा: /etc/hostname, /var/log, /home/your-user, /usr/bin, /boot, /dev/null, /proc/cpuinfo आणि /tmp. प्रत्येक path कशासाठी आहे ते एका वाक्यात लिहा. मग तुमच्या RHEL 9.8 test VM मध्ये `ls -ld` वापरून त्यापैकी directories inspect करा. त्यानंतर हाच प्रश्न AI ला विचारा आणि तुमच्या उत्तराशी तुलना करा. AI ने काही चुकीचं सांगितलं तर official documentation वापरून दुरुस्त करा. तुमची उत्तरं comments मध्ये लिहा; password, token किंवा private server details कधीही share करू नका.
+
+आजचा safety reminder: Filesystem hierarchy समजून घेण्यासाठी directory names पाहणं पुरेसं आहे. /etc मधील configuration बदलू नका, /boot मधील files हलवू नका, /dev किंवा /proc मध्ये काही create करण्याचा प्रयत्न करू नका आणि /tmp ला permanent storage समजू नका. सराव फक्त तुमच्या स्वतःच्या RHEL 9.8 test VM मध्ये करा.
+
+आज आपण Linux File System Hierarchy मधील root directory /, configuration साठी /etc, variable data साठी /var, user home directories साठी /home आणि software hierarchy साठी /usr समजून घेतलं. त्यासोबत /boot, /dev, /proc, /sys, /run, /tmp, /opt, /mnt, /media आणि /srv यांचीही ओळख करून घेतली. यासह आपला Stage 1 — Linux Fundamentals पूर्ण झाला!
+
+पुढच्या Episode 09 मध्ये आपण Linux File and Directory Management शिकणार आहोत. म्हणजे directories आणि files तयार करणे, copy, move, rename आणि व्यवस्थित manage करणे यावर practical काम करू. आज समजलेली filesystem hierarchy पुढच्या episode मध्ये रोजच्या कामाला उपयोगी पडेल.
+
+मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.
