@@ -1,0 +1,38 @@
+LONG-FORM YOUTUBE TITLE
+Git Tutorial in Marathi | Git Zero to Hero | 35–45 Minute Practical Guide
+
+DESCRIPTION
+Git अगदी Zero पासून Advanced workflow पर्यंत शिका. या standalone Marathi tutorial मध्ये Version Control, Git vs GitHub, Working Directory, Staging Area, commits, diff, branches, merge conflicts, remote repositories, clone, fetch, pull, push, Pull Requests, rebase, cherry-pick, stash, reset, revert, tags, reflog, bisect, hooks, worktrees, submodules, Git LFS आणि real-world team workflow समजावलं आहे.
+
+हा tutorial practical terminal demonstrations आणि safe Git habits वर आधारित आहे. Git आणि GitHub मधला फरक, local commit आणि remote push मधला फरक, तसेच destructive commands वापरताना घ्यायची काळजी समजून घ्या.
+
+Subscribe: @techtalk.marathi
+
+CHAPTERS (PROVISIONAL — UPDATE AFTER FINAL RENDER)
+00:00 Hook — Recovering a broken codebase
+01:30 What is Version Control and Git?
+03:30 Git vs GitHub vs Pull Request
+04:30 Working Directory, Staging Area and Repository
+06:00 Install and configure Git
+08:00 Initialize a repository and first commit
+12:00 status, add, diff, commit, log and show
+15:00 .gitignore, restore and secret safety
+18:00 Branches, merge and merge conflicts
+24:00 Remote repositories, clone, fetch, pull and push
+29:00 Pull Requests and collaboration workflow
+31:00 stash, rebase and cherry-pick
+34:00 reset vs revert, amend and tags
+37:00 reflog, blame, grep, bisect and clean
+40:00 Hooks, submodules, worktrees, Git LFS and Git internals
+43:00 AI-assisted learning, challenge and safety recap
+
+SEO KEYWORDS
+Git tutorial Marathi, Git in Marathi, Git zero to hero, Git commands, GitHub tutorial Marathi, Version Control System, git init, git add, git commit, git status, git branch, git merge, merge conflict, git push, git pull, git fetch, git rebase, git stash, git reset, git revert, git reflog, git bisect, Git for beginners, DevOps basics
+
+TAGS / HASHTAGS
+#Git #GitHub #GitTutorial #GitInMarathi #VersionControl #DevOps #Programming #SoftwareDevelopment #TechTalkMarathi
+
+PINNED COMMENT SUGGESTION
+तुम्ही Git मधला कोणता command रोज वापरता? `git fetch` आणि `git pull` मधला फरक एका वाक्यात सांगा!
+
+Note: Chapters are planning estimates, not verified final timestamps. Update them after the final rendered video is reviewed.
