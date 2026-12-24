@@ -13,14 +13,14 @@ VISUAL SEQUENCE (timings flex to narration):
 Keep all essential text within platform-safe areas. No subtitles/captions. Use one clean focal point per shot, brisk but understandable cuts, purposeful transitions and sound synced to visible actions. Narration is dominant; subtle music and restrained SFX only. End CTA points to the full YouTube series and asks viewers to follow @techtalk.marathi.
 QUALITY: Confirm exact script sync, 60–80 sec target, vertical safe areas, correct stage labels, correct handle and same master Short used on both platforms.
 
-CALL TO ACTION END CARD (MANDATORY)
-- Add one on-screen end card in the final 3 to 4 seconds of the Short. It sits on top of the last seconds of the existing Marathi narration. Do not add any narration, do not extend or re-time the audio, and do not move any scene timing.
-- End card text, exactly as written (Marathi with simple English words): नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- Keep the text large, bold and high-contrast on a clean charcoal panel with amber accents, readable on a phone. Use a Devanagari font that renders the matras and conjuncts correctly. Do not retype, translate or change the wording.
-- Keep the text inside the platform-safe area: away from the top 14 percent and bottom 20 percent of the 9:16 frame, with side margins. The same end card is used on both YouTube Shorts and Instagram Reels.
-- No separate lower-third for the Short. The end card alone carries this call to action.
-- The end card is added on top of the existing end CTA in the visual sequence. It does not replace the existing @techtalk.marathi line or the full-episode CTA.
-- This is an on-screen end card only. It is not subtitles or captions, and no other text track is added.
+MID-VIDEO CALL TO ACTION (MANDATORY)
+- Show one on-screen card right after the hook: it appears at about 5 seconds (the hook ends at 5 seconds) and stays for 3 to 4 seconds, ending by about 9 seconds. It sits on top of the "Beginner sees a simple terminal" shot. No scene timing changes.
+- Card text, exactly as written (Marathi with simple English words): नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Large, bold and high-contrast on a clean charcoal panel with amber accents, readable on a phone. Use a Devanagari font that renders the matras and conjuncts correctly. Do not retype, translate or change the wording.
+- Keep the card inside the platform-safe area: away from the top 14 percent and bottom 20 percent of the 9:16 frame, with side margins.
+- Add one soft UI sound effect on the card's appearance, chosen through the audio-effects-for-video skill (see the skills and audio block below). Add no narration; do not extend or re-time the audio.
+- There is no end card and no lower-third in this Short. The existing @techtalk.marathi line and full-episode CTA stay as they were.
+- This is an on-screen card only. It is not subtitles or captions, and no other text track is added.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
