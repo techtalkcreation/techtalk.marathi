@@ -1,0 +1,128 @@
+PROJECT: Linux From Zero To Pro — Episode 11: Linux Users and Groups Management
+CREATOR: TechTalk Marathi | @techtalk.marathi
+STAGE: Stage 2 — Linux Core Administration
+PREVIOUS: Episode 10 — Linux File Viewing and Editing
+NEXT: Episode 12 — Linux File Permissions — chmod, chown, chgrp
+PRIMARY ENVIRONMENT: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+SOURCE SCRIPT: scripts/Long_Form_Script.txt
+SOURCE NOTES: metadata/Episode_11_Notes.txt
+SOURCE AUDIO: audio/Long_Form_Audio.mp3 (use unchanged if present; synchronize to its actual duration)
+OUTPUT: video/Linux-Users-and-Groups-Management_Long_Form_Video.mp4
+
+MISSION
+Create a premium, cinematic, technically accurate Marathi teaching video. The narration script is the source of truth: do not rewrite, shorten, reorder or omit any spoken words. Use one narrator. If approved narration audio exists, use it unchanged and build the visual timeline around its actual waveform and duration. If audio is not present, do not fabricate or claim an audio file; report the missing prerequisite and prepare the project for later rendering.
+
+TECHNICAL ACCURACY AND LAB SAFETY
+- Use RHEL 9.8 as the primary lab, not Ubuntu.
+- All account creation, group management, lock/unlock and deletion demonstrations must be performed only on an isolated RHEL 9.8 test VM with disposable demo accounts. Never run destructive examples against real employee accounts, service accounts or production systems.
+- Use kartik-demo, qa-demo, rahul-demo, priya-demo and developers only as disposable lab examples. Do not create these accounts on any real or shared system.
+- Show command execution only when captured from the actual lab. If output is recreated, label it illustrative in project notes; never imply it was live output.
+- Do not display password text, password hashes, /etc/shadow contents, secrets or private user information. Use masked password input.
+- RHEL 9 defaults reserve UIDs/GIDs below 1000 for system users/groups; normal users commonly begin at 1000. UID_MIN/GID_MIN in /etc/login.defs can be configured differently; do not present one ID range as universal.
+- Explain RHEL User Private Group behavior accurately: a same-named private group is typically created with a new user under default configuration.
+- Explain primary vs supplementary groups. Emphasize usermod -aG: -a appends; without -a, -G can replace the existing supplementary group list.
+- usermod -L / passwd -l lock password authentication; do not claim this automatically terminates existing sessions or blocks every authentication method.
+- userdel -r removes the account and attempts to remove the home directory and mail spool; it does not search and remove every file owned by that UID elsewhere on the system.
+- getent queries configured Name Service Switch databases; do not imply all enterprise accounts must exist in local /etc/passwd.
+- Group deletion must not be shown until users' primary group assignments and dependencies are checked.
+- Do not teach file permission bits in depth; reserve that for Episode 12.
+
+VISUAL IDENTITY AND TEACHING STYLE
+Premium editorial technology documentary, dark charcoal/navy base with restrained teal, Linux green and amber accents. Authentic RHEL terminal, realistic Pune office and server environments, clear diagrams, tactile sticky notes and subtle 3D depth. No generic cyberpunk, floating holograms, fake dashboards, unreadable terminal text or random code walls. Use the same Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, same scale and position. Tux appears at opening, comedy beats, AI safety reminder and closing; never covers terminal commands.
+Fixed opening: “मी Tux! चला, Linux च्या आत डोकावूया.”
+Fixed closing: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”
+Explain like a patient teacher: start with the beginner problem, teach one idea at a time, show the command first, then explain it. Sticky notes contain only 2–6-word labels, never narration captions. No subtitles or captions. Synchronize every visual change to the real final narration audio.
+
+STORYBOARD — RETIME TO FINAL AUDIO
+1. Hook: one shared login identity is duplicated across a busy server; red warning markers appear. Replace it with separate user identities and team groups. Tux reacts.
+2. Tux intro and promise: fixed opening line; three sticky notes — “Individual identity”, “Team access”, “Safe administration”.
+3. Maharashtra analogy: Pune IT company with Developers, QA and Operations. Individual employee badges versus team groups. State that this is an analogy, then show real UID/GID.
+4. User vs group: two-column diagram; UID and GID numeric tiles. Explain normal/system accounts and configurable UID_MIN/GID_MIN.
+5. Primary and supplementary groups: one primary badge and multiple group tags; animate a group membership graph and RHEL User Private Group default.
+6. Account databases: /etc/passwd field map, /etc/group structure, /etc/shadow as a locked vault with no contents shown; getent and NSS lookup.
+7. Safe lab and identity: TEST VM ONLY marker; demonstrate whoami, id, groups, getent passwd and getent group. Output must be actual test VM capture or clearly illustrative.
+8. Create user: sudo useradd -m kartik-demo; verify id and home directory; sudo passwd kartik-demo with masked input only.
+9. Options and service accounts: useradd -m -c "QA Test Account" -s /bin/bash qa-demo; explain -m, -c, -s, -r and nologin without changing real service accounts.
+10. Create group and add member: sudo groupadd developers; getent group developers; sudo usermod -aG developers kartik-demo. Animate -a = append and -G = supplementary groups. Explain the replacement risk if -a is omitted.
+11. Verify and remove membership: groups, id and gpasswd -d; explain primary group change with usermod -g as caution.
+12. Modify, lock and expiry: usermod -l, -d -m, -s, -L, -U; chage -l. Show that password lock does not terminate sessions or every authentication method.
+13. Safe deletion: userdel -r only for disposable qa-demo; explain home/mail spool scope and remaining files elsewhere. groupdel only after checking primary group and dependencies.
+14. Real company workflow: HR request → manager approval → account → team group → least-privilege review → offboarding checklist. Mention wheel only as a sudo-policy example.
+15. Interview/career: UID/GID, primary/supplementary groups, useradd/usermod, -aG, passwd/shadow, userdel -r, getent. Roles: Junior Linux System Administrator, Linux Support Engineer, Technical Support Engineer, Cloud Support Associate, Infrastructure Operations Engineer, DevOps Engineer. No salary claims.
+16. AI ke saath: show the sample RHEL 9.8 prompt and sample usermod error. Mark any generated response “Example only — not a live AI response”. Verify with id, getent, man pages and Red Hat docs. Show safe-script checklist: duplicate users, existing groups, logging, dry-run, test VM. Repeat AI safety rule.
+17. Stage challenge: create developers group, rahul-demo and priya-demo; add both with usermod -aG; verify with id/groups; remove priya-demo; verify; delete only disposable lab users. Ask for comment answers, never invent viewer comments.
+18. Safety and recap: test VM only, no production accounts, no secrets or password hashes. Recap Users/UID, Groups/GID, useradd, groupadd, usermod -aG, verification and offboarding. Tease Episode 12 permissions. Tux fixed closing line.
+
+PRODUCTION NOTES
+- Editorial target: approximately 16–19 minutes depending on natural narration pace and final audio. Final edit must follow actual audio length.
+- Use 1920×1080, 16:9, 25 or 30 FPS, H.264 MP4.
+- Never invent terminal output. If sample output is recreated, label it illustrative.
+- Add clean, topic-related comedy beats roughly every 60–90 seconds, then return to the lesson.
+- No subtitle track, captions or burned-in narration text.
+- Long-form has NO background music. Use narration plus subtle synchronized sound effects only.
+- Notes text exists in metadata/Episode_11_Notes.txt. Do not claim a PDF or automatic DM delivery exists.
+
+ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
+This applies to ALL videos (series, standalone and desi), not only standalone: every series episode (Long and Short), every standalone video (Long and Short), every Short or Reel, and every desi video. Never make a video with simple animations or plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images,
+  default or template slides, fade-only transitions, any static scene longer
+  than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
+  orange accents), kinetic typography with easing, step-by-step diagrams that
+  build piece by piece, terminal typing with real commands and real output
+  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  zoom and pan, purposeful transitions, micro-animations on key moments,
+  sound effects synced to visible actions, every scene visually distinct, and
+  no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: no subtitles or captions; the Long video has no background
+  music; the file size rules in this file; animation timed to the real final
+  audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any
+  static scene over 5 seconds, fix it before delivering, and report the result
+  in the final report.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+- Long: show one clean on-screen card for about 5 seconds at the natural scene break nearest 25–30% of final runtime, after the hook and initial user/group concept. Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Repeat the same line as a smaller lower-third for about 4 seconds at the natural scene break nearest 60–65% of final runtime.
+- Use a charcoal panel with restrained amber accent and correct Devanagari font. Add one soft UI sound effect on each appearance using audio-effects-for-video. On-screen text only; no narration or timing changes. No subtitles or captions. Do not imply automatic DM delivery.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Long video: NO background music. Only the narration and sound effects are mixed; sound effects stay subtle, under the narration and never cover it.
+- Short video: music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
