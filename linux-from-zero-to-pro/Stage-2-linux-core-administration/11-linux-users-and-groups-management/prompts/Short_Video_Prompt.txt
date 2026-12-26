@@ -1,0 +1,100 @@
+PROJECT: Linux From Zero To Pro — Episode 11: Linux Users and Groups Management
+CREATOR: TechTalk Marathi | @techtalk.marathi
+STAGE: Stage 2 — Linux Core Administration
+SOURCE SCRIPT: scripts/Short_Script.txt
+SOURCE NOTES: metadata/Episode_11_Notes.txt
+SOURCE AUDIO: audio/Short_Audio.mp3 (use unchanged if present; synchronize to actual duration)
+OUTPUT: video/Linux-Users-and-Groups-Management_Short_Video.mp4
+
+MISSION
+Create ONE vertical Marathi educational Short between 60 and 80 seconds inclusive. The exact same finished video is used for YouTube Shorts and Instagram Reels; do not create a second edit. Preserve every spoken word in the supplied narration. If approved audio is not present, do not invent a rendered duration or claim audio exists.
+
+CORE LESSON
+Show why each person needs an individual Linux account and how a supplementary group provides team access. Focus on UID/GID, useradd, groupadd, usermod -aG and verification with id or groups. The key takeaway is that -a appends supplementary groups.
+
+TIMED VISUAL PLAN — RETIME TO ACTUAL AUDIO
+0–3 sec: Hook — one shared login badge splits into individual user IDs; Tux reacts.
+3–7 sec: Tux delivers the fixed opening line. Show a Pune IT team divided into Developers, QA and Operations.
+7–11 sec: Notes card appears exactly as specified in the CTA section below; on-screen only.
+11–20 sec: UID and GID — user identity card vs group identity card; sticky labels “User = UID” and “Group = GID”.
+20–32 sec: Terminal demo: sudo useradd -m rahul-demo, sudo groupadd developers, sudo usermod -aG developers rahul-demo. Type one command at a time; never invent output.
+32–43 sec: Zoom into -aG; animated split shows “-a = append” and “-G = supplementary groups”. Show id rahul-demo and groups rahul-demo.
+43–53 sec: Safety beat — AI-generated command must be understood and tested on an isolated VM; never root/production blindly. Tux serious, then approving nod.
+53–65 sec: One-line challenge: create two disposable users, add to developers, verify. Show a game-level mission card.
+65–75 sec: CTA to watch the full Episode 11 RHEL 9.8 practical explanation; @techtalk.marathi follow line.
+
+TEACHING AND VISUAL STYLE
+- Fast, clear teacher-style explanation; hook in first 3 seconds.
+- Use one Maharashtra example: Pune IT team with separate Developers, QA and Operations groups.
+- Use 2–3 animated sticky-note beats with 2–6-word labels only, never narration captions.
+- Terminal typing must be one command at a time, with genuine lab output or clearly illustrative output.
+- Premium dark charcoal/navy with teal, green and amber accents, layered parallax, kinetic typography, animated identity cards, group membership graph, arrows and highlights.
+- Tux is the same small friendly penguin from previous episodes: black body, white belly/face, yellow beak and feet, consistent style and position. Keep him away from commands.
+- No subtitles, no captions, no burned-in narration text, no end card or lower-third.
+- Short music may be subtle and must be ducked under narration. SFX must be synchronized and never cover speech.
+- Output 1080×1920, 9:16, 30 FPS preferred, high-quality H.264 MP4.
+- Final duration must be verified with ffprobe and remain 60–80 seconds.
+
+ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
+This applies to ALL videos (series, standalone and desi), not only standalone: every series episode (Long and Short), every standalone video (Long and Short), every Short or Reel, and every desi video. Never make a video with simple animations or plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images,
+  default or template slides, fade-only transitions, any static scene longer
+  than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
+  orange accents), kinetic typography with easing, step-by-step diagrams that
+  build piece by piece, terminal typing with real commands and real output
+  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  zoom and pan, purposeful transitions, micro-animations on key moments,
+  sound effects synced to visible actions, every scene visually distinct, and
+  no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: no subtitles or captions; the Long video has no background
+  music; the file size rules in this file; animation timed to the real final
+  audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any
+  static scene over 5 seconds, fix it before delivering, and report the result
+  in the final report.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+- Show one clean on-screen card right after the hook, at approximately 5–8 seconds, for 3–4 seconds. Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Use a charcoal panel with restrained amber accent and correct Devanagari font. Add one soft UI sound effect on appearance using audio-effects-for-video. On-screen text only; no narration or timing changes. No subtitles or captions. Do not add a second Notes card, lower-third or end card. Do not imply automatic DM delivery.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Long video: NO background music. Only the narration and sound effects are mixed; sound effects stay subtle, under the narration and never cover it.
+- Short video: music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
