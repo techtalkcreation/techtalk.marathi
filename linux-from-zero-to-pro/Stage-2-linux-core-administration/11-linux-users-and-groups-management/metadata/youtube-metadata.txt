@@ -1,0 +1,79 @@
+YOUTUBE — LONG-FORM VIDEO
+
+Title:
+Episode 11 | Linux Users and Groups Management in Marathi | useradd, usermod, groupadd | RHEL 9.8
+
+Description:
+Linux मध्ये Users आणि Groups कसे manage करायचे? Linux From Zero To Pro च्या Episode 11 मध्ये आपण Red Hat Enterprise Linux 9.8 (RHEL 9.8) वर user accounts, UID, GID, primary groups, supplementary groups आणि account lifecycle practical examples सह शिकणार आहोत.
+
+या episode मध्ये useradd, passwd, groupadd, usermod -aG, gpasswd, id, groups, getent, chage, userdel आणि groupdel पाहू. /etc/passwd, /etc/shadow आणि /etc/group यांची भूमिका समजून घेऊ. सर्व destructive demonstrations फक्त isolated test VM मधील disposable accounts साठी आहेत.
+
+AI ke saath भागात Linux version आणि exact error देऊन AI कडून troubleshooting कशी विचारायची आणि मिळालेली command documentation ने verify कशी करायची हे पाहू. AI ने दिलेली command थेट root किंवा production वर execute करू नका.
+
+NOTES:
+Episode 11 Notes resource उपलब्ध आहे. Notes साठी Subscribe करा आणि comment मध्ये 'Notes' लिहा. कोणतीही automatic DM delivery गृहीत धरू नका.
+
+CHAPTERS — EDITORIAL ESTIMATES; ADJUST TO FINAL AUDIO
+00:00 — Why Linux needs individual users
+00:45 — Pune IT team analogy
+01:45 — User, UID, group and GID
+03:15 — Normal and system accounts
+04:00 — Primary vs supplementary groups
+05:10 — /etc/passwd, /etc/shadow and /etc/group
+06:20 — RHEL 9.8 lab and identity commands
+07:10 — Create a user with useradd
+08:40 — Set a password and verify the account
+09:40 — useradd options and service accounts
+10:40 — Create groups with groupadd
+11:20 — Add users with usermod -aG
+12:30 — Verify and remove group membership
+13:20 — Modify, lock and expire accounts
+14:20 — Safe user and group deletion
+15:10 — Real-world access workflow
+16:00 — Linux interview questions and career roles
+17:00 — AI-assisted troubleshooting safely
+18:00 — Stage 2 challenge and recap
+
+PRACTICAL COMMANDS
+whoami
+id
+groups kartik-demo
+getent passwd kartik-demo
+getent group developers
+sudo useradd -m kartik-demo
+sudo passwd kartik-demo
+sudo useradd -m -c "QA Test Account" -s /bin/bash qa-demo
+sudo groupadd developers
+sudo usermod -aG developers kartik-demo
+sudo gpasswd -d kartik-demo developers
+sudo chage -l kartik-demo
+sudo userdel -r qa-demo
+
+SAFETY
+Use only an isolated RHEL 9.8 test VM and disposable demo accounts. Never experiment on real employee accounts, system service accounts or production. Do not expose passwords or /etc/shadow. Verify UID/GID policy before assigning IDs. Never run an unverified AI-generated command as root or on production.
+
+NEXT EPISODE
+Episode 12 — Linux File Permissions — chmod, chown, chgrp
+
+FREE MARATHI LINUX SERIES
+This series is completely free. Follow the episodes in order for a connected learning journey from Linux fundamentals to practical administration and DevOps.
+Follow @techtalk.marathi for more Marathi technology content.
+
+SEO KEYWORDS
+Linux users and groups Marathi, Linux user management, Linux group management, useradd command, usermod command, usermod -aG, groupadd command, UID and GID, primary group, supplementary groups, RHEL 9.8 Marathi, Linux system administration, DevOps Marathi, Linux From Zero To Pro
+
+YOUTUBE TAGS
+Linux, Linux Marathi, Linux Users, Linux Groups, useradd, usermod, groupadd, passwd, UID, GID, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux System Administration, DevOps Marathi, TechTalk Marathi
+
+PINNED COMMENT SUGGESTION — STAGE 2 CHALLENGE
+Isolated RHEL 9.8 test VM मध्ये developers group तयार करा. rahul-demo आणि priya-demo users तयार करा. दोघांना sudo usermod -aG developers USERNAME वापरून add करा. id आणि groups ने verify करा. नंतर priya-demo ला group मधून remove करून पुन्हा verify करा. तुमचा command sequence comments मध्ये लिहा. Real accounts वर हा challenge करू नका.
+
+SHORT / YOUTUBE SHORTS
+Title:
+Linux Users & Groups in 60 Seconds | useradd vs usermod -aG | Episode 11 #Shorts
+
+Description:
+Linux मध्ये individual user accounts आणि team groups कसे manage करायचे? useradd, groupadd, usermod -aG, id आणि groups यांचा quick demo. Full RHEL 9.8 practical explanation साठी Episode 11 पाहा. @techtalk.marathi
+
+Hashtags:
+#Linux #LinuxMarathi #LinuxUsers #LinuxGroups #RHEL #LinuxAdministration #DevOps #TechTalkMarathi #Shorts
