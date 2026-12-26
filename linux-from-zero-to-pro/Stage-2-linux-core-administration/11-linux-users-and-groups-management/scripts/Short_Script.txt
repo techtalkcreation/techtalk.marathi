@@ -1,0 +1,15 @@
+Linux server वर सगळ्यांनी एकाच user ने login करायचं? ही मोठी security mistake आहे!
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+नोट्स हवे असतील तर channel Subscribe करा आणि comment मध्ये 'Notes' लिहा.
+
+Linux मध्ये प्रत्येक user ची unique identity UID ने असते आणि प्रत्येक group ची identity GID ने. नवीन user तयार करा: sudo useradd -m rahul-demo. Group तयार करा: sudo groupadd developers. User ला supplementary group मध्ये add करा: sudo usermod -aG developers rahul-demo.
+
+इथे -a खूप महत्त्वाचं! -a नसेल तर -G existing supplementary groups replace करू शकतो. Verify करा: id rahul-demo किंवा groups rahul-demo.
+
+लक्षात ठेवा, user म्हणजे individual account आणि group म्हणजे team access manage करण्याची पद्धत. AI ने दिलेली command समजल्याशिवाय root किंवा production वर चालवू नका.
+
+Challenge: test VM वर दोन users तयार करा आणि त्यांना developers group मध्ये add करून verify करा.
+
+पूर्ण RHEL 9.8 practical demo साठी Episode 11 YouTube वर पाहा. @techtalk.marathi ला follow करा!
