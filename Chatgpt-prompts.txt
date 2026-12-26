@@ -1808,6 +1808,9 @@ thumbnails, the PDF or the video files.
   Instagram 1080x1920, using ChatGPT's prompts/Thumbnail_Prompt.txt as the brief.
   The notes PDF is made by Claude (section 15.1 item 8), not by Hyv. It goes to Google Drive only, Claude pushes the link file to GitHub, and the notes txt is deleted only after both checks pass. The tracker's DM PDF item ticks when the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt is in the topic folder. The video
   files come later, from Claude with the STANDALONE command.
+- Standalone thumbnails: made by Hyv, high quality, clean designed (not
+  AI-looking), and EACH standalone video gets its OWN different
+  style/concept/palette; never reuse another standalone's style.
 
 21.9 REPLY FORMAT FOR THE STANDALONE JOB
 - Give the topic slug, the folder path, the list of files created, and whether
