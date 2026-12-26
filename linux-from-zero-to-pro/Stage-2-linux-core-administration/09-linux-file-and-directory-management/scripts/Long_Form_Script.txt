@@ -85,7 +85,7 @@ mv -iv ~/episode09-lab/reports/weekly-report.txt ~/episode09-lab/archive/
 
 आपल्या lab मधील एक test file interactive पद्धतीने remove करूया:
 
-rm -i ~/episode09-lab/reports/weekly-report.txt
+rm -i ~/episode09-lab/archive/weekly-report.txt
 
 -i प्रत्येक removal आधी confirmation विचारतो. Prompt आल्यावर file name नीट पाहूनच yes किंवा no द्या. जर खात्री नसेल तर no निवडा. आपल्याला command वापरण्यापेक्षा data सुरक्षित ठेवणं जास्त महत्त्वाचं आहे.
 
