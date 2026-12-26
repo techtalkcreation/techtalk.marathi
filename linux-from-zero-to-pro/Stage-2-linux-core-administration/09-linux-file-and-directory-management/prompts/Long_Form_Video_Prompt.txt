@@ -4,12 +4,13 @@ STAGE: Stage 2 — Linux Core Administration
 PREVIOUS: Episode 08 — Linux File System Hierarchy
 NEXT: Episode 10 — File Viewing and Editing
 PRIMARY ENVIRONMENT: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
-INPUT NARRATION: audio/Long_Form_Audio.mp3 (male Marathi voice, Achird; use unchanged)
+INPUT NARRATION: audio/Long_Form_Audio.mp3 (male Marathi voice, Achird; use unchanged; length 1471.2 s, 24:31)
 SOURCE SCRIPT: scripts/Long_Form_Script.txt
 OUTPUT: video/Linux-File-and-Directory-Management_Long_Form_Video.mp4
+THUMBNAILS (not part of the video): thumbnails/thumbnail-youtube-linux-file-and-directory-management-2026-12-26.png (1920x1080, YouTube cover for this Long video) and thumbnails/thumbnail-instagram-linux-file-and-directory-management-2026-12-26.png (1080x1920, used for the Short only).
 
 MISSION
-Create a premium, cinematic, technically accurate Marathi Linux lesson. The supplied narration is the single source of truth. Do not rewrite, shorten, reorder or omit any spoken word. Build the full video around the actual narration waveform and exact audio duration. Expected editorial duration is approximately 18–22 minutes, but the final runtime MUST follow the supplied audio, not this estimate. No filler.
+Create a premium, cinematic, technically accurate Marathi Linux lesson. The supplied narration is the single source of truth. Do not rewrite, shorten, reorder or omit any spoken word. Build the full video around the actual narration waveform and exact audio duration. The supplied narration is 1471.2 s (24:31); the video target is about 24:35 inclusive, and the final runtime MUST follow the supplied audio. No filler.
 
 AUDIENCE AND LEARNING OUTCOME
 Teach beginners and junior IT professionals to safely create, copy, move, rename, inspect, locate and remove files and directories on RHEL 9.8. The viewer should understand paths, mkdir, touch, cp, mv, rm, rmdir, shell globbing, find, stat and file, plus safe operational habits. Do not expand into the next episode's file viewing/editing lesson or later permission/ownership lessons.
@@ -89,8 +90,9 @@ Return to the home-directory lab. Recap the commands. Show Episode 10 title: “
 MID-VIDEO CALL TO ACTION (MANDATORY)
 The on-screen text must appear exactly as:
 नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- First card: about 5 seconds at 25–30% of the actual runtime, at the nearest natural break after the hook and introduction.
-- Second card: smaller lower-third for about 4 seconds at 60–65% of actual runtime.
+- First card: show it at 5:56 (355.8 s) for about 5 seconds, covering the first spoken Notes line, which starts at about 5:56 (355.8 s) and lasts about 6–8 seconds.
+- Second card: smaller lower-third at 15:59 (958.6 s) for about 4 seconds, covering the repeat spoken Notes line, which starts at about 15:59 (958.6 s) and lasts about 6–8 seconds.
+- No other Notes card times apply. No end-card CTA.
 - Name the exact scenes/nearest audio beats after waveform alignment. Card is on-screen text only with one soft UI click from the required sound-effects skill. Do not add narration or alter audio timing.
 - No end-card CTA. Do not add subtitles or captions.
 
