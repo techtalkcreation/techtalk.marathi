@@ -24,18 +24,19 @@ Episode 16 — Shell Scripting Fundamentals
 
 CHAPTERS (EDITORIAL ESTIMATES — ADJUST TO THE FINAL AUDIO/VIDEO)
 00:00 Why file management matters
-00:55 Paths and safe workspace
-02:15 Create directories with mkdir
-03:30 Create files with touch
-04:35 Copy files and directories with cp
-06:25 Move and rename with mv
-07:25 Remove files and directories safely
-09:00 Wildcards and shell expansion
-10:30 Find and inspect files
-11:15 Practical project folder workflow
-12:40 AI-assisted troubleshooting and verification
-14:15 Career angle and interview questions
-15:00 Stage 2 challenge and safety recap
+01:00 Paths and safe workspace
+02:30 Create directories with mkdir
+04:00 Create files with touch
+05:00 Copy files and directories with cp
+07:30 Move and rename with mv
+08:45 Remove files and directories safely
+10:30 Wildcards and shell expansion
+12:00 Find and inspect files
+13:00 Practical project folder workflow
+14:30 AI-assisted troubleshooting and verification
+16:15 Career angle and interview questions
+18:00 Stage 2 challenge and safety recap
+19:30 Safety reminder and Episode 10 preview
 
 COMMANDS COVERED
 pwd, ls, mkdir, mkdir -p, touch, cp, cp -i, cp -r, cp -a, mv, mv -i, rm -i, rm -r, rmdir, find, stat, file
