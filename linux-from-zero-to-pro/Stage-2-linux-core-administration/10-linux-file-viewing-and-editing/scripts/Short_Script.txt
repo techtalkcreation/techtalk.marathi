@@ -1,0 +1,13 @@
+Linux मध्ये मोठी file उघडली आणि terminal वर हजारो lines scroll झाल्या? मग योग्य command निवडणं महत्त्वाचं आहे!
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+छोटी file पटकन वाचायची असेल तर cat. मोठी file page-by-page वाचायची आणि search करायची असेल तर less. सुरुवातीच्या पाच lines साठी head -n 5, आणि शेवटच्या पाच lines साठी tail -n 5 वापरा. Log मध्ये नवीन entries live पाहायच्या असतील तर tail -f application.log उपयोगी आहे.
+
+File edit करायची असेल तर beginner-friendly nano मध्ये Ctrl+O ने save आणि Ctrl+X ने exit करा. vim मध्ये आधी i ने Insert mode, मग Esc, आणि :wq ने save करून बाहेर पडा.
+
+लक्षात ठेवा, viewing commands file बदलत नाहीत; editors बदल करू शकतात. Practice नेहमी test file वर करा. AI ने दिलेली command समजल्याशिवाय root किंवा production वर चालवू नका. Challenge: test file वर head, tail आणि nano वापरून पाहा!
+
+पूर्ण practical demo आणि RHEL 9.8 explanation साठी Episode 10 YouTube वर पाहा. @techtalk.marathi ला follow करा!
