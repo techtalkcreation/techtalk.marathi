@@ -10,12 +10,12 @@ Create one vertical 9:16 video for YouTube Shorts and Instagram Reels. Use the s
 
 TECHNICAL ACCURACY
 Show only the commands exactly as narrated:
-mkdir -p ~/lab/reports
+mkdir -p ~/lab/reports ~/lab/backups
 touch ~/lab/reports/daily.txt
-cp -i daily.txt backup.txt
-cp -r directory destination
-mv -i daily.txt old-daily.txt
-rm -i file.txt
+cp -i ~/lab/reports/daily.txt ~/lab/backups/daily.txt
+cp -r ~/lab/reports ~/lab/archive
+mv -i ~/lab/reports/daily.txt ~/lab/reports/old-daily.txt
+- Mention rm -i as a safety habit only; do not invent a target filename or demonstrate a deletion.
 - Do not invent terminal output. Use clearly labeled illustrative output if needed.
 - Explain visually that cp copies, mv moves/renames, rm removes.
 - Show rm -r as a cautionary concept only; never execute rm -rf.
