@@ -1,0 +1,33 @@
+EPISODE 10 — RESEARCH SOURCES
+Linux File Viewing and Editing | RHEL 9.8
+
+OFFICIAL / PRIMARY REFERENCES
+1. GNU Coreutils Manual — cat, head and tail utilities:
+https://www.gnu.org/software/coreutils/manual/coreutils.html
+
+2. GNU less — official project and documentation:
+https://www.greenwoodsoftware.com/less/
+
+3. GNU nano — official manual:
+https://www.nano-editor.org/manual.html
+
+4. Vim — official documentation and user manual:
+https://www.vim.org/docs.php
+https://vimhelp.org/usr_toc.txt.html
+
+5. Red Hat Enterprise Linux 9 documentation — product documentation portal:
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9
+
+6. Red Hat Enterprise Linux 9 — Managing software with the DNF tool:
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool/
+
+TECHNICAL SCOPE NOTES
+- cat, head and tail are GNU Coreutils utilities on standard RHEL installations; exact output depends on the file and terminal.
+- less is a pager; availability depends on installed packages and system configuration.
+- Nano and Vim are terminal text editors. Package availability and installed feature set depend on enabled RHEL repositories and installed packages.
+- tail -f follows appended data; GNU tail -F follows a filename and retries when it is recreated/rotated.
+- Vim is modal. The keys and Ex commands shown are basic Vim behavior; local configuration may change mappings.
+- No live RHEL command execution is claimed by this content package. All command output shown during video production must be captured from the actual lab or clearly marked as illustrative.
+
+RESEARCH DATE
+2026-12-26
