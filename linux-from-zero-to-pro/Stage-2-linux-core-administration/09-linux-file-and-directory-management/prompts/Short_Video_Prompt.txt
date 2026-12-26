@@ -1,12 +1,13 @@
 PROJECT: Linux From Zero To Pro — Episode 09: Linux File and Directory Management (Short)
 CREATOR: TechTalk Marathi | @techtalk.marathi
 STAGE: Stage 2 — Linux Core Administration
-INPUT NARRATION: audio/Short_Audio.mp3 (male Marathi voice, Achird; use unchanged)
+INPUT NARRATION: audio/Short_Audio.mp3 (male Marathi voice, Achird; use unchanged; length 99.4 s, 1:39)
 SOURCE SCRIPT: scripts/Short_Script.txt
 OUTPUT: video/Linux-File-and-Directory-Management_Short_Video.mp4
+THUMBNAIL: thumbnails/thumbnail-instagram-linux-file-and-directory-management-2026-12-26.png (1080x1920 cover for this Short; not part of the video). The 1920x1080 thumbnails/thumbnail-youtube-linux-file-and-directory-management-2026-12-26.png is not used here.
 
 MISSION
-Create one vertical 9:16 video for YouTube Shorts and Instagram Reels. Use the same finished video on both platforms. The narration is the source of truth and must remain unchanged. Match the final runtime to the supplied audio; target 60–80 seconds inclusive. No separate Instagram edit.
+Create one vertical 9:16 video for YouTube Shorts and Instagram Reels. Use the same finished video on both platforms. The narration is the source of truth and must remain unchanged. Match the final runtime to the supplied audio; the narration is 99.4 s, so the video target is about 100 seconds inclusive. No separate Instagram edit.
 
 TECHNICAL ACCURACY
 Show only the commands exactly as narrated:
@@ -34,7 +35,7 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 
 STORYBOARD (TIMING MUST FOLLOW THE ACTUAL SHORT AUDIO)
 1. 0:00–0:04 — HOOK: Split screen: a file copied versus a file moved. Big kinetic labels “cp = COPY” and “mv = MOVE”. Tux reacts to the difference.
-2. 0:04–0:09 — NOTES CARD: Show the exact CTA below immediately after the hook for 3–4 seconds. One soft UI click; no spoken addition.
+2. about 0:08.7–0:12.7 — NOTES CARD: Show the exact CTA below at about 8.7 seconds for about 4 seconds, covering the spoken Notes line (about 8.9–12.9 seconds). One soft UI click; no spoken addition.
 3. 0:09–0:20 — CREATE: Terminal builds ~/lab/reports with mkdir -p, then touch creates daily.txt. Animate directory nodes appearing.
 4. 0:20–0:34 — COPY: Show cp -i and cp -r. Source and destination arrows make the difference obvious. Highlight overwrite confirmation.
 5. 0:34–0:47 — MOVE AND REMOVE: Show mv rename and rm -i confirmation as distinct operations. Do not demonstrate recursive deletion.
@@ -43,7 +44,7 @@ STORYBOARD (TIMING MUST FOLLOW THE ACTUAL SHORT AUDIO)
 MID-VIDEO CALL TO ACTION (MANDATORY)
 On-screen text exactly:
 नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- Show one card at about 5–8 seconds, immediately after the hook, for 3–4 seconds.
+- Show one card at about 8.7 seconds, for about 4 seconds (to about 12.7 seconds), covering the spoken Notes line (about 8.9–12.9 seconds).
 - It is on-screen text only, with one soft UI click from the required sound-effects skill. No spoken addition, no end card, no subtitles or captions.
 
 AUDIO
