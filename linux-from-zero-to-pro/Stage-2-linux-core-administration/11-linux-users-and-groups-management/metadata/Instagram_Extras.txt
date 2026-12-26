@@ -1,0 +1,54 @@
+INSTAGRAM EXTRAS — EPISODE 11
+Linux Users and Groups Management
+
+A. 30-SECOND “AAJ KA COMMAND” REEL SCRIPT
+आजची command आहे usermod -aG. Linux मध्ये एखाद्या user ला supplementary group मध्ये add करायचं असेल, तर command अशी: sudo usermod -aG developers rahul-demo. इथे -G supplementary groups set करतो आणि -a म्हणजे append. -a विसरलात तर existing supplementary group list replace होऊ शकते. म्हणून command नंतर id rahul-demo किंवा groups rahul-demo वापरून verify करा. Practice फक्त test VM वर करा!
+
+B. CHEAT-SHEET CAROUSEL — SLIDE BY SLIDE
+Slide 1 — Linux Users & Groups
+- User = individual account
+- UID = User ID
+- Group = team membership
+- GID = Group ID
+
+Slide 2 — Important Files
+- /etc/passwd — account metadata
+- /etc/shadow — protected password hashes and aging
+- /etc/group — local group definitions
+- Never expose /etc/shadow contents
+
+Slide 3 — Create a User
+- sudo useradd -m rahul-demo
+- sudo passwd rahul-demo
+- id rahul-demo
+
+Slide 4 — Create a Group
+- sudo groupadd developers
+- getent group developers
+
+Slide 5 — Add User to Group
+- sudo usermod -aG developers rahul-demo
+- -a = append
+- -G = supplementary groups
+- Verify: id rahul-demo
+
+Slide 6 — Remove Supplementary Membership
+- sudo gpasswd -d rahul-demo developers
+- Verify: groups rahul-demo
+
+Slide 7 — Safe Account Lifecycle
+- Check dependencies and data first
+- Password lock is not session termination
+- userdel -r removes home/mail spool, not every UID-owned file
+- Test VM only for practice
+
+Slide 8 — Interview Quick Check
+- UID vs GID?
+- Primary vs supplementary group?
+- Why is -a important in -aG?
+- What does getent query?
+
+C. COMMENT-TO-DM RESOURCE
+Keyword: Notes
+Resource: Episode 11 Notes — command reference, account file formats, user/group lifecycle commands, safety checklist and interview revision.
+The text notes resource is included with this episode package. The PDF conversion and Google Drive upload are a separate Claude step; do not claim the PDF or a public Drive link exists.
