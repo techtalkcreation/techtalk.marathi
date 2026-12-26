@@ -4,8 +4,6 @@
 
 आजच्या Episode 11 मध्ये आपण Red Hat Enterprise Linux 9.8 म्हणजे RHEL 9.8 वर users आणि groups कसे तयार करायचे, त्यांची माहिती कशी तपासायची, groups मध्ये users कसे add किंवा remove करायचे, account lock आणि unlock कसं करायचं, आणि user कंपनी सोडून गेल्यावर account safely कसं remove करायचं हे step by step शिकणार आहोत.
 
-या episode च्या notes हव्या असतील तर channel Subscribe करा आणि comment मध्ये 'Notes' लिहा. या notes मध्ये commands, account file formats, practical workflow आणि interview revision दिलं आहे.
-
 सुरुवात पुण्यातल्या एका IT company च्या उदाहरणाने करूया. समजा एका Linux server वर Developers team, QA team आणि Operations team काम करतात. प्रत्येक employee ला स्वतःचा login account हवा. पण project resources वर काम करताना developer team मधले लोक एकाच shared group चा वापर करू शकतात. म्हणजे individual identity वेगळी आणि team-based access group द्वारे manage करता येतो.
 
 हे एखाद्या housing society सारखं समजा. प्रत्येक रहिवाशाचं स्वतःचं नाव आणि flat number असतो. पण काही सुविधा society committee, security team किंवा maintenance team साठी group-wise असतात. Linux मध्ये user म्हणजे individual account आणि group म्हणजे अनेक users ना एकत्र manage करण्याची पद्धत. पण analogy इथेच संपते. Linux मध्ये accounts आणि groups numeric IDs आणि configured account databases वापरून manage होतात.
@@ -19,6 +17,8 @@ Linux मध्ये users चे दोन मोठे प्रकार आ
 RHEL 9 मध्ये default configuration नुसार UID आणि GID 1000 च्या खालील IDs system users आणि groups साठी reserve केलेले असतात. Normal users साठी IDs साधारणपणे 1000 पासून सुरू होतात. पण हे universal law नाही. /etc/login.defs मधील UID_MIN आणि GID_MIN settings मुळे local policy बदलू शकते. काही environments मध्ये regular IDs 5000 पासून सुरू करण्याची policy असू शकते. म्हणून production मध्ये ID range गृहीत धरू नका; आधी system configuration तपासा.
 
 आता primary group आणि supplementary group समजून घेऊ. प्रत्येक user कडे एक primary group असतो. RHEL च्या User Private Group configuration मध्ये user create करताना त्याच नावाचा group default ने तयार होऊ शकतो. Supplementary groups म्हणजे additional groups. एखादा developer developers आणि qa-team अशा दोन्ही groups चा member असू शकतो. User चा primary group एक असतो, पण supplementary groups अनेक असू शकतात.
+
+या टप्प्यावर एक छोटा reminder: या episode च्या notes हव्या असतील तर channel Subscribe करा आणि comment मध्ये 'Notes' लिहा. Commands आणि interview revision सगळं एका ठिकाणी मिळेल.
 
 चला, आता आपल्या RHEL 9.8 lab मध्ये जाऊया. आजचे user creation आणि deletion commands system accounts मध्ये बदल करतात. त्यामुळे हे commands फक्त स्वतःच्या isolated RHEL 9.8 test VM वर चालवा. Production server वर परवानगी आणि change approval शिवाय प्रयोग करू नका.
 
@@ -62,7 +62,7 @@ getent group developers
 
 sudo useradd -m kartik-demo
 
-sudo मुळे command elevated privileges ने चालते. useradd नवीन account तयार करतो. -m option home directory तयार करण्यास सांगतो. Command successful झाल्यावर काही वेळा output येत नाही. Output न येणं म्हणजे failure असं नाही. म्हणून verification करा.
+sudo मुळे command elevated privileges ने चालते. useradd नवीन account तयार करतो. -m option home directory तयार करण्यास सांगतो. Command successful झाल्यावर काही वेळा output येत नाही. Output न येणं म्हणजे failure असं नाही. Linux कधी कधी शांतपणे काम करतं; पण administrator ने शांत बसायचं नाही, verification करायचं. म्हणून verification करा.
 
 id kartik-demo
 
@@ -94,13 +94,13 @@ sudo groupadd developers
 
 getent group developers
 
-जर group create झाला असेल तर group name, GID आणि member list दिसेल. सुरुवातीला member list रिकामी असू शकते.
+जर group create झाला असेल तर group name, GID आणि member list दिसेल. सुरुवातीला member list रिकामी असू शकते. Group तयार झाला म्हणजे party सुरू झाली असं नाही; members add केल्यावरच group active दिसायला लागतो!
 
 आता kartik-demo user ला developers group मध्ये add करूया. इथे खूप महत्त्वाची command आहे:
 
 sudo usermod -aG developers kartik-demo
 
-usermod म्हणजे existing user account modify करणे. -G supplementary groups set करतो. -a म्हणजे append. -a न वापरता -G वापरल्यास existing supplementary group list replace होऊ शकते. हा beginners कडून होणारा common mistake आहे. म्हणून additional group add करताना -aG वापरणं लक्षात ठेवा.
+usermod म्हणजे existing user account modify करणे. -G supplementary groups set करतो. -a म्हणजे append. -a न वापरता -G वापरल्यास existing supplementary group list replace होऊ शकते. हा beginners कडून होणारा common mistake आहे. आधीचं group membership पुसून टाकणं म्हणजे पुण्याच्या लोकलमध्ये चुकीच्या platform वर जाण्यासारखं; परत योग्य ठिकाणी यायला वेळ लागतो! म्हणून additional group add करताना -aG वापरणं लक्षात ठेवा.
 
 आता membership verify करा.
 
@@ -118,6 +118,8 @@ sudo gpasswd -d kartik-demo developers
 
 नंतर पुन्हा groups kartik-demo वापरून verify करा. Access change नंतर नवीन login करून तपासा.
 
+आणि notes बद्दल पुन्हा एकदा सांगतो: comment मध्ये 'Notes' लिहा आणि channel Subscribe करा. आजच्या commands ची revision करताना ही notes उपयोगी पडतील.
+
 Primary group बदलण्याची गरज असेल तर usermod -g वापरता येतो. उदाहरणार्थ:
 
 sudo usermod -g developers kartik-demo
@@ -134,7 +136,7 @@ sudo chage -l kartik-demo
 
 ही command password aging information दाखवते. एखाद्या user चा account expire करण्यासाठी -E वापरता येतो. Password पुढच्या login वेळी बदलायला लावण्यासाठी passwd -e वापरता येतो. या settings वापरताना company policy आणि user communication लक्षात घ्या.
 
-आता user delete करण्याबद्दल बोलू. userdel username user account remove करतो. -r option user चा home directory आणि mail spool remove करण्यासाठी वापरला जाऊ शकतो. ही deletion irreversible data loss घडवू शकते. त्यामुळे command चालवण्याआधी home directory backup, ownership, running processes, scheduled jobs, application dependency आणि retention policy तपासा.
+आता user delete करण्याबद्दल बोलू. userdel username user account remove करतो. -r option user चा home directory आणि mail spool remove करण्यासाठी वापरला जाऊ शकतो. ही deletion irreversible data loss घडवू शकते. Delete button दिसला म्हणून लगेच click करू नका; sysadmin चं काम backup तपासल्यावरच पुढे जाणं आहे. त्यामुळे command चालवण्याआधी home directory backup, ownership, running processes, scheduled jobs, application dependency आणि retention policy तपासा.
 
 आपल्या test account साठीच हा demo:
 
@@ -154,7 +156,7 @@ Groups delete करण्यासाठी groupdel वापरतो. पण
 
 आता काही interview questions पाहू. UID आणि GID मध्ये काय फरक? UID user ची numeric identity आहे, तर GID group ची numeric identity आहे. Primary group आणि supplementary group यात काय फरक? Primary group हा user चा मुख्य group assignment असतो; supplementary groups additional memberships असतात. useradd आणि usermod यात फरक काय? useradd नवीन account तयार करतो, usermod existing account बदलतो. usermod -aG मध्ये -a का महत्त्वाचं आहे? कारण -a supplementary group list मध्ये append करतो; तो नसेल तर -G existing list replace करू शकतो. /etc/passwd आणि /etc/shadow यात फरक काय? passwd मध्ये account metadata असते, तर shadow मध्ये protected password hash आणि password aging data असते. userdel -r काय करतो? User account सोबत त्याची home directory आणि mail spool remove करण्याचा प्रयत्न करतो. getent कशासाठी? Configured name service databases मधून account किंवा group entries शोधण्यासाठी.
 
-Linux users आणि groups चं ज्ञान कोणत्या jobs मध्ये उपयोगी पडतं? Junior Linux System Administrator, Linux Support Engineer, Technical Support Engineer, Cloud Support Associate, Infrastructure Operations Engineer आणि DevOps Engineer अशा roles मध्ये user access management ही नियमित जबाबदारी असू शकते. Fresher म्हणून तुम्ही user create करणे, group membership verify करणे, account lock करणे आणि safe offboarding explain करू शकत असाल, तर ते interview मध्ये practical understanding दाखवतं. प्रत्येक company च्या access policies वेगळ्या असतात.
+Linux users आणि groups चं ज्ञान कोणत्या jobs मध्ये उपयोगी पडतं? Junior Linux System Administrator, Linux Support Engineer, Technical Support Engineer, Cloud Support Associate, Infrastructure Operations Engineer आणि DevOps Engineer अशा roles मध्ये user access management ही नियमित जबाबदारी असू शकते. Fresher म्हणून तुम्ही user create करणे, group membership verify करणे, account lock करणे आणि safe offboarding explain करू शकत असाल, तर ते interview मध्ये practical understanding दाखवतं. प्रत्येक company च्या access policies वेगळ्या असतात. Interview मध्ये command पाठ असणं चांगलं, पण ती command कधी चालवायची हे समजणं त्याहून महत्त्वाचं.
 
 आता AI ke saath भाग पाहू. समजा usermod command चालवल्यावर error येतो. AI ला vague प्रश्न विचारू नका. तुमचा exact Linux version, command आणि full error द्या. उदाहरणार्थ prompt असा असू शकतो: “I am using RHEL 9.8. I ran sudo usermod -aG developers kartik-demo and got usermod: user 'kartik-demo' does not exist. Explain how to verify the username and local or configured identity source. Do not suggest deleting or recreating any account.”
 
