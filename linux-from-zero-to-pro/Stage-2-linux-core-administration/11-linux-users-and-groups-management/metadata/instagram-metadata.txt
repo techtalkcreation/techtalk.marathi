@@ -1,0 +1,21 @@
+INSTAGRAM REELS — SAME SHORT VIDEO
+
+Caption:
+Linux server वर सगळ्यांनी एकाच account ने login करायचं? नाही! 🔐
+
+प्रत्येक user ची स्वतःची UID identity असते आणि groups वापरून team access manage करता येतो.
+
+या Short मध्ये:
+- useradd — नवीन user
+- groupadd — नवीन group
+- usermod -aG — supplementary group मध्ये add
+- id / groups — membership verify
+
+महत्त्वाचं: -a म्हणजे append. ते विसरू नका!
+
+हा Short YouTube Shorts आणि Instagram Reels दोन्ही ठिकाणी एकच video म्हणून publish करा. Full RHEL 9.8 practical demo साठी YouTube वरील Episode 11 पाहा.
+
+अशाच Marathi Linux आणि DevOps content साठी @techtalk.marathi ला follow करा.
+
+Hashtags:
+#Linux #LinuxMarathi #LinuxAdministration #LinuxUsers #LinuxGroups #RHEL9 #DevOpsMarathi #SystemAdministrator #CloudEngineer #TechTalkMarathi
