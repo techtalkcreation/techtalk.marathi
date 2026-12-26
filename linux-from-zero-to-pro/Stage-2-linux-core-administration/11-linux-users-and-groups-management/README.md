@@ -30,7 +30,7 @@ Use only an isolated RHEL 9.8 test VM and disposable demo accounts. The package 
 - No audio files, final video mix or rendered video were created or verified.
 - The audio-effects-for-video and related Claude skills must be checked and invoked in the Claude production environment. Their availability or use is not claimed here.
 - No live RHEL command execution or external AI response is claimed.
-- No thumbnails or thumbnail prompts were created or uploaded; Master Prompt Section 20 excludes thumbnails from ChatGPT's work.
+- No thumbnail images were generated or uploaded, following the creator's existing instruction not to push thumbnail assets to GitHub.
 - YouTube chapter timestamps are editorial estimates and must be adjusted to the final render.
 - The Notes text exists in this folder. PDF creation and Google Drive public-link verification are a separate Claude step.
 
