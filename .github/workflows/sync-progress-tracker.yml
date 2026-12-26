@@ -150,7 +150,7 @@ jobs:
               ("Thumbnail/Cover", lambda r: under(r, "thumbnails", "cover") or name_has(r, r"thumbnail|cover"), False),
               ("Reel video", lambda r: r.lower().endswith(".mp4"), False),
               ("Metadata", lambda r: under(r, "metadata") or name_has(r, r"seo|caption|hashtag|metadata"), False),
-              ("PDF resource", lambda r: r.lower().endswith(".pdf"), True),  # shown only when a PDF exists
+              ("PDF resource", lambda r: r.lower().endswith((".pdf", "_pdf_link.txt")), True),  # shown only when a PDF exists
           ]
 
 

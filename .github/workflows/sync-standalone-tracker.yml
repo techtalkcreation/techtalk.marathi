@@ -75,7 +75,7 @@ jobs:
           #               so a topic name that contains "long" or "short" is not a problem).
           #               A video kept on Google Drive has the pointer file video/VIDEO_ON_DRIVE_long.txt (or _short.txt)
           #               instead; it also ticks the item, and the label shows "(on Drive)" while no MP4 is there.
-          #   DM PDF:     a .pdf in metadata/.
+          #   DM PDF:     the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt (a .pdf in metadata/ also counts, older topics).
           #
           # Usage:
           #   Actions: GITHUB_TOKEN and GITHUB_REPOSITORY are set; ISSUE_NUMBER names the tracker issue.
@@ -175,8 +175,8 @@ jobs:
               ("Thumbnail Instagram", lambda r: thumb_kind(r) == "instagram", False),
               ("Video Long", lambda r: video_kind(r) == "long" or drive_kind(r) == "long", False),
               ("Video Short", lambda r: video_kind(r) == "short" or drive_kind(r) == "short", False),
-              ("Metadata", lambda r: under(r, "metadata") and not r.lower().endswith(".pdf"), False),
-              ("DM PDF", lambda r: under(r, "metadata") and r.lower().endswith(".pdf"), False),
+              ("Metadata", lambda r: under(r, "metadata") and not r.lower().endswith((".pdf", "_pdf_link.txt")), False),
+              ("DM PDF", lambda r: under(r, "metadata") and r.lower().endswith((".pdf", "_pdf_link.txt")), False),
           ]
 
 
