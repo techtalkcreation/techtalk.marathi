@@ -1,0 +1,162 @@
+LINUX FILE AND DIRECTORY MANAGEMENT — COMMAND NOTES
+Episode 09 | Linux From Zero To Pro — Stage 2: Linux Core Administration
+
+1. PATH BASICS
+- Absolute path: starts from /, for example /home/student/projects/report.txt
+- Relative path: starts from the current working directory, for example projects/report.txt
+- pwd: print current working directory
+- ~: current user's home directory in Bash
+- Quote paths containing spaces: "$HOME/monthly report.txt"
+
+2. CREATE DIRECTORIES
+mkdir reports
+- Creates a directory named reports.
+
+mkdir reports backups archive
+- Creates multiple directories.
+
+mkdir -p projects/web/css
+- Creates missing parent directories as needed.
+- Existing directories do not cause an error.
+
+mkdir -p ~/episode09-lab/{reports,backups,archive}
+- Bash brace expansion creates the three requested paths through one mkdir command.
+
+3. CREATE FILES
+touch notes.txt
+- Creates an empty file if it does not exist.
+- If the file already exists, touch updates timestamps; it does not erase file content.
+
+touch "monthly report.txt"
+- Quote names that contain spaces.
+
+4. COPY FILES AND DIRECTORIES
+cp source.txt destination.txt
+- Copies a file to a new path.
+
+cp -i source.txt destination/
+- Interactive mode asks before overwriting an existing destination.
+
+cp -v source.txt destination/
+- Verbose mode reports the copy operation.
+
+cp -r project/ backup/
+- Recursively copies a directory and its contents.
+
+cp -a project/ backup/
+- Archive mode recursively copies and attempts to preserve attributes such as permissions and timestamps. Ownership preservation can require privileges; verify critical metadata after copying.
+
+5. MOVE AND RENAME
+mv old-name.txt new-name.txt
+- Renames a file in the same directory.
+
+mv report.txt archive/
+- Moves a file into another directory.
+
+mv -i source destination
+- Asks before overwriting an existing destination.
+
+mv -v source destination
+- Shows the operation.
+
+6. REMOVE FILES AND DIRECTORIES
+rm -i file.txt
+- Asks before removing the file.
+
+rmdir empty-folder
+- Removes an empty directory only.
+
+rm -ri sample-folder
+- Recursively removes a directory tree with interactive prompts.
+
+IMPORTANT:
+- rm normally does not move files to a graphical trash/recycle bin.
+- rm -r is destructive. Confirm the path and contents first.
+- Do not use rm -rf as a routine learning command.
+- Never experiment on /, /etc, /usr, /var, /home or production paths.
+- Practice only inside your own home-directory test lab.
+
+7. WILDCARDS
+*.txt
+- Matches names ending in .txt.
+
+daily-?.txt
+- ? matches exactly one character.
+
+report-[ab].txt
+- [ab] matches either a or b in that position.
+
+The shell expands wildcards before running the command. Use ls with the same pattern first to inspect matches. Never use an unverified wildcard with rm.
+
+8. FIND FILES
+find . -type f -name "*.txt"
+- Searches below the current directory for regular files ending in .txt.
+- Quote "*.txt" so the shell passes the pattern to find unchanged.
+
+find . -type d -name "backup*"
+- Searches for directories whose names begin with backup.
+
+find . -maxdepth 2 -print
+- Limits how deeply find descends.
+
+9. INSPECT FILES
+stat report.txt
+- Displays metadata such as size, permissions, ownership, inode and timestamps.
+
+file report.txt
+- Identifies file type from its contents, not only its filename extension.
+
+ls -l report.txt
+- Displays a long listing including permissions, owner, group, size and timestamp.
+
+10. SAFE PRACTICE WORKFLOW
+mkdir -p ~/linux-level-09/{projects,backups,archive}
+touch ~/linux-level-09/projects/app.txt
+touch ~/linux-level-09/projects/notes.txt
+cp -i ~/linux-level-09/projects/app.txt ~/linux-level-09/backups/app-backup.txt
+mv -i ~/linux-level-09/projects/notes.txt ~/linux-level-09/projects/meeting-notes.txt
+find ~/linux-level-09 -type f -name "*.txt"
+ls -lR ~/linux-level-09
+
+11. COMMON MISTAKES
+- Using cp on a directory without -r or -a.
+- Forgetting quotes around a filename with spaces.
+- Confusing mv (move/rename) with cp (copy).
+- Assuming touch always creates a new file; it updates timestamps on existing files.
+- Using rm -r without checking the target path.
+- Assuming wildcard expansion is performed by cp, rm or find; the shell expands unquoted patterns first.
+- Adding sudo automatically when a command returns Permission denied without understanding the owner and permissions.
+
+12. AI SAFETY
+When asking AI for command help, include:
+- Distribution and version (RHEL 9.8).
+- Exact command entered.
+- Complete error message.
+- Intended result and safe test-directory path.
+
+Ask AI to explain every option. Verify with man mkdir, man touch, man cp, man mv, man rm, man rmdir and man find. Never run an unverified AI command as root or on a production system.
+
+13. QUICK INTERVIEW REVISION
+Q: cp vs mv?
+A: cp creates a copy; mv moves or renames the source path.
+
+Q: What does mkdir -p do?
+A: Creates missing parent directories and does not fail merely because a directory already exists.
+
+Q: rmdir vs rm -r?
+A: rmdir removes only empty directories; rm -r recursively removes directory contents.
+
+Q: Why use cp -r?
+A: To copy a directory tree recursively.
+
+Q: Who expands shell wildcards?
+A: The shell expands unquoted patterns before the command executes.
+
+Q: Why is rm -r dangerous?
+A: It recursively removes a directory tree and normally has no trash/recycle-bin recovery.
+
+14. NEXT EPISODE
+Episode 10 — File Viewing and Editing:
+cat, less, head, tail and text editors.
+
+TechTalk Marathi | @techtalk.marathi

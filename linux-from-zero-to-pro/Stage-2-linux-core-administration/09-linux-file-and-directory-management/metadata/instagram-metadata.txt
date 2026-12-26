@@ -1,0 +1,18 @@
+INSTAGRAM REEL / YOUTUBE SHORTS CAPTION
+
+Linux मध्ये file copy आणि move यातला फरक माहिती आहे का?
+
+cp = Copy
+mv = Move / Rename
+mkdir = Create directory
+touch = Create empty file
+rm -i = Confirm before removing
+
+या Reel मध्ये basic commands ची quick ओळख. Complete practical demo, directory management workflow आणि safe deletion tips साठी YouTube वर Episode 09 पाहा.
+
+नोट्स हवे असतील तर कमेंटमध्ये Notes लिहा.
+
+@techtalk.marathi
+
+HASHTAGS
+#Linux #LinuxMarathi #LinuxCommands #LinuxAdministration #RHEL #RedHat #DevOps #SystemAdministrator #TechTalkMarathi #LinuxLearning

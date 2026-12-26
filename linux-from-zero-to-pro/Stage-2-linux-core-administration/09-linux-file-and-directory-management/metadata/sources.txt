@@ -1,0 +1,44 @@
+EPISODE 09 — SOURCES AND TECHNICAL REFERENCES
+
+PRIMARY OFFICIAL DOCUMENTATION
+1. Red Hat Enterprise Linux 9 — Configuring basic system settings
+   https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/index
+   Used for RHEL 9 administration context and the boundary between file operations and permissions/ownership topics. RHEL documentation should be checked for version-specific behavior.
+
+2. GNU Coreutils Manual — Basic operations
+   https://www.gnu.org/software/coreutils/manual/
+   Used for command semantics and options for cp, mv, rm, mkdir, rmdir, touch, ln, stat and related core utilities.
+
+3. GNU Coreutils Manual — cp
+   https://www.gnu.org/software/coreutils/manual/html_node/cp-invocation.html
+   Used for file/directory copying, recursive copy and archive mode semantics.
+
+4. GNU Coreutils Manual — mv
+   https://www.gnu.org/software/coreutils/manual/html_node/mv-invocation.html
+   Used for moving and renaming files and directories.
+
+5. GNU Coreutils Manual — rm
+   https://www.gnu.org/software/coreutils/manual/html_node/rm-invocation.html
+   Used for removing files and recursive directory removal safety.
+
+6. GNU Coreutils Manual — mkdir and rmdir
+   https://www.gnu.org/software/coreutils/manual/html_node/mkdir-invocation.html
+   https://www.gnu.org/software/coreutils/manual/html_node/rmdir-invocation.html
+   Used for directory creation, parent directory behavior and empty-directory removal.
+
+7. GNU Findutils Manual
+   https://www.gnu.org/software/findutils/manual/
+   Used for find command syntax, predicates and filename matching.
+
+TECHNICAL NOTES
+- Shell wildcard patterns are expanded by the shell before the command is executed. Quote patterns such as "*.txt" when they must be passed literally to find.
+- touch creates an empty file when the path does not exist; for an existing file it updates timestamps.
+- cp does not copy directories by default. Use -r/-R or -a when recursive directory copying is intended.
+- cp -a attempts to preserve file attributes; ownership preservation may require privileges and metadata support varies.
+- mv is used to move or rename paths. Verify source and destination before running it.
+- rm -r removes directory trees recursively. rmdir removes only empty directories. rm normally does not move items to a graphical trash.
+- stat and file are inspection commands; output depends on the local system.
+- Never assume command output or filesystem state without running it in the intended test environment.
+
+RESEARCH SCOPE
+The lesson focuses on common Linux file and directory management in a RHEL 9.8 Bash environment. It does not claim that any command was executed on a live RHEL host during content preparation. Practice examples are confined to a user-owned home-directory lab.

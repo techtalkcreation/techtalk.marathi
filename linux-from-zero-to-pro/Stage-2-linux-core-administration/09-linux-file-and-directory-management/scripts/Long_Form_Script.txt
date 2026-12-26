@@ -1,0 +1,207 @@
+मागच्या Episode 08 मध्ये आपण Linux File System Hierarchy समजून घेतली. / म्हणजे संपूर्ण filesystem ची सुरुवात, /etc मध्ये configuration, /var मध्ये बदलणारा data आणि /home मध्ये users च्या personal directories असतात हे पाहिलं. आता आपल्याला माहिती आहे की files आणि directories कुठे असतात. पण त्यांना तयार कसं करायचं, copy कसं करायचं, दुसरीकडे move कसं करायचं, rename कसं करायचं आणि गरज संपल्यावर सुरक्षितपणे remove कसं करायचं? आजचा Episode 09 याच practical कामासाठी आहे.
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+आजचा आपला विषय आहे Linux File and Directory Management. हा topic फक्त commands पाठ करण्यासाठी नाही. Linux server वर application deploy करताना, backup घेताना, configuration files व्यवस्थित ठेवताना, logs organize करताना किंवा रोजच्या system administration मध्ये या commands सतत वापरल्या जातात. आज आपण Red Hat Enterprise Linux 9.8 म्हणजे RHEL 9.8 च्या test VM मध्ये काम करणार आहोत. आपण आधी स्वतःसाठी एक safe practice directory तयार करू. कोणत्याही system directory मध्ये प्रयोग करणार नाही.
+
+सुरुवात करण्याआधी दोन गोष्टी समजून घेऊया: path आणि current working directory. Terminal मध्ये pwd चालवलं की आपण सध्या कोणत्या directory मध्ये आहोत ते कळतं. ls वापरून contents पाहता येतात. मागच्या episodes मध्ये आपण हे commands शिकलो आहोत. आज त्यांचाच वापर करून file management शिकणार आहोत.
+
+Linux मध्ये path दोन प्रकारे लिहिता येतो. Absolute path म्हणजे root slash पासून सुरू होणारा पूर्ण path. उदाहरणार्थ /home/student/projects/report.txt. Relative path म्हणजे आपण सध्या ज्या directory मध्ये आहोत, तिथून मोजलेला path. उदाहरणार्थ projects/report.txt. एकाच file पर्यंत पोहोचण्यासाठी दोन्ही पद्धती वापरता येतात. पण command कुठून चालवत आहोत हे समजलं नाही, तर चुकीच्या ठिकाणी file तयार होऊ शकते किंवा चुकीची file move होऊ शकते. म्हणून destructive command चालवण्याआधी pwd आणि ls वापरून location confirm करा.
+
+आता एक छोटं Maharashtra-based example घेऊ. समजा पुण्यातल्या एका housing society मध्ये maintenance, accounts आणि meeting documents वेगवेगळ्या folders मध्ये ठेवायचे आहेत. सगळे papers एकाच टेबलावर टाकले तर शोधायला वेळ जातो. Linux server वरही files योग्य directories मध्ये organize करणं तितकंच महत्त्वाचं आहे. पण analogy इथेच थांबते: Linux directory ही फक्त कागदांची पेटी नाही; ती filesystem मधील एक entry आहे आणि तिच्यावर permissions, ownership आणि filesystem rules लागू होतात.
+
+सर्वात आधी आपण आपला practice lab तयार करू. Home directory मध्ये काम करायचं आहे. त्यासाठी tilde म्हणजे ~ हा current user च्या home directory चा shortcut वापरू शकतो.
+
+mkdir -p ~/episode09-lab/reports
+mkdir -p ~/episode09-lab/backups
+mkdir -p ~/episode09-lab/archive
+
+mkdir म्हणजे make directory. हे command नवीन directory तयार करतं. एकाच वेळी अनेक directories तयार करायच्या असतील तर त्यांची नावं space देऊन लिहू शकतो. -p option parent directories नसतील तर त्या तयार करतं. त्या आधीपासून असतील तरी error न देता पुढे जातं. म्हणून nested folder structure तयार करताना mkdir -p खूप उपयोगी आहे.
+
+आपण हे तीन commands वेगवेगळे चालवले. हेच काम एकाच command मध्ये असंही करता येतं:
+
+mkdir -p ~/episode09-lab/{reports,backups,archive}
+
+ही Bash brace expansion ची सुविधा आहे. Shell command execute होण्याआधी ही braces expand करून तीन वेगवेगळे paths तयार करते. त्यामुळे mkdir ला तीन directory names मिळतात. हा syntax Bash मध्ये काम करतो; दुसऱ्या shell मध्ये behavior वेगळं असू शकतं.
+
+आता तयार झालेल्या folders ची खात्री करूया.
+
+ls -R ~/episode09-lab
+
+-R म्हणजे recursive listing. म्हणजे subdirectories मधील contents सुद्धा दाखवतो. लक्षात ठेवा, मोठ्या production directories वर recursive listing केल्यास खूप output येऊ शकतो. आपला छोटा lab असल्यामुळे इथे ते ठीक आहे.
+
+पुढे file तयार करूया. touch command वापरून रिकामी file तयार करता येते.
+
+touch ~/episode09-lab/reports/daily.txt
+touch ~/episode09-lab/reports/weekly.txt
+
+आता ls -l वापरून files पाहा. touch चा एक महत्त्वाचा मुद्दा लक्षात ठेवा: file आधीपासून अस्तित्वात असेल, तर touch तिचा timestamp update करू शकतो. त्यामुळे touch म्हणजे नेहमीच रिकामी file तयार करणं असं नाही. Existing file वर चालवल्यास तिचा content delete होत नाही, पण modification time बदलू शकतो.
+
+आणखी एक practical गोष्ट: file name मध्ये spaces असतील तर path quotes मध्ये लिहा. उदाहरणार्थ:
+
+touch "$HOME/episode09-lab/reports/monthly report.txt"
+
+Quotes मुळे shell पूर्ण path एक argument म्हणून command ला देते. Quotes न वापरल्यास shell space वरून argument वेगळे करू शकते आणि command ला चुकीचा path मिळू शकतो. Linux मध्ये file names case-sensitive असतात. report.txt आणि Report.txt ही दोन वेगवेगळी नावं आहेत. त्यामुळे spelling आणि uppercase-lowercase तपासणं महत्त्वाचं आहे.
+
+आता file copy करूया. cp म्हणजे copy. एका file ची duplicate copy दुसऱ्या नावाने किंवा दुसऱ्या directory मध्ये तयार करता येते.
+
+cp -iv ~/episode09-lab/reports/daily.txt ~/episode09-lab/backups/daily-backup.txt
+
+इथे -i म्हणजे interactive. Destination वर आधीपासून file असेल तर overwrite करण्याआधी confirmation विचारलं जाईल. -v म्हणजे verbose. Command ने कोणती operation केली ते output मध्ये दिसेल. सुरुवातीला -i वापरण्याची सवय लावा. पण लक्षात ठेवा, प्रत्येक system वर shell aliases आणि command options वेगळे असू शकतात. Command चा manual page तपासा.
+
+आता एकाच directory मधील अनेक files दुसऱ्या directory मध्ये copy करूया. उदाहरणार्थ:
+
+cp -iv ~/episode09-lab/reports/daily.txt ~/episode09-lab/reports/weekly.txt ~/episode09-lab/backups/
+
+शेवटचा argument directory असेल तर दोन्ही files त्या directory मध्ये त्यांच्या original names ने copy होतील. Destination directory आधीपासून अस्तित्वात असावी.
+
+आता directory copy करण्याचा प्रयत्न करू. साधा cp command directory copy करत नाही. Directory आणि तिच्या आतल्या files copy करण्यासाठी recursive option लागतो.
+
+cp -rv ~/episode09-lab/reports ~/episode09-lab/archive/
+
+-r म्हणजे recursive. यामुळे reports directory आणि तिच्यातील contents archive मध्ये copy होतात. -v मुळे कोणत्या files copy झाल्या ते दिसतं. Copy केल्यानंतर ls -R वापरून destination verify करा.
+
+Server administration मध्ये cp -a सुद्धा उपयोगी असतो. -a म्हणजे archive mode. तो directory tree recursively copy करतो आणि शक्य तितके attributes, permissions, timestamps आणि symbolic links preserve करण्याचा प्रयत्न करतो. पण ownership preserve होण्यासाठी योग्य privileges लागतात आणि filesystem नुसार काही attributes वेगळे वागू शकतात. म्हणून backup किंवा migration करताना फक्त command successful झाली एवढ्यावर थांबू नका; copied files आणि metadata verify करा.
+
+चला, एक छोटी गंमत. Copy command ने file copy झाली, पण administrator ने destination check केलीच नाही, तर backup आहे असं समजून तो निवांत झोपेल… आणि restore च्या दिवशी कळेल की backup folder रिकामा आहे! म्हणून copy नंतर verify करणं हा workflow चा भाग आहे.
+
+आता Notes बद्दल एक छोटी आठवण: नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+पुढची command आहे mv. mv म्हणजे move. ही command file किंवा directory एका ठिकाणाहून दुसरीकडे हलवते. आणि त्याच directory मध्ये वेगळं नाव दिलं तर rename करते.
+
+सर्वात आधी file rename करूया:
+
+mv -iv ~/episode09-lab/reports/weekly.txt ~/episode09-lab/reports/weekly-report.txt
+
+इथे source आणि destination दोन्ही एकाच directory मध्ये आहेत. त्यामुळे file चं नाव बदललं. आता file दुसऱ्या directory मध्ये move करूया:
+
+mv -iv ~/episode09-lab/reports/weekly-report.txt ~/episode09-lab/archive/
+
+इथे file archive directory मध्ये गेली. mv ला -i दिल्यास destination वर same name ची file असेल तर overwrite करण्याआधी विचारलं जाऊ शकतं. -v मुळे operation दिसते. महत्त्वाची गोष्ट म्हणजे mv ही copy command नाही. आपण file move केल्यावर ती source location मध्ये राहात नाही. त्यामुळे command देण्याआधी source आणि destination दोन्ही नीट तपासा.
+
+एक real-world example घेऊ. समजा application च्या release folder मध्ये config-v1.txt आहे. नवीन version ठेवताना जुनी file archive मध्ये move करायची आहे. अशा वेळी mv उपयोगी पडतो. पण production configuration move करण्याआधी service कडून तो path वापरला जातो का, backup आहे का आणि change window आहे का हे तपासणं आवश्यक आहे. आजच्या lab मध्ये आपण फक्त home directory मध्ये practice करतोय.
+
+आता file delete करण्याबद्दल बोलूया. rm म्हणजे remove. ही command अत्यंत काळजीपूर्वक वापरायची. Linux terminal मध्ये rm ने delete केलेली file सामान्यतः graphical trash मध्ये जात नाही. ती थेट directory entry मधून remove होते. त्यामुळे चुकीची file delete झाली तर recovery सोपी असेलच असं नाही.
+
+आपल्या lab मधील एक test file interactive पद्धतीने remove करूया:
+
+rm -i ~/episode09-lab/reports/weekly-report.txt
+
+-i प्रत्येक removal आधी confirmation विचारतो. Prompt आल्यावर file name नीट पाहूनच yes किंवा no द्या. जर खात्री नसेल तर no निवडा. आपल्याला command वापरण्यापेक्षा data सुरक्षित ठेवणं जास्त महत्त्वाचं आहे.
+
+आता directory delete करण्याचे दोन प्रकार समजून घेऊ. rmdir फक्त रिकामी directory remove करतो. उदाहरणार्थ:
+
+mkdir ~/episode09-lab/empty-folder
+rmdir ~/episode09-lab/empty-folder
+
+जर directory मध्ये files असतील तर rmdir fail होईल. ही चांगली safety boundary आहे. कारण चुकून non-empty directory delete होण्यापासून ते वाचवतं.
+
+Non-empty directory आणि तिच्यातील contents remove करण्यासाठी rm -r वापरतात. पण हा destructive operation आहे. त्यामुळे आपल्या lab मध्येसुद्धा आधी contents list करूया:
+
+ls -la ~/episode09-lab/archive/reports
+
+यानंतरच गरज असल्यास interactive recursive remove वापरा:
+
+rm -ri ~/episode09-lab/archive/reports
+
+-r म्हणजे recursive आणि -i म्हणजे प्रत्येक removal साठी confirmation. या command मध्ये directory tree मधील प्रत्येक item विचारून remove केला जाईल. Prompt वाचल्याशिवाय Enter दाबू नका.
+
+मी मुद्दाम rm -rf सारखी force-recursive command शिकवून तुमच्याकडून चालवून घेत नाहीये. कारण चुकीच्या path वर ती खूप नुकसान करू शकते. विशेषतः /, /etc, /home, /var किंवा production application directories वर blind delete command कधीही चालवू नका. आधी pwd, ls आणि exact path verify करा. AI ने दिलेली destructive command तर अजिबात थेट root म्हणून चालवू नका.
+
+आता shell wildcards समजून घेऊया. मोठ्या directories मध्ये प्रत्येक filename manually टाइप करणं कठीण असतं. Shell globbing मुळे patterns वापरता येतात. Asterisk म्हणजे star * शून्य किंवा अधिक characters match करू शकतो. Question mark ? एक character match करतो. Square brackets मधील characters पैकी एक match होतो.
+
+उदाहरणार्थ:
+
+ls ~/episode09-lab/reports/*.txt
+
+हा command reports directory मधील .txt ने संपणाऱ्या filenames दाखवतो. Pattern shell expand करते; ls स्वतः wildcard शोधत नाही. ही गोष्ट लक्षात ठेवा.
+
+समजा daily-01.txt, daily-02.txt आणि weekly-01.txt अशी files आहेत. तर:
+
+ls daily-*.txt
+
+daily- ने सुरू होणाऱ्या आणि .txt ने संपणाऱ्या files दाखवू शकतो. पण wildcard सोबत rm वापरताना जास्त काळजी घ्या. आधी त्याच pattern ने ls चालवा आणि कोणत्या files match होतात ते पाहा. मगच deletion चा विचार करा. Wildcard चा अंदाज चुकीचा निघाला तर अनेक files एकदम प्रभावित होऊ शकतात.
+
+File name मध्ये leading dash असेल तर command option समजण्याची शक्यता असते. अशा वेळी path च्या आधी -- वापरता येतो. उदाहरणार्थ rm -i -- -draft.txt. हा -- command options संपल्याचं दर्शवतो; त्यानंतरचं नाव filename म्हणून घेतलं जातं. शक्य असल्यास सुरुवातीला dash असलेली file names टाळा.
+
+आता एखादी file किंवा directory शोधण्यासाठी find command ची basic ओळख करून घेऊ. उदाहरणार्थ:
+
+find ~/episode09-lab -type f -name "*.txt"
+
+-type f म्हणजे regular files. -name सोबत दिलेला pattern filename match करतो. Double quotes महत्त्वाचे आहेत, कारण pattern shell ने आधी expand होऊ नये; तो find पर्यंत पोहोचला पाहिजे. Directories शोधायच्या असतील तर -type d वापरू शकता.
+
+आणखी एक उपयुक्त command आहे stat. एखाद्या file बद्दल size, permissions, ownership, inode आणि timestamps सारखी माहिती पाहण्यासाठी stat वापरता येतो.
+
+stat ~/episode09-lab/reports/daily.txt
+
+File चं नाव .txt आहे म्हणून ती text file आहेच असं नाही. Actual file type ओळखण्यासाठी file command वापरता येतो:
+
+file ~/episode09-lab/reports/daily.txt
+
+ही commands inspection साठी आहेत. त्या file content बदलत नाहीत. मात्र output मध्ये usernames, paths किंवा sensitive metadata असू शकते. Public screenshot share करण्याआधी private information तपासा.
+
+आता पुन्हा Notes ची आठवण: या episode च्या practical commands आणि examples ची notes हवी असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+चला, आता एक complete practical workflow करूया. समजा आपल्याला एका छोट्या web project साठी directory structure तयार करायची आहे. आपण home directory मधील lab मध्येच काम करू.
+
+mkdir -p ~/episode09-lab/web-project/{config,logs,backup}
+touch ~/episode09-lab/web-project/config/app.conf
+touch ~/episode09-lab/web-project/README.txt
+
+आता structure पाहा:
+
+find ~/episode09-lab/web-project -maxdepth 3 -print
+
+-maxdepth मुळे search किती levels पर्यंत जायचा ते नियंत्रित करता येतं. इथे आपण फक्त structure पाहतोय.
+
+आता README ची backup copy तयार करूया:
+
+cp -iv ~/episode09-lab/web-project/README.txt ~/episode09-lab/web-project/backup/README-backup.txt
+
+त्यानंतर config directory ची copy archive मध्ये ठेवा:
+
+cp -av ~/episode09-lab/web-project/config ~/episode09-lab/archive/
+
+-a archive mode आहे आणि -v verbose output दाखवतो. Copy झाल्यानंतर destination list करा आणि आवश्यक files आहेत का ते verify करा.
+
+समजा project directory चं नाव web-project वरून web-project-old करायचं आहे. तर:
+
+mv -iv ~/episode09-lab/web-project ~/episode09-lab/web-project-old
+
+आता नवीन नाव verify करण्यासाठी:
+
+ls -ld ~/episode09-lab/web-project-old
+
+हा workflow आपल्याला file आणि directory management चा practical pattern दाखवतो: आधी structure create करा, files तयार करा, copy करा, verify करा, मग गरजेनुसार move किंवा rename करा. Remove सर्वात शेवटी आणि काळजीपूर्वक करा.
+
+या topic मध्ये अजून एक महत्त्वाचा मुद्दा म्हणजे permissions. आपण आज chmod, chown किंवा group ownership बदलत नाही. ते पुढच्या episodes मध्ये detail मध्ये शिकणार आहोत. पण copy किंवा move करताना permissions आणि ownership वर परिणाम होऊ शकतो हे लक्षात ठेवा. विशेषतः दुसऱ्या filesystem मध्ये copy करताना attributes preserve होतीलच असं नाही. म्हणून critical files साठी ls -l आणि stat वापरून before-after check करा.
+
+Linux मध्ये directory permissions चा अर्थही वेगळा असतो. एखाद्या directory मध्ये enter किंवा traverse करण्यासाठी execute permission आवश्यक असते. पण permissions ची सविस्तर चर्चा Episode 12 मध्ये येईल. आजचा उद्देश फक्त management commands समजून घेणं आहे. त्यामुळे permission denied error दिसल्यास लगेच sudo लावू नका. आधी file path, owner आणि permissions समजून घ्या. पुढे permissions episode मध्ये हे व्यवस्थित शिकू.
+
+आता AI ke saath हा भाग पाहू. समजा तुम्ही copy command चालवली आणि error आला: cp: -r not specified; omitting directory. याचा अर्थ तुम्ही directory copy करण्याचा प्रयत्न केला, पण recursive option दिलेला नाही. AI कडे मदत मागताना फक्त error पाठवू नका. Linux distribution आणि version, exact command आणि complete error द्या.
+
+उदाहरण prompt असा असू शकतो: "I am using Red Hat Enterprise Linux 9.8. I ran this command: cp ~/project ~/backup. The terminal returned: cp: -r not specified; omitting directory. Explain why it happened and suggest a safe command to copy this directory into my own home lab. Explain every option and do not use sudo or destructive commands."
+
+AI चं उत्तर हे example म्हणून समजायचं; आपण इथे कोणताही external AI response generate केल्याचा दावा करत नाही. योग्य उत्तरामध्ये directory copy करण्यासाठी cp -r किंवा गरजेनुसार cp -a वापरण्याचं स्पष्टीकरण असू शकतं. पण command चालवण्याआधी destination योग्य आहे का, source directory कोणती आहे आणि overwrite होणार आहे का हे स्वतः तपासा.
+
+AI ला command line by line explain करायला सांगा. प्रत्येक option काय करतो ते विचारा. मग man cp, man mv, man rm आणि man mkdir वापरून behavior verify करा. RHEL 9.8 मध्ये installed GNU coreutils च्या version नुसार काही options किंवा output मध्ये फरक असू शकतो. म्हणून local manual आणि official documentation महत्त्वाचं आहे.
+
+एक मजेशीर गोष्ट: AI कधी कधी command खूप confident पद्धतीने देतो. पण confidence म्हणजे correctness नाही. जसं पुण्यात Google Maps ने एखाद्या बंद रस्त्यावरून route दिला तर आपण डोळे बंद करून गाडी घालत नाही, तसंच AI command दिली म्हणून ती थेट production server वर चालवायची नाही.
+
+Linux Support Engineer, Junior Linux System Administrator, Cloud Support Engineer आणि DevOps Trainee अशा roles मध्ये file management रोजच्या कामाचा भाग असतो. Interview मध्ये विचारलं जाऊ शकतं: cp आणि mv मध्ये काय फरक? cp -r कधी वापरता? mkdir -p काय करतं? rmdir आणि rm -r यात फरक काय? rm -rf धोकादायक का आहे? File name मध्ये spaces असतील तर command कशी लिहाल? Wildcard expansion कोण करतो — shell की command? उत्तर देताना definition सोबत छोटं practical example द्या.
+
+आता Stage 2 चा पहिला game-level challenge. हा challenge दोन पद्धतीने करा.
+
+पहिला भाग AI न वापरता स्वतः करा. तुमच्या home directory मध्ये linux-level-09 नावाचा folder तयार करा. त्यात projects, backups आणि archive हे तीन folders तयार करा. projects मध्ये app.txt आणि notes.txt या दोन रिकाम्या files तयार करा. app.txt ची copy backups मध्ये app-backup.txt या नावाने ठेवा. notes.txt चे नाव meeting-notes.txt करा. शेवटी find वापरून सर्व .txt files शोधा आणि ls -l वापरून परिणाम verify करा.
+
+दुसरा भाग AI सोबत करा. तुम्हाला हाच workflow automate करायचा असेल तर AI ला safe Bash command sequence तयार करायला सांगा. पण command execute करण्याआधी प्रत्येक line समजून घ्या. विशेषतः rm, mv आणि overwrite करणारे options तपासा. AI ने दिलेल्या command मध्ये sudo किंवा broad wildcard असेल तर त्यामागचं कारण समजल्याशिवाय वापरू नका.
+
+तुमचं challenge complete झाल्यावर comments मध्ये तुमचा folder structure आणि वापरलेल्या commands लिहा. पुढच्या episode मध्ये आपण उपलब्ध असलेल्या उत्तम उत्तरांवर चर्चा करू; पण comments मिळाल्याशिवाय कोणताही viewer response असल्याचा दावा करणार नाही.
+
+आजचा safety reminder: File management commands थेट data बदलतात. rm -r recursive deletion करतो. mv source location मधून file हलवतो. cp overwrite करू शकतो. त्यामुळे command आधी pwd, source path आणि destination path तपासा. महत्त्वाच्या files चा backup ठेवा. Practice फक्त स्वतःच्या isolated RHEL 9.8 test VM मध्ये करा. Unverified AI command कधीही root म्हणून किंवा production system वर चालवू नका.
+
+आज आपण mkdir, mkdir -p, touch, cp, cp -r, cp -a, mv, rm -i, rm -r, rmdir, wildcards, find, stat आणि file या commands चा उपयोग पाहिला. आता तुम्हाला Linux मध्ये files आणि directories तयार करणे, copy करणे, move करणे, rename करणे, शोधणे आणि सुरक्षितपणे remove करण्याची मूलभूत प्रक्रिया समजली आहे.
+
+पुढच्या Episode 10 मध्ये आपण File Viewing and Editing शिकणार आहोत. म्हणजे cat, less, head, tail आणि text editors वापरून files मधील content वाचणं आणि edit करणं शिकू. आज तयार केलेल्या files मध्ये पुढच्या episode मध्ये आपण content add करू.
+
+मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.

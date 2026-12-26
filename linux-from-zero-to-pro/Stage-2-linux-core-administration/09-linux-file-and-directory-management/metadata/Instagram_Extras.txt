@@ -1,0 +1,63 @@
+INSTAGRAM EXTRAS — EPISODE 09
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT
+
+आजचा command आहे mkdir -p. Linux terminal मध्ये mkdir -p ~/projects/web/css लिहिलं की projects, web आणि css अशा missing parent directories एकाच वेळी तयार होतात. Folder आधीपासून असेल तरी command error देत नाही. पण path spelling नीट तपासा, कारण चुकीचा path दिला तर unwanted folders तयार होऊ शकतात. स्वतःच्या home directory मध्ये try करा. अशाच Linux tips साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL — SLIDE-BY-SLIDE TEXT
+
+Slide 1 — LINUX FILE & DIRECTORY MANAGEMENT
+Episode 09 | Linux From Zero To Pro
+Create • Copy • Move • Rename • Remove
+Primary lab: RHEL 9.8
+
+Slide 2 — CREATE
+mkdir reports
+mkdir -p projects/web/css
+touch notes.txt
+mkdir creates directories; -p creates missing parents; touch creates an empty file if it does not exist.
+
+Slide 3 — COPY
+cp source.txt destination.txt
+cp -i source.txt destination/
+cp -r project/ backup/
+cp -a project/ backup/
+-i asks before overwriting; -r copies directory trees; -a attempts to preserve attributes.
+
+Slide 4 — MOVE / RENAME
+mv old-name.txt new-name.txt
+mv report.txt archive/
+mv -i source destination
+mv renames or moves. Verify source and destination before running.
+
+Slide 5 — REMOVE SAFELY
+rm -i file.txt
+rmdir empty-folder
+rm -ri sample-folder
+rmdir removes only empty directories. rm -r is recursive and destructive. Avoid blind deletion.
+
+Slide 6 — SEARCH & INSPECT
+find . -type f -name "*.txt"
+stat report.txt
+file report.txt
+Quote "*.txt" so the pattern reaches find unchanged.
+
+Slide 7 — SAFETY CHECKLIST
+pwd before operations
+ls before wildcard actions
+Quote filenames containing spaces
+Verify source and destination
+Use a test VM and home-directory lab
+Never run unverified AI commands as root or on production
+
+Slide 8 — STAGE 2 CHALLENGE
+Create projects, backups and archive.
+Create two .txt files.
+Copy one, rename the other.
+Use find to list all .txt files.
+Try first without AI, then ask AI to explain a safe command sequence.
+
+3) COMMENT-TO-DM KEYWORD — FREE NOTES RESOURCE
+Keyword: NOTES
+Resource: Episode_09_Notes.txt — Linux File and Directory Management command reference.
+The notes text is included in this episode's metadata folder. A PDF/Drive link is not claimed by this package; the separate production workflow creates and verifies that PDF and public link.

@@ -1,0 +1,71 @@
+YOUTUBE — LONG-FORM VIDEO
+
+Title:
+Episode 09 | Linux File and Directory Management in Marathi | mkdir, cp, mv, rm | RHEL 9.8
+
+Description:
+Linux मध्ये files आणि directories create, copy, move, rename आणि safely remove कशा करायच्या? Linux From Zero To Pro च्या Episode 09 मध्ये आपण Red Hat Enterprise Linux 9.8 (RHEL 9.8) वर practical file and directory management शिकणार आहोत.
+
+या episode मध्ये आपण mkdir, mkdir -p, touch, cp, cp -r, cp -a, mv, rm -i, rm -r, rmdir, shell wildcards, find, stat आणि file commands समजून घेऊ. Absolute आणि relative paths, filenames मध्ये spaces, overwrite confirmation, recursive copy आणि safe deletion यांचे practical examples पाहू.
+
+हा episode पूर्णपणे home-directory test lab मध्ये शिकवला आहे. rm -r सारख्या destructive operations वापरताना path verify करणं का महत्त्वाचं आहे हेही समजेल. AI कडून command घेताना ती line by line समजून घ्या आणि कधीही unverified command root किंवा production server वर चालवू नका.
+
+LEARNING ROADMAP
+Stage 1 — Linux Fundamentals: Episodes 01–08 (Completed)
+Stage 2 — Linux Core Administration: Episodes 09–16
+Episode 09 — File and Directory Management
+Episode 10 — File Viewing and Editing
+Episode 11 — Users and Groups
+Episode 12 — Permissions and Ownership
+Episode 13 — Special Permissions
+Episode 14 — Package Management
+Episode 15 — Environment Variables
+Episode 16 — Shell Scripting Fundamentals
+
+CHAPTERS (EDITORIAL ESTIMATES — ADJUST TO THE FINAL AUDIO/VIDEO)
+00:00 Why file management matters
+00:55 Paths and safe workspace
+02:15 Create directories with mkdir
+03:30 Create files with touch
+04:35 Copy files and directories with cp
+06:25 Move and rename with mv
+07:25 Remove files and directories safely
+09:00 Wildcards and shell expansion
+10:30 Find and inspect files
+11:15 Practical project folder workflow
+12:40 AI-assisted troubleshooting and verification
+14:15 Career angle and interview questions
+15:00 Stage 2 challenge and safety recap
+
+COMMANDS COVERED
+pwd, ls, mkdir, mkdir -p, touch, cp, cp -i, cp -r, cp -a, mv, mv -i, rm -i, rm -r, rmdir, find, stat, file
+
+SAFETY
+Practice only in your own isolated RHEL 9.8 test VM and inside your home directory. Verify pwd, source and destination paths before copy, move or delete. Never run unverified AI-generated commands as root or on production systems. rm -rf is not used as a normal teaching command.
+
+NEXT EPISODE
+Episode 10 — File Viewing and Editing
+
+FREE MARATHI LINUX SERIES
+This series is completely free. Follow the episodes in order for a connected learning journey from Linux fundamentals to practical administration and DevOps.
+
+Follow @techtalk.marathi for more Marathi technology content.
+
+SEO KEYWORDS
+Linux file management Marathi, Linux directory management, Linux commands Marathi, mkdir command, cp command, mv command, rm command, rmdir command, RHEL 9.8 tutorial, Red Hat Linux Marathi, Linux system administration, Linux for beginners, DevOps Marathi, Linux From Zero To Pro
+
+YOUTUBE TAGS
+Linux, Linux Marathi, Linux Commands, Linux File Management, Directory Management, mkdir, cp, mv, rm, rmdir, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux System Administration, DevOps Marathi, TechTalk Marathi
+
+PINNED COMMENT SUGGESTION — STAGE 2 CHALLENGE
+AI न वापरता home directory मध्ये linux-level-09 folder तयार करा. त्यात projects, backups आणि archive folders बनवा. दोन .txt files तयार करा, एक file copy करा, दुसरी rename करा आणि find वापरून सर्व .txt files शोधा. नंतर AI ला हाच workflow explain करायला सांगा. तुमचा folder structure आणि commands comments मध्ये लिहा. Commands समजून घेतल्याशिवाय execute करू नका.
+
+SHORT / YOUTUBE SHORTS
+Title:
+cp vs mv in Linux | File Copy vs Move in 60 Seconds | Episode 09 #Shorts
+
+Description:
+Linux मध्ये cp म्हणजे copy आणि mv म्हणजे move किंवा rename. mkdir, touch आणि rm -i चीही quick ओळख. Full practical RHEL 9.8 explanation साठी Episode 09 पाहा. @techtalk.marathi
+
+Hashtags:
+#Linux #LinuxMarathi #LinuxCommands #RHEL #LinuxAdministration #DevOps #TechTalkMarathi #Shorts
