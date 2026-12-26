@@ -9,7 +9,7 @@ SOURCE SCRIPT: scripts/Long_Form_Script.txt
 OUTPUT: video/Linux-File-and-Directory-Management_Long_Form_Video.mp4
 
 MISSION
-Create a premium, cinematic, technically accurate Marathi Linux lesson. The supplied narration is the single source of truth. Do not rewrite, shorten, reorder or omit any spoken word. Build the full video around the actual narration waveform and exact audio duration. Expected editorial duration is approximately 13–16 minutes, but the final runtime MUST follow the supplied audio, not this estimate. No filler.
+Create a premium, cinematic, technically accurate Marathi Linux lesson. The supplied narration is the single source of truth. Do not rewrite, shorten, reorder or omit any spoken word. Build the full video around the actual narration waveform and exact audio duration. Expected editorial duration is approximately 18–22 minutes, but the final runtime MUST follow the supplied audio, not this estimate. No filler.
 
 AUDIENCE AND LEARNING OUTCOME
 Teach beginners and junior IT professionals to safely create, copy, move, rename, inspect, locate and remove files and directories on RHEL 9.8. The viewer should understand paths, mkdir, touch, cp, mv, rm, rmdir, shell globbing, find, stat and file, plus safe operational habits. Do not expand into the next episode's file viewing/editing lesson or later permission/ownership lessons.
@@ -47,43 +47,43 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 SCENE-BY-SCENE STORYBOARD
 Timing below is editorial guidance only. Align every scene to the actual narration and audio duration; do not force the narration to fit these timestamps.
 
-1. OPENING PROBLEM AND RECAP (0:00–0:55)
+1. OPENING PROBLEM AND RECAP (0:00–1:00)
 Start with a realistic RHEL terminal and a cluttered project folder. Quick match-cut to Episode 08 filesystem tree: /, /etc, /var, /home. Then zoom into a clean home-directory lab. Tux looks curious. Kinetic title: “FILE & DIRECTORY MANAGEMENT”. Establish the question: create, copy, move, rename, delete safely.
 
-2. PATHS AND SAFE WORKSPACE (0:55–2:15)
+2. PATHS AND SAFE WORKSPACE (1:00–2:30)
 Animate an absolute path beginning at / and a relative path beginning at the current directory. Highlight pwd, ls and ~. Build a clean folder tree for ~/episode09-lab. Use the Pune housing-society analogy with a brief label “ANALOGY ONLY”. Show safe lab boundary; keep system paths visibly outside it.
 
-3. CREATE DIRECTORIES (2:15–3:30)
+3. CREATE DIRECTORIES (2:30–4:00)
 Terminal types mkdir, mkdir -p and Bash brace expansion. Animate parent directories appearing one by one. Show ls -R output from the lab only. Make -p behavior clear; show no fake outputs.
 
-4. CREATE FILES AND HANDLE NAMES (3:30–4:35)
+4. CREATE FILES AND HANDLE NAMES (4:00–5:00)
 Show touch creating daily.txt and weekly.txt, then explain timestamp behavior for an existing file. Demonstrate quoting a path with spaces and case-sensitive filenames. Visualize shell arguments as grouped tokens.
 
-5. COPY FILES AND DIRECTORIES (4:35–6:25)
+5. COPY FILES AND DIRECTORIES (5:00–7:30)
 Show cp -i -v for one file, multiple files to a directory, cp -r for a directory and cp -a for archive-style copying. Use a source/destination split-screen with arrows and an attribute-preservation overlay. Add a caveat: ownership may require privileges; verify metadata.
 
-6. MOVE AND RENAME (6:25–7:25)
+6. MOVE AND RENAME (7:30–8:45)
 Use one file first renamed within a folder, then moved into archive. Show the source disappearing from its old location after successful move. Contrast COPY vs MOVE visually. Include a short clean comedy beat with Tux reacting to an unchecked destination.
 
-7. SAFE REMOVAL (7:25–9:00)
+7. SAFE REMOVAL (8:45–10:30)
 Tone becomes careful, not frightening. Demonstrate rm -i on a disposable lab file and rmdir on an empty directory. Show rm -r only against a clearly isolated sample directory and use -i for interactive prompts. NEVER show rm -rf being executed. Put a persistent visual safety label “VERIFY PATH BEFORE DELETE”. Highlight that rm normally has no trash recovery.
 
-8. WILDCARDS AND SEARCH (9:00–10:30)
+8. WILDCARDS AND SEARCH (10:30–12:00)
 Animate *, ?, and bracket patterns as shell expansion. Show ls before any potentially destructive pattern; never run rm with a wildcard. Demonstrate find with quoted "*.txt" and -type f, then -type d. Show how quoting prevents shell expansion before find receives the pattern.
 
-9. INSPECT FILE METADATA (10:30–11:15)
+9. INSPECT FILE METADATA (12:00–13:00)
 Show stat and file as read-only inspection commands. Explain filename extension versus actual file type. Keep output grounded and readable.
 
-10. COMPLETE PROJECT WORKFLOW (11:15–12:40)
+10. COMPLETE PROJECT WORKFLOW (13:00–14:30)
 Build ~/episode09-lab/web-project with config, logs and backup. Demonstrate touch, cp -i, cp -a, find -maxdepth and mv rename. Use a 3D folder tree that grows piece by piece. Do not invent output or imply commands were executed in a real user VM.
 
-11. PERMISSIONS BOUNDARY AND AI KE SAATH (12:40–14:15)
+11. PERMISSIONS BOUNDARY AND AI KE SAATH (14:30–16:15)
 Visually separate today's file operations from upcoming chmod/chown lessons. Show the exact sample AI prompt and error “cp: -r not specified; omitting directory”. Display an AI answer only as a clearly marked illustrative example, not a real generated response. Show manual-page verification with man cp, man mv, man rm and man mkdir. Include the AI safety rule: never run an unverified AI command as root or on production.
 
-12. CAREER, INTERVIEW AND GAME CHALLENGE (14:15–15:30)
+12. CAREER, INTERVIEW AND GAME CHALLENGE (16:15–19:30)
 Show interview questions as concise cards: cp vs mv; mkdir -p; rmdir vs rm -r; shell globbing; rm -rf risk. Show entry-level role labels only: Linux Support Engineer, Junior Linux System Administrator, Cloud Support Engineer, DevOps Trainee. Then show the two-part challenge: first without AI, then ask AI to explain a safe command sequence. Do not invent comments or viewer submissions.
 
-13. SAFETY AND SERIES CLOSE (15:30–END)
+13. SAFETY AND SERIES CLOSE (19:30–END)
 Return to the home-directory lab. Recap the commands. Show Episode 10 title: “File Viewing and Editing”. Tux gives the same closing expression and thumbs-up. Do not add an end card.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
