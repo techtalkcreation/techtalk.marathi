@@ -1,0 +1,15 @@
+INSTAGRAM REELS — SAME SHORT AS YOUTUBE SHORTS
+
+Caption:
+Linux मध्ये file वाचायची की edit करायची? योग्य command निवडा!
+
+cat — छोटी file पटकन वाचा
+less — मोठी file page-by-page वाचा आणि search करा
+head — सुरुवातीच्या lines पाहा
+tail — शेवटच्या lines किंवा live logs पाहा
+nano / vim — text files edit करा
+
+या commands चा RHEL 9.8 वरचा complete practical demo Episode 10 मध्ये पाहा. अधिक Marathi Linux आणि DevOps content साठी @techtalk.marathi ला follow करा.
+
+Hashtags:
+#Linux #LinuxMarathi #LinuxCommands #RHEL9 #RedHat #LinuxAdministration #SysAdmin #DevOpsMarathi #NanoEditor #VimEditor #TechTalkMarathi #LinuxLearning #InstagramReels
