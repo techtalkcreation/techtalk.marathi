@@ -1,0 +1,167 @@
+Episode 11 Notes — Linux Users and Groups Management
+Episode 11 | Linux From Zero To Pro | RHEL 9.8
+
+1. Core Concepts
+- User: individual account on a Linux system.
+- UID: numeric User ID used by Linux to identify a user.
+- Group: collection of users managed together for shared access.
+- GID: numeric Group ID used to identify a group.
+- Primary group: the main group associated with a user.
+- Supplementary groups: additional groups a user belongs to.
+- RHEL User Private Group: by default, a same-named private group is typically created with a new user.
+- Normal users are generally for people; system users identify services or applications.
+- RHEL 9 reserves IDs below 1000 for system users/groups by default. Check /etc/login.defs and local policy; the range is configurable.
+
+2. Important Account Files
+- /etc/passwd: account metadata (username, password placeholder, UID, GID, comment, home directory, login shell).
+- /etc/shadow: protected password hashes and password-aging information. Never expose its contents.
+- /etc/group: local group definitions and supplementary member lists.
+- /etc/login.defs: local login and UID/GID policy defaults.
+- getent queries configured Name Service Switch databases, not only local files.
+
+Example /etc/passwd entry:
+kartik:x:1001:1001:Kartik Demo:/home/kartik:/bin/bash
+
+Fields:
+1. Username
+2. Password placeholder
+3. UID
+4. Primary GID
+5. Comment / GECOS
+6. Home directory
+7. Login shell
+
+Example /etc/group entry:
+developers:x:2001:kartik-demo,rahul-demo
+
+Fields:
+1. Group name
+2. Password placeholder
+3. GID
+4. Supplementary member list
+
+3. Identity and Lookup Commands
+whoami
+id
+id USERNAME
+groups USERNAME
+getent passwd USERNAME
+getent group GROUPNAME
+
+4. Create Users
+Create a user and home directory:
+sudo useradd -m kartik-demo
+
+Set the password interactively:
+sudo passwd kartik-demo
+
+Create a user with comment and shell:
+sudo useradd -m -c "QA Test Account" -s /bin/bash qa-demo
+
+Useful useradd options:
+- -m: create home directory.
+- -c: set comment / GECOS field.
+- -d: set a custom home directory.
+- -s: set login shell.
+- -u: set a specific UID; verify there is no collision.
+- -r: create a system account; use only when appropriate for a service.
+
+5. Create and Manage Groups
+Create a group:
+sudo groupadd developers
+
+Verify:
+getent group developers
+
+Add a supplementary group:
+sudo usermod -aG developers kartik-demo
+
+IMPORTANT:
+- -G sets supplementary group membership.
+- -a appends the group to the existing list.
+- Omitting -a can replace the existing supplementary group list.
+
+Verify membership:
+groups kartik-demo
+id kartik-demo
+
+Remove a user from a supplementary group:
+sudo gpasswd -d kartik-demo developers
+
+Change primary group (use carefully):
+sudo usermod -g developers kartik-demo
+
+6. Modify and Lock Accounts
+- usermod -l NEW_NAME OLD_NAME: change username.
+- usermod -d NEW_HOME -m USERNAME: change home directory and move content.
+- usermod -s SHELL USERNAME: change login shell.
+- usermod -L USERNAME: lock password authentication.
+- usermod -U USERNAME: unlock password authentication.
+- passwd -l USERNAME: lock password authentication.
+- passwd -u USERNAME: unlock password authentication.
+- chage -l USERNAME: view password aging information.
+- passwd -e USERNAME: require password change at next login.
+
+Important: password lock does not necessarily terminate existing sessions or disable every authentication method. Review SSH keys, active sessions and organization policy separately.
+
+7. Delete Users and Groups Safely
+Remove a disposable test user:
+sudo userdel -r qa-demo
+
+- -r attempts to remove the user's home directory and mail spool.
+- It does not search the whole filesystem and delete every file owned by that UID.
+- Before deletion, review backups, data ownership, running processes, scheduled jobs, application dependencies and retention requirements.
+- Never use destructive commands against real employee accounts or service accounts during practice.
+
+Remove a group:
+sudo groupdel developers
+
+- Check that it is not a user's primary group.
+- Check shared directories and application dependencies first.
+
+8. Safe RHEL 9.8 Lab Workflow
+1. Use an isolated RHEL 9.8 test VM.
+2. Use only disposable accounts such as rahul-demo and priya-demo.
+3. Create group developers.
+4. Create both demo users.
+5. Add each user with usermod -aG developers USERNAME.
+6. Verify with id and groups.
+7. Remove one demo user from the supplementary group using gpasswd -d.
+8. Verify again.
+9. Delete only disposable lab users after checking the test data.
+10. Never experiment on production or real user accounts.
+
+9. Common Mistakes
+- Forgetting -a in usermod -aG.
+- Assuming useradd automatically sets a usable password.
+- Assuming every user exists in local /etc/passwd in an LDAP/centralized environment.
+- Confusing primary and supplementary groups.
+- Assuming password lock kills active sessions or blocks every authentication method.
+- Assuming userdel -r removes every file owned by the UID.
+- Deleting a group that is still a primary group or is used by shared resources.
+- Assigning a UID/GID without checking local policy and collisions.
+
+10. Interview Questions
+1. What is the difference between UID and GID?
+2. What is the difference between a user and a group?
+3. What are primary and supplementary groups?
+4. What is a User Private Group in RHEL?
+5. What is the difference between useradd and usermod?
+6. Why is -a important in usermod -aG?
+7. What information is stored in /etc/passwd?
+8. What is stored in /etc/shadow?
+9. What does getent do?
+10. What is the difference between userdel and userdel -r?
+11. Does passwd -l terminate existing user sessions?
+12. What should be checked before deleting a group?
+
+11. Career Relevance
+User and group administration is a foundational task for Junior Linux System Administrators, Linux Support Engineers, Technical Support Engineers, Cloud Support Associates, Infrastructure Operations Engineers and DevOps Engineers. Job responsibilities vary by organization.
+
+12. AI Safety
+Never run a command given by AI directly as root or on a production system. First read and understand it, then test it on a test machine or virtual machine. Verify with RHEL documentation and local policy.
+
+13. Next Episode
+Episode 12 — Linux File Permissions — chmod, chown, chgrp
+
+TechTalk Marathi | @techtalk.marathi
