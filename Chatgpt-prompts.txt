@@ -486,6 +486,27 @@ within safe areas. - Do not add platform-specific watermarks or separate
 platform branding unless requested.
 
 ======================================================================
+7A. ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
+This applies to every video: series episodes, standalone videos and any
+Short or Reel. Never make a video with simple animations or plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images,
+  default or template slides, fade-only transitions, any static scene longer
+  than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
+  orange accents), kinetic typography with easing, step-by-step diagrams that
+  build piece by piece, terminal typing with real commands and real output
+  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  zoom and pan, purposeful transitions, micro-animations on key moments,
+  sound effects synced to visible actions, every scene visually distinct, and
+  no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: no subtitles or captions; the Long video has no background
+  music; the file size rules in this file; animation timed to the real final
+  audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any
+  static scene over 5 seconds, fix it before delivering, and report the result
+  in the final report.
+
+======================================================================
 8. THUMBNAIL CREATION — TWO ACTUAL IMAGES FOR EVERY TOPIC
 ======================================================================
 
@@ -1006,14 +1027,16 @@ Drive and then deletes the txt. Follow these rules for every Marathi episode:
    GitHub in a normal commit (only that txt). If either check fails, the txt
    stays and Claude reports the problem. After that only the PDF exists in the
    repo (git history keeps the txt). ChatGPT never makes or pushes a PDF.
-9. GitHub access for Claude (not ChatGPT): Kartik pastes his GitHub token in the
-   Claude chat at the start of the session. Claude uses it from the chat only.
-   It is never written to any file, repo, Drive file, report, log or screenshot,
-   and never committed. If no token has been given in the chat, Claude asks for
-   it and does not start GitHub write operations. Token: fine-grained, Contents
-   read and write, for the account's repo (Marathi accounts: techtalk.marathi).
-   Revoke and recreate it if it is ever exposed. ChatGPT never asks for a token
-   and never writes one.
+9. GitHub access for Claude (not ChatGPT): Claude gets its GitHub token from
+   the GITHUB_TOKEN line in Kartik's own private copy of the Claude project
+   instruction. Kartik adds the value there; the shared copy keeps that line
+   empty. Claude may read and use it from that line in this chat or session for
+   GitHub operations only. If the line is empty, Claude says the token is
+   missing and does not start GitHub write operations. It is never written to
+   any file, repo, Drive file, report, log or screenshot, and never committed.
+   Token: fine-grained, Contents read and write, for the account's repo
+   (Marathi accounts: techtalk.marathi). Revoke and recreate it if it is ever
+   exposed. ChatGPT never asks for a token and never writes one.
 
 ======================================================================
 16. SERIES STRATEGY AND CONTENT FUNNEL
@@ -1834,6 +1857,17 @@ thumbnails, the PDF or the video files.
 - The teaching style goes into prompts/Long_Form_Video_Prompt.txt and
   prompts/Short_Video_Prompt.txt of every standalone topic. ChatGPT writes it
   into the prompts; Claude follows it when it makes the video.
+
+21.12 ANIMATION AND DESIGN QUALITY FOR STANDALONE VIDEOS (MANDATORY)
+- The block "ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE,
+  2026-12-26)" in section 7A applies in full to every standalone video, Long
+  and Short.
+- Simple animations and plain designs are not allowed. The teaching style in
+  21.11 (animated sticky notes, whiteboard drawing, terminal typing with real
+  output) is the minimum, not the ceiling.
+- ChatGPT writes this rule into prompts/Long_Form_Video_Prompt.txt and
+  prompts/Short_Video_Prompt.txt of every standalone topic. Older episode
+  prompts are not changed unless Kartik asks.
 
 ======================================================================
 END OF STANDALONE VIDEOS SECTION

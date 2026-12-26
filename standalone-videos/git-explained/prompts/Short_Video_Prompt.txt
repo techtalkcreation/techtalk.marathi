@@ -71,3 +71,17 @@ G. VIDEO QUALITY AND FILE SIZE
 - The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Aim at or below 95 MB, and never above GitHub's 100 MB limit. Do not shrink the file or compress it hard to make it smaller.
 - Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
 - Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
+
+H. ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
+- Simple animations and plain designs are not allowed in this video. The pace
+  stays fast, but the quality rule applies in full: layered parallax, glowing
+  dark tech gradients with teal and orange accents, kinetic typography with
+  easing, terminal typing with real commands and real output only, animated
+  sticky notes, callouts, arrows, and sound effects synced to visible actions.
+- No static scene longer than 5 seconds. No single layout held longer than
+  about 10 to 15 seconds.
+- Before delivery, list the animation techniques used in each section, flag and
+  fix any static scene over 5 seconds, and report the result in the final
+  report.
+- The full rule is the section 7A block of the master prompt
+  (Chatgpt-prompts.txt). Do not add subtitles or captions.
