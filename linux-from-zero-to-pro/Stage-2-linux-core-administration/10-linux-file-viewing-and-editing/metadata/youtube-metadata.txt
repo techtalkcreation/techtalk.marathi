@@ -1,0 +1,68 @@
+YOUTUBE — LONG-FORM VIDEO
+
+Title:
+Episode 10 | Linux File Viewing and Editing in Marathi | cat, less, head, tail, nano, vim | RHEL 9.8
+
+Description:
+Linux मध्ये text files कशा वाचायच्या आणि edit कशा करायच्या? Linux From Zero To Pro च्या Episode 10 मध्ये आपण Red Hat Enterprise Linux 9.8 (RHEL 9.8) वर cat, less, head, tail, nano आणि vim commands व editors practical examples सह शिकणार आहोत.
+
+या episode मध्ये short files साठी cat, मोठ्या files साठी less, सुरुवातीच्या lines साठी head, शेवटच्या lines आणि live log monitoring साठी tail -f, beginner-friendly editing साठी nano आणि modal editing साठी vim पाहू. Nano मधील save/search shortcuts आणि Vim मधील Normal व Insert modes, :w, :q, :wq आणि :q! समजून घेऊ.
+
+सर्व demonstrations home-directory test lab मध्ये आहेत. System configuration files किंवा production data मध्ये अनधिकृत बदल करू नका. AI ने दिलेली command समजून आणि test केल्याशिवाय root म्हणून चालवू नका.
+
+LEARNING ROADMAP
+Stage 1 — Linux Fundamentals: Episodes 01–08
+Stage 2 — Linux Core Administration: Episodes 09–16
+Episode 09 — Linux File and Directory Management
+Episode 10 — Linux File Viewing and Editing
+Episode 11 — Linux Users and Groups Management
+Episode 12 — Linux File Permissions — chmod, chown, chgrp
+Episode 13 — Linux Special Permissions — SUID, SGID, Sticky Bit
+Episode 14 — Linux Package Management — APT, DNF, RPM
+Episode 15 — Linux Environment Variables — PATH, HOME, export
+Episode 16 — Linux Shell Scripting Fundamentals
+
+CHAPTERS (EDITORIAL ESTIMATES — ADJUST TO FINAL AUDIO/VIDEO)
+00:00 Why file viewing and editing matter
+01:10 Safe RHEL 9.8 practice lab
+02:30 cat — view complete short files
+04:10 less — page navigation and search
+06:20 head — first lines
+07:15 tail — last lines and live follow
+09:30 Nano — edit, save and search
+12:00 Vim — modes, navigation and save/quit
+15:00 Nano vs Vim and real-world workflow
+16:30 AI-assisted troubleshooting and verification
+18:00 Stage 2 challenge, safety and Episode 11 preview
+
+COMMANDS COVERED
+pwd, mkdir, cd, cat, cat -n, cat -b, less, less -N, head, head -n, tail, tail -n, tail -f, tail -F, command -v, nano, vim, :w, :q, :wq, :q!
+
+SAFETY
+Practice only in your own isolated RHEL 9.8 test VM and inside ~/episode10-lab. Do not edit /etc or production configuration files during practice. Verify changes after saving. Never run an unverified AI-generated command as root or on a production system.
+
+NEXT EPISODE
+Episode 11 — Linux Users and Groups Management
+
+FREE MARATHI LINUX SERIES
+This series is completely free. Follow the episodes in order for a connected learning journey from Linux fundamentals to practical administration and DevOps.
+Follow @techtalk.marathi for more Marathi technology content.
+
+SEO KEYWORDS
+Linux file viewing Marathi, Linux file editing Marathi, cat command Linux, less command Linux, head command Linux, tail command Linux, tail -f, nano editor Linux, vim editor tutorial, RHEL 9.8 Marathi, Linux commands Marathi, Linux system administration, DevOps Marathi, Linux From Zero To Pro
+
+YOUTUBE TAGS
+Linux, Linux Marathi, Linux Commands, cat command, less command, head command, tail command, nano editor, vim editor, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux System Administration, DevOps Marathi, TechTalk Marathi
+
+PINNED COMMENT SUGGESTION — STAGE 2 CHALLENGE
+AI न वापरता ~/episode10-lab मध्ये app.log तयार करा आणि किमान 15 lines लिहा. head -n 5, tail -n 5, less मधील /ERROR search, nano मधील save आणि cat -n वापरून verify करा. Bonus: Vim मध्ये एक line add करून :wq ने save करा. तुमच्या commands comments मध्ये लिहा. कोणतीही command समजल्याशिवाय execute करू नका.
+
+SHORT / YOUTUBE SHORTS
+Title:
+cat vs less vs head vs tail | Linux File Viewing in 60 Seconds | Episode 10 #Shorts
+
+Description:
+Linux मध्ये छोटी file cat ने, मोठी file less ने, सुरुवातीच्या lines head ने आणि शेवटच्या किंवा live log entries tail ने पाहा. nano आणि vim ने files edit करा. Full practical RHEL 9.8 explanation साठी Episode 10 पाहा. @techtalk.marathi
+
+Hashtags:
+#Linux #LinuxMarathi #LinuxCommands #RHEL #LinuxAdministration #DevOps #TechTalkMarathi #Shorts
