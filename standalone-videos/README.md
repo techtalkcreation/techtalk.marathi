@@ -9,7 +9,8 @@ This folder holds Marathi videos that are **not** part of the "Linux From Zero T
 - **No duration limit.** The length is decided by the topic and the script (for example 8 minutes or 40 minutes). The series targets (about 15 minutes for Long, 73 seconds for Short) do not apply.
 - **Long and Short are separate.** A topic can have a Long video, a Short video, or both. Each one has its own script and its own video prompt.
 - **Same production rules as the series:** male voice (Achird) for the narration audio, YouTube 1920x1080 and Instagram 1080x1920 thumbnails, no subtitles, no background music in Long videos, the mid-video "Notes" call to action, and the audio-effects-for-video block in every video prompt.
-- **DM resource is always a good-looking PDF**, never a plain .txt file. The PDF must not contain any GitHub name, repository name, GitHub link or path, or commit id. Brand handles are fine.
+- **DM resource is always a good-looking PDF**, never a plain .txt file in the end. ChatGPT pushes the notes as `<Topic-Name>_Notes.txt`; Claude makes the PDF with the same base name, pushes it, uploads it to Google Drive and deletes the txt only after both checks pass (master section 15.1 and 21.8). Hyv does not make DM PDFs. The PDF must not contain any GitHub name, repository name, GitHub link or path, or commit id. Brand handles are fine.
+- **Teaching style:** the videos explain like a good teacher, with sticky-note animations, step-by-step demos and recaps (master section 21.11). Short keywords only on screen; no subtitles.
 
 ## Topic folder layout
 
@@ -23,7 +24,7 @@ standalone-videos/<topic-slug>/
   thumbnails/   thumbnail-youtube-<topic-slug>.png, thumbnail-instagram-<topic-slug>.png
   video/        <Topic-Name>_Long_Form_Video.mp4, <Topic-Name>_Short_Video.mp4
                 (or the pointer file VIDEO_ON_DRIVE_long.txt / VIDEO_ON_DRIVE_short.txt when the video is kept on Google Drive)
-  metadata/     youtube-metadata.txt, instagram-metadata.txt, sources.txt, <Topic-Name>_Notes.pdf
+  metadata/     youtube-metadata.txt, instagram-metadata.txt, sources.txt, <Topic-Name>_Notes.txt (then <Topic-Name>_Notes.pdf made by Claude)
 ```
 
 `<Topic-Name>` is the topic slug with each word capitalised and hyphens kept, for example `Git-Explained`. Example for the topic `git-explained`:

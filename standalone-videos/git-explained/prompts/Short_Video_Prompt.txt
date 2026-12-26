@@ -26,6 +26,9 @@ Ready file: thumbnails/thumbnail-instagram-git-explained.png (1080x1920). Use it
 QUALITY CHECK
 Confirm 60–80 seconds, 1080x1920, 9:16, 30 FPS, natural Marathi pronunciation, command spelling, narration synchronization, readable mobile-safe text, no subtitles/captions, and identical final file for both platforms. Report actual duration, bitrate and file size. If the final MP4 is still over 100 MB after the bitrate is lowered, or Kartik says it is too long, do not push the MP4 to GitHub and do not use Git LFS. Upload it to Google Drive instead, in TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/Video/ with the same file name, keep it private, and push only the small pointer file video/VIDEO_ON_DRIVE_long.txt (or VIDEO_ON_DRIVE_short.txt) to GitHub. Do not stop to ask Kartik. Report the size, the duration and the destination. For this topic, <Topic_Name> is Git_Explained.
 
+TEACHING STYLE (MANDATORY, KARTIK'S RULE, 2026-12-26)
+Explain like a good teacher, but stay fast. Hook in the first 3 seconds, then 2 to 3 sticky-note beats (short keywords or phrases of 2 to 6 words, popping onto the board in time with the narration), one demo or example with a terminal typing animation, and the final line. Show, then explain. Every sticky note or highlight appears on the real audio timing of its word. Sticky notes are never full narration as captions; the no-subtitles rule still stands. No long recap.
+
 MID-VIDEO CALL TO ACTION (MANDATORY)
 Immediately after the hook, around 5–8 seconds, display one clean on-screen card for about 3–4 seconds with exactly this text: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. Do not add narration, subtitles or captions. Do not add a second Notes card, lower-third or end card. The Notes PDF must exist in the package.
 

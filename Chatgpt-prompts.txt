@@ -942,7 +942,7 @@ deliver it to viewers.
 
 If a resource is promised: 1. Choose one topic-specific keyword. 2.
 Create the actual resource, not merely an outline. 3. Provide it as a
-verified file: ChatGPT pushes the text, and Hyv makes the PDF
+verified file: ChatGPT pushes the text, and Claude makes the PDF
 (section 15.1). 4. Clearly state what
 it contains. 5. Do not claim it has already been sent to a viewer. 6. Do
 not invent a DM automation or claim that following is automatically
@@ -956,8 +956,8 @@ The main CTA for the short should remain the full YouTube episode.
 The Google Drive automation finds each episode's DM resources by fixed file
 names and fixed locations. ChatGPT cannot push PDF or other binary files to
 GitHub. So ChatGPT writes the notes as a clean TEXT file and pushes it, and
-Hyv (the assistant) converts that text into the good-looking PDF. Follow these
-rules for every Marathi episode:
+Claude converts that text into the good-looking PDF, uploads the PDF to Google
+Drive and then deletes the txt. Follow these rules for every Marathi episode:
 
 1. ChatGPT never creates or pushes a PDF. The notes for each episode are
    written as plain text and pushed to the episode's metadata folder with
@@ -977,12 +977,13 @@ rules for every Marathi episode:
    - Last line: TechTalk Marathi | @techtalk.marathi
    - No GitHub username, repository name, GitHub link or path, and no commit
      id. Brand handles are fine.
-3. Hyv makes the PDF from that text, with the same base name, in the same
+3. Claude makes the PDF from that text, with the same base name, in the same
    metadata/ folder: metadata/Episode_NN_Notes.pdf
-   Hyv does this when Kartik says the episode is added (the "added" trigger),
-   together with the audio and thumbnails, and pushes the PDF to the same
-   folder. After the PDF is pushed, Hyv deletes the txt (see item 8).
-4. The PDF design (what Hyv produces, and what the text is prepared for): A4
+   Claude does this in its video job, in the same chat, after the episode's
+   video work starts (Kartik's instruction, 2026-12-26). Claude pushes the PDF
+   to the same folder on GitHub, checks it there, uploads it to Google Drive
+   and checks the upload. Only then does it delete the txt (see item 8).
+4. The PDF design (what Claude produces, and what the text is prepared for): A4
    pages, a brand header band with the channel name, a big title and an
    episode/topic line, clear section headings, commands and code in monospace
    boxes with a light background, callout boxes where the content has them, a
@@ -990,18 +991,29 @@ rules for every Marathi episode:
    wherever Marathi text is used, and embedded fonts. The PDF text is the same
    as the text file, with nothing added or dropped.
 5. Any extra DM resource for the episode follows the same pattern: ChatGPT
-   pushes <Name>.txt and Hyv makes <Name>.pdf with the same base name, both in
+   pushes <Name>.txt and Claude makes <Name>.pdf with the same base name, both in
    the same metadata/ folder. Do not put a DM resource in any other folder, and
    do not use any other file name for it.
 6. Every new episode must have this notes text and, after the added trigger,
    its notes PDF, because the video asks viewers to comment "Notes" (see 18.8).
    Use no other names for these files.
 7. Google Drive upload: Claude uploads the PDF (metadata/Episode_NN_Notes.pdf),
-   not the txt. The txt is deleted from GitHub after the PDF is pushed.
-8. Standing rule (Kartik's instruction): ChatGPT pushes the notes txt. Hyv makes
-   the PDF with the same base name, pushes it and then deletes the notes txt in
-   the same commit. After that only the PDF exists in the repo (git history keeps
-   the txt). The Drive upload uses the PDF.
+   not the txt, to the Drive folder of section 18.4 / 21.6.
+8. Standing rule (Kartik's instruction, 2026-12-26): ChatGPT pushes the notes
+   txt. Claude makes the PDF with the same base name, pushes it to GitHub, uploads
+   it to Google Drive and checks both. ONLY AFTER the PDF is verified on GitHub
+   (main) AND the Drive upload is verified, Claude deletes the notes txt from
+   GitHub in a normal commit (only that txt). If either check fails, the txt
+   stays and Claude reports the problem. After that only the PDF exists in the
+   repo (git history keeps the txt). ChatGPT never makes or pushes a PDF.
+9. GitHub access for Claude (not ChatGPT): Kartik pastes his GitHub token in the
+   Claude chat at the start of the session. Claude uses it from the chat only.
+   It is never written to any file, repo, Drive file, report, log or screenshot,
+   and never committed. If no token has been given in the chat, Claude asks for
+   it and does not start GitHub write operations. Token: fine-grained, Contents
+   read and write, for the account's repo (Marathi accounts: techtalk.marathi).
+   Revoke and recreate it if it is ever exposed. ChatGPT never asks for a token
+   and never writes one.
 
 ======================================================================
 16. SERIES STRATEGY AND CONTENT FUNNEL
@@ -1711,10 +1723,11 @@ thumbnails, the PDF or the video files.
   ChatGPT in the section 15.1 text format (same rules, with this topic's name).
   It must not contain any GitHub name, repository name, GitHub link or path,
   or commit id.
-- metadata/<Topic-Name>_Notes.pdf: the DM resource PDF made by Hyv from that
-  text (section 21.8). Same base name, same folder. Claude uploads this PDF to
-  Google Drive, not the txt. Hyv deletes the txt after the PDF is pushed
-  (section 21.8), so only the PDF stays in the repo.
+- metadata/<Topic-Name>_Notes.pdf: the DM resource PDF made by Claude from that
+  text (section 21.8 and 15.1). Same base name, same folder. Claude uploads this
+  PDF to Google Drive, not the txt. Claude deletes the txt only after the PDF is
+  pushed and both checks pass (section 15.1 item 8), so only the PDF stays in the
+  repo.
 - Mid-video call to action: the same "Notes" line as the series (section
   18.8). In a standalone video it is only used when the topic has its notes
   PDF in metadata/.
@@ -1732,8 +1745,8 @@ thumbnails, the PDF or the video files.
   Git-Explained). If the video is kept on Google Drive (section 21.10), the
   same file name is used on Drive and GitHub gets only the pointer file
   video/VIDEO_ON_DRIVE_long.txt or video/VIDEO_ON_DRIVE_short.txt.
-- DM resource text (ChatGPT, deleted after the PDF is pushed): metadata/<Topic-Name>_Notes.txt.
-- DM resource PDF (Hyv): metadata/<Topic-Name>_Notes.pdf, same base name, the only
+- DM resource text (ChatGPT, deleted by Claude after the PDF is verified): metadata/<Topic-Name>_Notes.txt.
+- DM resource PDF (Claude): metadata/<Topic-Name>_Notes.pdf, same base name, the only
   notes file kept in the repo.
 - Thumbnail and video file names must match this table exactly.
 
@@ -1752,11 +1765,13 @@ thumbnails, the PDF or the video files.
   tracker is not edited by hand.
 - After ChatGPT has pushed the scripts, prompts and metadata, the reply
   says the topic is ready and asks Kartik to send "standalone topic added".
-  When he says that, Hyv makes the audio, the two thumbnails and the notes
-  PDF (from the notes text, same base name), and pushes them to the same topic
-  folder, and deletes the notes txt from that folder in the same commit. The video
-  files come later,
-  from Claude with the STANDALONE command.
+  When he says that, Hyv makes the audio and the two thumbnails and pushes them
+  to the same topic folder. Thumbnails are unique per standalone topic (a
+  topic-specific visual concept, not a fixed template), YouTube 1920x1080 and
+  Instagram 1080x1920, using ChatGPT's prompts/Thumbnail_Prompt.txt as the brief.
+  The notes PDF is made by Claude (section 15.1 item 8), not by Hyv, and the
+  notes txt is deleted by Claude only after the PDF checks pass. The video
+  files come later, from Claude with the STANDALONE command.
 
 21.9 REPLY FORMAT FOR THE STANDALONE JOB
 - Give the topic slug, the folder path, the list of files created, and whether
@@ -1788,6 +1803,37 @@ thumbnails, the PDF or the video files.
   has no link and no Drive id.
 - ChatGPT writes this rule into the prompts only. ChatGPT never uploads the
   video, the Drive file or the pointer file.
+
+21.11 TEACHING STYLE FOR STANDALONE VIDEOS (MANDATORY, KARTIK'S RULE, 2026-12-26)
+- Kartik's words: the video should explain like a teacher so that viewers can
+  understand it properly, with sticky notes animation or anything else that
+  helps understanding.
+- Start from the beginner's problem: what goes wrong or is unclear before this
+  topic is known.
+- One idea at a time. Finish one idea before the next one starts.
+- Use one simple real-life analogy for the main idea, then connect it to the
+  technical term.
+- Show, then explain: show the command or example first, then say what it did.
+- Step-by-step demos: terminal typing animation, one command at a time, with
+  the real output shown.
+- Visual aids: animated sticky notes (keywords or labels popping onto a board),
+  whiteboard drawing, arrows, highlights, simple diagrams, before and after
+  comparisons, colour-coded concepts.
+- Sticky notes and labels carry only short keywords or phrases (2 to 6 words).
+  They are never the full narration copied as captions. The "no subtitles" rule
+  (section 18.8 D) still stands.
+- Animation follows the real audio timing: each sticky note, highlight or arrow
+  appears when the narrator says that word, timed from the final audio, never
+  guessed.
+- Recap: a quick recap sticky note at the end of each section, and a final
+  summary board at the end of the Long video.
+- Pauses and visual emphasis on key terms. No walls of text on screen.
+- Long video: all of the above, with full depth.
+- Short video: stays fast. A hook in the first 3 seconds, then 2 to 3 sticky
+  note beats, one demo or example, and the final line. No long recap.
+- The teaching style goes into prompts/Long_Form_Video_Prompt.txt and
+  prompts/Short_Video_Prompt.txt of every standalone topic. ChatGPT writes it
+  into the prompts; Claude follows it when it makes the video.
 
 ======================================================================
 END OF STANDALONE VIDEOS SECTION

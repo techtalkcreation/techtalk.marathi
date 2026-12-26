@@ -11,10 +11,10 @@ A self-contained Marathi Devanagari Git tutorial package. This is **not** part o
 - `metadata/youtube-metadata.txt` – title, description, provisional chapters, tags and pinned-comment suggestion.
 - `metadata/instagram-metadata.txt` – caption and hashtags for the same Short.
 - `metadata/sources.txt` – technical references and fact-check notes.
-- `metadata/Git-Explained_Notes.pdf` – quick-reference DM resource.
+- `metadata/Git-Explained_Notes.pdf` – quick-reference DM resource, made by Claude from `metadata/Git-Explained_Notes.txt` (the txt is deleted only after the PDF is pushed and uploaded to Drive, both checked).
 
 ## Production status
-ChatGPT prepares scripts, prompts, metadata, references and notes. It does **not** render either MP4 or create narration audio in this workflow. Claude renders the videos from the prompts. Thumbnail images and audio are not marked complete until actually generated and verified.
+ChatGPT prepares scripts, prompts, metadata, references and notes. It does **not** render either MP4 or create narration audio in this workflow. Claude renders the videos from the prompts, and makes the notes PDF from the notes txt. Thumbnail images and audio are not marked complete until actually generated and verified.
 
 ## Formats
 - Long: 16:9 landscape, 1920x1080 target, 30 FPS; narration and sound effects only, no background music.
