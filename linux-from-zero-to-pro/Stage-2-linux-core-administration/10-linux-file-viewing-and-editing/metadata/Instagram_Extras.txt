@@ -1,0 +1,67 @@
+INSTAGRAM EXTRAS — EPISODE 10
+Linux From Zero To Pro | File Viewing and Editing
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT — tail -f
+
+Linux server वर application चालू असताना नवीन log entries लगेच पाहायच्या आहेत? वापरा tail -f! उदाहरणार्थ, tail -f application.log ही command file च्या शेवटच्या भागापासून सुरुवात करते आणि नवीन data append झाला की terminal वर दाखवते. Monitoring थांबवण्यासाठी Ctrl+C दाबा. लक्षात ठेवा, file वाचण्याची permission आवश्यक आहे. अशाच Linux commands साठी @techtalk.marathi ला follow करा!
+
+2) CHEAT-SHEET CAROUSEL — SLIDE BY SLIDE
+
+Slide 1 — Linux File Viewing & Editing
+Episode 10 | RHEL 9.8
+cat • less • head • tail • nano • vim
+
+Slide 2 — Read a File
+cat file.txt — print all content
+cat -n file.txt — show line numbers
+less file.txt — page through a large file
+less -N file.txt — show line numbers in less
+
+Slide 3 — Navigate in less
+Space — next page
+b — previous page
+g — beginning
+G — end
+/word — search forward
+n — next match
+q — quit
+
+Slide 4 — First or Last Lines
+head -n 5 file.txt — first five lines
+tail -n 5 file.txt — last five lines
+tail -f app.log — follow new appended lines
+Ctrl+C — stop following
+
+Slide 5 — Nano Basics
+nano file.txt — open editor
+Ctrl+O, Enter — save
+Ctrl+X — exit
+Ctrl+W — search
+Remember: ^ means Ctrl
+
+Slide 6 — Vim Basics
+i — Insert mode
+Esc — Normal mode
+:w — save
+:wq — save and quit
+:q — quit if unchanged
+:q! — quit and discard unsaved changes
+
+Slide 7 — Which Tool Should You Use?
+Short file: cat
+Long file: less
+Beginning: head
+Latest lines: tail
+Beginner editing: nano
+Powerful modal editing: vim
+
+Slide 8 — Safe Admin Habit
+Practice inside ~/episode10-lab
+Verify after editing with cat or less
+Never experiment on production configuration
+Understand AI commands before running them
+
+3) COMMENT-TO-DM KEYWORD — NOTES RESOURCE
+Keyword: NOTES
+Resource: Episode_10_Notes.txt — command reference for cat, less, head, tail, nano, vim, safe practice and interview revision.
+The notes text is included in this episode's metadata folder. A PDF or Google Drive public link is not claimed by this package; Claude must create and verify it in the separate PDF workflow.
