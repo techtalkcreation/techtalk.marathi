@@ -1,0 +1,50 @@
+EPISODE 11 — RESEARCH SOURCES
+Linux Users and Groups Management | RHEL 9.8
+Research date: 2026-12-26
+
+OFFICIAL / PRIMARY REFERENCES
+
+1. Red Hat Enterprise Linux 9 Documentation — Managing users and groups:
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/managing-users-and-groups_configuring-basic-system-settings
+
+2. Red Hat Enterprise Linux 9 Documentation — Configuring basic system settings:
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/
+
+3. Linux man-pages project — passwd(5):
+https://man7.org/linux/man-pages/man5/passwd.5.html
+
+4. Linux man-pages project — shadow(5):
+https://man7.org/linux/man-pages/man5/shadow.5.html
+
+5. Linux man-pages project — group(5):
+https://man7.org/linux/man-pages/man5/group.5.html
+
+6. Linux man-pages project — useradd(8):
+https://man7.org/linux/man-pages/man8/useradd.8.html
+
+7. Linux man-pages project — usermod(8):
+https://man7.org/linux/man-pages/man8/usermod.8.html
+
+8. Linux man-pages project — groupadd(8):
+https://man7.org/linux/man-pages/man8/groupadd.8.html
+
+9. Linux man-pages project — userdel(8):
+https://man7.org/linux/man-pages/man8/userdel.8.html
+
+10. Linux man-pages project — gpasswd(1):
+https://man7.org/linux/man-pages/man1/gpasswd.1.html
+
+11. Linux man-pages project — chage(1):
+https://man7.org/linux/man-pages/man1/chage.1.html
+
+TECHNICAL SCOPE NOTES
+- RHEL 9 reserves IDs below 1000 for system users and groups by default. UID_MIN/GID_MIN and local policy can change the starting point for regular accounts; do not present one ID range as universal.
+- RHEL uses User Private Groups by default: a same-named private group is typically created when a user is added.
+- A user has a primary group and can have supplementary groups.
+- usermod -aG appends supplementary groups. Omitting -a when using -G can replace the existing supplementary group list.
+- /etc/passwd contains account metadata; protected password hashes and aging information are stored in /etc/shadow.
+- getent consults configured Name Service Switch databases and can return local or centrally supplied account entries.
+- Password locking does not necessarily terminate existing sessions or disable every authentication method.
+- userdel -r removes the account and attempts to remove its home directory and mail spool; it does not remove every file owned by that UID throughout the filesystem.
+- No live RHEL command execution is claimed by this content package. Displayed terminal output must be captured from the actual test VM or clearly marked illustrative.
+- No live AI response is claimed. AI prompts and possible responses are examples only.
