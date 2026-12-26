@@ -1,0 +1,202 @@
+मागच्या Episode 09 मध्ये आपण Linux मध्ये files आणि directories create, copy, move, rename आणि safely remove कशा करायच्या हे शिकलो. आता files कुठे आहेत आणि त्यांचं management कसं करायचं हे आपल्याला समजलं आहे. पण server वर एखादी configuration file उघडायची असेल, मोठा log वाचायचा असेल, एखाद्या file च्या सुरुवातीच्या किंवा शेवटच्या ओळी पाहायच्या असतील, किंवा configuration मध्ये छोटासा बदल करायचा असेल, तर कोणती command वापरायची? आजचा Episode 10 याच प्रश्नाचं उत्तर देणार आहे.
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+आजचा विषय आहे Linux File Viewing and Editing. आपण Red Hat Enterprise Linux 9.8 म्हणजे RHEL 9.8 या आपल्या primary lab environment मध्ये cat, less, head, tail, nano आणि vim शिकणार आहोत. कोणती command कधी वापरायची, output कसा समजायचा आणि कोणत्या वेळी कोणती पद्धत सुरक्षित आहे हे practical examples मधून पाहू.
+
+सुरुवातीला पुण्यातल्या एखाद्या housing society चं उदाहरण घेऊ. समजा society चं maintenance register आहे. कधी पूर्ण register पाहायचा असतो, कधी फक्त पहिल्या काही नोंदी, कधी शेवटच्या नोंदी, तर कधी एखादी ओळ दुरुस्त करायची असते. Linux मध्येही file viewing आणि editing साठी वेगवेगळी tools आहेत. पण analogy इथेच थांबते. Linux commands प्रत्यक्षात files मधील bytes वाचतात किंवा editor मधून file content बदलतात.
+
+आपला lab safe ठेवण्यासाठी आपण home directory मध्ये वेगळा folder तयार करू. Episode 09 मध्ये शिकलेले pwd, mkdir आणि cd commands पुन्हा वापरू. आधी आपली location तपासा:
+
+pwd
+
+आता practice directory तयार करा:
+
+mkdir -p ~/episode10-lab
+cd ~/episode10-lab
+
+पुढे आपण स्वतःच्या test files तयार करू. कोणत्याही production configuration किंवा system file मध्ये बदल करायचा नाही. Demo साठी एक छोटी file तयार करू:
+
+cat > server-info.txt <<'DATA'
+Server: app-server-01
+Environment: testing
+Region: ap-south-1
+Service: inventory-api
+Status: running
+DATA
+
+इथे cat चा वापर standard input मधून आलेला मजकूर file मध्ये redirect करण्यासाठी केला आहे. आजचा मुख्य focus file viewing आणि editing आहे. तयार झालेली file पाहण्यासाठी cat वापरू.
+
+cat server-info.txt
+
+cat file चा content terminal वर print करतो. ही file लहान आहे, म्हणून संपूर्ण content एकाच वेळी पाहणं सोयीचं आहे. cat चं नाव concatenate या शब्दातून आलं आहे. अनेक files चा content जोडून output देण्यासाठीही cat वापरता येतो.
+
+उदाहरणार्थ:
+
+cat server-info.txt server-info.txt
+
+इथे एकाच file चा content दोन वेळा output मध्ये दिसेल. प्रत्यक्षात दोन वेगळ्या files दिल्यास cat त्यांचा content क्रमाने एकत्र दाखवेल. लक्षात ठेवा, cat output ला page-by-page थांबवत नाही. त्यामुळे मोठी file cat ने उघडली, तर terminal वर खूप output scroll होऊ शकतो आणि सुरुवातीचा भाग सहज दिसणार नाही.
+
+आता cat चे काही उपयोगी options पाहू. Line numbers सह content पाहण्यासाठी:
+
+cat -n server-info.txt
+
+-n प्रत्येक line ला number दाखवतो. Blank lines सुद्धा number होतात. फक्त non-empty lines ला numbers द्यायचे असतील तर -b वापरता येतो:
+
+cat -b server-info.txt
+
+हे options छोट्या configuration snippets किंवा text files तपासताना उपयोगी पडतात. पण मोठ्या log files साठी cat हा सर्वोत्तम पर्याय नाही. त्यासाठी less वापरू.
+
+समजा एखाद्या server वर हजारो ओळींचा application log आहे. आपल्याला संपूर्ण file terminal वर dump न करता आरामात वर-खाली scroll करून वाचायची आहे. इथे less कामाला येतो.
+
+less server-info.txt
+
+less हा pager आहे. तो file चा content एकावेळी terminal मध्ये उपलब्ध असलेल्या screen प्रमाणे दाखवतो. Arrow Up आणि Arrow Down ने वर-खाली जाता येतं. Space दाबल्यास पुढचं page, आणि b दाबल्यास मागचं page पाहता येतं. सुरुवातीला जाण्यासाठी g आणि शेवटी जाण्यासाठी capital G वापरता येतो. less मधून बाहेर पडण्यासाठी q दाबा.
+
+एक महत्त्वाची गोष्ट: less file edit करत नाही. तो file वाचण्यासाठी आहे. त्यामुळे मोठी file तपासताना less हा cat पेक्षा अधिक सोयीचा असतो.
+
+आता less मधील search पाहू. पुन्हा file उघडा:
+
+less server-info.txt
+
+समजा आपल्याला testing हा शब्द शोधायचा आहे. Slash दाबा, testing टाइप करा आणि Enter दाबा. less त्या शब्दाच्या पुढच्या match कडे नेतो. पुढचा match शोधण्यासाठी n आणि मागचा match शोधण्यासाठी capital N वापरा. मागच्या दिशेने search करायचा असेल तर question mark वापरता येतो. झाल्यावर q दाबून बाहेर या.
+
+लक्षात ठेवा, less मधील search ही file मधील मजकूर बदलत नाही. ती फक्त matching text शोधून दाखवते. म्हणून search आणि edit या दोन वेगळ्या गोष्टी आहेत.
+
+नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+मोठ्या file मध्ये line numbers पाहायचे असतील तर:
+
+less -N server-info.txt
+
+-N मुळे line numbers दिसतात. System वर less उपलब्ध नसेल, तर आधी तपासा:
+
+command -v less
+
+जर command path मिळाला नाही, तर RHEL 9.8 मध्ये configured repositories आणि योग्य privileges असल्यास administrator sudo dnf install less वापरू शकतो. Production server वर package install करण्याआधी change approval आणि maintenance policy तपासणं आवश्यक आहे. हा command installation ची पद्धत दाखवतो; तो आपल्या lab मध्ये चालवला आहे असा दावा नाही.
+
+आता head आणि tail समजून घेऊ. काही वेळा पूर्ण file वाचण्याची गरज नसते. Configuration file च्या सुरुवातीला header किंवा initial settings असू शकतात. अशावेळी head वापरतो.
+
+head server-info.txt
+
+head default ने पहिल्या 10 lines दाखवतो. आपली file 10 lines पेक्षा लहान आहे, म्हणून उपलब्ध सगळ्या lines दिसतील. ठरावीक पाच lines पाहायच्या असतील तर:
+
+head -n 5 server-info.txt
+
+-n 5 म्हणजे पहिल्या पाच lines. हे मोठ्या files मध्ये सुरुवातीचा भाग पटकन तपासण्यासाठी उपयोगी आहे.
+
+आता tail. एखाद्या log file च्या शेवटी अलीकडच्या entries असतात. त्यामुळे troubleshooting करताना शेवटच्या काही lines पाहणं खूप सामान्य आहे.
+
+tail server-info.txt
+
+tail default ने शेवटच्या 10 lines दाखवतो. शेवटच्या तीन lines पाहायच्या असतील तर:
+
+tail -n 3 server-info.txt
+
+इथे एक practical फरक लक्षात ठेवा. head सुरुवातीचा भाग दाखवतो, tail शेवटचा भाग दाखवतो. Log troubleshooting मध्ये tail विशेष उपयोगी असतो, कारण नवीन entries साधारणपणे file च्या शेवटी append होतात.
+
+आता live log monitoring पाहू. समजा application चालू आहे आणि तुम्हाला नवीन log entries येतात का ते पाहायचं आहे. अशावेळी:
+
+tail -f application.log
+
+-f म्हणजे follow. Command चालू राहते आणि file मध्ये नवीन data append झाला की तो terminal वर दाखवते. बाहेर पडण्यासाठी Ctrl+C दाबा. लक्षात ठेवा, या command साठी file अस्तित्वात असावी आणि तुमच्या user कडे ती वाचण्याची permission असावी.
+
+काही services log rotate करतात. म्हणजे जुनी log file rename करून नवीन file तयार करतात. अशा परिस्थितीत GNU tail मधील -F option filename follow करण्यासाठी उपयोगी पडू शकतो:
+
+tail -F application.log
+
+-F हे नाव पुन्हा शोधत राहते आणि file rotate झाल्यावर नव्या file ला follow करण्याचा प्रयत्न करते. प्रत्येक log setup वेगळा असू शकतो. RHEL system वर systemd services चे logs पाहण्यासाठी पुढच्या episodes मध्ये आपण journalctl शिकणार आहोत. आजच्या episode चा scope file viewing commands इतकाच आहे.
+
+चला, छोटासा comedy break. Sysadmin ने log file उघडली आणि शेवटच्या ओळी वाचल्या… पण error तर पहिल्याच line मध्ये होता! म्हणून troubleshooting मध्ये head आणि tail दोन्हींचा उपयोग समजून घ्या. एकाच command वर प्रेम करू नका!
+
+आता viewing tools चा recap करूया. cat लहान file चा पूर्ण content पटकन दाखवतो. less मोठी file page-by-page वाचायला देतो आणि search करू देतो. head पहिल्या lines दाखवतो. tail शेवटच्या lines दाखवतो आणि -f ने नवीन entries live follow करतो. हे commands file चा content edit करत नाहीत.
+
+आता editing कडे वळूया. Linux मध्ये अनेक text editors आहेत. आज आपण दोन लोकप्रिय terminal editors पाहणार आहोत: nano आणि vim. सुरुवातीला nano शिकणं सोपं असतं. vim अधिक शक्तिशाली आहे, पण त्याचे modes समजून घ्यावे लागतात.
+
+आपण nano सुरू करण्याआधी availability तपासू:
+
+command -v nano
+
+जर nano installed असेल तर path दिसेल. उपलब्ध नसेल तर RHEL 9.8 मध्ये configured repositories मधून package install करण्यासाठी sudo dnf install nano वापरता येऊ शकतं. Package install करण्यासाठी योग्य privileges आणि repository access लागतो. हा command फक्त installation ची पद्धत दाखवतो; तो आपल्या lab मध्ये चालवला आहे असा दावा नाही.
+
+आता आपली test file nano मध्ये उघडू:
+
+nano server-info.txt
+
+Nano उघडल्यानंतर terminal च्या खाली shortcut hints दिसतात. इथे ^ हे चिन्ह Ctrl key दर्शवतं. उदाहरणार्थ ^O म्हणजे Ctrl+O. File मध्ये cursor ने फिरण्यासाठी arrow keys वापरा. मजकूर जोडण्यासाठी ज्या ठिकाणी हवा तिथे cursor ठेवा आणि typing सुरू करा.
+
+आपण file मध्ये एक line add करू: Owner: platform-team. ही line फक्त आपल्या test file मध्येच लिहायची आहे. मजकूर बदलल्यानंतर save करण्यासाठी Ctrl+O दाबा. Nano filename विचारेल; तोच filename ठेवण्यासाठी Enter दाबा. आता Ctrl+X दाबून बाहेर या.
+
+बाहेर आल्यानंतर बदल verify करा:
+
+cat server-info.txt
+
+आता Owner: platform-team ही line दिसली पाहिजे. हा एक महत्त्वाचा workflow आहे: editor मध्ये बदल करा, save करा, बाहेर या आणि command वापरून file पुन्हा वाचून verify करा.
+
+Nano मधील काही shortcuts लक्षात ठेवूया. Ctrl+O म्हणजे Write Out किंवा save. Ctrl+X म्हणजे exit. Ctrl+W म्हणजे search. Ctrl+K current line cut करतो. Ctrl+U cut केलेला मजकूर paste करतो. Ctrl+G help दाखवतो. Search आणि replace साठी Ctrl+\ वापरता येतो. Shortcuts version किंवा configuration नुसार बदलू शकतात; editor च्या तळाशी दिसणाऱ्या help bar आणि Ctrl+G मधील documentation ला प्राधान्य द्या.
+
+आता आणखी एक छोटी file तयार करू आणि nano मधील search वापरू:
+
+nano app-config.txt
+
+या file मध्ये खालीलप्रमाणे test content टाका:
+
+APP_NAME=inventory-api
+APP_ENV=testing
+APP_PORT=8080
+
+Ctrl+O, Enter आणि Ctrl+X वापरून save करा. पुन्हा file उघडा. Ctrl+W दाबा आणि APP_ENV शोधा. Nano matching text कडे नेईल. तुम्ही एखादा मजकूर replace करणार असाल तर आधी नेमका कोणता value बदलत आहात ते समजून घ्या. Production configuration मध्ये बदल करण्यापूर्वी backup, review आणि change process आवश्यक असते.
+
+नोट्समध्ये या commands चे quick reference आणि editor shortcuts दिले आहेत. ते हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
+आता vim बद्दल बोलूया. अनेक Linux administrators, developers आणि system engineers vim वापरतात. Vim हा vi-compatible editor आहे आणि त्यात अनेक powerful features आहेत. पण beginner साठी सर्वात महत्त्वाची गोष्ट म्हणजे vim modal editor आहे. म्हणजे वेगवेगळ्या modes मध्ये keyboard चा अर्थ वेगळा असतो.
+
+RHEL 9.8 मध्ये vim command उपलब्ध आहे का ते तपासा:
+
+command -v vim
+
+काही minimal installations मध्ये vim-minimal उपलब्ध असू शकतो, तर full vim features साठी vim-enhanced package लागू शकतो. गरज असल्यास configured repositories मधून sudo dnf install vim-enhanced वापरता येतो. Installation करण्याआधी package आणि system policy तपासा.
+
+आता test file उघडा:
+
+vim server-info.txt
+
+Vim उघडल्यावर सुरुवातीला Normal mode मध्ये असता. Normal mode मध्ये typing केल्यावर मजकूर थेट insert होत नाही; keys commands म्हणून काम करतात. मजकूर लिहायचा असेल तर Insert mode मध्ये जावं लागतं. त्यासाठी i दाबा. आता आपण cursor च्या आधी text insert करू शकतो. File च्या शेवटी जाऊन नवीन line add करायची असेल तर capital G ने शेवटच्या line वर जा, मग o दाबा. o नवीन line तयार करून Insert mode मध्ये नेतो.
+
+आता Owner: platform-team ही line add करा. Editing पूर्ण झाल्यावर Esc दाबा. यामुळे Insert mode मधून बाहेर येऊन Normal mode मध्ये परत येता.
+
+आता save आणि exit शिकू. Colon दाबा, wq टाइप करा आणि Enter दाबा:
+
+:wq
+
+w म्हणजे write, q म्हणजे quit. म्हणजे file save करून बाहेर पडणे. बदल save न करता बाहेर पडायचं असल्यास:
+
+:q!
+
+इथे q म्हणजे quit आणि ! मुळे unsaved changes discard करून बाहेर पडण्याची विनंती होते. हे वापरताना सावध रहा, कारण केलेले बदल हरवू शकतात. Save न करता बाहेर पडायचं असेल तेव्हाच वापरा.
+
+जर file मध्ये काही बदल केलेले नसतील तर :q ने बाहेर पडता येतं. बदल save करायचे पण editor मध्येच राहायचं असेल तर :w वापरा. Vim मध्ये ही मूलभूत तीन commands लक्षात ठेवा: :w, :q, आणि :wq.
+
+आता Vim मधील navigation आणि editing च्या काही मूलभूत keys पाहू. gg file च्या सुरुवातीला नेतो. Capital G file च्या शेवटी नेतो. /word वापरून search करता येतो आणि Enter नंतर n ने पुढचा match शोधता येतो. i Insert mode सुरू करतो. Esc Normal mode मध्ये आणतो. x cursor खालील character delete करतो. dd current line delete करतो. yy current line copy किंवा yank करतो आणि p cursor नंतर paste करतो. u undo करतो. Ctrl+R redo करतो. या keys वापरताना screen वर कोणता mode active आहे याची जाणीव ठेवा.
+
+इथे एक महत्त्वाचा मुद्दा: Vim मध्ये dd आणि x सारख्या commands लगेच content बदलतात. म्हणून सुरुवातीला फक्त test files वर practice करा. चुकून line delete झाली तर u वापरून undo करता येईल, पण save करण्याआधी बदल तपासा.
+
+Nano आणि Vim यांची तुलना करूया. Nano modeless आहे; बहुतेक वेळा तुम्ही थेट typing करू शकता आणि shortcuts खाली दिसतात. Vim modal आहे; Normal mode आणि Insert mode यातील फरक समजून घ्यावा लागतो. Nano सुरुवातीच्या editing साठी सोपा वाटतो. Vim मध्ये navigation, macros, search, multi-file editing आणि customization यांसारख्या अनेक advanced सुविधा आहेत. कोणता editor वापरायचा हे तुमच्या कामावर, environment वर आणि टीमच्या workflow वर अवलंबून असतं. दोन्ही editors येणं उपयोगाचं आहे.
+
+आता एक छोटा real-world scenario घेऊ. समजा Pune मधल्या एका IT company मध्ये inventory application चा Linux server आहे. Developer ने application च्या config file मध्ये environment value चुकीची आहे असं सांगितलं. Administrator आधी cat ने छोटी file वाचू शकतो, मोठी असल्यास less वापरू शकतो, सुरुवातीच्या settings साठी head, आणि log च्या शेवटच्या entries साठी tail वापरू शकतो. बदल आवश्यक असल्यास approved process नुसार test किंवा staging file nano किंवा vim मध्ये edit करेल. नंतर save करून content verify करेल. ही पद्धत production मध्ये थेट अंदाजाने बदल करण्यापेक्षा सुरक्षित आहे.
+
+आता system files बद्दल विशेष काळजी. /etc मधील configuration files अनेकदा root-owned असतात. Permission नसेल तर लगेच sudo nano किंवा sudo vim चालवू नका. आधी file काय आहे, कोणत्या service शी संबंधित आहे, बदलाचा परिणाम काय होईल आणि backup कसा घ्यायचा हे समजून घ्या. योग्य workflow मध्ये sudoedit सारखा पर्याय वापरता येऊ शकतो, पण तोही फक्त authorized administrator ने आणि change process नुसार वापरायचा. आजच्या lab मध्ये आपण system files edit करत नाही.
+
+चला, आता AI ke saath हा भाग पाहू. समजा less चालवताना bash: less: command not found असा error आला. AI ला मदत विचारताना फक्त error copy-paste करू नका. तुमचा distribution आणि version, exact command, पूर्ण error message, आणि तुम्हाला काय करायचं आहे हे सांगा. उदाहरणार्थ prompt असा असू शकतो: “I am using RHEL 9.8. When I run less server-info.txt, I get bash: less: command not found. Explain why this happens and give me a safe way to verify whether the package is installed. Do not suggest changing system files.”
+
+AI कडून मिळालेलं उत्तर फक्त example म्हणून घ्या. ते command -v less वापरून availability तपासायला सांगू शकतं आणि package आवश्यक असल्यास DNF संदर्भ देऊ शकतं. पण AI ने दिलेली प्रत्येक command बरोबर असेलच असं नाही. man less, man dnf आणि Red Hat documentation वापरून उत्तर verify करा. तुमच्या system च्या repositories आणि policies देखील तपासा.
+
+AI कडून command मिळाली तर तिला line by line explain करायला सांगा. उदाहरणार्थ tail -n 20 application.log मध्ये tail शेवटचा भाग दाखवतो, -n 20 म्हणजे वीस lines, आणि application.log हा target file आहे. Command समजली नाही तर ती चालवू नका. AI ने दिलेली command थेट root म्हणून किंवा production system वर कधीही execute करू नका. आधी समजून घ्या आणि test VM मध्ये verify करा.
+
+आता Episode 10 चा Stage 2 challenge. AI न वापरता ~/episode10-lab मध्ये app.log नावाची test file तयार करा आणि त्यात किमान 15 lines ठेवा. head -n 5 ने पहिल्या पाच lines पाहा. tail -n 5 ने शेवटच्या पाच lines पाहा. less वापरून ERROR हा शब्द search करा. मग nano वापरून एक नवीन line add करा आणि save केल्यानंतर cat -n ने line numbers सह verify करा. Bonus challenge: Vim मध्ये तीच file उघडा, एक line add करा, :wq ने save करून बाहेर या. तुमच्या वापरलेल्या commands comments मध्ये लिहा. पुढच्या episode मध्ये आपण Users आणि Groups Management शिकणार आहोत; तुमचे चांगले challenge solutions उपलब्ध असतील तर त्यांचा उल्लेख करू.
+
+Safety reminder: आजचे सगळे प्रयोग फक्त तुमच्या स्वतःच्या isolated RHEL 9.8 test VM मध्ये आणि home-directory lab मध्ये करा. /etc, /var, /usr किंवा production configuration files मध्ये अनधिकृत बदल करू नका. AI कडून मिळालेली command वाचून, समजून आणि test केल्याशिवाय root म्हणून execute करू नका.
+
+आज आपण file viewing आणि editing ची मूलभूत साधनं शिकलो. cat, less, head, tail या commands ने files वाचता येतात; nano आणि vim वापरून text edit करता येतो. कोणतं tool वापरायचं हे file चा आकार, कामाचा उद्देश आणि तुमचा experience यावर ठरतं. पुढच्या Episode 11 मध्ये आपण Linux Users आणि Groups Management शिकणार आहोत. Multi-user Linux system मध्ये कोणाला login access द्यायचा, users आणि groups कसे manage करायचे हे समजून घेऊ.
+
+मी Tux! सुरक्षितपणे शिका, commands समजून वापरा आणि Linux मध्ये रोज थोडी प्रगती करा. भेटूया पुढच्या episode मध्ये!
