@@ -1,0 +1,127 @@
+LINUX FILE VIEWING AND EDITING — COMMAND NOTES
+Episode 10 | Linux From Zero To Pro — Stage 2: Linux Core Administration
+
+1. VIEW A COMPLETE FILE — cat
+cat server-info.txt
+- Prints the complete file to standard output. Best for short files.
+cat -n server-info.txt
+- Adds line numbers, including blank lines.
+cat -b server-info.txt
+- Numbers non-empty lines.
+cat file1.txt file2.txt
+- Prints the contents of multiple files in sequence.
+- cat does not paginate long output; use less for large files.
+
+2. PAGE THROUGH A FILE — less
+less application.log
+- Opens a file in an interactive pager; does not edit the file.
+Useful keys: Up/Down move line by line; Space next page; b previous page; g beginning; G end; /ERROR search forward; n next match; N previous match; ?ERROR search backward; q quit.
+less -N application.log
+- Displays line numbers.
+
+3. VIEW THE FIRST LINES — head
+head application.log
+- Shows the first 10 lines by default.
+head -n 5 application.log
+- Shows the first 5 lines.
+
+4. VIEW THE LAST LINES — tail
+tail application.log
+- Shows the last 10 lines by default.
+tail -n 20 application.log
+- Shows the last 20 lines.
+tail -f application.log
+- Follows a file and displays newly appended data. Press Ctrl+C to stop.
+tail -F application.log
+- Follows the filename and retries if the file is rotated or recreated (GNU tail).
+
+5. EDIT WITH NANO
+nano notes.txt
+- Opens or creates a text file in the nano editor.
+Shortcuts: Ctrl+O save (then Enter); Ctrl+X exit; Ctrl+W search; Ctrl+K cut current line; Ctrl+U paste cut text; Ctrl+G help; Ctrl+\\ search and replace in common builds.
+- In nano's help bar, ^ means Ctrl.
+
+6. EDIT WITH VIM
+vim notes.txt
+- Opens a file in Vim. Vim is a modal editor.
+i Insert mode; Esc Normal mode; o open a line below; gg file beginning; G file end; /word search; n next match; x delete character; dd delete line; yy yank line; p paste; u undo; Ctrl+R redo.
+:w save; :q quit when unchanged; :wq save and quit; :q! quit and discard unsaved changes. Use :q! carefully.
+
+7. RHEL 9.8 PACKAGE AVAILABILITY
+command -v less
+command -v nano
+command -v vim
+- Checks whether a command is available in PATH.
+If a package is missing and installation is approved, configured repositories may provide:
+sudo dnf install less
+sudo dnf install nano
+sudo dnf install vim-enhanced
+- Package availability depends on enabled repositories and system configuration. Do not install packages on production systems without authorization.
+
+8. SAFE PRACTICE LAB
+mkdir -p ~/episode10-lab
+cd ~/episode10-lab
+cat > app.log <<'LOG'
+INFO service started
+INFO config loaded
+INFO listening on port 8080
+WARN cache miss
+INFO request accepted
+INFO request completed
+ERROR sample test failure
+INFO retry started
+INFO retry completed
+INFO health check passed
+INFO worker ready
+WARN slow response
+INFO request accepted
+INFO request completed
+INFO service healthy
+LOG
+head -n 5 app.log
+tail -n 5 app.log
+less app.log
+nano app.log
+cat -n app.log
+
+9. QUICK COMPARISON
+- cat: print the whole file; ideal for short files.
+- less: interactive pager for long files; supports navigation and search.
+- head: show the beginning of a file.
+- tail: show the end of a file; -f follows new appended lines.
+- nano: beginner-friendly terminal text editor.
+- vim: modal, powerful terminal text editor.
+
+10. COMMON MISTAKES
+- Using cat for a huge file and losing the useful beginning in terminal scrollback.
+- Expecting less to edit or save file content; it is a pager.
+- Confusing head (beginning) with tail (end).
+- Forgetting Ctrl+C to stop tail -f.
+- Typing text in Vim while still in Normal mode.
+- Forgetting Esc before entering Vim's :wq or :q! command.
+- Using :q! and unintentionally discarding unsaved changes.
+- Editing system configuration without a backup, authorization or change plan.
+- Assuming a package is installed without checking command -v.
+
+11. AI SAFETY
+When asking AI for help, include the distribution and version (RHEL 9.8), exact command, complete error message, intended result and safe test path. Ask AI to explain each option. Verify with man cat, man less, man head, man tail, man nano, man vim and Red Hat documentation. Never run an AI-generated command directly as root or on a production system. Understand it first and test it in a VM.
+
+12. QUICK INTERVIEW REVISION
+Q: cat vs less?
+A: cat prints the whole file; less provides interactive page-by-page navigation and search.
+Q: head vs tail?
+A: head shows the beginning; tail shows the end.
+Q: What does tail -f do?
+A: Follows a file and displays newly appended data.
+Q: Does less edit a file?
+A: No. less is a pager for viewing files.
+Q: What does Ctrl+O do in nano?
+A: Opens the Write Out/save flow; confirm the filename with Enter.
+Q: Why does Vim need modes?
+A: Vim is modal; keys behave differently in Normal and Insert modes.
+Q: How do you save and quit Vim?
+A: Press Esc, type :wq and press Enter.
+Q: How do you quit Vim without saving?
+A: Press Esc, type :q! and press Enter; this discards unsaved changes.
+
+TechTalk Marathi | @techtalk.marathi
