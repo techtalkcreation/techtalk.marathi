@@ -1,0 +1,171 @@
+मागच्या Episode 10 मध्ये आपण Linux मधल्या files कशा वाचायच्या आणि edit कशा करायच्या हे शिकलो. पण आता एक महत्त्वाचा प्रश्न आहे. एखाद्या Linux server वर अनेक लोक काम करत असतील, तर सगळ्यांनी एकाच account ने login करायचं का? Developer, tester आणि system administrator या सगळ्यांना समान access द्यायचा का? अजिबात नाही. म्हणूनच Linux मध्ये Users आणि Groups Management खूप महत्त्वाचं आहे.
+
+मी Tux! चला, Linux च्या आत डोकावूया.
+
+आजच्या Episode 11 मध्ये आपण Red Hat Enterprise Linux 9.8 म्हणजे RHEL 9.8 वर users आणि groups कसे तयार करायचे, त्यांची माहिती कशी तपासायची, groups मध्ये users कसे add किंवा remove करायचे, account lock आणि unlock कसं करायचं, आणि user कंपनी सोडून गेल्यावर account safely कसं remove करायचं हे step by step शिकणार आहोत.
+
+या episode च्या notes हव्या असतील तर channel Subscribe करा आणि comment मध्ये 'Notes' लिहा. या notes मध्ये commands, account file formats, practical workflow आणि interview revision दिलं आहे.
+
+सुरुवात पुण्यातल्या एका IT company च्या उदाहरणाने करूया. समजा एका Linux server वर Developers team, QA team आणि Operations team काम करतात. प्रत्येक employee ला स्वतःचा login account हवा. पण project resources वर काम करताना developer team मधले लोक एकाच shared group चा वापर करू शकतात. म्हणजे individual identity वेगळी आणि team-based access group द्वारे manage करता येतो.
+
+हे एखाद्या housing society सारखं समजा. प्रत्येक रहिवाशाचं स्वतःचं नाव आणि flat number असतो. पण काही सुविधा society committee, security team किंवा maintenance team साठी group-wise असतात. Linux मध्ये user म्हणजे individual account आणि group म्हणजे अनेक users ना एकत्र manage करण्याची पद्धत. पण analogy इथेच संपते. Linux मध्ये accounts आणि groups numeric IDs आणि configured account databases वापरून manage होतात.
+
+Linux हा multi-user operating system आहे. प्रत्येक account ला username असतो, पण Linux internally UID म्हणजे User ID या numeric identity वर अवलंबून असतो. उदाहरणार्थ kartik-demo नावाच्या user चा UID 1001 असू शकतो. Filesystem च्या दृष्टीने ownership ओळख UID ने होते.
+
+तसंच group ला GID म्हणजे Group ID असतो. उदाहरणार्थ developers group चा GID 2001 असू शकतो. File तयार करताना त्या file ला owner UID आणि group GID जोडले जातात. File permissions चा सविस्तर अभ्यास आपण Episode 12 मध्ये करणार आहोत. आज फक्त हे लक्षात ठेवा की users आणि groups ही पुढच्या permissions lesson ची foundation आहे.
+
+Linux मध्ये users चे दोन मोठे प्रकार आहेत. Regular किंवा normal user account हा एखाद्या माणसासाठी असतो. System user account हा एखाद्या application किंवा service च्या identity साठी असू शकतो. उदाहरणार्थ database service स्वतःच्या system account अंतर्गत चालू शकते. System accounts सहसा interactive login साठी नसतात.
+
+RHEL 9 मध्ये default configuration नुसार UID आणि GID 1000 च्या खालील IDs system users आणि groups साठी reserve केलेले असतात. Normal users साठी IDs साधारणपणे 1000 पासून सुरू होतात. पण हे universal law नाही. /etc/login.defs मधील UID_MIN आणि GID_MIN settings मुळे local policy बदलू शकते. काही environments मध्ये regular IDs 5000 पासून सुरू करण्याची policy असू शकते. म्हणून production मध्ये ID range गृहीत धरू नका; आधी system configuration तपासा.
+
+आता primary group आणि supplementary group समजून घेऊ. प्रत्येक user कडे एक primary group असतो. RHEL च्या User Private Group configuration मध्ये user create करताना त्याच नावाचा group default ने तयार होऊ शकतो. Supplementary groups म्हणजे additional groups. एखादा developer developers आणि qa-team अशा दोन्ही groups चा member असू शकतो. User चा primary group एक असतो, पण supplementary groups अनेक असू शकतात.
+
+चला, आता आपल्या RHEL 9.8 lab मध्ये जाऊया. आजचे user creation आणि deletion commands system accounts मध्ये बदल करतात. त्यामुळे हे commands फक्त स्वतःच्या isolated RHEL 9.8 test VM वर चालवा. Production server वर परवानगी आणि change approval शिवाय प्रयोग करू नका.
+
+सध्याचा user कोण आहे हे पाहण्यासाठी whoami वापरा.
+
+whoami
+
+User आणि group IDs पाहण्यासाठी id command वापरा.
+
+id
+
+आणखी एखाद्या user ची माहिती तपासायची असेल तर command नंतर username द्या.
+
+id root
+
+Output मध्ये uid म्हणजे user ID, gid म्हणजे primary group ID आणि groups म्हणजे supplementary groups सहित membership. ही command user identity verify करण्यासाठी interview आणि real server troubleshooting दोन्हीमध्ये उपयोगी आहे.
+
+आता users ची माहिती system कुठे ठेवतो ते समजून घेऊ. /etc/passwd या file मध्ये local user accounts ची basic account information असते. ही file password storage साठी नाही. तिच्यात username, password placeholder, UID, GID, comment किंवा GECOS field, home directory आणि login shell असे fields असतात.
+
+एका line चं example पाहूया.
+
+kartik:x:1001:1001:Kartik Demo:/home/kartik:/bin/bash
+
+इथे पहिला field username, दुसरा x हा password placeholder, तिसरा UID, चौथा primary GID, पाचवा comment, सहावा home directory आणि सातवा login shell आहे.
+
+Password hashes सामान्यतः /etc/shadow मध्ये ठेवले जातात. ही sensitive file आहे आणि तिचा access मर्यादित असतो. तिचा content screen वर उघडून दाखवायचा नाही किंवा share करायचा नाही. Account information तपासण्यासाठी getent passwd username हा standard lookup command आहे.
+
+उदाहरणार्थ:
+
+getent passwd kartik-demo
+
+लक्षात ठेवा, getent फक्त local files नव्हे तर configured Name Service Switch sources मधूनही माहिती मिळवू शकतो. मोठ्या organizations मध्ये LDAP किंवा centralized identity services असू शकतात. म्हणून प्रत्येक user local /etc/passwd मध्येच असेल असं नाही.
+
+आता group database पाहू. Local groups ची माहिती /etc/group मध्ये असते. Group entry मध्ये group name, password placeholder, GID आणि supplementary member list असते. Group entry तपासण्यासाठी:
+
+getent group developers
+
+संपूर्ण group file थेट edit करण्याऐवजी groupadd, groupmod आणि groupdel सारखी tools वापरा. त्यामुळे database files योग्य पद्धतीने update होतात.
+
+आता नवीन user create करूया. RHEL 9.8 वर useradd वापरण्यासाठी root privileges आवश्यक असतात. आपण lab मध्ये kartik-demo नावाचा account तयार करू.
+
+sudo useradd -m kartik-demo
+
+sudo मुळे command elevated privileges ने चालते. useradd नवीन account तयार करतो. -m option home directory तयार करण्यास सांगतो. Command successful झाल्यावर काही वेळा output येत नाही. Output न येणं म्हणजे failure असं नाही. म्हणून verification करा.
+
+id kartik-demo
+
+Home directory तपासा:
+
+ls -ld /home/kartik-demo
+
+आता password सेट करूया.
+
+sudo passwd kartik-demo
+
+System नवीन password enter आणि confirm करायला सांगेल. Password terminal मध्ये दिसत नाही, ही normal security behavior आहे. Strong password वापरा आणि password chat, notes किंवा screen recording मध्ये उघड करू नका.
+
+एक महत्त्वाची गोष्ट: useradd ने account create केलं म्हणजे account ला password set झाला किंवा login पूर्णपणे configure झाला असं समजू नका. Password status, login shell, account expiry आणि authentication policy वेगवेगळे तपासावे लागतात.
+
+User creation चे काही useful options पाहू. -c वापरून comment किंवा full name set करू शकतो. -d वापरून custom home directory देऊ शकतो. -s वापरून login shell set करू शकतो. -u वापरून specific UID देऊ शकतो. पण UID manually assign करताना collision होणार नाही याची खात्री करा.
+
+उदाहरणार्थ test account साठी:
+
+sudo useradd -m -c "QA Test Account" -s /bin/bash qa-demo
+
+इथे -m home directory create करतो, -c comment field set करतो आणि -s login shell ठरवतो. प्रत्येक user ला bash shell देणं आवश्यक नसतं. काही service accounts साठी interactive login बंद ठेवण्यासाठी nologin shell वापरली जाऊ शकते. Service account तयार करण्याआधी त्या software च्या official installation documentation चं पालन करा. Existing system service account स्वतःहून modify करू नका.
+
+आता groups तयार करूया. आपल्या Pune office मधल्या developers team साठी developers group हवा आहे. त्यासाठी groupadd command वापरू.
+
+sudo groupadd developers
+
+आता group verify करूया.
+
+getent group developers
+
+जर group create झाला असेल तर group name, GID आणि member list दिसेल. सुरुवातीला member list रिकामी असू शकते.
+
+आता kartik-demo user ला developers group मध्ये add करूया. इथे खूप महत्त्वाची command आहे:
+
+sudo usermod -aG developers kartik-demo
+
+usermod म्हणजे existing user account modify करणे. -G supplementary groups set करतो. -a म्हणजे append. -a न वापरता -G वापरल्यास existing supplementary group list replace होऊ शकते. हा beginners कडून होणारा common mistake आहे. म्हणून additional group add करताना -aG वापरणं लक्षात ठेवा.
+
+आता membership verify करा.
+
+groups kartik-demo
+
+किंवा:
+
+id kartik-demo
+
+Output मध्ये developers group दिसला पाहिजे. Current login session मध्ये group membership लगेच reflect न झाल्यास logout करून पुन्हा login करावं लागू शकतं. नवीन login session मध्ये updated group list मिळते.
+
+आता समजा kartik-demo ला developers group मधून remove करायचं आहे. Specific supplementary group remove करण्यासाठी gpasswd -d उपयोगी आहे.
+
+sudo gpasswd -d kartik-demo developers
+
+नंतर पुन्हा groups kartik-demo वापरून verify करा. Access change नंतर नवीन login करून तपासा.
+
+Primary group बदलण्याची गरज असेल तर usermod -g वापरता येतो. उदाहरणार्थ:
+
+sudo usermod -g developers kartik-demo
+
+पण ही command काळजीपूर्वक वापरा. Primary group बदलल्याने पुढे user तयार करेल त्या files चा default group ownership बदलू शकतो. Existing files चं ownership प्रत्येक परिस्थितीत आपोआप योग्य होईलच असं समजू नका.
+
+आता user information modify कशी करायची ते पाहू. Username बदलण्यासाठी usermod -l वापरता येतो, home directory बदलण्यासाठी -d आणि content move करण्यासाठी -m वापरता येतो. Login shell बदलण्यासाठी -s वापरता येतो. पण username किंवा home directory बदलताना active sessions, running processes, cron jobs, SSH keys आणि file ownership यांचा विचार करावा लागतो. Production मध्ये असा change आधी plan करा.
+
+Account temporarily disable करण्यासाठी usermod -L किंवा passwd -l वापरून password authentication lock करता येते. Unlock करण्यासाठी usermod -U किंवा passwd -u वापरता येते. पण password lock म्हणजे account मधील प्रत्येक access path पूर्णपणे बंद झाला असा अर्थ नाही. SSH keys, existing sessions, service tokens किंवा इतर authentication methods वेगळे तपासावे लागतात. Account access बंद करण्यासाठी organization ची offboarding checklist वापरा.
+
+Account expiry आणि password aging तपासण्यासाठी chage command वापरता येतो.
+
+sudo chage -l kartik-demo
+
+ही command password aging information दाखवते. एखाद्या user चा account expire करण्यासाठी -E वापरता येतो. Password पुढच्या login वेळी बदलायला लावण्यासाठी passwd -e वापरता येतो. या settings वापरताना company policy आणि user communication लक्षात घ्या.
+
+आता user delete करण्याबद्दल बोलू. userdel username user account remove करतो. -r option user चा home directory आणि mail spool remove करण्यासाठी वापरला जाऊ शकतो. ही deletion irreversible data loss घडवू शकते. त्यामुळे command चालवण्याआधी home directory backup, ownership, running processes, scheduled jobs, application dependency आणि retention policy तपासा.
+
+आपल्या test account साठीच हा demo:
+
+sudo userdel -r qa-demo
+
+ही command फक्त test VM मध्ये आणि फक्त qa-demo test account साठी आहे. मग verify करा:
+
+id qa-demo
+
+Account नसेल तर lookup failed असा message येऊ शकतो. पण real company server वर employee account delete करण्याआधी account lock, data archive, ownership transfer, access review आणि approval workflow पूर्ण करा. userdel -r सर्व system मधील files शोधून delete करत नाही.
+
+Groups delete करण्यासाठी groupdel वापरतो. पण group primary group म्हणून वापरला जात असेल तर delete करण्यापूर्वी users चे primary group assignments तपासा. Production मध्ये group delete करण्यापूर्वी group ownership आणि shared directory dependencies तपासणे आवश्यक आहे.
+
+आता एक troubleshooting example. समजा usermod -aG developers kartik-demo चालवलं, पण groups kartik-demo मध्ये developers दिसत नाही. प्रथम username बरोबर आहे का ते पाहा. मग getent group developers वापरून group अस्तित्वात आहे का तपासा. नंतर id kartik-demo वापरा. तुम्ही योग्य host वर आहात का, command ला sudo privileges मिळाले का आणि centralized identity source वापरला जातो का ते तपासा. शेवटी logout-login करून नवीन session मध्ये पुन्हा तपासा.
+
+आता users आणि groups च्या real-world उपयोगाकडे वळू. पुण्यातल्या एका software company मध्ये developers team, QA team आणि operations team असू शकतात. प्रत्येक engineer चा स्वतंत्र user account असतो. Team resources साठी supplementary groups वापरले जातात. यामुळे individual accountability टिकते आणि shared access group membership मधून manage करता येतो. पण group membership म्हणजे आपोआप root access नाही. Privileged administration साठी sudo policy स्वतंत्रपणे configure केली जाते. RHEL मध्ये wheel group चा वापर sudo access साठी केला जाऊ शकतो, पण प्रत्येक user ला wheel मध्ये add करायचं नसतं. Least privilege principle पाळा.
+
+आता काही interview questions पाहू. UID आणि GID मध्ये काय फरक? UID user ची numeric identity आहे, तर GID group ची numeric identity आहे. Primary group आणि supplementary group यात काय फरक? Primary group हा user चा मुख्य group assignment असतो; supplementary groups additional memberships असतात. useradd आणि usermod यात फरक काय? useradd नवीन account तयार करतो, usermod existing account बदलतो. usermod -aG मध्ये -a का महत्त्वाचं आहे? कारण -a supplementary group list मध्ये append करतो; तो नसेल तर -G existing list replace करू शकतो. /etc/passwd आणि /etc/shadow यात फरक काय? passwd मध्ये account metadata असते, तर shadow मध्ये protected password hash आणि password aging data असते. userdel -r काय करतो? User account सोबत त्याची home directory आणि mail spool remove करण्याचा प्रयत्न करतो. getent कशासाठी? Configured name service databases मधून account किंवा group entries शोधण्यासाठी.
+
+Linux users आणि groups चं ज्ञान कोणत्या jobs मध्ये उपयोगी पडतं? Junior Linux System Administrator, Linux Support Engineer, Technical Support Engineer, Cloud Support Associate, Infrastructure Operations Engineer आणि DevOps Engineer अशा roles मध्ये user access management ही नियमित जबाबदारी असू शकते. Fresher म्हणून तुम्ही user create करणे, group membership verify करणे, account lock करणे आणि safe offboarding explain करू शकत असाल, तर ते interview मध्ये practical understanding दाखवतं. प्रत्येक company च्या access policies वेगळ्या असतात.
+
+आता AI ke saath भाग पाहू. समजा usermod command चालवल्यावर error येतो. AI ला vague प्रश्न विचारू नका. तुमचा exact Linux version, command आणि full error द्या. उदाहरणार्थ prompt असा असू शकतो: “I am using RHEL 9.8. I ran sudo usermod -aG developers kartik-demo and got usermod: user 'kartik-demo' does not exist. Explain how to verify the username and local or configured identity source. Do not suggest deleting or recreating any account.”
+
+AI तुम्हाला id, getent passwd किंवा spelling तपासायला सांगू शकतं. पण हे फक्त example आहे; आपण इथे कोणताही live AI response generate केलेला नाही. AI कडून command मिळाली तर line by line explanation मागा. ती command कोणत्या file किंवा account वर परिणाम करेल हे समजून घ्या. Red Hat documentation आणि man pages वापरून verify करा. AI ने सांगितलं म्हणून command बरोबर असेलच असं नाही.
+
+AI कडून user creation साठी script लिहून घ्यायची असेल, तर आधी test users ची छोटी यादी वापरा. Script मध्ये duplicate usernames, existing groups, error handling, logging आणि dry-run mode आहे का हे तपासा. प्रत्येक line समजून घ्या. Script आधी isolated test VM मध्ये चालवा. AI ने दिलेली command थेट root म्हणून किंवा production system वर कधीही execute करू नका. आधी वाचा, समजून घ्या आणि test machine वर तपासा.
+
+आता Stage 2 चा आजचा game-level challenge. समजा तुम्ही Pune office च्या test Linux server चे administrator आहात. developers नावाचा group तयार करा. त्यानंतर rahul-demo आणि priya-demo हे दोन test users तयार करा. दोघांना developers supplementary group मध्ये add करा. id आणि groups वापरून membership verify करा. मग priya-demo ला group मधून remove करा आणि पुन्हा verify करा. शेवटी फक्त तुमच्या test VM मध्ये दोन्ही test accounts remove करा. तुमच्या comments मध्ये commands चा क्रम लिहा. Bonus: usermod -aG मध्ये -a काढल्यास काय होऊ शकतं ते स्वतःच्या शब्दांत समजावून सांगा.
+
+हा challenge फक्त isolated RHEL 9.8 test VM वर करा. Production users, real employee accounts किंवा system service accounts वापरू नका. AI कडून मिळालेली command वाचून, समजून आणि test केल्याशिवाय root म्हणून execute करू नका.
+
+आजच्या episode मध्ये आपण individual users, UID, groups, GID, primary आणि supplementary memberships, useradd, passwd, groupadd, usermod, gpasswd, chage, userdel आणि groupdel शिकलो. पुढच्या Episode 12 मध्ये आपण Linux File Permissions — chmod, chown आणि chgrp समजून घेणार आहोत. म्हणजे आज तयार केलेल्या users आणि groups ना कोणत्या files वर काय access मिळतो हे आपण शिकू.
+
+मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.
