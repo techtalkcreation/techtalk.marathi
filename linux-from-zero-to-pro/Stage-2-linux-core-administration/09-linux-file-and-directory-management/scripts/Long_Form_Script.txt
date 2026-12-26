@@ -43,6 +43,8 @@ touch "$HOME/episode09-lab/reports/monthly report.txt"
 
 Quotes मुळे shell पूर्ण path एक argument म्हणून command ला देते. Quotes न वापरल्यास shell space वरून argument वेगळे करू शकते आणि command ला चुकीचा path मिळू शकतो. Linux मध्ये file names case-sensitive असतात. report.txt आणि Report.txt ही दोन वेगवेगळी नावं आहेत. त्यामुळे spelling आणि uppercase-lowercase तपासणं महत्त्वाचं आहे.
 
+आता Notes बद्दल एक छोटी आठवण: नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
+
 आता file copy करूया. cp म्हणजे copy. एका file ची duplicate copy दुसऱ्या नावाने किंवा दुसऱ्या directory मध्ये तयार करता येते.
 
 cp -iv ~/episode09-lab/reports/daily.txt ~/episode09-lab/backups/daily-backup.txt
@@ -64,8 +66,6 @@ cp -rv ~/episode09-lab/reports ~/episode09-lab/archive/
 Server administration मध्ये cp -a सुद्धा उपयोगी असतो. -a म्हणजे archive mode. तो directory tree recursively copy करतो आणि शक्य तितके attributes, permissions, timestamps आणि symbolic links preserve करण्याचा प्रयत्न करतो. पण ownership preserve होण्यासाठी योग्य privileges लागतात आणि filesystem नुसार काही attributes वेगळे वागू शकतात. म्हणून backup किंवा migration करताना फक्त command successful झाली एवढ्यावर थांबू नका; copied files आणि metadata verify करा.
 
 चला, एक छोटी गंमत. Copy command ने file copy झाली, पण administrator ने destination check केलीच नाही, तर backup आहे असं समजून तो निवांत झोपेल… आणि restore च्या दिवशी कळेल की backup folder रिकामा आहे! म्हणून copy नंतर verify करणं हा workflow चा भाग आहे.
-
-आता Notes बद्दल एक छोटी आठवण: नोट्स हवे असतील तर चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा.
 
 पुढची command आहे mv. mv म्हणजे move. ही command file किंवा directory एका ठिकाणाहून दुसरीकडे हलवते. आणि त्याच directory मध्ये वेगळं नाव दिलं तर rename करते.
 
