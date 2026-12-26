@@ -18,8 +18,6 @@ RHEL 9 मध्ये default configuration नुसार UID आणि GID 1
 
 आता primary group आणि supplementary group समजून घेऊ. प्रत्येक user कडे एक primary group असतो. RHEL च्या User Private Group configuration मध्ये user create करताना त्याच नावाचा group default ने तयार होऊ शकतो. Supplementary groups म्हणजे additional groups. एखादा developer developers आणि qa-team अशा दोन्ही groups चा member असू शकतो. User चा primary group एक असतो, पण supplementary groups अनेक असू शकतात.
 
-या टप्प्यावर एक छोटा reminder: या episode च्या notes हव्या असतील तर channel Subscribe करा आणि comment मध्ये 'Notes' लिहा. Commands आणि interview revision सगळं एका ठिकाणी मिळेल.
-
 चला, आता आपल्या RHEL 9.8 lab मध्ये जाऊया. आजचे user creation आणि deletion commands system accounts मध्ये बदल करतात. त्यामुळे हे commands फक्त स्वतःच्या isolated RHEL 9.8 test VM वर चालवा. Production server वर परवानगी आणि change approval शिवाय प्रयोग करू नका.
 
 सध्याचा user कोण आहे हे पाहण्यासाठी whoami वापरा.
@@ -51,6 +49,8 @@ Password hashes सामान्यतः /etc/shadow मध्ये ठे�
 getent passwd kartik-demo
 
 लक्षात ठेवा, getent फक्त local files नव्हे तर configured Name Service Switch sources मधूनही माहिती मिळवू शकतो. मोठ्या organizations मध्ये LDAP किंवा centralized identity services असू शकतात. म्हणून प्रत्येक user local /etc/passwd मध्येच असेल असं नाही.
+
+या टप्प्यावर एक छोटा reminder: या episode च्या notes हव्या असतील तर channel Subscribe करा आणि comment मध्ये 'Notes' लिहा. Commands आणि interview revision सगळं एका ठिकाणी मिळेल.
 
 आता group database पाहू. Local groups ची माहिती /etc/group मध्ये असते. Group entry मध्ये group name, password placeholder, GID आणि supplementary member list असते. Group entry तपासण्यासाठी:
 
@@ -118,8 +118,6 @@ sudo gpasswd -d kartik-demo developers
 
 नंतर पुन्हा groups kartik-demo वापरून verify करा. Access change नंतर नवीन login करून तपासा.
 
-आणि notes बद्दल पुन्हा एकदा सांगतो: comment मध्ये 'Notes' लिहा आणि channel Subscribe करा. आजच्या commands ची revision करताना ही notes उपयोगी पडतील.
-
 Primary group बदलण्याची गरज असेल तर usermod -g वापरता येतो. उदाहरणार्थ:
 
 sudo usermod -g developers kartik-demo
@@ -135,6 +133,10 @@ Account expiry आणि password aging तपासण्यासाठी cha
 sudo chage -l kartik-demo
 
 ही command password aging information दाखवते. एखाद्या user चा account expire करण्यासाठी -E वापरता येतो. Password पुढच्या login वेळी बदलायला लावण्यासाठी passwd -e वापरता येतो. या settings वापरताना company policy आणि user communication लक्षात घ्या.
+
+
+
+आणि notes बद्दल पुन्हा एकदा सांगतो: comment मध्ये 'Notes' लिहा आणि channel Subscribe करा. आजच्या commands ची revision करताना ही notes उपयोगी पडतील.
 
 आता user delete करण्याबद्दल बोलू. userdel username user account remove करतो. -r option user चा home directory आणि mail spool remove करण्यासाठी वापरला जाऊ शकतो. ही deletion irreversible data loss घडवू शकते. Delete button दिसला म्हणून लगेच click करू नका; sysadmin चं काम backup तपासल्यावरच पुढे जाणं आहे. त्यामुळे command चालवण्याआधी home directory backup, ownership, running processes, scheduled jobs, application dependency आणि retention policy तपासा.
 
