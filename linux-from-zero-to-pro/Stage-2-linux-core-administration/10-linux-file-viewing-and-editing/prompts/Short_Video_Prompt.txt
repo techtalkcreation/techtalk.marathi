@@ -3,8 +3,9 @@ CREATOR: TechTalk Marathi | @techtalk.marathi
 STAGE: Stage 2 — Linux Core Administration
 SOURCE SCRIPT: scripts/Short_Script.txt
 SOURCE NOTES: metadata/Episode_10_Notes.txt
-SOURCE AUDIO: audio/Short_Audio.mp3 (use unchanged if present; synchronize to actual duration)
+SOURCE AUDIO: audio/Short_Audio.mp3 (use unchanged; actual length 75.0 seconds; synchronize to actual duration)
 OUTPUT: video/Linux-File-Viewing-and-Editing_Short_Video.mp4
+THUMBNAILS: thumbnails/thumbnail-instagram-linux-file-viewing-and-editing-2026-12-27.png (Instagram Reels cover) and thumbnails/thumbnail-youtube-linux-file-viewing-and-editing-2026-12-27.png (YouTube Shorts cover)
 
 MISSION
 Create ONE vertical Marathi educational Short between 60 and 80 seconds inclusive. The exact same finished video is used for YouTube Shorts and Instagram Reels; do not create a second edit. Preserve every spoken word in the supplied narration and synchronize visuals to actual audio. If approved audio is not present, do not claim it exists or invent a rendered duration.
@@ -14,31 +15,60 @@ Show the correct tool for the job: cat for a short file, less for a long file an
 
 VISUAL PLAN (RETIMING TO ACTUAL AUDIO REQUIRED)
 0–3 sec: Hook — terminal output overwhelms the screen; cut to clean file-viewing toolkit. Tux reacts with surprise.
-3–9 sec: cat vs less — split-screen short file printed by cat and long file navigated in less; sticky labels “Short file” and “Long file”.
+3–9 sec: cat vs less — split-screen short file printed by cat and long file navigated in less; annotation chips “Short file” and “Long file”.
 9–17 sec: head vs tail — file timeline highlights first five and last five lines; show head -n 5 and tail -n 5.
 17–25 sec: Live logs — show tail -f application.log; a new line appears; Ctrl+C stops following.
 25–34 sec: nano — show nano file.txt, Ctrl+O then Enter to save, Ctrl+X to exit.
 34–49 sec: vim — show i for Insert mode, Esc for Normal mode and :wq to save and quit. Make mode change obvious.
 49–62 sec: Safety and recap — viewing commands do not edit files; editors do. Show test VM/home lab and Tux thumbs-up.
 62–75 sec: Final CTA to watch Episode 10 full explanation on YouTube and follow @techtalk.marathi.
-The Notes card must appear immediately after the hook, around 5–8 seconds for 3–4 seconds; fit the visual beats to the supplied narration and do not add speech. Actual duration must remain 60–80 seconds inclusive.
+The Notes card must appear immediately after the hook and Tux intro, on the spoken Notes line at about 10.8 seconds, for about 4 seconds (10.8 to 14.9 seconds of the 75-second audio); fit the visual beats to the supplied narration and do not add speech. Actual duration must remain 60–80 seconds inclusive.
 
 TECHNICAL AND DESIGN RULES
 - Use genuine RHEL 9.8 terminal capture or accurate recreation; harmless test files under ~/episode10-lab only.
 - Do not show real production logs, credentials or system-file edits.
 - No subtitles, captions or transcript overlays. Short labels and commands are allowed.
 - Use the same series Tux mascot and restrained dark tech palette with teal/orange accents.
-- One strong hook, one central lesson, sticky-note beats, one clear demo and final CTA. The Short delivers educational value on its own.
+- One strong hook, one central lesson, annotation-chip beats, one clear demo and final CTA. The Short delivers educational value on its own.
 - Subtle music is allowed, ducked below narration. SFX must be synchronized and never cover speech.
 - Export vertical 9:16, 1080×1920, 30 FPS preferred, H.264 MP4.
 
+INSTAGRAM SAFE ZONE AND READABILITY FIXES (MANDATORY, 2026-12-27, Kartik reviewed the rendered Ep09 Short)
+These five fixes apply to this Short and override any older line in this file that conflicts with them. Length (75 s, as supplied by the audio), the Notes card timing in the MID-VIDEO CALL TO ACTION section and all storyboard timings are NOT changed by this block. Do not add subtitles, captions or burned-in text to solve readability; enlarge the on-screen elements instead.
+
+1. INSTAGRAM SAFE ZONE (1080 x 1920 frame)
+- Keep every important element inside the safe area: text, buttons, Tux, diagram labels, arrows and the Notes card.
+- Bottom: at least 20% (about 380 px) completely free of important content. Instagram draws its own info bar over that band.
+- Top: about 12% (about 230 px) free.
+- Right edge: about 8% (about 86 px) free.
+- The closing CTA (for example the Follow @techtalk.marathi button or last-card content) and any lower-third label sit higher, above the bottom 20% band.
+- Check every frame at the bottom, top and right bands before delivery and report any element that enters them.
+
+2. TERMINAL TEXT SIZE
+- All terminal and command text: at least 44 px on the 1080-px-wide frame (aim for 48 px), bigger bold monospace, high contrast on the dark terminal.
+- Commands must be readable at a glance on a phone. Long paths may wrap onto two lines; never shrink the text to make a line fit.
+
+3. FULL VERTICAL LAYOUT (NO DEAD AREA)
+- No frame may leave the lower half empty. Scenes such as CREATE (mkdir -p, touch) must fill the area between the top 12% and the bottom 20% band with a larger diagram: folder tree, file icons, arrows and labels that build step by step.
+- The frame must feel full and balanced in every scene, with no big empty area.
+
+4. TYPING SYNC WITH THE NARRATION
+- Each command starts typing at the exact moment the narrator starts saying that command (cat, less, head, tail -n 5, tail -f, nano and vim :wq). Measure the start second from the supplied audio/Short_Audio.mp3 and use that second, not an estimate.
+- Every terminal scene must show its command as the narration names it; never an empty terminal while the narration is already speaking.
+- The terminal never shows an empty box during narration: at every scene start, type or reveal the command immediately.
+- Finish each command before the next one is spoken; no typing may run behind the narration.
+
+5. TRANSITIONS (NO TITLE-ONLY FRAMES)
+- Every transition lasts under about 0.3 seconds, and the next scene's content is already entering during it.
+- No blank or near-empty frame with only a title word (for example "SAFE" or "AI"). A title must share the frame with that scene's diagram or terminal.
+
 MID-VIDEO CALL TO ACTION (MANDATORY)
-The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. Show one on-screen card immediately after the hook, at approximately 5–8 seconds, for 3–4 seconds, aligned to the nearest natural narration beat. This is on-screen text only, with one soft UI sound effect from audio-effects-for-video. It must not add narration or change scene timing. There is no end card and no lower-third in a Short. No subtitles or captions. The Notes text is in metadata/Episode_10_Notes.txt; do not claim a PDF or public Drive link exists until Claude creates and verifies it.
+The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. Show one on-screen card immediately after the hook and Tux intro, at about 10.8 seconds (the spoken Notes line, 10.8 to 14.9 seconds of the 75-second audio), for about 4 seconds. This is on-screen text only, with one soft UI sound effect from audio-effects-for-video. It must not add narration or change scene timing. There is no end card and no lower-third in a Short. No subtitles or captions. The Notes text is in metadata/Episode_10_Notes.txt; do not claim a PDF or public Drive link exists until Claude creates and verifies it.
 
 ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
 This applies to ALL videos (series, standalone and desi), not only standalone: every series episode (Long and Short), every standalone video (Long and Short), every Short or Reel, and every desi video. Never make a video with simple animations or plain designs.
 - NOT ALLOWED: flat text on a plain background, slideshow-style images, default or template slides, fade-only transitions, any static scene longer than 5 seconds, decorative animation that explains nothing.
-- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated sticky notes, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, annotation chips, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
 - STILL REQUIRED: no subtitles or captions; the Long video has no background music; the file size rules in this file; animation timed to the real final audio, never guessed.
 - QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
 
