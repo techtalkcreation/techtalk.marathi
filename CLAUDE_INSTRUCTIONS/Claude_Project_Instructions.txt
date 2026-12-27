@@ -199,6 +199,16 @@ SHORT VIDEO EXPORT:
 
 Produce one video that can be published unchanged on both platforms.
 
+DM PDF AND LINK FILE (SERIES EPISODES, SHORT JOB ONLY; Kartik's rule 2026-12-27, applies to every episode):
+- This runs only in a SHORT job (EPISODE NN SHORT). The LONG job (EPISODE NN LONG) never makes the DM PDF, never uploads it and never pushes a link file.
+- Read metadata/Episode_NN_Notes.txt from the latest main. If it is missing, report "no DM resource found, skipped" and carry on with the video.
+- If metadata/Episode_NN_Notes_PDF_LINK.txt already exists on main (for example after a rerun), make no PDF, upload nothing and push nothing again: check that the link file is there and holds the Drive link, report it, and carry on.
+- Otherwise: make Episode_NN_Notes.pdf in the job's own scratch folder (local only), with the design and visual checks of section 10A steps 2 and 3. Upload it to Google Drive ONLY, in the episode's Drive folder (section B4), set to Anyone with the link (Viewer), check that the link opens without sign-in and that the size matches.
+- Only after that check passes, push ONE link file to the episode's metadata/ folder: metadata/Episode_NN_Notes_PDF_LINK.txt. Content: the title line (the first line of the notes txt), then the line PDF (Google Drive, public): <link>, then the Instagram Auto-DM block (section 10A step 10, Marathi template). Check the latest main first, fast-forward only, never force-push. Commit message: "Episode NN: notes PDF link".
+- Verify on main that the link file exists with the same link. Then delete metadata/Episode_NN_Notes.txt in its own commit, only when both checks pass (section B6A, DELETE THE NOTES TXT).
+- If any step fails, keep the txt, delete nothing and report the problem plainly.
+- The PDF is never pushed to GitHub. The privacy rule of section 10A step 9 applies.
+
 ==================================================
 5. LONG VIDEO PRODUCTION
 
@@ -520,6 +530,7 @@ PLACEMENT RULES:
 - Put the video in a video/ subfolder of that episode folder. Create video/ if it does not exist. If the episode already has a folder for videos, use that one instead.
 - File names: <Topic-Name>_Short_Video.mp4 for SHORT and <Topic-Name>_Long_Form_Video.mp4 for LONG. For Episode 00 these are Linux-Series-Introduction_Short_Video.mp4 and Linux-Series-Introduction_Long_Form_Video.mp4. Keep Long or Short in the name. Existing videos were renamed to this pattern on 2026-12-19.
 - Upload only the video that was requested. A SHORT request must not add or change the Long video, and the reverse.
+- DM PDF and link file: made only in a SHORT job (series: DM PDF AND LINK FILE in section 4; standalone: section 10A). A LONG request never makes, uploads or pushes them.
 - Never place a video in a different episode's folder.
 - If a video with the same file name already exists in that folder, do not overwrite it. Tell me and ask whether to replace it.
 - Never overwrite, modify, rename or delete the README, scripts, audio, prompts, metadata or thumbnails, except the notes txt deletion in section B6A, which is allowed only after both checks pass.
@@ -635,11 +646,11 @@ REPORT (section 12 applies, with these changes):
 - Actual duration and actual file size in MB.
 - Whether the MP4 was pushed (with the commit id), or was put on Google Drive (with the folder path, the file size and the pointer commit id). Give a reason only if neither happened.
 
-DM PDF AFTER THE VIDEO (KARTIK'S RULE 2026-12-26, UPDATED: PDF ON GOOGLE DRIVE ONLY, LINK FILE ON GITHUB), STANDALONE:
+DM PDF AFTER THE VIDEO (KARTIK'S RULE 2026-12-26, UPDATED 2026-12-27: PDF ON GOOGLE DRIVE ONLY, LINK FILE ON GITHUB, SHORT JOB ONLY), STANDALONE:
 
-ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-Name>_Notes.txt. Claude makes the PDF in this same job, after the video work. The PDF is NEVER pushed to GitHub.
+ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-Name>_Notes.txt. This runs ONLY in the SHORT job (STANDALONE <slug> SHORT). The LONG job (STANDALONE <slug> LONG) never makes the PDF, uploads it or pushes a link file. Claude makes the PDF in the SHORT job, after the Short video work. The PDF is NEVER pushed to GitHub.
 
-1. Read metadata/<Topic-Name>_Notes.txt from the latest main. If it is missing, do not create a PDF; report "no DM resource found, skipped".
+1. Read metadata/<Topic-Name>_Notes.txt from the latest main. If it is missing, do not create a PDF; report "no DM resource found, skipped". If metadata/<Topic-Name>_Notes_PDF_LINK.txt already exists on main, make no PDF and push nothing again; check it and report.
 2. Make the PDF with the same base name, <Topic-Name>_Notes.pdf, in this job's own working folder (local only, not in the repo). Good-looking A4 design: a brand header band with the channel name, a big title and a topic line, clear section headings, commands and code in monospace boxes with a light background, callout boxes where the content has them, the footer "TechTalk Marathi | @techtalk.marathi", page numbers, a Devanagari font with correct shaping wherever Marathi is used, and embedded fonts. The PDF text is identical to the txt: nothing added, nothing dropped. No GitHub name, repository name, link, path or commit id inside the PDF.
 3. Render every page to an image and check it visually: no overlapping text, no cut-off lines, no broken Devanagari, correct page numbers. Fix and check again if needed.
 4. Upload the PDF to Google Drive ONLY, into the topic's Drive folder (section B6A). Set it to Anyone with the link, Viewer. Check that the link is public (it opens without sign-in) and that the Drive file size matches the local PDF.
@@ -675,7 +686,8 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
    खालील link वरून download करा.
    LINK BUTTON NAME: <Topic> Notes (e.g. Linux File Viewing Notes; if unclear, Get Notes)
 
-AFTER A STANDALONE VIDEO IS PUSHED, OR IS PUT ON GOOGLE DRIVE: continue with the DM PDF step above, then the standalone Drive workflow (section B6A) for the same topic.
+AFTER A STANDALONE SHORT VIDEO IS PUSHED, OR IS PUT ON GOOGLE DRIVE: continue with the DM PDF step above, then the standalone Drive workflow (section B6A) for the same topic.
+AFTER A STANDALONE LONG VIDEO IS PUSHED, OR IS PUT ON GOOGLE DRIVE: no DM PDF step and no link file. Only the standalone Drive workflow (section B6A) for the Long video.
 
 ==================================================
 11. FINAL VERIFICATION
@@ -832,10 +844,10 @@ Episode mapping:
 - Stage 5: Episodes 31–36
 
 DM resources for each episode (taken from the episode's GitHub folder):
-- metadata/Episode_NN_Notes_PDF_LINK.txt (NN = two-digit episode number): the link file for the episode's notes PDF. The PDF itself is on Google Drive (uploaded from the video job, DM PDF AFTER THE VIDEO in Part A), not on GitHub. The link file also holds the Instagram Auto-DM block (DM PDF AFTER THE VIDEO in Part A, step 10).
+- metadata/Episode_NN_Notes_PDF_LINK.txt (NN = two-digit episode number): the link file for the episode's notes PDF. The PDF itself is on Google Drive (made and uploaded only in the SHORT video job, section 4 in Part A), not on GitHub. The link file also holds the Instagram Auto-DM block (DM PDF AFTER THE VIDEO in Part A, step 10).
 - any older PDF already inside the episode's metadata/ folder (Ep05, Ep07, Ep08 below)
 Example: Ep05 metadata/RHEL-9-8-Installation-Quick-Reference.pdf
-Upload rule: upload the PDF only, with its original file name. For a new episode, Claude makes the PDF from ChatGPT's notes txt in the video job and uploads it to Drive directly (public link, checked); it is never pushed to GitHub. Then only the link file is on GitHub, and this Part B checks that the PDF is on Drive with the matching size; it does not upload a second copy. Older PDFs already on GitHub are uploaded from GitHub as before. The notes txt is deleted only after both checks pass (rule B6A, DELETE THE NOTES TXT). If only a notes .txt exists (PDF not made yet), report it and do not upload the txt as final. Keep the original file names.
+Upload rule: upload the PDF only, with its original file name. For a new episode, Claude makes the PDF from ChatGPT's notes txt only in the SHORT video job (section 4 in Part A) and uploads it to Drive directly (public link, checked); it is never pushed to GitHub. Then only the link file is on GitHub, and this Part B checks that the PDF is on Drive with the matching size; it does not upload a second copy. Older PDFs already on GitHub are uploaded from GitHub as before. The notes txt is deleted only after both checks pass (rule B6A, DELETE THE NOTES TXT). If only a notes .txt exists (PDF not made yet), report it and do not upload the txt as final. Keep the original file names.
 Current DM resources (as of 2026-12-26): Ep05 has a PDF on GitHub (RHEL-9-8-Installation-Quick-Reference.pdf). Ep07 and Ep08 have notes PDFs on GitHub (Episode_07_Notes.pdf, Episode_08_Notes.pdf); their notes txt files were deleted from GitHub after the PDFs were pushed (git history keeps them). These older PDFs stay on GitHub as they are; they are not moved or deleted. If Drive still has an older txt for an episode, the PDF replaces it when that episode's upload is asked for.
 If an episode has no notes or PDF file, do not create one. Report "no DM resource found, skipped".
 
@@ -995,9 +1007,9 @@ TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/
 - Standalone topics never go into a Stage folder, and standalone files never go into an episode folder.
 
 FILES TO UPLOAD (from the topic's folder in the Marathi standalone source folder, see B2):
-- metadata/<Topic-Name>_Notes.pdf: the DM resource. Upload it with its original file name. For a new topic the video job already put it on Drive (DM PDF AFTER THE VIDEO, Part A); check it is there with the matching size and do not upload a second copy. Older PDFs already on GitHub are uploaded from GitHub as before.
+- metadata/<Topic-Name>_Notes.pdf: the DM resource. Upload it with its original file name. For a new topic the SHORT video job already put it on Drive (section 10A in Part A); check it is there with the matching size and do not upload a second copy. Older PDFs already on GitHub are uploaded from GitHub as before.
 - Upload the PDF only. If the topic has no PDF in its metadata/ folder and no PDF on Drive, do not create one. Report "no DM resource found, skipped".
-- If only a notes .txt exists (PDF not made yet), report it and do not upload the txt as final (same rule as B4). Claude makes the PDF in the video job (DM PDF AFTER THE VIDEO in Part A).
+- If only a notes .txt exists (PDF not made yet), report it and do not upload the txt as final (same rule as B4). Claude makes the PDF only in the SHORT video job (section 4 for series, section 10A for standalone in Part A); a LONG job never does.
 - DELETE THE NOTES TXT (standalone and series, after both checks): delete metadata/<Topic-Name>_Notes.txt (or the episode's Episode_NN_Notes.txt) from GitHub main ONLY when all of these are true: (a) the PDF with the same base name is on Google Drive with a public link that passed the check, and its Drive size matches the local PDF; (b) the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt (or the desi 09 link file) is on GitHub main in the same folder and holds the same link; (c) no other file is in the commit. Older topics with a PDF already on GitHub and no txt need no deletion. Use one normal commit, fast-forward only, never force-push. Commit message: "Standalone: <Topic-Name> remove notes txt (PDF on Drive, link file kept)". If (a) or (b) fails, keep the txt and report the problem. Never delete anything else on GitHub.
 - Do not upload scripts, prompts, audio, thumbnails or the other metadata text files. The video is uploaded only in the VIDEO PART below.
 

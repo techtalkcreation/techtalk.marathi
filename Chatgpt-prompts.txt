@@ -1002,8 +1002,9 @@ Claude converts that text into the good-looking PDF, uploads the PDF to Google D
      id. Brand handles are fine.
 3. Claude makes the PDF from that text, with the same base name, in the same
    metadata/ folder: metadata/Episode_NN_Notes.pdf
-   Claude does this in its video job, in the same chat, after the episode's
-   video work starts (Kartik's instruction, 2026-12-26). The PDF is NOT pushed
+   Claude does this only in the SHORT video job of that episode, in the same
+   chat, after the Short video work starts (Kartik's instruction, 2026-12-26;
+   the LONG video job never does it, Kartik's instruction 2026-12-27). The PDF is NOT pushed
    to GitHub. Claude uploads it to Google Drive only and checks that the public
    link opens (see item 7). Only after that check passes, Claude pushes one
    small link file to the same metadata/ folder on GitHub:
@@ -1019,7 +1020,7 @@ Claude converts that text into the good-looking PDF, uploads the PDF to Google D
    as the text file, with nothing added or dropped.
 5. Any extra DM resource for the episode follows the same pattern: ChatGPT
    pushes <Name>.txt, Claude makes <Name>.pdf with the same base name, uploads
-   that PDF to Google Drive only, and pushes <Name>_PDF_LINK.txt to the same
+   that PDF to Google Drive only (in the SHORT video job only, item 3), and pushes <Name>_PDF_LINK.txt to the same
    metadata/ folder. Everything stays in the same metadata/ folder. Do not put a DM resource in any other folder, and
    do not use any other file name for it.
 6. Every new episode must have this notes text and, after the added trigger,
@@ -1784,7 +1785,7 @@ thumbnails, the PDF or the video files.
   same file name is used on Drive and GitHub gets only the pointer file
   video/VIDEO_ON_DRIVE_long.txt or video/VIDEO_ON_DRIVE_short.txt.
 - DM resource text (ChatGPT, deleted by Claude after the PDF is verified): metadata/<Topic-Name>_Notes.txt.
-- DM resource PDF (Claude): metadata/<Topic-Name>_Notes.pdf, same base name, on Google Drive only (public link). The repo keeps the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt instead, never the PDF.
+- DM resource PDF (Claude, made only in the STANDALONE SHORT job, never the LONG job): metadata/<Topic-Name>_Notes.pdf, same base name, on Google Drive only (public link). The repo keeps the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt instead, never the PDF.
 - Thumbnail and video file names must match this table exactly.
 
 21.7 UPLOAD TO GITHUB (CHATGPT PART)
@@ -1806,7 +1807,7 @@ thumbnails, the PDF or the video files.
   to the same topic folder. Thumbnails are unique per standalone topic (a
   topic-specific visual concept, not a fixed template), YouTube 1920x1080 and
   Instagram 1080x1920, using ChatGPT's prompts/Thumbnail_Prompt.txt as the brief.
-  The notes PDF is made by Claude (section 15.1 item 8), not by Hyv. It goes to Google Drive only, Claude pushes the link file to GitHub, and the notes txt is deleted only after both checks pass. The tracker's DM PDF item ticks when the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt is in the topic folder. The video
+  The notes PDF is made by Claude (section 15.1 item 8) only in the STANDALONE SHORT job, never in the LONG job and never by Hyv. It goes to Google Drive only, Claude pushes the link file to GitHub, and the notes txt is deleted only after both checks pass. The tracker's DM PDF item ticks when the link file metadata/<Topic-Name>_Notes_PDF_LINK.txt is in the topic folder. The video
   files come later, from Claude with the STANDALONE command.
 - Standalone thumbnails: made by Hyv, high quality, clean designed (not
   AI-looking), and EACH standalone video gets its OWN different
