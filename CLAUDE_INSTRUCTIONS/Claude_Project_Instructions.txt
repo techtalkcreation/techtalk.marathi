@@ -294,7 +294,7 @@ VIDEO QUALITY AND FILE SIZE AND MID-VIDEO NOTES CTA (follow the episode prompt)
 
 - Final MP4 target: about 90–100 MB at high bitrate, but it must stay under GitHub's 100 MB per-file limit. Aim for 95 MB or less.
 - Check the file size before pushing. If it is bigger, re-encode at a slightly lower bitrate (never low quality), or follow the Git LFS / separate-delivery rules already in section 10.
-- The episode prompts contain a MID-VIDEO CALL TO ACTION (the on-screen card "नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा") at specified times. Follow it exactly and never move it to the end.
+- The episode prompts contain a MID-VIDEO CALL TO ACTION (the on-screen card "नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा") at specified times. Follow it exactly and never move it to the end. From 2026-12-27 (new episodes and standalone videos only) the Notes card and the spoken Notes line sit right after the hook, within the first 5 seconds, in sync with each other. Existing videos are not changed.
 
 ANIMATION AND DESIGN QUALITY (MANDATORY)
 ========================================
@@ -392,6 +392,8 @@ NEVER:
 - Skip sections.
 - Unnaturally speed up the voice.
 - Replace the supplied MP3 with generated speech.
+
+START NOTES CTA CHECK (Kartik, 2026-12-27, new episodes and standalone videos only): where the voiceover is generated from the script as it is, check before use that the script carries the spoken Notes line within the first 5 seconds (right after the hook). If it is missing or comes too late, report it and do not edit the script.
 
 You may add background music and sound effects when the episode prompt permits them.
 
