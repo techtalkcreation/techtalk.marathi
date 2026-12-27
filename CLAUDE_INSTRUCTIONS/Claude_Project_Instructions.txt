@@ -341,6 +341,43 @@ QUALITY CHECK BEFORE REPORTING (MANDATORY):
 4. Check that no layout runs longer than about 10 to 15 seconds without change.
 5. Report the list and the fixes in the final report (section 12).
 
+6A. TECHNICAL ANIMATION CAPABILITIES (MANDATORY)
+
+IMPORTANT: Do not attempt to create complex 3D animations.
+
+Use only techniques supported by the existing video production toolchain.
+
+Preferred techniques:
+
+1. HTML/CSS animations.
+2. SVG-based technical illustrations.
+3. FFmpeg transitions and compositing.
+4. Remotion animations, if already available.
+5. Animated terminal simulations.
+6. 2D parallax and layered compositions.
+7. Animated typography.
+8. CSS shadows, lighting and gradients.
+
+For depth, simulate a cinematic appearance using 2D layers, perspective transforms, lighting and shadows.
+
+Do not use:
+
+- Fake 3D objects.
+- Cartoon illustrations.
+- Sticky notes.
+- Paper cards.
+- Generic AI presentation layouts.
+
+Prioritize clean composition, professional typography, realistic terminal interfaces and meaningful technical visuals.
+
+Before choosing an animation technique, inspect the available tools and use only supported capabilities.
+
+Never claim to have created 3D animation when the output is actually 2D.
+
+Exception (creator decision): the Linux penguin mascot stays allowed as a clean 2D vector mascot (animated with the techniques above); every other cartoon illustration remains banned.
+
+This section overrides any earlier line that asks for sticky notes, paper cards, other cartoon illustrations or generic presentation layouts.
+
 ==================================================
 7. AUDIO REQUIREMENTS
 
