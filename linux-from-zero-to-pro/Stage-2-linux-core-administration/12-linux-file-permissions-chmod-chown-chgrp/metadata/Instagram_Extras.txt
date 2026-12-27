@@ -1,0 +1,51 @@
+Aaj Ka Command — 30-Second Reel Script
+
+Linux मध्ये file permissions बदलण्यासाठी chmod वापरतो. समजा app.conf file चा owner read आणि write करू शकतो, group फक्त read करू शकतो आणि others ला access नको. तर command आहे `chmod 640 app.conf`. इथे 6 म्हणजे owner साठी read plus write, 4 म्हणजे group साठी read आणि 0 म्हणजे others साठी no access. बदल verify करण्यासाठी `ls -l app.conf` वापरा. लक्षात ठेवा, 777 हा default solution नाही. Least Privilege पाळा.
+
+Cheat-Sheet Carousel — Slide Copy
+
+Slide 1 — LINUX FILE PERMISSIONS
+Who can read, write or execute a file?
+
+Slide 2 — THREE ACCESS CLASSES
+u = Owner
+ g = Group
+ o = Others
+
+Slide 3 — THREE BASIC PERMISSIONS
+r = Read (4)
+w = Write (2)
+x = Execute / directory traverse (1)
+
+Slide 4 — NUMERIC MODE
+7 = rwx
+6 = rw-
+5 = r-x
+4 = r--
+0 = ---
+
+Slide 5 — chmod EXAMPLES
+chmod 640 app.conf
+Owner: read + write
+Group: read
+Others: no access
+
+chmod u+x deploy.sh
+Add execute for owner
+
+Slide 6 — OWNERSHIP COMMANDS
+chown root:developers app.conf
+Change owner and group
+
+chgrp developers app.conf
+Change group only
+
+Slide 7 — VERIFY & STAY SAFE
+ls -l app.conf
+stat app.conf
+id username
+Avoid chmod 777 and risky chmod -R changes.
+
+Comment-to-DM Resource
+Keyword: Notes
+Resource: Episode 12 notes text containing the rwx model, numeric and symbolic chmod examples, chown/chgrp syntax, safe RHEL 9.8 lab sequence, verification commands, troubleshooting checklist and interview revision. The text resource is committed in metadata/Episode_12_Notes.txt. Claude must create the matching PDF and follow the current Google Drive/link-file workflow; do not claim that a PDF or public Drive link already exists.

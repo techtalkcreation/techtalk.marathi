@@ -1,0 +1,62 @@
+LONG-FORM YOUTUBE VIDEO
+
+Title:
+Linux File Permissions Explained in Marathi | chmod, chown, chgrp | RHEL 9.8 | Episode 12
+
+Description:
+Linux server वर कोणती file कोण वाचू शकतो, edit करू शकतो किंवा execute करू शकतो? या Episode 12 मध्ये आपण Linux File Permissions सुरुवातीपासून शिकणार आहोत.
+
+या practical Marathi lesson मध्ये:
+- Linux permission string कशी वाचायची: owner, group आणि others
+- read, write, execute — files आणि directories मधला फरक
+- Numeric permissions: 4, 2, 1 आणि 640, 750 सारखे modes
+- Symbolic chmod: u, g, o, a आणि +, -, =
+- chmod, chown आणि chgrp यांचा practical वापर
+- RHEL 9.8 test VM मध्ये team-access lab
+- Recursive permission changes मधले धोके
+- Permission denied troubleshooting आणि SELinux ची ओळख
+- AI कडून safe troubleshooting कशी विचारायची
+- Linux fresher interview questions आणि Stage 2 challenge
+
+हा lab फक्त isolated RHEL 9.8 test VM वर करा. Production files किंवा real user accounts वर प्रयोग करू नका. chmod 777 हा generic fix नाही. AI-generated command थेट root म्हणून किंवा production वर execute करू नका.
+
+Episode 11 मध्ये Users and Groups शिकलो. पुढील Episode 13 मध्ये SUID, SGID आणि Sticky Bit समजून घेऊ.
+
+Notes साठी comment मध्ये “Notes” लिहा. Notes text resource episode package मध्ये तयार आहे; PDF आणि public Drive link Claude च्या पुढील production workflow मध्ये तयार व verify होतील.
+
+Follow: @techtalk.marathi
+
+Editorial Chapters (timestamps are estimates; adjust to final narration/render):
+00:00 The access problem and learning promise
+00:35 Permission string: owner, group, others
+02:10 Read, write and execute — file vs directory
+04:00 Numeric permissions: 4, 2, 1
+05:35 Symbolic chmod modes
+07:00 RHEL 9.8 practical lab
+09:20 chown vs chgrp
+10:30 Recursive changes and safety
+11:45 Toot Gaya: recover from mode 000
+12:40 SELinux context note and episode scope
+13:25 AI ke saath troubleshooting
+14:45 Career angle and interview questions
+15:35 Stage 2 challenge and next episode
+
+SEO Keywords:
+Linux file permissions Marathi, chmod in Linux, chown command, chgrp command, Linux permissions explained, RHEL 9.8 tutorial, Linux system administration Marathi, Linux interview questions, chmod 640, chmod 750, Linux owner group others, permission denied troubleshooting
+
+YouTube Tags:
+Linux, Linux Marathi, TechTalk Marathi, chmod, chown, chgrp, Linux permissions, RHEL 9.8, Red Hat Enterprise Linux, Linux commands, Linux administration, DevOps, Linux interview questions
+
+Hashtags:
+#Linux #LinuxMarathi #TechTalkMarathi #chmod #chown #chgrp #RHEL9 #LinuxAdministration #DevOps
+
+SHORTS / REELS
+
+Short Title:
+Linux Permissions in 60 Seconds | chmod 640 Explained | Episode 12
+
+Short Description:
+chmod 640 म्हणजे काय? Owner, group आणि others साठी read-write permissions कसे ठरतात ते समजून घ्या. Full practical explanation साठी YouTube वर Episode 12 पाहा. @techtalk.marathi
+
+Pinned Comment / Stage Challenge:
+Test VM challenge: report.txt साठी owner = read/write, group = read-only आणि others = no access ठेवायचे आहेत. Numeric chmod mode कोणता? तुमची command आणि `ls -l` मधून expected permission string comment करा. फक्त isolated test VM वर प्रयोग करा.

@@ -1,0 +1,185 @@
+Linux File Permissions — Practical Command Notes
+Episode 12 — chmod, chown, chgrp | LINUX FROM ZERO TO PRO
+
+1. Permission Model
+Every file and directory has three access classes:
+- u = user owner
+- g = group owner
+- o = others
+- a = all classes
+
+Basic permission bits:
+- r = read
+- w = write
+- x = execute for regular files; search/traverse for directories
+
+2. Reading ls -l
+Example:
+-rw-r----- 1 root developers 120 Dec 27 10:00 app.conf
+
+- First character: file type (- regular file, d directory, l symbolic link)
+- Characters 2–4: owner permissions (rw-)
+- Characters 5–7: group permissions (r--)
+- Characters 8–10: others permissions (---)
+
+3. File vs Directory Permissions
+Regular file:
+- r: read file content
+- w: modify file content
+- x: execute the file (subject to format, interpreter and other controls)
+
+Directory:
+- r: list directory entry names
+- w: create, remove or rename entries (normally used together with x)
+- x: search/traverse the directory and access entries by name
+
+4. Numeric Permission Values
+- r = 4
+- w = 2
+- x = 1
+- rwx = 7
+- rw- = 6
+- r-x = 5
+- r-- = 4
+- -wx = 3
+- -w- = 2
+- --x = 1
+- --- = 0
+
+Each digit represents owner, group and others, in that order.
+
+Common examples:
+- 644 = rw-r--r--
+- 640 = rw-r-----
+- 600 = rw-------
+- 755 = rwxr-xr-x
+- 750 = rwxr-x---
+- 700 = rwx------
+- 770 = rwxrwx---
+
+Choose a mode based on the actual access requirement. These are examples, not universal defaults.
+
+5. chmod — Change Permission Bits
+Syntax:
+chmod MODE FILE
+
+Numeric examples:
+chmod 640 app.conf
+chmod 750 deploy.sh
+chmod 700 private-directory
+
+Symbolic examples:
+chmod u+x deploy.sh       # add execute for owner
+chmod g-w app.conf        # remove group write
+chmod o-rwx app.conf      # remove all permissions for others
+chmod u=rw,g=r,o= app.conf
+chmod a+r README.txt
+
+Operators:
+- + adds permissions
+- - removes permissions
+- = sets the specified permissions and removes unmentioned permissions for the selected class
+
+Verify:
+ls -l app.conf
+stat app.conf
+
+6. chown — Change Owner and/or Group
+Syntax:
+chown OWNER FILE
+chown OWNER:GROUP FILE
+
+Examples:
+sudo chown rahul-demo app.conf
+sudo chown root:developers app.conf
+
+Use sudo only when required and only on an approved target. Verify with ls -l or stat.
+
+7. chgrp — Change Group Ownership
+Syntax:
+chgrp GROUP FILE
+
+Example:
+sudo chgrp developers app.conf
+
+chgrp changes the group owner. chown can change the user owner and, when specified, the group owner.
+
+8. Safe RHEL 9.8 Lab Sequence
+Run only on an isolated, disposable RHEL 9.8 test VM. Confirm that the demo group and user exist before creating them.
+
+getent group developers
+id rahul-demo
+
+If they do not exist and this is your own test VM:
+sudo groupadd developers
+sudo useradd -m -g developers rahul-demo
+
+Create and configure a demo directory and file:
+sudo mkdir -p /srv/techtalk-demo
+sudo chown root:developers /srv/techtalk-demo
+sudo chmod 750 /srv/techtalk-demo
+sudo touch /srv/techtalk-demo/app.conf
+sudo chown root:developers /srv/techtalk-demo/app.conf
+sudo chmod 640 /srv/techtalk-demo/app.conf
+
+Verify:
+ls -ld /srv/techtalk-demo
+ls -l /srv/techtalk-demo/app.conf
+stat /srv/techtalk-demo/app.conf
+id rahul-demo
+
+9. Recursive Changes — Caution
+- chmod -R and chown -R apply changes throughout a directory tree.
+- Different file types may need different permissions.
+- Verify the current directory and exact target path first.
+- Never experiment recursively on /, /etc, /home or production application paths.
+- Use a disposable test directory and inspect the result after changes.
+
+10. Troubleshooting Checklist
+- Confirm the exact path and file name.
+- Use id USER to inspect group membership.
+- Use getent group GROUP to inspect the group entry.
+- Use ls -l and stat to inspect owner, group and mode.
+- Use namei -l /full/path/to/file to inspect permissions on each parent directory.
+- Check directory execute/search permissions along the full path.
+- On RHEL, remember SELinux can also deny access even when traditional rwx bits appear correct.
+- Do not use chmod 777 as a generic fix.
+
+11. Common Mistakes
+- Confusing the file's owner with its group owner.
+- Forgetting that directory x means search/traverse.
+- Applying the same recursive mode to every file and directory.
+- Running chown or chmod against the wrong path.
+- Assuming chmod changes SELinux policy.
+- Treating chmod 777 as a safe troubleshooting solution.
+
+12. Interview Revision
+Q: What does chmod 640 file mean?
+A: Owner gets read/write, group gets read, others get no permission.
+
+Q: What is the difference between chmod and chown?
+A: chmod changes permission bits; chown changes user ownership and optionally group ownership.
+
+Q: What does chgrp do?
+A: It changes the group owner of a file or directory.
+
+Q: What does execute permission mean on a directory?
+A: It grants search/traverse access to entries in that directory.
+
+Q: How do you inspect a file's owner and permissions?
+A: Use ls -l FILE or stat FILE.
+
+Q: Why is chmod -R risky?
+A: It changes an entire directory tree and may give inappropriate permissions to files and subdirectories.
+
+13. Scope of This Episode
+This lesson covers the basic rwx permission model, symbolic and numeric chmod, chown and chgrp. SUID, SGID and Sticky Bit are reserved for Episode 13. umask is covered in Episode 15. ACLs and SELinux policy administration are outside this episode's core scope.
+
+14. Safety
+- Use only an isolated test VM for permission-breaking demonstrations.
+- Never run AI-generated commands directly as root or on production.
+- Read and understand every command before execution.
+- Verify the target path, expected effect and recovery command first.
+- Avoid broad recursive changes and never use chmod 777 as a blanket fix.
+
+TechTalk Marathi | @techtalk.marathi

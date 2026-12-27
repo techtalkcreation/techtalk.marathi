@@ -1,0 +1,13 @@
+प्रत्येकाला Linux file चा access द्यायचा का? नाही!
+
+नोट्स हवे असतील तर कमेंटमध्ये Notes लिहा.
+
+प्रत्येक file साठी तीन levels असतात: owner, group आणि others. आणि तीन basic permissions: read, write, execute. Numeric values लक्षात ठेवा — read म्हणजे 4, write म्हणजे 2 आणि execute म्हणजे 1.
+
+उदाहरणार्थ `chmod 640 app.conf` म्हणजे owner ला read-write, group ला read-only आणि others ला zero access. `chmod u+x script.sh` म्हणजे owner साठी execute permission add करा.
+
+आता ownership बदलायचं असेल तर `chown user:group file` वापरा. फक्त group बदलण्यासाठी `chgrp group file` वापरा.
+
+एक लक्षात ठेवा: प्रत्येकाला access देण्यासाठी 777 वापरणं हा shortcut नाही, security risk आहे. Least Privilege पाळा.
+
+तुम्हाला chmod, chown आणि chgrp चे complete practical demos पाहायचे असतील, तर YouTube वर Episode 12 चा full video पाहा. अशाच Linux content साठी @techtalk.marathi ला follow करा.

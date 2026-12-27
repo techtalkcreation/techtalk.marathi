@@ -1,0 +1,17 @@
+Linux server वर कोणती file कोण वाचू शकतो, कोण edit करू शकतो आणि कोण execute करू शकतो — हे ठरवतं File Permissions! 🔐
+
+या Reel मध्ये chmod 640, owner, group आणि others यांचा quick breakdown पाहा.
+
+लक्षात ठेवा:
+- chmod = permissions बदला
+- chown = owner / group बदला
+- chgrp = group बदला
+
+chmod 777 हा shortcut नाही — security risk आहे. Least Privilege पाळा.
+
+Complete practical RHEL 9.8 demo आणि chmod, chown, chgrp चे detailed explanation पाहण्यासाठी YouTube वर Episode 12 नक्की पाहा.
+
+Notes हवे असतील तर comment मध्ये “Notes” लिहा.
+Follow @techtalk.marathi for more Linux and DevOps content.
+
+#Linux #LinuxMarathi #TechTalkMarathi #chmod #chown #chgrp #RHEL9 #LinuxAdministration #DevOps #LinuxForBeginners

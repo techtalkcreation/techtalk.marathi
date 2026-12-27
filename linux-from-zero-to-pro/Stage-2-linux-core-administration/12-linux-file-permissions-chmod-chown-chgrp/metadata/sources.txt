@@ -1,0 +1,37 @@
+EPISODE 12 — RESEARCH SOURCES
+Topic: Linux File Permissions — chmod, chown, chgrp
+Primary lab: Red Hat Enterprise Linux 9.8
+
+1. Red Hat Enterprise Linux 9 — Configuring Basic System Settings, Chapter 9: Managing File System Permissions
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/managing-file-system-permissions_configuring-basic-system-settings
+Used for: owner/group/others model; read, write and execute; directory execute/search behavior; base and octal permission values; symbolic chmod usage; verification with ls -l; default permission and umask context; SELinux indicator in ls output.
+
+2. Red Hat Enterprise Linux 9 — Configuring Basic System Settings (full documentation)
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/index
+Used for: RHEL 9 administration context and permission management procedures.
+
+3. Linux man-pages — chmod(1)
+https://man7.org/linux/man-pages/man1/chmod.1.html
+Used for: chmod syntax; symbolic and octal modes; permission operators; recursive mode behavior; symbolic-link traversal notes. Special permission bits are deliberately deferred to Episode 13.
+
+4. Linux man-pages — chown(1)
+https://man7.org/linux/man-pages/man1/chown.1.html
+Used for: changing owner and/or group; OWNER:GROUP syntax; recursive operation and symlink traversal options.
+
+5. Linux man-pages — chgrp(1)
+https://man7.org/linux/man-pages/man1/chgrp.1.html
+Used for: changing group ownership and recursive operation.
+
+6. Linux man-pages — namei(1)
+https://man7.org/linux/man-pages/man1/namei.1.html
+Used for: troubleshooting path components and inspecting permissions along a pathname.
+
+Technical scope and accuracy notes:
+- The lesson focuses on traditional rwx permission bits and ownership. It does not teach SUID, SGID or Sticky Bit; those belong to Episode 13.
+- umask is not explained in depth; it belongs to Episode 15.
+- ACL administration and SELinux policy management are outside this episode's core scope. The lesson only notes that SELinux can independently affect access on RHEL.
+- Numeric modes shown are examples. Actual permissions should follow least-privilege requirements and local policy.
+- Commands and outputs in the scripts are instructional examples, not claims of live execution on a RHEL host.
+- All potentially destructive demonstrations are restricted to a disposable, isolated test VM.
+
+Research checked: 27 December 2026.
