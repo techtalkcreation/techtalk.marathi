@@ -3,14 +3,14 @@ CREATOR: TechTalk Marathi | @techtalk.marathi
 FORMAT: One vertical video of about 62–64 seconds (inside the 60–80 s range), used unchanged for YouTube Shorts and Instagram Reels. Do not create a separate Instagram edit or narration. This is a standalone topic, not part of any numbered course.
 
 NARRATION
-Use the supplied narration audio audio/Short_Audio.mp3 (male voice gemini:Achird, 60.08 s) unchanged; it is the dominant layer. The script it was made from is scripts/Short_Script.txt. Marathi Devanagari narration with standard English technical words and commands. Do not rewrite, shorten or add spoken words. Final video length: the narration (60.08 s) plus a small margin, about 62–64 seconds; it must stay within 60–80 seconds inclusive.
+Use the supplied narration audio audio/Short_Audio.mp3 (male voice gemini:Achird, 62.04 s) unchanged; it is the dominant layer. The script it was made from is scripts/Short_Script.txt. Marathi Devanagari narration with standard English technical words and commands. Do not rewrite, shorten or add spoken words. Final video length: the narration (62.04 s) plus a small margin, about 62–64 seconds; it must stay within 60–80 seconds inclusive.
 
 VISUAL DIRECTION
 9:16 vertical, 1080x1920, 30 FPS. Premium, fast-paced technical motion design with clean dark interface, restrained cyan/amber accents, sharp type and original 2D commit graph. Start with a broken app / red error state, then rewind visually to a stable commit. Show only a few large, readable commands: `git init`, `git status`, `git diff`, `git add`, `git commit`, `git switch -c`. Explain Git vs GitHub with a quick two-column visual. No clutter, no fake terminal output, no tiny labels, no subtitles or captions.
 
 TIMING PLAN
-0–5s: Immediate hook — app breaks after a code change; visual rewind to the previous stable commit.
-5–9s: Mid-video Notes card appears immediately after the hook for 3–4 seconds; on-screen text only.
+0–9s: Immediate hook — app breaks after a code change; visual rewind to the previous stable commit.
+9–12s: Mid-video Notes card appears immediately after the hook for 3–4 seconds; on-screen text only.
 9–22s: Git definition and version history; show commit nodes appearing on a clean timeline.
 22–40s: Commands appear in sequence with terminal-style demonstration: init, status, diff, add, commit. Keep each command readable.
 40–50s: Branch concept; show feature branch splitting from main and later merging.
@@ -30,7 +30,7 @@ TEACHING STYLE (MANDATORY, KARTIK'S RULE, 2026-12-26)
 Explain like a good teacher, but stay fast. Hook in the first 3 seconds, then 2 to 3 annotation-chip beats (short keywords or phrases of 2 to 6 words, popping onto the board in time with the narration), one demo or example with a terminal typing animation, and the final line. Show, then explain. Every annotation chip or highlight appears on the real audio timing of its word. Annotation chips are never full narration as captions; the no-subtitles rule still stands. No long recap.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-Immediately after the hook, around 5–8 seconds, display one clean on-screen card for about 3–4 seconds with exactly this text: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. Do not add narration, subtitles or captions. Do not add a second Notes card, lower-third or end card. The Notes PDF must exist in the package.
+Immediately after the hook, around 9–12 seconds, display one clean on-screen card for about 3–4 seconds with exactly this text: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. Do not add narration, subtitles or captions. Do not add a second Notes card, lower-third or end card. The Notes PDF must exist in the package.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
