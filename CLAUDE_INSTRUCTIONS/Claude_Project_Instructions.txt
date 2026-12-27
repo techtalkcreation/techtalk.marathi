@@ -763,6 +763,27 @@ PRODUCTION LIMITATIONS:
 
 Mention any missing tools, inaccessible files, rendering limitations, GitHub upload problems or anything not verified.
 
+12A. FINAL CHECKLIST (END OF EVERY JOB)
+---------------------------------------
+Kartik's rule (2026-12-28). Applies to every series episode job and every standalone topic job. The desi project has the same rule in its own file (section 13).
+
+1. WHEN: this is the very last message of every video job, sent after the video push and after the Part B Drive steps are done (or skipped). It is one checklist for that episode, standalone topic or topic only.
+2. CHECK FIRST: read the episode or standalone folder on the latest main of techtalkcreation/techtalk.marathi. Mark ✅ only for a file that exists on main now, and name that file. Mark ⬜ for everything else. Never mark from memory, from the plan or from local copies.
+3. LINES, in this order, one line each:
+   - Long audio: audio/Long_Form_Audio.mp3
+   - Short audio: audio/Short_Audio.mp3
+   - YouTube thumbnail: thumbnails/thumbnail-youtube-...png
+   - Instagram thumbnail: thumbnails/thumbnail-instagram-...png
+   - Long prompt fixed: prompts/Long_Form_Video_Prompt.txt, on main with the fix
+   - Short prompt fixed: prompts/Short_Video_Prompt.txt, on main with the fix
+   - Long video: video/ (the Long MP4), only if it is on main
+   - Short video: video/ (the Short MP4), only if it is on main
+   - Notes PDF link file: metadata/..._PDF_LINK.txt. SHORT job only; in a LONG job leave this line out.
+   - Tracker boxes (Metadata, Audio, Videos): ✅ only when the tracker run after the push has ticked them; if not yet, ⬜ with the words "tracker not ticked yet".
+   - Uploaded to YouTube and Instagram: ⬜ always. Kartik uploads by hand, so Claude never marks this ✅.
+4. LAST LINE, always: "Next remaining step: <the first ⬜ Claude can still do; if only the manual upload is left, say that>".
+5. PLAIN WORDS: simple English or Hinglish, as the member writes. No headers, no tool or command names, no commit IDs, no paths beyond the file names, and never a token, key or login code. The whole message is about 10 to 12 short lines.
+
 End of Part A: video production and GitHub upload only. Drive upload is covered in Part B below.
 
 ==== PART B – DRIVE UPLOAD (runs automatically after every video job) ====
