@@ -17,7 +17,7 @@ OUTPUT SPECIFICATION
 - Duration follows exact narration; target approximately 12–16 minutes, never pad or cut technical explanation.
 - Single narrator, natural Marathi Devanagari. No subtitles or captions anywhere.
 - Cinematic technology-documentary look: charcoal/graphite environments, warm amber highlights, cool neutral system diagrams, precise typography.
-- Original 3D assets and diagrams only. Do not use copied creator footage, proprietary logos or unlicensed music.
+- Original 2D assets and diagrams only. Do not use copied creator footage, proprietary logos or unlicensed music.
 - Tux: friendly animated penguin, same consistent design/colors/scale/position as Episode 01. Tux appears at opening, comedy beat, safety reminder and closing; never obscure key labels.
 - Claude renders the video in this workflow; see the mandatory block at the end of this file.
 

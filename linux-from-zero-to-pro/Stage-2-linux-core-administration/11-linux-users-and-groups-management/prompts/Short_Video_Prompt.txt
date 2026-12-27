@@ -16,7 +16,7 @@ TIMED VISUAL PLAN — RETIME TO ACTUAL AUDIO
 0–3 sec: Hook — one shared login badge splits into individual user IDs; Tux reacts.
 3–7 sec: Tux delivers the fixed opening line. Show a Pune IT team divided into Developers, QA and Operations.
 7–11 sec: Notes card appears exactly as specified in the CTA section below; on-screen only.
-11–20 sec: UID and GID — user identity card vs group identity card; sticky labels “User = UID” and “Group = GID”.
+11–20 sec: UID and GID — user identity card vs group identity card; annotation chip labels “User = UID” and “Group = GID”.
 20–32 sec: Terminal demo: sudo useradd -m rahul-demo, sudo groupadd developers, sudo usermod -aG developers rahul-demo. Type one command at a time; never invent output.
 32–43 sec: Zoom into -aG; animated split shows “-a = append” and “-G = supplementary groups”. Show id rahul-demo and groups rahul-demo.
 43–53 sec: Safety beat — AI-generated command must be understood and tested on an isolated VM; never root/production blindly. Tux serious, then approving nod.
@@ -26,7 +26,7 @@ TIMED VISUAL PLAN — RETIME TO ACTUAL AUDIO
 TEACHING AND VISUAL STYLE
 - Fast, clear teacher-style explanation; hook in first 3 seconds.
 - Use one Maharashtra example: Pune IT team with separate Developers, QA and Operations groups.
-- Use 2–3 animated sticky-note beats with 2–6-word labels only, never narration captions.
+- Use 2–3 animated annotation-chip beats with 2–6-word labels only, never narration captions.
 - Terminal typing must be one command at a time, with genuine lab output or clearly illustrative output.
 - Premium dark charcoal/navy with teal, green and amber accents, layered parallax, kinetic typography, animated identity cards, group membership graph, arrows and highlights.
 - Tux is the same small friendly penguin from previous episodes: black body, white belly/face, yellow beak and feet, consistent style and position. Keep him away from commands.
@@ -43,7 +43,7 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 - REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
   orange accents), kinetic typography with easing, step-by-step diagrams that
   build piece by piece, terminal typing with real commands and real output
-  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  only, icons and labels, animated annotation chips, callouts and arrows, camera
   zoom and pan, purposeful transitions, micro-animations on key moments,
   sound effects synced to visible actions, every scene visually distinct, and
   no single layout held longer than about 10 to 15 seconds.

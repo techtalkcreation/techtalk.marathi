@@ -41,7 +41,7 @@ Visualize a Pune housing society's organized maintenance, accounts and meeting f
 ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
 This applies to ALL videos (series, standalone and desi), not only standalone: every series episode (Long and Short), every standalone video (Long and Short), every Short or Reel, and every desi video. Never make a video with simple animations or plain designs.
 - NOT ALLOWED: flat text on a plain background, slideshow-style images, default or template slides, fade-only transitions, any static scene longer than 5 seconds, decorative animation that explains nothing.
-- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated sticky notes, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated annotation chips, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
 - STILL REQUIRED: no subtitles or captions; the Long video has no background music; the file size rules in this file; animation timed to the real final audio, never guessed.
 - QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
 
@@ -76,7 +76,7 @@ Animate *, ?, and bracket patterns as shell expansion. Show ls before any potent
 Show stat and file as read-only inspection commands. Explain filename extension versus actual file type. Keep output grounded and readable.
 
 10. COMPLETE PROJECT WORKFLOW (13:00–14:30)
-Build ~/episode09-lab/web-project with config, logs and backup. Demonstrate touch, cp -i, cp -a, find -maxdepth and mv rename. Use a 3D folder tree that grows piece by piece. Do not invent output or imply commands were executed in a real user VM.
+Build ~/episode09-lab/web-project with config, logs and backup. Demonstrate touch, cp -i, cp -a, find -maxdepth and mv rename. Use a 2D layered folder tree that grows piece by piece. Do not invent output or imply commands were executed in a real user VM.
 
 11. PERMISSIONS BOUNDARY AND AI KE SAATH (14:30–16:15)
 Visually separate today's file operations from upcoming chmod/chown lessons. Show the exact sample AI prompt and error “cp: -r not specified; omitting directory”. Display an AI answer only as a clearly marked illustrative example, not a real generated response. Show manual-page verification with man cp, man mv, man rm and man mkdir. Include the AI safety rule: never run an unverified AI command as root or on production.

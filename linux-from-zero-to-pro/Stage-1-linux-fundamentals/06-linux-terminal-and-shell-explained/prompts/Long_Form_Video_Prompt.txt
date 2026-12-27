@@ -17,7 +17,7 @@ SERIES CONTINUITY
 - Stage: Stage-1 — Linux Fundamentals.
 - Reuse the RHEL 9.8 VM created in Episode 05.
 - Do not turn this lesson into Episode 07. Mention the next commands as a teaser only; do not teach pwd, ls, cd, mkdir or touch in depth.
-- Use the same Tux mascot as earlier episodes: friendly small penguin, black body, white belly and face, yellow beak and feet, same clean premium 3D cartoon style and consistent screen position.
+- Use the same Tux mascot as earlier episodes: friendly small penguin, black body, white belly and face, yellow beak and feet, same clean premium 2D vector style and consistent screen position.
 - Tux appears at opening, analogy/comedy beats, AI safety reminder and closing. Keep Tux small and never cover commands, labels or diagrams.
 - Fixed opening narration line: “मी Tux! चला, Linux च्या आत डोकावूया.”
 - Fixed closing narration line: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”

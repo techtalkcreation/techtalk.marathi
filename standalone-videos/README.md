@@ -11,7 +11,7 @@ This folder holds Marathi videos that are **not** part of the "Linux From Zero T
 - **Same production rules as the series:** male voice (Achird) for the narration audio, YouTube 1920x1080 and Instagram 1080x1920 thumbnails, no subtitles, no background music in Long videos, the mid-video "Notes" call to action, and the audio-effects-for-video block in every video prompt.
 - **DM resource is always a good-looking PDF, kept on Google Drive.** ChatGPT pushes the notes as `<Topic-Name>_Notes.txt`. Claude makes the PDF with the same base name, uploads it to Google Drive only (public link, checked), then pushes a small link file `<Topic-Name>_Notes_PDF_LINK.txt` to this metadata/ folder, and deletes the txt only after both checks pass (master section 15.1 and 21.8). The PDF is never pushed to GitHub. Hyv does not make DM PDFs. The PDF must not contain any GitHub name, repository name, GitHub link or path, or commit id. Brand handles are fine.
 - **Animation and design quality applies to ALL videos (series, standalone, desi), not only standalone** (master section 7A and 21.12). No simple animations or plain designs; every Long and Short prompt carries the block.
-- **Teaching style:** the videos explain like a good teacher, with sticky-note animations, step-by-step demos and recaps (master section 21.11). Short keywords only on screen; no subtitles.
+- **Teaching style:** the videos explain like a good teacher, with annotation-chip animations, step-by-step demos and recaps (master section 21.11). Short keywords only on screen; no subtitles.
 
 ## Topic folder layout
 

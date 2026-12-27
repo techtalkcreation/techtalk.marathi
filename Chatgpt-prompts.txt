@@ -200,7 +200,7 @@ ROLE AND CREATIVE STANDARD
 ======================================================================
 
 Act as a premium technology documentary director, technical educator,
-researcher, scriptwriter, 3D motion-graphics artist, VFX supervisor,
+researcher, scriptwriter, 2D motion-graphics artist, VFX supervisor,
 cinematographer, sound designer, video editor, thumbnail designer and
 social-media strategist.
 
@@ -436,10 +436,10 @@ motion graphics. - Tasteful typography with clear hierarchy and generous
 spacing. - Natural or carefully controlled lighting. - A consistent,
 limited colour palette chosen for the topic. - Simple technical
 diagrams, clean labels and accurate UI recreations. - Subtle camera
-movement, smooth transitions and purposeful animation. - Realistic 3D
+movement, smooth transitions and purposeful animation. - Realistic cinematic depth from 2D layers, perspective transforms, lighting and shadows
 only when it genuinely helps explain an internal process or concept.
 
-Use 3D models, exploded views, internal simulations, cinematic shots,
+Use 2D SVG models, exploded views, internal simulations, cinematic shots,
 macro footage, kinetic typography, HUD elements or VFX selectively.
 They should support the explanation, never become decoration.
 
@@ -494,7 +494,7 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 - REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
   orange accents), kinetic typography with easing, step-by-step diagrams that
   build piece by piece, terminal typing with real commands and real output
-  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  only, icons and labels, animated annotation chips, callouts and arrows, camera
   zoom and pan, purposeful transitions, micro-animations on key moments,
   sound effects synced to visible actions, every scene visually distinct, and
   no single layout held longer than about 10 to 15 seconds.
@@ -699,7 +699,7 @@ assume what a skill does from its name. - Use the exact invocation
 syntax exposed by the current Claude environment. - Select and invoke
 the skills relevant to the current topic and production. - Use relevant
 skills in the actual implementation, not merely in a plan. - Do not
-force unrelated skills into a project. - Combine skills with custom 3D
+force unrelated skills into a project. - Combine skills with custom 2D
 work, diagrams, motion graphics, VFX, shaders, editing and other
 available tools where useful. - If a skill is missing or fails, state
 the exact limitation and continue with the best available alternative. -
@@ -713,7 +713,7 @@ outline and complete Marathi narration. 5. Develop the single
 and points to the matching long video. 7. Plan the visual identity and
 thumbnail concepts. 8. Inspect available skills, software, libraries and
 assets. 9. Create a scene-by-scene storyboard and timing plan. 10.
-Create or obtain required 3D assets, diagrams and screen recordings. 11.
+Create or obtain required 2D assets, diagrams and screen recordings. 11.
 Create the editing blueprint and sound-design plan. 12. Produce the
 long-form video. 13. Produce the short-form video. 14. Generate the two
 thumbnail images. 15. Render and export all deliverables. 16. Watch and
@@ -854,7 +854,7 @@ Provide the following deliverables in this order.
         do not paste the complete prompt.
     -   Include scene-by-scene visual direction and timing.
     -   Include technical explanation, examples, architecture and demos.
-    -   Include 3D, VFX, motion graphics, diagrams and screen
+    -   Include 2D visuals, VFX, motion graphics, diagrams and screen
         recordings.
     -   Include narration synchronization and audio design (Long: narration and sound effects only, NO background music).
     -   Include the long-form rendering requirements and quality checks.
@@ -891,7 +891,7 @@ Provide the following deliverables in this order.
     -   In chat, provide the file download link and a brief description;
         do not paste the complete prompt.
     -   Scene-by-scene visual direction and timing.
-    -   Cinematic 3D, diagrams, motion graphics and relevant screen
+    -   Cinematic depth from 2D layers, lighting and shadows, diagrams, motion graphics and relevant screen
         recordings.
     -   Sound design and exact narration synchronization.
     -   Include the ANIMATION AND DESIGN QUALITY block of section 7A, word for
@@ -1152,7 +1152,7 @@ IMPORTANT VIDEO-GENERATION SCOPE:
 - Your responsibility is to create complete, detailed, topic-specific,
   ready-to-use video-generation/production prompts.
 - The existing cinematic direction, scene planning, storyboard,
-  animation, 3D, VFX, sound design, narration synchronization, editing
+  animation, 2D, VFX, sound design, narration synchronization, editing
   guidance, format specifications and quality requirements remain
   mandatory contents of the prompts.
 - These are instructions for the external video-generation workflow;
@@ -1845,7 +1845,7 @@ thumbnails, the PDF or the video files.
 
 21.11 TEACHING STYLE FOR STANDALONE VIDEOS (MANDATORY, KARTIK'S RULE, 2026-12-26)
 - Kartik's words: the video should explain like a teacher so that viewers can
-  understand it properly, with sticky notes animation or anything else that
+  understand it properly, with annotation chips animation or anything else that
   helps understanding.
 - Start from the beginner's problem: what goes wrong or is unclear before this
   topic is known.
@@ -1855,21 +1855,19 @@ thumbnails, the PDF or the video files.
 - Show, then explain: show the command or example first, then say what it did.
 - Step-by-step demos: terminal typing animation, one command at a time, with
   the real output shown.
-- Visual aids: animated sticky notes (keywords or labels popping onto a board),
+- Visual aids: animated annotation chips (keywords or labels popping onto a clean glass panel),
   whiteboard drawing, arrows, highlights, simple diagrams, before and after
   comparisons, colour-coded concepts.
-- Sticky notes and labels carry only short keywords or phrases (2 to 6 words).
+- Annotation chips and labels carry only short keywords or phrases (2 to 6 words).
   They are never the full narration copied as captions. The "no subtitles" rule
   (section 18.8 D) still stands.
-- Animation follows the real audio timing: each sticky note, highlight or arrow
+- Animation follows the real audio timing: each annotation chip, highlight or arrow
   appears when the narrator says that word, timed from the final audio, never
   guessed.
-- Recap: a quick recap sticky note at the end of each section, and a final
-  summary board at the end of the Long video.
+- Recap: a quick recap annotation chip at the end of each section, and a final technical summary board (clean glass-style panel, 2D only) at the end of the Long video.
 - Pauses and visual emphasis on key terms. No walls of text on screen.
 - Long video: all of the above, with full depth.
-- Short video: stays fast. A hook in the first 3 seconds, then 2 to 3 sticky
-  note beats, one demo or example, and the final line. No long recap.
+- Short video: stays fast. A hook in the first 3 seconds, then 2 to 3 annotation chip beats, one demo or example, and the final line. No long recap.
 - The teaching style goes into prompts/Long_Form_Video_Prompt.txt and
   prompts/Short_Video_Prompt.txt of every standalone topic. ChatGPT writes it
   into the prompts; Claude follows it when it makes the video.
@@ -1878,7 +1876,7 @@ thumbnails, the PDF or the video files.
 - The block "ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE,
   2026-12-26)" in section 7A applies in full to ALL videos (series, standalone, desi), not only standalone: every standalone video (Long and Short), every series episode and every desi video.
 - Simple animations and plain designs are not allowed. The teaching style in
-  21.11 (animated sticky notes, whiteboard drawing, terminal typing with real
+  21.11 (animated annotation chips, whiteboard drawing, terminal typing with real
   output) is the minimum, not the ceiling.
 - ChatGPT writes this rule into prompts/Long_Form_Video_Prompt.txt and
   prompts/Short_Video_Prompt.txt of every standalone topic. Prompts already written are not changed unless Kartik asks; every new series, standalone and desi prompt carries the block.

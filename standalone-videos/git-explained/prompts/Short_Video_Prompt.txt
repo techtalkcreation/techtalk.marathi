@@ -6,7 +6,7 @@ NARRATION
 Use the supplied narration audio audio/Short_Audio.mp3 (male voice gemini:Achird, 60.08 s) unchanged; it is the dominant layer. The script it was made from is scripts/Short_Script.txt. Marathi Devanagari narration with standard English technical words and commands. Do not rewrite, shorten or add spoken words. Final video length: the narration (60.08 s) plus a small margin, about 62–64 seconds; it must stay within 60–80 seconds inclusive.
 
 VISUAL DIRECTION
-9:16 vertical, 1080x1920, 30 FPS. Premium, fast-paced technical motion design with clean dark interface, restrained cyan/amber accents, sharp type and original 3D commit graph. Start with a broken app / red error state, then rewind visually to a stable commit. Show only a few large, readable commands: `git init`, `git status`, `git diff`, `git add`, `git commit`, `git switch -c`. Explain Git vs GitHub with a quick two-column visual. No clutter, no fake terminal output, no tiny labels, no subtitles or captions.
+9:16 vertical, 1080x1920, 30 FPS. Premium, fast-paced technical motion design with clean dark interface, restrained cyan/amber accents, sharp type and original 2D commit graph. Start with a broken app / red error state, then rewind visually to a stable commit. Show only a few large, readable commands: `git init`, `git status`, `git diff`, `git add`, `git commit`, `git switch -c`. Explain Git vs GitHub with a quick two-column visual. No clutter, no fake terminal output, no tiny labels, no subtitles or captions.
 
 TIMING PLAN
 0–5s: Immediate hook — app breaks after a code change; visual rewind to the previous stable commit.
@@ -27,7 +27,7 @@ QUALITY CHECK
 Confirm 60–80 seconds, 1080x1920, 9:16, 30 FPS, natural Marathi pronunciation, command spelling, narration synchronization, readable mobile-safe text, no subtitles/captions, and identical final file for both platforms. Report actual duration, bitrate and file size. If the final MP4 is still over 100 MB after the bitrate is lowered, or Kartik says it is too long, do not push the MP4 to GitHub and do not use Git LFS. Upload it to Google Drive instead, in TechTalk/01_TechTalk_Marathi/00_Standalone/<Topic_Name>/Video/ with the same file name, keep it private, and push only the small pointer file video/VIDEO_ON_DRIVE_long.txt (or VIDEO_ON_DRIVE_short.txt) to GitHub. Do not stop to ask Kartik. Report the size, the duration and the destination. For this topic, <Topic_Name> is Git_Explained.
 
 TEACHING STYLE (MANDATORY, KARTIK'S RULE, 2026-12-26)
-Explain like a good teacher, but stay fast. Hook in the first 3 seconds, then 2 to 3 sticky-note beats (short keywords or phrases of 2 to 6 words, popping onto the board in time with the narration), one demo or example with a terminal typing animation, and the final line. Show, then explain. Every sticky note or highlight appears on the real audio timing of its word. Sticky notes are never full narration as captions; the no-subtitles rule still stands. No long recap.
+Explain like a good teacher, but stay fast. Hook in the first 3 seconds, then 2 to 3 annotation-chip beats (short keywords or phrases of 2 to 6 words, popping onto the board in time with the narration), one demo or example with a terminal typing animation, and the final line. Show, then explain. Every annotation chip or highlight appears on the real audio timing of its word. Annotation chips are never full narration as captions; the no-subtitles rule still stands. No long recap.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
 Immediately after the hook, around 5–8 seconds, display one clean on-screen card for about 3–4 seconds with exactly this text: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. Do not add narration, subtitles or captions. Do not add a second Notes card, lower-third or end card. The Notes PDF must exist in the package.
@@ -77,7 +77,7 @@ H. ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
   stays fast, but the quality rule applies in full: layered parallax, glowing
   dark tech gradients with teal and orange accents, kinetic typography with
   easing, terminal typing with real commands and real output only, animated
-  sticky notes, callouts, arrows, and sound effects synced to visible actions.
+  annotation chips, callouts, arrows, and sound effects synced to visible actions.
 - No static scene longer than 5 seconds. No single layout held longer than
   about 10 to 15 seconds.
 - Before delivery, list the animation techniques used in each section, flag and

@@ -18,14 +18,14 @@ OUTPUT SPECIFICATION
 - 1920x1080 master, 30 fps, H.264 delivery specification for the external editor.
 - Single narrator, clean Marathi Devanagari voice; no subtitles or captions anywhere.
 - Cinematic but restrained technology-documentary visual language: charcoal/graphite environment, warm amber highlights, cool neutral system diagrams, clean typography.
-- Use original 3D assets, motion graphics and diagrams. No copied creator footage, logos, music or proprietary visuals.
+- Use original 2D assets, motion graphics and diagrams. No copied creator footage, logos, music or proprietary visuals.
 - Tux mascot: friendly animated penguin, consistent design, same colors, small tasteful placement. Tux appears at opening, comedy beats, safety reminder and closing. Never cover terminal text or diagrams.
 - Claude renders the video in this workflow; claim a render only after it is actually produced and checked.
 
 VISUAL STORYBOARD — SYNCHRONIZE TO THE EXACT SCRIPT PARAGRAPHS
 1. OPENING HOOK: Black screen, faint server-room ambience; a terminal cursor appears. Pull back to reveal a modern server rack, laptop and mobile device connected by subtle network lines. Tux enters from lower corner and gestures toward the title: “LINUX FROM ZERO TO PRO — EPISODE 01”.
 2. EVERYDAY TECHNOLOGY: Fast cinematic montage of browser request, mobile app, cloud console, payment terminal and server rack. Overlay labels only as graphic callouts, not subtitles. Show OS as the coordination layer between apps and hardware.
-3. OPERATING SYSTEM DEFINITION: Build a layered 3D stack: User → Applications → Operating System → Hardware. Animate CPU, RAM, storage and network icons being coordinated. Keep the diagram technically clear.
+3. OPERATING SYSTEM DEFINITION: Build a layered stack with cinematic depth from 2D layers, perspective transforms, lighting and shadows: User → Applications → Operating System → Hardware. Animate CPU, RAM, storage and network icons being coordinated. Keep the diagram technically clear.
 4. KERNEL VS DISTRIBUTION: Show a glowing central “Linux Kernel” block. Then assemble a larger “Linux Distribution” package around it: libraries, utilities, shell, package tools, services and optional desktop environment. Explicitly show the kernel is one component, not the whole distribution.
 5. HISTORY: Minimal timeline beginning in 1991, Linus Torvalds name as factual text, then branching lines to global contributors and modern device classes. Avoid invented archival footage or fabricated quotes.
 6. OPEN SOURCE: Show source-code repository metaphor with inspect, modify and share pathways. Include “GNU GPL v2” as a small factual label. Do not imply every component in every distribution has identical licensing.

@@ -257,7 +257,7 @@ PRIORITIZE:
 
 - Cinematic visuals.
 - High-quality motion graphics.
-- 3D animation where appropriate.
+- Cinematic depth using 2D layers, perspective transforms, lighting and shadows where appropriate.
 - Realistic technology and server visuals.
 - Clean typography.
 - Smooth transitions.
@@ -318,7 +318,7 @@ REQUIRED (premium, rich, professional motion design):
 - Animated diagrams and flowcharts that build step by step.
 - Animated terminal and code scenes with typing and highlighting (real commands only, no fake outputs).
 - Icons and illustrations that animate in and out.
-- Animated sticky notes, whiteboard sketches, callouts and arrows where the episode teaches.
+- Animated annotation chips, whiteboard sketches, callouts and arrows where the episode teaches.
 - Smooth camera-style zooms and pans.
 - Purposeful scene transitions (a motion wipe, zoom, shape morph or light sweep that carries the story), not a plain fade.
 - Micro-animations on every visible element (underline draws, small bounces, counter ticks, pulses on highlights).
@@ -607,7 +607,7 @@ PRODUCTION:
 - Duration: there is no fixed limit. Use the actual audio length. Do not cut, add or rewrite narration.
 - Long video: no background music, sound effects only (section 7 exception).
 - No subtitles or captions of any kind (section 6).
-- TEACHING STYLE (MANDATORY FOR STANDALONE VIDEOS, KARTIK'S RULE 2026-12-26): the video must explain like a good teacher so that a beginner can follow it. Start from the beginner's problem. One idea at a time. One simple real-life analogy. Show, then explain. Step-by-step demos with a terminal typing animation. Visual aids: animated sticky notes (keywords or labels popping onto a board), whiteboard drawing, arrows, highlights, simple diagrams, before and after comparisons, colour-coded concepts. Sticky notes carry only short keywords or phrases (2 to 6 words), never full narration as captions; no subtitles still applies. Every sticky note, highlight and arrow appears on the real audio timing of its word. A quick recap sticky note at the end of each section and a final summary board in the Long video. Short stays fast: hook in the first 3 seconds, then 2 to 3 sticky-note beats, one demo, the final line. The prompt file of the topic carries the same rules; follow both.
+- TEACHING STYLE (MANDATORY FOR STANDALONE VIDEOS, KARTIK'S RULE 2026-12-26): the video must explain like a good teacher so that a beginner can follow it. Start from the beginner's problem. One idea at a time. One simple real-life analogy. Show, then explain. Step-by-step demos with a terminal typing animation. Visual aids: animated annotation chips (keywords or labels popping onto a clean glass panel), whiteboard drawing, arrows, highlights, simple diagrams, before and after comparisons, colour-coded concepts. Annotation chips carry only short keywords or phrases (2 to 6 words), never full narration as captions; no subtitles still applies. Every annotation chip, highlight and arrow appears on the real audio timing of its word. A quick recap annotation chip at the end of each section and a final technical summary board (clean glass-style panel, 2D only) in the Long video. Short stays fast: hook in the first 3 seconds, then 2 to 3 annotation-chip beats, one demo, the final line. The prompt file of the topic carries the same rules; follow both.
 
 FILE SIZE (STRICT, 100 MB LIMIT):
 

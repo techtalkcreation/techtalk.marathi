@@ -28,14 +28,14 @@ TECHNICAL ACCURACY AND LAB SAFETY
 - Do not teach file permission bits in depth; reserve that for Episode 12.
 
 VISUAL IDENTITY AND TEACHING STYLE
-Premium editorial technology documentary, dark charcoal/navy base with restrained teal, Linux green and amber accents. Authentic RHEL terminal, realistic Pune office and server environments, clear diagrams, tactile sticky notes and subtle 3D depth. No generic cyberpunk, floating holograms, fake dashboards, unreadable terminal text or random code walls. Use the same Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, same scale and position. Tux appears at opening, comedy beats, AI safety reminder and closing; never covers terminal commands.
+Premium editorial technology documentary, dark charcoal/navy base with restrained teal, Linux green and amber accents. Authentic RHEL terminal, realistic Pune office and server environments, clear diagrams, tactile annotation chips and subtle cinematic depth from 2D layers, lighting and shadows. No generic cyberpunk, floating holograms, fake dashboards, unreadable terminal text or random code walls. Use the same Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, same scale and position. Tux appears at opening, comedy beats, AI safety reminder and closing; never covers terminal commands.
 Fixed opening: “मी Tux! चला, Linux च्या आत डोकावूया.”
 Fixed closing: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”
-Explain like a patient teacher: start with the beginner problem, teach one idea at a time, show the command first, then explain it. Sticky notes contain only 2–6-word labels, never narration captions. No subtitles or captions. Synchronize every visual change to the real final narration audio.
+Explain like a patient teacher: start with the beginner problem, teach one idea at a time, show the command first, then explain it. Annotation chips contain only 2–6-word labels, never narration captions. No subtitles or captions. Synchronize every visual change to the real final narration audio.
 
 STORYBOARD — RETIME TO FINAL AUDIO
 1. Hook: one shared login identity is duplicated across a busy server; red warning markers appear. Replace it with separate user identities and team groups. Tux reacts.
-2. Tux intro and promise: fixed opening line; three sticky notes — “Individual identity”, “Team access”, “Safe administration”.
+2. Tux intro and promise: fixed opening line; three annotation chips — “Individual identity”, “Team access”, “Safe administration”.
 3. Maharashtra analogy: Pune IT company with Developers, QA and Operations. Individual employee badges versus team groups. State that this is an analogy, then show real UID/GID.
 4. User vs group: two-column diagram; UID and GID numeric tiles. Explain normal/system accounts and configurable UID_MIN/GID_MIN.
 5. Primary and supplementary groups: one primary badge and multiple group tags; animate a group membership graph and RHEL User Private Group default.
@@ -70,7 +70,7 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 - REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
   orange accents), kinetic typography with easing, step-by-step diagrams that
   build piece by piece, terminal typing with real commands and real output
-  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  only, icons and labels, animated annotation chips, callouts and arrows, camera
   zoom and pan, purposeful transitions, micro-animations on key moments,
   sound effects synced to visible actions, every scene visually distinct, and
   no single layout held longer than about 10 to 15 seconds.

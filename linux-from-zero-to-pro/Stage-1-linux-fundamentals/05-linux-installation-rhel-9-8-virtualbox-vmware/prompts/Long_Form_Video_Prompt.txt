@@ -7,13 +7,13 @@ TARGET DURATION: Approximately 16–20 minutes, determined by the complete narra
 NARRATION SOURCE: Use the supplied Long_Form_Script.txt unchanged. The Marathi narration is the timing and content source of truth. Do not rewrite, reorder, shorten or generate replacement narration.
 
 CREATIVE DIRECTION
-Create a premium, cinematic, technically accurate Marathi Linux installation tutorial. It must feel like a polished technology documentary and hands-on lab walkthrough, not a generic slideshow. Use realistic computer hardware, a clean 3D virtualisation environment, precise UI capture/recreation, detailed motion graphics and readable terminal close-ups. Maintain consistent colour, lighting and typography throughout. Do not fabricate a successful install screen, terminal output, subscription state or AI response. If a screen cannot be captured from a real installation, use clearly illustrative UI recreation and do not present it as a live capture.
+Create a premium, cinematic, technically accurate Marathi Linux installation tutorial. It must feel like a polished technology documentary and hands-on lab walkthrough, not a generic slideshow. Use realistic computer hardware, a clean 2D virtualisation environment, precise UI capture/recreation, detailed motion graphics and readable terminal close-ups. Maintain consistent colour, lighting and typography throughout. Do not fabricate a successful install screen, terminal output, subscription state or AI response. If a screen cannot be captured from a real installation, use clearly illustrative UI recreation and do not present it as a live capture.
 
 SERIES CONTINUITY AND MASCOT
 - Previous lesson: Episode 04 — Linux Architecture: Kernel, Shell and Hardware.
 - This lesson creates the RHEL 9.8 lab used by later episodes.
 - Next lesson: Episode 06 — Linux Terminal and Shell Explained.
-- Tux is the same friendly animated penguin used in previous episodes: black body, white belly and face, yellow beak and feet, simple premium 3D cartoon style. Keep Tux small and in the same tasteful screen position. Never cover terminal commands, important controls or diagrams.
+- Tux is the same friendly animated penguin used in previous episodes: black body, white belly and face, yellow beak and feet, clean premium 2D vector style. Keep Tux small and in the same tasteful screen position. Never cover terminal commands, important controls or diagrams.
 - Tux appears at the opening, selected light-comedy beats, the AI safety reminder and closing. Use expressions/actions: curious at the opening, amused at the VM analogy, surprised at an installer error, approving thumbs-up after verification, serious at the safety reminder.
 - Use the fixed opening line in narration: “मी Tux! चला, Linux च्या आत डोकावूया.”
 - Use the fixed closing line in narration: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”
@@ -41,7 +41,7 @@ Open on a cinematic close-up of a laptop. Camera pushes through the screen into 
 Brief elegant recap: Hardware → Kernel → User Space from Episode 04, then transition into the practical computer. Show the lab as the next step after understanding architecture. Tux gestures toward the VM.
 
 02:00–03:20 — VIRTUAL MACHINE ANALOGY
-Use a tasteful 3D apartment/building metaphor based on a Pune PG room: physical building = host hardware; separate room = VM; resources allocated to room = virtual CPU/RAM/disk. Immediately transition to a technically accurate diagram. Label Host OS, Hypervisor, VM, Guest OS. Clarify that a VM is a virtual computer, not merely a window.
+Use a tasteful 2D apartment/building metaphor based on a Pune PG room: physical building = host hardware; separate room = VM; resources allocated to room = virtual CPU/RAM/disk. Immediately transition to a technically accurate diagram. Label Host OS, Hypervisor, VM, Guest OS. Clarify that a VM is a virtual computer, not merely a window.
 
 03:20–04:40 — PREREQUISITES
 Show CPU virtualization VT-x / AMD-V, host RAM, available disk space, internet and ISO. Visual resource meter: recommended lab allocation 4 GB RAM, 2 vCPUs, 60 GB dynamic disk. Add a separate small note: RHEL local-media x86_64 minimums from official docs are 1.5 GiB RAM and 10 GiB available disk; recommended lab settings are higher. Show Windows Task Manager CPU Virtualization: Enabled as an illustrative host check. Do not fabricate the user's machine state.
@@ -96,7 +96,7 @@ Safety reminder: use a test VM; do not alter host partitions casually; never run
 
 VISUAL LANGUAGE
 - Premium graphite/charcoal base, restrained red accents inspired by RHEL branding, clean white typography, subtle amber highlights for warnings.
-- Use detailed 3D computer hardware, virtualization layers, VM resource allocation diagrams and real installer UI. Do not use generic stock montage.
+- Use detailed 2D computer hardware, virtualization layers, VM resource allocation diagrams and real installer UI. Do not use generic stock montage.
 - Use macro camera moves, controlled dolly-ins, parallax, clean match cuts, smooth diagram reveals and realistic terminal close-ups.
 - Terminal font must be crisp and correctly spaced. Commands must be exact. Never create gibberish UI or malformed Devanagari.
 - Use on-screen text only for short labels, commands and essential values. No subtitles, no captions and no burned-in narration transcript.

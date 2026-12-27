@@ -14,7 +14,7 @@ SERIES CONTINUITY
 - Current: Episode 06 — Linux Terminal and Shell Explained.
 - Next: Episode 07 — Essential Linux Commands — pwd, ls, cd, mkdir, touch.
 - Use RHEL 9.8 as the lab environment.
-- Use the same small friendly Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, consistent premium 3D style.
+- Use the same small friendly Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, consistent premium 2D vector style.
 - Tux appears at opening, one analogy beat, safety/AI beat and closing. Never cover commands or labels.
 - Fixed opening line: “मी Tux! चला, Linux च्या आत डोकावूया.”
 - Fixed closing line: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”

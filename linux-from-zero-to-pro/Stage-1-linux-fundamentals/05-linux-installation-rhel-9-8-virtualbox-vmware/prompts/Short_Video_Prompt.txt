@@ -12,7 +12,7 @@ SERIES CONTINUITY
 - Previous episode: Episode 04 — Linux Architecture: Kernel, Shell and Hardware.
 - Current episode: Episode 05 — RHEL 9.8 Installation.
 - Next episode: Episode 06 — Linux Terminal and Shell Explained.
-- Tux is the same friendly 3D penguin from previous episodes: black body, white belly/face, yellow beak/feet. Keep him small and consistent, never covering the VM settings or terminal.
+- Tux is the same friendly 2D vector penguin from previous episodes: black body, white belly/face, yellow beak/feet. Keep him small and consistent, never covering the VM settings or terminal.
 - Tux appears at the opening, one comic beat, safety reminder and closing. Expressions: curious, playful, focused, then thumbs-up.
 - Keep the fixed opening and closing lines exactly as supplied in the narration.
 
@@ -45,7 +45,7 @@ Show AI prompt bubble “RHEL 9.8 + exact error + VirtualBox version”. Then of
 Show challenge: “तुमचा RHEL 9.8 VM lab तयार करा”. Tux gives thumbs-up. End card: “Full practical walkthrough — YouTube Episode 05” and @techtalk.marathi. No empty end-card padding.
 
 VISUAL AND AUDIO RULES
-- Premium dark graphite palette, clean white labels, restrained red highlights, crisp UI and detailed 3D virtualization visuals.
+- Premium dark graphite palette, clean white labels, restrained red highlights, crisp UI and detailed 2D virtualization visuals.
 - Use energetic cuts, purposeful camera movement, clear resource cards and precise installer visuals.
 - Keep important text away from platform UI safe zones. No subtitles, no captions and no burned-in narration transcript.
 - Narration is unchanged and dominant. Music and SFX are ducked under speech.
