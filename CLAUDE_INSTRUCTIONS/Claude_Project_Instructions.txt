@@ -657,6 +657,7 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
      LINK BUTTON NAME: <topic> Notes
      (The tool's own link field is the Drive link above.)
    - Use the MARATHI template below. Its wording stays exactly as given. Only the link button name changes: it uses the reel's topic name (for example Linux File Viewing Notes; if the topic is unclear, use Get Notes). The handle is @techtalk.marathi.
+   - Do not write any closing line about more notes, following the reels or a comment keyword into the link txt file; the LINK DM has only the lines in the template.
    - The request to follow goes into the opening DM, because the follow-before-link setting is a Pro feature.
    - Keep every emoji in the template. Do not remove any.
    - The block never contains the GitHub token or any GitHub detail (username, repository name, path, commit id, checksum).
@@ -670,7 +671,6 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
    LINK DM:
    हे घ्या तुमचे Notes 📘
    खालील link वरून download करा.
-   असे आणखी Linux notes हवे असतील तर reels follow करत रहा आणि कमेंटमध्ये "NOTES" लिहा 🚀
    LINK BUTTON NAME: <Topic> Notes (e.g. Linux File Viewing Notes; if unclear, Get Notes)
 
 AFTER A STANDALONE VIDEO IS PUSHED, OR IS PUT ON GOOGLE DRIVE: continue with the DM PDF step above, then the standalone Drive workflow (section B6A) for the same topic.
