@@ -12,8 +12,10 @@ Primary environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
 Output: <Topic-Name>_Long_Form_Video.mp4
 Topic-Name for this episode: Linux-File-Permissions-chmod-chown-chgrp
 
+THUMBNAILS (already made by the thumbnail process; do not create, edit or upload thumbnails): thumbnails/thumbnail-youtube-linux-file-permissions-chmod-chown-chgrp-2026-12-27.png and thumbnails/thumbnail-instagram-linux-file-permissions-chmod-chown-chgrp-2026-12-27.png. Use them only as cover references.
+
 SOURCE OF TRUTH
-Use the supplied scripts/Long_Form_Script.txt as the exact narration source. Use the supplied narration audio unchanged when it is produced. Do not rewrite, shorten, reorder, translate or add narration. Align all visual events to the final audio waveform and spoken words. The script is pure spoken Marathi in Devanagari with standard English technical terms. Do not add extra dialogue or voiceover.
+Use the supplied scripts/Long_Form_Script.txt as the exact narration source. Use audio/Long_Form_Audio.mp3 unchanged (actual length 17:16, 1035.8 seconds; synchronize to the actual duration). Do not rewrite, shorten, reorder, translate or add narration. Align all visual events to the final audio waveform and spoken words. The script is pure spoken Marathi in Devanagari with standard English technical terms. Do not add extra dialogue or voiceover.
 
 LEARNING GOAL
 Teach viewers to read Linux permission strings; understand owner, group and others; distinguish read/write/execute on regular files versus directories; calculate numeric modes; use symbolic chmod; change owner and group with chown/chgrp; verify changes; understand recursive-change risks; and diagnose permission denied safely on RHEL 9.8. Do not teach SUID, SGID or Sticky Bit here; those are Episode 13. Do not teach umask in depth; that is Episode 15.
@@ -27,7 +29,7 @@ TARGET FORMAT AND DESIGN
 - Tux penguin is the same small, friendly mascot throughout: black-and-white body, orange beak/feet, clean consistent 2D/2.5D design. Tux appears at opening, selected comedy beats, safety reminder and closing. Tux must never cover commands or diagrams. No other mascot or copyrighted character.
 
 EPISODE STORYBOARD AND EDITING PLAN
-Timing below is editorial guidance only. Re-time every event to the actual narration. Never force the narration to these estimates. Keep scenes visually active; do not hold any static composition longer than 5 seconds. Do not hold one layout longer than about 10–15 seconds.
+Timing below is scaled to the real 17:16 narration (the plan was scaled by about 1.046) and is editorial guidance only. Re-time every event to the actual narration. Never force the narration to these estimates. Keep scenes visually active; do not hold any static composition longer than 5 seconds. Do not hold one layout longer than about 10–15 seconds.
 
 Scene 1 — Hook and access problem (0:00–0:02)
 - Open on a realistic Pune software-office server workflow: developer, QA and operations roles represented through clean, restrained UI cards around one configuration file.
@@ -35,40 +37,40 @@ Scene 1 — Hook and access problem (0:00–0:02)
 - Layered parallax on the file card and role chips; camera push-in to the question. No meaningless server-room stock montage.
 
 Scene 2 — Notes CTA and mascot intro (0:02–0:10)
-- The spoken Notes line occurs immediately after the short hook and is fully spoken within the first 5 seconds. Show one on-screen card for about 5 seconds, synchronized to that spoken line. Exact text: “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा”.
+- The supplied script has NO spoken Notes line at the start (its only spoken Notes line is the repeat at 10:49.5, see the lower-third below). Do not add narration. Show one on-screen-only card for 5 seconds, starting at 0:04.0 and ending at 0:09.0, right after the hook (the hook ends at about 0:06.7) and inside the first 5 seconds of the card start. Exact text: “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा”.
 - Card uses a polished compact glass UI, kinetic type easing and one soft UI sound effect. This is on-screen text only: do not add narration, subtitles or captions.
-- Immediately follow with Tux and the fixed spoken line from the supplied script. Tux gives a welcoming wave.
+- Tux appears after the card (about 0:09.0) with the fixed spoken line from the supplied script (spoken at about 0:07.4) and gives a welcoming wave.
 
-Scene 3 — Episode context and house-key analogy (0:10–1:40)
+Scene 3 — Episode context and house-key analogy (0:10–1:45)
 - Transition from Episode 11 user/group icons to a file permission model. Show one owner key, one group key and an outside-user silhouette.
 - Use the housing-society / flat-key analogy as an explanatory bridge, then explicitly transition back to Linux identity and permission bits. Do not imply Linux uses physical keys.
 - Animate UID/GID labels into owner/group chips; keep the analogy distinct from actual kernel checks.
 
-Scene 4 — Reading ls -l (1:40–3:00)
+Scene 4 — Reading ls -l (1:45–3:08)
 - Display `ls -l` and a large, precise permission string `-rw-r-----`.
 - Reveal the file-type character, then highlight the owner triplet, group triplet and others triplet one at a time.
 - Use annotation chips: FILE TYPE, OWNER, GROUP, OTHERS, READ, WRITE, NO ACCESS. Chips are short labels, not copied narration.
 - Show an illustrative row and explain `-` vs `d` vs `l` accurately.
 
-Scene 5 — r, w, x on files and directories (3:00–4:30)
+Scene 5 — r, w, x on files and directories (3:08–4:42)
 - Split-screen comparison: regular file on left, directory on right.
 - For file: r reveals content, w edits content, x launches a script (show execute bit and a simple script icon; do not imply execute permission alone guarantees successful execution).
 - For directory: r lists names, w changes entries, x traverses/searches. Animate a path traversal through nested folders.
 - Use a clean 2D SVG diagram with moving path arrows and highlighted permission bits. Add a quick recap chip after each concept.
 
-Scene 6 — Numeric permissions (4:30–5:50)
+Scene 6 — Numeric permissions (4:42–6:06)
 - Build a visual number board: r=4, w=2, x=1. Add values with animated arithmetic, not a static slide.
 - Build `rwx=7`, `rw-=6`, `r-x=5`, `r--=4`, `---=0`.
 - Decompose `chmod 640 app.conf` into owner 6, group 4, others 0, then assemble `-rw-r-----`.
 - Show `chmod 750 deploy.sh` as a second example, with the explicit note that mode choice depends on policy.
 
-Scene 7 — Symbolic chmod (5:50–7:00)
+Scene 7 — Symbolic chmod (6:06–7:19)
 - Animate u/g/o/a as four ownership chips; + / - / = as action operators.
 - Terminal typing animation for `chmod u+x deploy.sh`, `chmod g-w app.conf`, `chmod o-rwx app.conf`, and `chmod u=rw,g=r,o= app.conf`.
 - Each command appears first, then the permission triplet changes visually. Keep command syntax exact.
 - Comedy beat: a 777 “everyone gets every key” gag; Tux looks alarmed, then a clear least-privilege visual replaces it.
 
-Scene 8 — RHEL 9.8 practical lab setup (7:00–9:00)
+Scene 8 — RHEL 9.8 practical lab setup (7:19–9:25)
 - Use a faithful RHEL 9.8 terminal frame. Show checks first: `getent group developers`, `id rahul-demo`.
 - If the lab account/group is absent, show optional setup commands `sudo groupadd developers` and `sudo useradd -m -g developers rahul-demo`, clearly labeled as test-VM-only and conditional. Never suggest blindly re-running them.
 - Show `sudo mkdir -p /srv/techtalk-demo`, `sudo chown root:developers /srv/techtalk-demo`, `sudo chmod 750 /srv/techtalk-demo`.
@@ -76,43 +78,43 @@ Scene 8 — RHEL 9.8 practical lab setup (7:00–9:00)
 - For every command: terminal typing animation one command at a time; then show the expected result. Mark results as “illustrative expected output” because no live command execution is claimed by this prompt.
 - Verify using `ls -ld`, `ls -l`, `stat`, `id`.
 
-Scene 9 — chown vs chgrp (9:00–10:00)
+Scene 9 — chown vs chgrp (9:25–10:28)
 - Visualize a file owner chip and group chip separately.
 - Show `chown root:developers app.conf` changing both; show `chgrp developers app.conf` changing only group ownership.
 - Explain sudo/privilege requirement carefully. Do not imply all users can freely change ownership.
 - Use a before/after ownership card with animated chip swaps.
 
-Scene 10 — Recursive changes and “toot gaya” recovery (10:00–12:00)
+Scene 10 — Recursive changes and “toot gaya” recovery (10:28–12:33)
 - Show a directory tree with different file types. Highlight `chmod -R` and `chown -R` spreading through the tree.
 - Visual warning: a single recursive mode may be wrong for scripts, config files and directories. Emphasize verifying `pwd`, exact path and scope.
 - Never show commands against `/`, `/etc`, `/home` or production paths.
 - Safe demo only on `/srv/techtalk-demo/app.conf`: `sudo chmod 000 ...`, display `----------`, show illustrative permission-denied result for a non-root test user, then restore with `sudo chmod 640 ...` and verify. Mark the entire sequence “isolated disposable test VM only”.
 - Tux reacts with a worried face at the broken permission, then thumbs-up after restoration.
 
-Scene 11 — SELinux context note and scope boundary (12:00–13:00)
+Scene 11 — SELinux context note and scope boundary (12:33–13:35)
 - Show `ls -l` output with a trailing dot as an indicator associated with SELinux context on RHEL. Do not depict it as an extra rwx bit.
 - Separate traditional DAC permission layer from SELinux policy layer with two transparent stacked panels. Explain that chmod does not rewrite SELinux policy.
 - A small “Next: Episode 13” preview chip for SUID/SGID/Sticky Bit; do not explain their mechanics.
 
-Scene 12 — AI ke saath (13:00–14:30)
+Scene 12 — AI ke saath (13:35–15:10)
 - Show a prompt card with the supplied exact example: RHEL 9.8, file path, `ls -l` result, expected group membership, request for safe diagnostics using `id`, `namei -l`, `stat`, `getent`, and explicit prohibition on chmod 777 or recursive changes.
 - Clearly label the prompt as an example. Do not fabricate an AI response or claim a live AI call happened.
 - Show a verification loop: inspect command → read man page / Red Hat docs → understand target → test in disposable VM. Strong safety card: never run AI-generated commands directly as root or on production.
 - Use animated prompt tokens, response-outline chips and a verification checklist; no wall of text.
 
-Scene 13 — Career and interview recap (14:30–15:30)
+Scene 13 — Career and interview recap (15:10–16:11)
 - Show role cards: Junior Linux System Administrator, Linux Support Engineer, Cloud Support Associate, Infrastructure Operations, DevOps Engineer. Phrase as roles where permissions knowledge can be useful, not as a job guarantee.
 - Interview flashcards: “640 means?”, “chmod vs chown?”, “directory x?”, “permission denied troubleshooting?”.
 - Animated technical summary board: owner/group/others; rwx; 4/2/1; chmod; chown; chgrp; verify.
 
-Scene 14 — Stage challenge, safety and close (15:30–end)
+Scene 14 — Stage challenge, safety and close (16:11–17:16)
 - Display the challenge: create report.txt on test VM, owner root, group developers, owner rw, group r, others none; ask for numeric mode and symbolic command.
 - Show expected target `-rw-r-----` as the visual answer only after the challenge prompt is held long enough; if the creator prefers no answer reveal, keep answer in a blurred reveal.
 - Tux returns for the safety reminder and fixed closing line. Preview Episode 13.
 - No end card or extra spoken CTA beyond the supplied script.
 
 MANDATORY MID-VIDEO CTA LOWER-THIRD
-In addition to the opening Notes card, add a smaller lower-third with the same exact text — “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा” — for about 4 seconds at approximately 60–65% of this video's actual final duration. Synchronize it with the repeated Notes line in the supplied narration. Place it in a safe lower-third area without covering terminal output. Use one soft UI sound effect. It is text only and must not add narration or alter scene timing.
+In addition to the opening Notes card (0:04.0–0:09.0), add a smaller lower-third with the same exact text — “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा” — for 4 seconds at 10:49.5–10:53.5 (about 62.7 percent of the 17:16 video). Synchronize it with the repeated Notes line in the supplied narration (spoken at 10:49.5). Place it in a safe lower-third area without covering terminal output. Use one soft UI sound effect. It is text only and must not add narration or alter scene timing.
 
 FINAL CHECKS
 - Narration and every animation event are synchronized to the actual audio, not guessed timestamps.
@@ -130,14 +132,14 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 - QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
 
 AUDIO AND VOICE
-- Use the supplied Marathi narration audio unchanged; it is the dominant layer.
+- Narration file: audio/Long_Form_Audio.mp3 (17:16, 1035.8 seconds). Use it unchanged; it is the dominant layer.
 - NO BACKGROUND MUSIC in the Long video. Only narration and subtle sound effects.
 - No subtitles, captions or burned-in text track. Short labels and annotation chips are allowed only as visual teaching elements, not verbatim narration captions.
 - No clipping, abrupt cuts or audible pops. Never place SFX over a key technical term or important spoken word.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
 The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- Long: one on-screen card for about 5 seconds, starting within the first 5 seconds right after the hook and intro, in sync with the spoken Notes line. Then a smaller lower-third with the same line for about 4 seconds at about 60 to 65 percent. Each prompt names the scene and timestamp from its own timeline.
+- Long: one on-screen card at 0:04.0–0:09.0 (on screen only, the script has no spoken Notes line at the start). Then a smaller lower-third with the same line for 4 seconds at 10:49.5–10:53.5 (about 62.7 percent), in sync with the repeated spoken Notes line in the narration at 10:49.5.
 - The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. It never adds narration or changes audio or scene timing. No subtitles or captions are added.
 - The “Notes” call to action promises a resource; the Notes text exists in metadata/Episode_12_Notes.txt. Do not claim a PDF or public Drive link exists until Claude has created and verified it.
 
