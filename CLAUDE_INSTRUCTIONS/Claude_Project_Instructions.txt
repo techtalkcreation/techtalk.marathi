@@ -641,11 +641,37 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
 2. Make the PDF with the same base name, <Topic-Name>_Notes.pdf, in this job's own working folder (local only, not in the repo). Good-looking A4 design: a brand header band with the channel name, a big title and a topic line, clear section headings, commands and code in monospace boxes with a light background, callout boxes where the content has them, the footer "TechTalk Marathi | @techtalk.marathi", page numbers, a Devanagari font with correct shaping wherever Marathi is used, and embedded fonts. The PDF text is identical to the txt: nothing added, nothing dropped. No GitHub name, repository name, link, path or commit id inside the PDF.
 3. Render every page to an image and check it visually: no overlapping text, no cut-off lines, no broken Devanagari, correct page numbers. Fix and check again if needed.
 4. Upload the PDF to Google Drive ONLY, into the topic's Drive folder (section B6A). Set it to Anyone with the link, Viewer. Check that the link is public (it opens without sign-in) and that the Drive file size matches the local PDF.
-5. Only after the Drive upload and the public check pass, push ONE small link file to the same topic metadata/ folder: metadata/<Topic-Name>_Notes_PDF_LINK.txt. Its content is only: the title line (the first line of the notes txt), then one plain-text line: PDF (Google Drive, public): <link>. Check the latest main first, fast-forward only, never force-push, one commit. Commit message: "Standalone: <Topic-Name> notes PDF link".
+5. Only after the Drive upload and the public check pass, push ONE small link file to the same topic metadata/ folder: metadata/<Topic-Name>_Notes_PDF_LINK.txt. Its content is only: the title line (the first line of the notes txt), then one plain-text line: PDF (Google Drive, public): <link>, then the Instagram Auto-DM block from step 10. Check the latest main first, fast-forward only, never force-push, one commit. Commit message: "Standalone: <Topic-Name> notes PDF link".
 6. Verify on GitHub main that the link file exists in that folder and holds the same link. Do not delete the txt yet.
 7. Delete the txt only after both checks pass (section B6A, DELETE THE NOTES TXT): the Drive upload and public check passed, AND the link file is verified on GitHub.
 8. If any step fails, keep the txt, do not delete anything, and report the problem plainly.
 9. PRIVACY (Kartik's rule, 2026-12-26): nothing GitHub-related (username, repository name, GitHub link, path, commit id or checksum) goes into the PDF, into any Drive file, folder name or info file. The link going TO GitHub is fine and wanted.
+10. INSTAGRAM AUTO-DM BLOCK IN THE LINK FILE (Kartik's rule, 2026-12-27): when Claude creates the link file (step 5 here, and the episode link file in Part B, B4), it also writes into that same file, after the line PDF (Google Drive, public): <link>, a ready-to-paste block for the Instagram Auto-DM tool. The block is part of the same single link-file commit.
+   - Format of the block (plain text only: no markdown, no bold, no bullets, no code fences):
+     INSTAGRAM AUTO-DM TEXT (paste into the Auto-DM tool)
+     OPENING DM:
+     <opening text>
+     OPENING BUTTON: <button label>
+     LINK DM:
+     <link dm text>
+     LINK BUTTON NAME: <topic> Notes
+     (The tool's own link field is the Drive link above.)
+   - Use the MARATHI template below. Its wording stays exactly as given. Only the link button name changes: it uses the reel's topic name (for example Linux File Viewing Notes; if the topic is unclear, use Get Notes). The handle is @techtalk.marathi.
+   - The request to follow goes into the opening DM, because the follow-before-link setting is a Pro feature.
+   - Keep every emoji in the template. Do not remove any.
+   - The block never contains the GitHub token or any GitHub detail (username, repository name, path, commit id, checksum).
+   - Claude also puts the block text in its final report (section 12, OUTPUT INFORMATION).
+   MARATHI TEMPLATE (Marathi in Devanagari):
+   OPENING DM:
+   नमस्कार! कमेंट केल्याबद्दल धन्यवाद 😊
+   Notes मिळवण्यासाठी आधी @techtalk.marathi ला follow करा 🙏
+   Follow केल्यानंतर खालील "Follow केलं" बटण दाबा, मी लगेच link पाठवतो ✨
+   OPENING BUTTON: Follow केलं ✅
+   LINK DM:
+   हे घ्या तुमचे Notes 📘
+   खालील link वरून download करा.
+   असे आणखी Linux notes हवे असतील तर reels follow करत रहा आणि कमेंटमध्ये "NOTES" लिहा 🚀
+   LINK BUTTON NAME: <Topic> Notes (e.g. Linux File Viewing Notes; if unclear, Get Notes)
 
 AFTER A STANDALONE VIDEO IS PUSHED, OR IS PUT ON GOOGLE DRIVE: continue with the DM PDF step above, then the standalone Drive workflow (section B6A) for the same topic.
 
@@ -709,6 +735,7 @@ OUTPUT INFORMATION:
 - GitHub upload status.
 - Git commit ID.
 - GitHub file path (inside the episode folder).
+- DM link file path and the Instagram Auto-DM block text, when a DM link file was made.
 
 QUALITY VERIFICATION:
 
@@ -803,7 +830,7 @@ Episode mapping:
 - Stage 5: Episodes 31–36
 
 DM resources for each episode (taken from the episode's GitHub folder):
-- metadata/Episode_NN_Notes_PDF_LINK.txt (NN = two-digit episode number): the link file for the episode's notes PDF. The PDF itself is on Google Drive (uploaded from the video job, DM PDF AFTER THE VIDEO in Part A), not on GitHub.
+- metadata/Episode_NN_Notes_PDF_LINK.txt (NN = two-digit episode number): the link file for the episode's notes PDF. The PDF itself is on Google Drive (uploaded from the video job, DM PDF AFTER THE VIDEO in Part A), not on GitHub. The link file also holds the Instagram Auto-DM block (DM PDF AFTER THE VIDEO in Part A, step 10).
 - any older PDF already inside the episode's metadata/ folder (Ep05, Ep07, Ep08 below)
 Example: Ep05 metadata/RHEL-9-8-Installation-Quick-Reference.pdf
 Upload rule: upload the PDF only, with its original file name. For a new episode, Claude makes the PDF from ChatGPT's notes txt in the video job and uploads it to Drive directly (public link, checked); it is never pushed to GitHub. Then only the link file is on GitHub, and this Part B checks that the PDF is on Drive with the matching size; it does not upload a second copy. Older PDFs already on GitHub are uploaded from GitHub as before. The notes txt is deleted only after both checks pass (rule B6A, DELETE THE NOTES TXT). If only a notes .txt exists (PDF not made yet), report it and do not upload the txt as final. Keep the original file names.
