@@ -6,11 +6,12 @@ NEXT: Episode 12 — Linux File Permissions — chmod, chown, chgrp
 PRIMARY ENVIRONMENT: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
 SOURCE SCRIPT: scripts/Long_Form_Script.txt
 SOURCE NOTES: metadata/Episode_11_Notes.txt
-SOURCE AUDIO: audio/Long_Form_Audio.mp3 (use unchanged if present; synchronize to its actual duration)
+SOURCE AUDIO: audio/Long_Form_Audio.mp3 (use unchanged; actual length 20:42 (1242.4 seconds); synchronize to its actual duration)
 OUTPUT: video/Linux-Users-and-Groups-Management_Long_Form_Video.mp4
+THUMBNAILS: thumbnails/thumbnail-youtube-linux-users-and-groups-management-2026-12-27.png (YouTube) and thumbnails/thumbnail-instagram-linux-users-and-groups-management-2026-12-27.png (Instagram)
 
 MISSION
-Create a premium, cinematic, technically accurate Marathi teaching video. The narration script is the source of truth: do not rewrite, shorten, reorder or omit any spoken words. Use one narrator. If approved narration audio exists, use it unchanged and build the visual timeline around its actual waveform and duration. If audio is not present, do not fabricate or claim an audio file; report the missing prerequisite and prepare the project for later rendering.
+Create a premium, cinematic, technically accurate Marathi teaching video. The narration script is the source of truth: do not rewrite, shorten, reorder or omit any spoken words. Use one narrator. If approved narration audio exists, use it unchanged and build the visual timeline around its actual waveform and duration (20:42). If audio is not present, do not fabricate or claim an audio file; report the missing prerequisite and prepare the project for later rendering.
 
 TECHNICAL ACCURACY AND LAB SAFETY
 - Use RHEL 9.8 as the primary lab, not Ubuntu.
@@ -28,33 +29,34 @@ TECHNICAL ACCURACY AND LAB SAFETY
 - Do not teach file permission bits in depth; reserve that for Episode 12.
 
 VISUAL IDENTITY AND TEACHING STYLE
-Premium editorial technology documentary, dark charcoal/navy base with restrained teal, Linux green and amber accents. Authentic RHEL terminal, realistic Pune office and server environments, clear diagrams, tactile annotation chips and subtle cinematic depth from 2D layers, lighting and shadows. No generic cyberpunk, floating holograms, fake dashboards, unreadable terminal text or random code walls. Use the same Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, same scale and position. Tux appears at opening, comedy beats, AI safety reminder and closing; never covers terminal commands.
+Premium editorial technology documentary, dark charcoal/navy base with restrained teal, Linux green and amber accents. Authentic RHEL terminal, realistic Pune office and server environments, clear diagrams, clean annotation chips and subtle cinematic depth from 2D layers, lighting and shadows. Annotation chips are clean flat UI chips, not stickers or paper cards. Tux is a clean 2D mascot only; no other cartoon illustrations and no 3D rendering. No generic cyberpunk, floating holograms, fake dashboards, unreadable terminal text or random code walls. Use the same Tux penguin as previous episodes: black body, white belly/face, yellow beak and feet, same scale and position. Tux appears at opening, comedy beats, AI safety reminder and closing; never covers terminal commands.
 Fixed opening: “मी Tux! चला, Linux च्या आत डोकावूया.”
 Fixed closing: “मी Tux! शिकत राहा, प्रयोग करत राहा आणि Linux ला फक्त वापरू नका — त्यामागचं logic समजून घ्या.”
 Explain like a patient teacher: start with the beginner problem, teach one idea at a time, show the command first, then explain it. Annotation chips contain only 2–6-word labels, never narration captions. No subtitles or captions. Synchronize every visual change to the real final narration audio.
 
-STORYBOARD — RETIME TO FINAL AUDIO
-1. Hook: one shared login identity is duplicated across a busy server; red warning markers appear. Replace it with separate user identities and team groups. Tux reacts.
-2. Tux intro and promise: fixed opening line; three annotation chips — “Individual identity”, “Team access”, “Safe administration”.
-3. Maharashtra analogy: Pune IT company with Developers, QA and Operations. Individual employee badges versus team groups. State that this is an analogy, then show real UID/GID.
-4. User vs group: two-column diagram; UID and GID numeric tiles. Explain normal/system accounts and configurable UID_MIN/GID_MIN.
-5. Primary and supplementary groups: one primary badge and multiple group tags; animate a group membership graph and RHEL User Private Group default.
-6. Account databases: /etc/passwd field map, /etc/group structure, /etc/shadow as a locked vault with no contents shown; getent and NSS lookup.
-7. Safe lab and identity: TEST VM ONLY marker; demonstrate whoami, id, groups, getent passwd and getent group. Output must be actual test VM capture or clearly illustrative.
-8. Create user: sudo useradd -m kartik-demo; verify id and home directory; sudo passwd kartik-demo with masked input only.
-9. Options and service accounts: useradd -m -c "QA Test Account" -s /bin/bash qa-demo; explain -m, -c, -s, -r and nologin without changing real service accounts.
-10. Create group and add member: sudo groupadd developers; getent group developers; sudo usermod -aG developers kartik-demo. Animate -a = append and -G = supplementary groups. Explain the replacement risk if -a is omitted.
-11. Verify and remove membership: groups, id and gpasswd -d; explain primary group change with usermod -g as caution.
-12. Modify, lock and expiry: usermod -l, -d -m, -s, -L, -U; chage -l. Show that password lock does not terminate sessions or every authentication method.
-13. Safe deletion: userdel -r only for disposable qa-demo; explain home/mail spool scope and remaining files elsewhere. groupdel only after checking primary group and dependencies.
-14. Real company workflow: HR request → manager approval → account → team group → least-privilege review → offboarding checklist. Mention wheel only as a sudo-policy example.
-15. Interview/career: UID/GID, primary/supplementary groups, useradd/usermod, -aG, passwd/shadow, userdel -r, getent. Roles: Junior Linux System Administrator, Linux Support Engineer, Technical Support Engineer, Cloud Support Associate, Infrastructure Operations Engineer, DevOps Engineer. No salary claims.
-16. AI ke saath: show the sample RHEL 9.8 prompt and sample usermod error. Mark any generated response “Example only — not a live AI response”. Verify with id, getent, man pages and Red Hat docs. Show safe-script checklist: duplicate users, existing groups, logging, dry-run, test VM. Repeat AI safety rule.
-17. Stage challenge: create developers group, rahul-demo and priya-demo; add both with usermod -aG; verify with id/groups; remove priya-demo; verify; delete only disposable lab users. Ask for comment answers, never invent viewer comments.
-18. Safety and recap: test VM only, no production accounts, no secrets or password hashes. Recap Users/UID, Groups/GID, useradd, groupadd, usermod -aG, verification and offboarding. Tease Episode 12 permissions. Tux fixed closing line.
+SCENE-BY-SCENE STORYBOARD (SCALED TO THE ACTUAL 20:42 AUDIO; RETIME TO THE WAVEFORM)
+Timings are planning anchors from the final narration audio. Items 6 and 7 play in the reverse order in the audio; follow the audio.
+1. Hook (00:00–00:23): one shared login identity is duplicated across a busy server; red warning markers appear. Replace it with separate user identities and team groups. Tux reacts.
+2. Tux intro and promise (00:23–00:48): fixed opening line; three annotation chips — “Individual identity”, “Team access”, “Safe administration”.
+3. Maharashtra analogy (00:48–01:39): Pune IT company with Developers, QA and Operations. Individual employee badges versus team groups. State that this is an analogy, then show real UID/GID.
+4. User vs group (01:39–02:41): two-column diagram; UID and GID numeric tiles. Explain normal/system accounts and configurable UID_MIN/GID_MIN.
+5. Primary and supplementary groups (02:41–03:42): one primary badge and multiple group tags; animate a group membership graph and RHEL User Private Group default.
+6. Account databases (04:33–06:15): /etc/passwd field map, /etc/group structure, /etc/shadow as a locked vault with no contents shown; getent and NSS lookup.
+7. Safe lab and identity (03:42–04:33): TEST VM ONLY marker; demonstrate whoami, id, groups, getent passwd and getent group. Output must be actual test VM capture or clearly illustrative.
+8. Create user (06:41–08:10): sudo useradd -m kartik-demo; verify id and home directory; sudo passwd kartik-demo with masked input only.
+9. Options and service accounts (08:10–09:13): useradd -m -c "QA Test Account" -s /bin/bash qa-demo; explain -m, -c, -s, -r and nologin without changing real service accounts.
+10. Create group and add member (09:13–10:24): sudo groupadd developers; getent group developers; sudo usermod -aG developers kartik-demo. Animate -a = append and -G = supplementary groups. Explain the replacement risk if -a is omitted.
+11. Verify and remove membership (10:24–11:37): groups, id and gpasswd -d; explain primary group change with usermod -g as caution.
+12. Modify, lock and expiry (11:37–13:12): usermod -l, -d -m, -s, -L, -U; chage -l. Show that password lock does not terminate sessions or every authentication method.
+13. Safe deletion (13:12–15:08): userdel -r only for disposable qa-demo; explain home/mail spool scope and remaining files elsewhere. groupdel only after checking primary group and dependencies.
+14. Real company workflow (15:08–15:48): HR request → manager approval → account → team group → least-privilege review → offboarding checklist. Mention wheel only as a sudo-policy example.
+15. Interview/career (15:48–17:38): UID/GID, primary/supplementary groups, useradd/usermod, -aG, passwd/shadow, userdel -r, getent. Roles: Junior Linux System Administrator, Linux Support Engineer, Technical Support Engineer, Cloud Support Associate, Infrastructure Operations Engineer, DevOps Engineer. No salary claims.
+16. AI ke saath (17:38–19:09): show the sample RHEL 9.8 prompt and sample usermod error. Mark any generated response “Example only — not a live AI response”. Verify with id, getent, man pages and Red Hat docs. Show safe-script checklist: duplicate users, existing groups, logging, dry-run, test VM. Repeat AI safety rule.
+17. Stage challenge (19:09–20:05): create developers group, rahul-demo and priya-demo; add both with usermod -aG; verify with id/groups; remove priya-demo; verify; delete only disposable lab users. Ask for comment answers, never invent viewer comments.
+18. Safety and recap (20:05–20:42): test VM only, no production accounts, no secrets or password hashes. Recap Users/UID, Groups/GID, useradd, groupadd, usermod -aG, verification and offboarding. Tease Episode 12 permissions. Tux fixed closing line.
 
 PRODUCTION NOTES
-- Editorial target: approximately 16–19 minutes depending on natural narration pace and final audio. Final edit must follow actual audio length.
+- Final narration audio is 20:42 (1242.4 seconds). The edit follows that actual length; do not stretch or cut scenes to hit an editorial target.
 - Use 1920×1080, 16:9, 25 or 30 FPS, H.264 MP4.
 - Never invent terminal output. If sample output is recreated, label it illustrative.
 - Add clean, topic-related comedy beats roughly every 60–90 seconds, then return to the lesson.
@@ -82,9 +84,9 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
   in the final report.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Long: show one clean on-screen card for about 5 seconds at the natural scene break nearest 25–30% of final runtime, after the hook and initial user/group concept. Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
-- Repeat the same line as a smaller lower-third for about 4 seconds at the natural scene break nearest 60–65% of final runtime.
-- Use a charcoal panel with restrained amber accent and correct Devanagari font. Add one soft UI sound effect on each appearance using audio-effects-for-video. On-screen text only; no narration or timing changes. No subtitles or captions. Do not imply automatic DM delivery.
+- Long: show one clean on-screen card for about 5 seconds starting at 06:05 (29.4% of the 20:42 audio), on the spoken Notes line right after the hook and initial user/group concept. Card text, exactly: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Repeat the same line as a smaller lower-third for about 4 seconds starting at 12:36 (60.8% of the 20:42 audio), at the start of the account-expiry section.
+- Use a charcoal panel with restrained amber accent and correct Devanagari font. Add one soft UI sound effect on each appearance using audio-effects-for-video. On-screen text only; no narration or timing changes. No subtitles or captions. Do not imply automatic DM delivery. No end card.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
