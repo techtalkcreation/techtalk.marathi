@@ -1,0 +1,159 @@
+Episode 13 Notes — Linux Special Permissions: SUID, SGID, Sticky Bit
+LINUX FROM ZERO TO PRO | Stage 2 | RHEL 9.8
+Instagram keyword: SUID
+
+1. QUICK COMPARISON
+
+SUID (Set User ID)
+- On an executable: process effective UID becomes the executable file owner's UID, when the bit is honored.
+- Octal value: 4000.
+- Marker: s in the user execute position.
+- Uppercase S: SUID is set but owner execute bit is absent.
+- Read-only system example: /usr/bin/passwd. Never change its permissions for practice.
+
+SGID (Set Group ID)
+- On an executable: process effective GID becomes the executable file's owning group.
+- On a directory: new files and subdirectories inherit the directory's group.
+- Octal value: 2000.
+- Marker: s in the group execute position.
+- Uppercase S: SGID is set but group execute bit is absent.
+- Group inheritance does not automatically grant group write permission. Check mode, umask and default ACL.
+
+Sticky Bit
+- On a directory: restricts deletion/renaming of entries to the entry owner, directory owner or a privileged process.
+- Octal value: 1000.
+- Marker: t in the others execute position.
+- Uppercase T: Sticky Bit is set but others execute bit is absent.
+- Read-only system example: /tmp. Never change /tmp for practice.
+- Sticky Bit does not make files immutable.
+
+2. OCTAL MODE QUICK REFERENCE
+
+Special digit:
+4 = SUID
+2 = SGID
+1 = Sticky Bit
+7 = SUID + SGID + Sticky Bit
+
+Examples:
+4755 = SUID + rwxr-xr-x
+2770 = SGID + rwxrwx---
+1777 = Sticky Bit + rwxrwxrwx
+3770 = SGID + Sticky Bit + rwxrwx---
+
+Standard permission digits:
+7 = rwx
+6 = rw-
+5 = r-x
+4 = r--
+0 = ---
+
+3. SYMBOLIC COMMANDS
+
+Set SUID:       chmod u+s file
+Remove SUID:    chmod u-s file
+Set SGID:       chmod g+s file-or-directory
+Remove SGID:    chmod g-s file-or-directory
+Set Sticky Bit: chmod +t directory
+Remove Sticky:  chmod -t directory
+
+Inspect a file:      ls -l file
+Inspect directory:   ls -ld directory
+Detailed metadata:  stat file-or-directory
+Inspect mount opts:  findmnt -no TARGET,OPTIONS /mount/point
+
+4. SAFE RHEL 9.8 LAB NOTES
+
+Use only a newly verified, disposable test VM path. Never modify /usr/bin/passwd, /tmp, system binaries or production directories.
+
+Check test identities before creating anything:
+getent group developers
+id rahul-demo
+id priya-demo
+
+Only if entries are absent in the disposable VM:
+sudo groupadd developers
+sudo useradd -m -G developers rahul-demo
+sudo useradd -m -G developers priya-demo
+
+Create an SGID lab directory only after confirming the target path is new and safe:
+sudo install -d -o root -g developers -m 2770 /srv/techtalk-special-lab
+ls -ld /srv/techtalk-special-lab
+
+Expected illustrative mode: drwxrws---.
+New entries should inherit group developers. Actual group-write mode depends on creation mode, umask, default ACL and application behavior.
+
+Create a Sticky Bit lab directory only after confirming the path is new:
+sudo install -d -o root -g root -m 1777 /srv/techtalk-sticky-lab
+ls -ld /srv/techtalk-sticky-lab
+
+Expected illustrative mode: drwxrwxrwt.
+Test two separate users creating files and attempting to remove each other's entries. Disposable VM only.
+
+Combined challenge:
+sudo install -d -o root -g developers -m 3770 /srv/team-share-lab
+ls -ld /srv/team-share-lab
+
+Mode 3770 sets SGID + Sticky Bit + rwxrwx---. The marker can display uppercase T because others execute is absent.
+
+5. SAFE AUDIT COMMANDS
+
+Find SUID regular files under /usr on the same filesystem:
+sudo find /usr -xdev -type f -perm -4000 -print
+
+Find SGID regular files:
+sudo find /usr -xdev -type f -perm -2000 -print
+
+Find SGID directories under /srv:
+sudo find /srv -xdev -type d -perm -2000 -print
+
+Find Sticky Bit directories (scope carefully):
+sudo find / -xdev -type d -perm -1000 -print
+
+For an unfamiliar result, inspect:
+ls -l /path/to/file
+stat /path/to/file
+rpm -qf /path/to/file
+findmnt -no TARGET,OPTIONS /mount/point
+
+Do not assume every SUID/SGID file is malicious. Verify package ownership, purpose, vendor guidance and change-control process before action. Do not delete files merely because a search found them.
+
+6. SECURITY NOTES
+- nosuid suppresses honoring SUID and SGID bits on that filesystem.
+- SELinux is a separate access-control layer; SUID/SGID do not bypass SELinux.
+- Effective identity is not the same as real identity.
+- Special bits do not remove the need for ordinary owner/group/other permissions.
+- Never create a privileged custom SUID executable as a beginner exercise.
+- Never run unverified AI-generated commands as root or on production systems.
+- Use least privilege and verify every change.
+
+7. INTERVIEW REVISION
+
+Q: What does SUID do on an executable?
+A: It sets the process effective UID to the executable file owner's UID when honored.
+
+Q: What does SGID do on a directory?
+A: New entries inherit the directory's group.
+
+Q: What does Sticky Bit do?
+A: It restricts deletion/renaming of entries in a directory to the entry owner, directory owner or privileged process.
+
+Q: What is the difference between s and S?
+A: Lowercase s means the special bit and corresponding execute bit are set. Uppercase S means the special bit is set but the execute bit is absent.
+
+Q: What do 4, 2 and 1 represent in the special octal digit?
+A: SUID, SGID and Sticky Bit respectively.
+
+Q: Does SGID guarantee group write permission?
+A: No. Group inheritance is separate from the resulting rwx mode; umask, ACLs and application behavior matter.
+
+Q: What does nosuid do?
+A: It prevents SUID/SGID bits from being honored on that mounted filesystem.
+
+8. STAGE 2 CHALLENGE
+Create a disposable shared directory owned by root:developers. Give owner and group rwx, no access to others, make new entries inherit the developers group, and prevent ordinary users from deleting each other's entries.
+Required bits: SGID + Sticky Bit.
+Numeric mode: 3770.
+Why uppercase T? Sticky Bit is set but the others execute bit is absent.
+
+END OF EPISODE 13 NOTES
