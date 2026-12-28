@@ -1,0 +1,58 @@
+INSTAGRAM EXTRAS — EPISODE 13
+Linux Special Permissions — SUID, SGID, Sticky Bit
+
+A. 30-SECOND “AAJ KA COMMAND” REEL SCRIPT
+आजचा command आहे chmod g+s. Linux shared directory मध्ये नवीन files चा group एकसारखा ठेवायचा असेल, तर त्या directory वर SGID set करू शकतो. Test VM मध्ये chmod g+s /srv/techtalk-special-lab वापरा आणि ls -ld /srv/techtalk-special-lab ने group execute position मधला s verify करा. लक्षात ठेवा, SGID group inherit करतो; group write permission आपोआप देत नाही. Production directory वर प्रयोग करू नका. अशाच Linux tips साठी @techtalk.marathi follow करा!
+
+B. CHEAT-SHEET CAROUSEL — SLIDE BY SLIDE
+
+Slide 1 — LINUX SPECIAL PERMISSIONS
+Episode 13
+SUID • SGID • Sticky Bit
+RHEL 9.8 | Linux From Zero To Pro
+
+Slide 2 — SUID (4000)
+Executable file वर effective UID = file owner UID (when honored).
+Marker: user execute slot मध्ये s
+Example mode: 4755
+Read-only example: /usr/bin/passwd
+
+Slide 3 — SGID (2000)
+Executable: effective GID = file group.
+Directory: new entries inherit directory group.
+Marker: group execute slot मध्ये s
+Example mode: 2770
+
+Slide 4 — STICKY BIT (1000)
+Shared directory मध्ये दुसऱ्याची entry delete/rename करण्यावर मर्यादा.
+Marker: others execute slot मध्ये t
+Example mode: 1777
+Read-only example: /tmp
+
+Slide 5 — s vs S, t vs T
+Lowercase: special bit + execute bit.
+Uppercase: special bit set, execute bit absent.
+Always inspect with ls -l or ls -ld.
+
+Slide 6 — CHMOD FOURTH DIGIT
+4 = SUID
+2 = SGID
+1 = Sticky Bit
+7 = all three bits
+Examples: 4755 • 2770 • 1777 • 3770
+
+Slide 7 — SECURITY CHECKS
+Check owner, group and mode.
+Check mount option nosuid.
+Remember SELinux is separate.
+Never change system binaries or production paths.
+
+Slide 8 — SAFE PRACTICE
+Use an isolated disposable RHEL 9.8 VM.
+Never experiment on /usr/bin/passwd or /tmp.
+Understand commands before running them as root.
+
+C. COMMENT-TO-DM RESOURCE
+Trigger keyword: SUID
+Resource text: metadata/Episode_13_Notes.txt
+The Notes text is prepared in this package. The Notes PDF and public Google Drive link must be created and verified in the separate Short-job workflow before promising a live link or automated DM delivery.
