@@ -217,16 +217,16 @@ DM PDF AND LINK FILE (SERIES EPISODES, SHORT JOB ONLY; Kartik's rule 2026-12-27,
 These rules apply to EVERY new Marathi episode script written from 2026-12-28 on (Short and Long scripts of a new episode). The series and the existing reels and videos do not change.
 
 1. HOOK FIRST: the very first line of the script is a hook: a question, a common mistake or a myth. No intro, no "namaskar" and no channel intro at the start. Example: "तुम्ही हे चुकीचं समजताय".
-2. KEYWORD CTA IN THE FIRST 5 SECONDS: within the first 5 seconds the script asks viewers to comment the keyword Notes (example: "Comment करा: Notes") and says the notes PDF comes by Instagram DM. Use Notes, the same keyword as the Auto-DM block and the Notes card in section 6. The Auto-DM block in section 4 (DM PDF AND LINK FILE) and section 10A step 10 stays as it is.
+2. KEYWORD CTA IN THE FIRST 5 SECONDS, PER REEL (Kartik's rule 2026-12-28: not always Notes): within the first 5 seconds the script asks viewers to comment the keyword of this reel (example: "Comment करा: SUDO") and says the notes PDF comes by Instagram DM. The keyword is one short, easy-to-type word (English or Roman letters, CAPS, 3 to 8 letters) taken from that reel's topic and chosen in the script. The same keyword must be used in the script CTA (first 5 seconds), in the reel's Instagram Auto-DM block in the Notes PDF link file (section 10A step 10, TRIGGER KEYWORD line), and in the caption and the on-screen card (section 6). Never reuse the same keyword for two different reels in the same stage unless the PDF is the same. Examples: a sudo vs su reel: SUDO; a root-access reel: ROOT; a permissions reel: CHMOD. The Auto-DM flow itself (the DM PDF AND LINK FILE steps in section 4 and section 10A step 10) stays as it is: only the keyword changes.
 3. CLOSING QUESTION: the closing part of the script ends with a question that invites a comment. Example: "तुम्ही कोणती command रोज वापरता?"
 4. MYTH OR COMMON MISTAKE: at least one myth or common mistake point inside the episode. Example: "लोक हे चुकीचं करतात".
 5. SHORT SENTENCES: short sentences, only 2 to 3 points per reel, no long lists.
 6. NEXT-EPISODE TEASER: the very last line of the script is a teaser for the next episode. Example: "पुढच्या भागात: sudo vs su". The comment question of rule 3 sits just before it. If the next episode is not known yet, do not invent one: leave the teaser out and report it.
-7. CAPTION: the caption that goes with the reel includes a question and 3 to 5 relevant hashtags.
+7. CAPTION: the caption that goes with the reel includes a question, the reel's comment keyword (rule 2) and 3 to 5 relevant hashtags.
 
 STILL APPLIES:
 - No subtitles or captions in the video (section 6). The hook and the CTA are spoken lines, not on-screen subtitles.
-- Before production, check the new script against rules 1 to 7. If a rule is missing, report it and do not edit the script (same check as the START NOTES CTA CHECK in section 7).
+- Before production, check the new script against rules 1 to 7. If a rule is missing, report it and do not edit the script (same check as the START KEYWORD CTA CHECK in section 7).
 
 ==================================================
 5. LONG VIDEO PRODUCTION
@@ -319,11 +319,11 @@ Follow the episode's own visual prompt instead of applying one generic design to
 
 Maintain the brand identity @techtalk.marathi.
 
-VIDEO QUALITY AND FILE SIZE AND MID-VIDEO NOTES CTA (follow the episode prompt)
+VIDEO QUALITY AND FILE SIZE AND MID-VIDEO KEYWORD CTA (follow the episode prompt)
 
 - Final MP4 target: about 90–100 MB at high bitrate, but it must stay under GitHub's 100 MB per-file limit. Aim for 95 MB or less.
 - Check the file size before pushing. If it is bigger, re-encode at a slightly lower bitrate (never low quality), or follow the Git LFS / separate-delivery rules already in section 10.
-- The episode prompts contain a MID-VIDEO CALL TO ACTION (the on-screen card "नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा") at specified times. Follow it exactly and never move it to the end. From 2026-12-27 (new episodes and standalone videos only) the Notes card and the spoken Notes line sit right after the hook, within the first 5 seconds, in sync with each other. Existing videos are not changed.
+- The episode prompts contain a MID-VIDEO CALL TO ACTION (the on-screen card "नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये '<KEYWORD>' लिहा") at specified times. <KEYWORD> is the reel's own comment keyword (section 4A rule 2), never a fixed word such as Notes; for new scripts from 2026-12-28 it changes per reel. Follow it exactly and never move it to the end. From 2026-12-27 (new episodes and standalone videos only) the keyword card and the spoken keyword line sit right after the hook, within the first 5 seconds, in sync with each other. Existing videos are not changed.
 
 ANIMATION AND DESIGN QUALITY (MANDATORY)
 ========================================
@@ -422,7 +422,7 @@ NEVER:
 - Unnaturally speed up the voice.
 - Replace the supplied MP3 with generated speech.
 
-START NOTES CTA CHECK (Kartik, 2026-12-27, new episodes and standalone videos only): where the voiceover is generated from the script as it is, check before use that the script carries the spoken Notes line within the first 5 seconds (right after the hook). If it is missing or comes too late, report it and do not edit the script.
+START KEYWORD CTA CHECK (Kartik, 2026-12-27, new episodes and standalone videos only): where the voiceover is generated from the script as it is, check before use that the script carries the spoken keyword CTA line (section 4A rule 2: the reel's own keyword, never a fixed word) within the first 5 seconds (right after the hook). If it is missing or comes too late, report it and do not edit the script.
 
 You may add background music and sound effects when the episode prompt permits them.
 
@@ -681,6 +681,7 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
 10. INSTAGRAM AUTO-DM BLOCK IN THE LINK FILE (Kartik's rule, 2026-12-27): when Claude creates the link file (step 5 here, and the episode link file in Part B, B4), it also writes into that same file, after the line PDF (Google Drive, public): <link>, a ready-to-paste block for the Instagram Auto-DM tool. The block is part of the same single link-file commit.
    - Format of the block (plain text only: no markdown, no bold, no bullets, no code fences):
      INSTAGRAM AUTO-DM TEXT (paste into the Auto-DM tool)
+     TRIGGER KEYWORD (the comment word of this reel, section 4A rule 2): <KEYWORD>
      OPENING DM:
      <opening text>
      OPENING BUTTON: <button label>
@@ -688,8 +689,8 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
      <link dm text>
      LINK BUTTON NAME: <topic> Notes
      (The tool's own link field is the Drive link above.)
-   - Use the MARATHI template below. Its wording stays exactly as given. Only the link button name changes: it uses the reel's topic name (for example Linux File Viewing Notes; if the topic is unclear, use Get Notes). The handle is @techtalk.marathi.
-   - Do not write any closing line about more notes, following the reels or a comment keyword into the link txt file; the LINK DM has only the lines in the template.
+   - Use the MARATHI template below. Its wording stays exactly as given. Only two things change: the TRIGGER KEYWORD line (the reel's own keyword, the same word as in the script CTA and the caption, never a fixed word such as Notes) and the link button name, which uses the reel's topic name (for example Linux File Viewing Notes; if the topic is unclear, use Get Notes). The handle is @techtalk.marathi.
+   - Do not write any closing line about more notes or following the reels into the link txt file; the LINK DM has only the lines in the template. The TRIGGER KEYWORD line above is the only keyword line allowed in that file: it is the Auto-DM trigger, not a closing line.
    - The request to follow goes into the opening DM, because the follow-before-link setting is a Pro feature.
    - Keep every emoji in the template. Do not remove any.
    - The block never contains the GitHub token or any GitHub detail (username, repository name, path, commit id, checksum).
@@ -795,7 +796,7 @@ Kartik's rule (2026-12-28). Applies to every series episode job and every standa
    - Instagram thumbnail: thumbnails/thumbnail-instagram-...png
    - Long prompt fixed: prompts/Long_Form_Video_Prompt.txt, on main with the fix
    - Short prompt fixed: prompts/Short_Video_Prompt.txt, on main with the fix
-   - Script rules (section 4A, rules 1 to 7, new scripts from 2026-12-28): ✅ only when the script on main follows all 7; otherwise ⬜ with the missing rule numbers named.
+   - Script rules (section 4A, rules 1 to 7, new scripts from 2026-12-28): ✅ only when the script on main follows all 7; otherwise ⬜ with the missing rule numbers named. Rule 2 keyword: ✅ only when the reel's keyword (one topic word, 3 to 8 CAPS letters, never a fixed word) is the same in the script CTA, in the TRIGGER KEYWORD line of the Notes PDF link file (when that file exists) and in the caption or card; a mismatch is ⬜ with rule 2 named.
    - Long video: video/ (the Long MP4), only if it is on main
    - Short video: video/ (the Short MP4), only if it is on main
    - Notes PDF link file: metadata/..._PDF_LINK.txt. SHORT job only; in a LONG job leave this line out.
