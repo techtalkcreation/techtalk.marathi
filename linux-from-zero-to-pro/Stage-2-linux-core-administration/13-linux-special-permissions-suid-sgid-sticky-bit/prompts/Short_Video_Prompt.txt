@@ -1,0 +1,38 @@
+PROJECT: Linux From Zero To Pro — Episode 13: Linux Special Permissions — SUID, SGID, Sticky Bit
+CREATOR: TechTalk Marathi | @techtalk.marathi
+STAGE: Stage 2 — Linux Core Administration
+SOURCE SCRIPT: scripts/Short_Script.txt
+SOURCE NOTES: metadata/Episode_13_Notes.txt
+SOURCE AUDIO: audio/Short_Audio.mp3 (Hyv supplies later; use unchanged and synchronize to actual duration)
+OUTPUT: video/Linux-Special-Permissions-SUID-SGID-Sticky-Bit_Short_Video.mp4
+FORMAT: 9:16, 1080x1920, 30 FPS, H.264. One Short for YouTube Shorts and Instagram Reels.
+
+SOURCE OF TRUTH
+Use the supplied Short script exactly. Do not rewrite, shorten, reorder, translate or add narration. Final Short must be 60–80 seconds inclusive; follow actual narration duration. No subtitles, captions or burned-in narration text.
+
+VISUAL DIRECTION
+Premium fast-paced technical explainer, dark graphite/navy, restrained teal and orange, sharp typography, layered parallax, kinetic type, terminal typing, animated permission-bit chips, split-screen comparisons, camera push-ins and purposeful transitions. Tux appears briefly and consistently; never obscure commands. No generic cyberpunk imagery or slideshow.
+
+BEATS
+1. Hook: chmod 777 warning; animate standard x changing to s.
+2. Keyword CTA: compact card COMMENT: SUID / Notes via Instagram DM. This is a CTA card, not subtitles.
+3. SUID: effective UID chip changes to file-owner identity; show -rws marker. No exploit.
+4. SGID: directory group inheritance diagram; new file receives developers group. Show rwx separately.
+5. Sticky Bit: shared directory with two user files; one user cannot remove the other's entry. /tmp is read-only example only.
+6. Safety warning, question and Episode 14 teaser: APT, DNF and RPM.
+
+ANIMATION QUALITY (MANDATORY)
+No plain slides, fade-only transitions, static scene >5 seconds or decorative animation without teaching value. Use parallax, kinetic typography, annotation chips, moving arrows, terminal typing, permission highlights, quick 2D diagrams, purposeful transitions and synchronized SFX. No layout held longer than 10–15 seconds.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+- Inspect and read instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt plus relevant installed skills.
+- Invoke audio-effects-for-video for SFX. If unavailable, state that; never claim use.
+- SFX must be subtle and synchronized; narration remains dominant. Short music may be used only if allowed by the active Short production rules and ducked well below narration.
+- Report exact skills, SFX assets and timings only after verification.
+- No subtitles/captions. Keyword CTA card is not a subtitle.
+
+TECHNICAL ACCURACY
+SUID: effective UID becomes file owner's UID when honored. SGID: executable effective GID; directory group inheritance. Sticky Bit: restricts deletion/rename in a directory, not immutability. No changes to /usr/bin/passwd or /tmp. No production chmod. Mark outputs illustrative unless captured live.
+
+EXPORT
+1080x1920, 30 FPS, H.264. Save as Linux-Special-Permissions-SUID-SGID-Sticky-Bit_Short_Video.mp4 in video/. Report verified duration, size, resolution, FPS, bitrate, SFX and skills. Do not create or upload thumbnails. If MP4 exceeds 100 MB, follow Google Drive fallback; no Git LFS or placeholders.
