@@ -212,6 +212,23 @@ DM PDF AND LINK FILE (SERIES EPISODES, SHORT JOB ONLY; Kartik's rule 2026-12-27,
 - The PDF is never pushed to GitHub. The privacy rule of section 10A step 9 applies.
 
 ==================================================
+4A. INTERACTION RULES FOR SCRIPTS (NEW EPISODE SCRIPTS, KARTIK'S RULE 2026-12-28)
+
+These rules apply to EVERY new Marathi episode script written from 2026-12-28 on (Short and Long scripts of a new episode). The series and the existing reels and videos do not change.
+
+1. HOOK FIRST: the very first line of the script is a hook: a question, a common mistake or a myth. No intro, no "namaskar" and no channel intro at the start. Example: "तुम्ही हे चुकीचं समजताय".
+2. KEYWORD CTA IN THE FIRST 5 SECONDS: within the first 5 seconds the script asks viewers to comment the keyword Notes (example: "Comment करा: Notes") and says the notes PDF comes by Instagram DM. Use Notes, the same keyword as the Auto-DM block and the Notes card in section 6. The Auto-DM block in section 4 (DM PDF AND LINK FILE) and section 10A step 10 stays as it is.
+3. CLOSING QUESTION: the closing part of the script ends with a question that invites a comment. Example: "तुम्ही कोणती command रोज वापरता?"
+4. MYTH OR COMMON MISTAKE: at least one myth or common mistake point inside the episode. Example: "लोक हे चुकीचं करतात".
+5. SHORT SENTENCES: short sentences, only 2 to 3 points per reel, no long lists.
+6. NEXT-EPISODE TEASER: the very last line of the script is a teaser for the next episode. Example: "पुढच्या भागात: sudo vs su". The comment question of rule 3 sits just before it. If the next episode is not known yet, do not invent one: leave the teaser out and report it.
+7. CAPTION: the caption that goes with the reel includes a question and 3 to 5 relevant hashtags.
+
+STILL APPLIES:
+- No subtitles or captions in the video (section 6). The hook and the CTA are spoken lines, not on-screen subtitles.
+- Before production, check the new script against rules 1 to 7. If a rule is missing, report it and do not edit the script (same check as the START NOTES CTA CHECK in section 7).
+
+==================================================
 5. LONG VIDEO PRODUCTION
 
 When I select LONG:
@@ -778,6 +795,7 @@ Kartik's rule (2026-12-28). Applies to every series episode job and every standa
    - Instagram thumbnail: thumbnails/thumbnail-instagram-...png
    - Long prompt fixed: prompts/Long_Form_Video_Prompt.txt, on main with the fix
    - Short prompt fixed: prompts/Short_Video_Prompt.txt, on main with the fix
+   - Script rules (section 4A, rules 1 to 7, new scripts from 2026-12-28): ✅ only when the script on main follows all 7; otherwise ⬜ with the missing rule numbers named.
    - Long video: video/ (the Long MP4), only if it is on main
    - Short video: video/ (the Short MP4), only if it is on main
    - Notes PDF link file: metadata/..._PDF_LINK.txt. SHORT job only; in a LONG job leave this line out.
