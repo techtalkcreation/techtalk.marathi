@@ -1,0 +1,55 @@
+YOUTUBE — LONG-FORM VIDEO
+
+Title:
+Episode 13 | Linux Special Permissions Explained | SUID, SGID & Sticky Bit | RHEL 9.8
+
+Description:
+Linux मध्ये SUID, SGID आणि Sticky Bit नेमकं काय करतात? chmod मधला चौथा digit कसा वापरायचा? आणि /tmp मध्ये Sticky Bit का महत्त्वाचा आहे?
+
+LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey च्या Episode 13 मध्ये आपण Red Hat Enterprise Linux 9.8 (RHEL 9.8) वर Linux Special Permissions सुरुवातीपासून शिकणार आहोत.
+
+या episode मध्ये:
+- SUID (Set User ID): executable process चा effective UID
+- SGID (Set Group ID): executable effective GID आणि directory group inheritance
+- Sticky Bit: shared directory मधील delete/rename restrictions
+- ls -l मधील s, S, t आणि T markers
+- chmod चे symbolic आणि four-digit octal modes
+- 4755, 2770, 1777 आणि 3770 examples
+- nosuid mount option आणि SELinux ची वेगळी भूमिका
+- Safe RHEL 9.8 test-VM lab आणि SUID/SGID audit workflow
+- Common mistakes, security implications आणि Linux interview questions
+
+SAFETY:
+Practice only in an isolated disposable test VM. Never change permissions on /usr/bin/passwd, /tmp, system binaries or production directories. Do not run unverified commands as root. Terminal outputs are illustrative unless explicitly identified as live captures.
+
+PREVIOUS: Episode 12 — Linux File Permissions: chmod, chown, chgrp
+NEXT: Episode 14 — Linux Package Management: APT, DNF, RPM
+
+NOTES:
+Comment the episode keyword SUID on Instagram to request the Notes PDF through the creator's DM workflow. Availability depends on the separate PDF/Drive publishing step; no automatic delivery is claimed.
+
+CHAPTERS (EDITORIAL ESTIMATES — ALIGN TO FINAL AUDIO)
+00:00 Hook — chmod 777 is not the answer
+00:40 Episode 12 recap and special bits
+02:00 SUID — effective user identity
+04:30 SUID example: /usr/bin/passwd and safe audit
+06:30 SGID — effective group identity
+08:30 SGID on directories and group inheritance
+10:45 RHEL 9.8 safe lab
+12:45 Sticky Bit and /tmp
+14:30 chmod symbolic and octal modes
+16:00 Uppercase S/T, nosuid and SELinux
+18:00 Security audit and AI-assisted verification
+20:00 Interview recap and Stage 2 challenge
+
+PINNED COMMENT:
+Which special permission do you find most useful: SUID, SGID or Sticky Bit? Comment your answer. For the Notes PDF, use the Instagram keyword SUID workflow described in the episode.
+
+SEO KEYWORDS:
+Linux special permissions, SUID explained, SGID explained, Sticky Bit Linux, Linux permissions Marathi, chmod 4755, chmod 2770, chmod 1777, Linux RHEL 9.8, Linux System Administration, Linux interview questions, Linux security, TechTalk Marathi
+
+YOUTUBE TAGS:
+Linux, Linux Marathi, Linux Special Permissions, SUID, SGID, Sticky Bit, chmod, RHEL 9.8, Red Hat Enterprise Linux, Linux System Administration, Linux Security, Linux Tutorial Marathi, TechTalk Marathi
+
+HASHTAGS:
+#Linux #LinuxMarathi #SUID #SGID #StickyBit #RHEL #LinuxSecurity #TechTalkMarathi
