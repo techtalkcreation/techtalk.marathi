@@ -1,0 +1,20 @@
+INSTAGRAM REEL — EPISODE 13
+
+Caption:
+Linux मध्ये chmod 777 वापरण्याऐवजी SUID, SGID आणि Sticky Bit कधी वापरतात हे माहिती आहे का? 🔐
+
+SUID = effective user identity
+SGID = effective group identity / directory group inheritance
+Sticky Bit = shared directory delete protection
+
+तुम्हाला कोणता bit सर्वात महत्त्वाचा वाटतो?
+
+Notes PDF साठी comment करा: SUID
+
+#Linux #LinuxMarathi #SUID #SGID #StickyBit
+
+Publishing:
+- Use the same Short on Instagram Reels and YouTube Shorts.
+- Reel keyword: SUID.
+- Keyword must match the spoken first-five-second CTA and the Instagram Auto-DM trigger keyword in the Notes PDF link file when that file is created by the separate Short-job workflow.
+- Do not claim an automatic DM is configured or that the PDF link is already live.
