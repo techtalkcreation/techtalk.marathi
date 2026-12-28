@@ -229,6 +229,27 @@ STILL APPLIES:
 - Before production, check the new script against rules 1 to 7. If a rule is missing, report it and do not edit the script (same check as the START KEYWORD CTA CHECK in section 7).
 
 ==================================================
+4B. LONG VIDEO RULES (YOUTUBE LONG VIDEOS, KARTIK'S RULE 2026-12-28)
+
+These rules apply to EVERY new Long YouTube script and Long video from 2026-12-28 on. Existing episodes and videos are not changed. Nothing above in this file is removed by this section.
+
+1. SEQUENCE: keep the episode order, numbering, "previous episode recap" and "next episode teaser" consistent with the series and stage order. Never skip, reorder or rename an episode. Each Long script states "Episode N, Stage X" at the top and the next episode name at the end (if the next episode is not known yet, do not invent one: section 4A rule 6).
+2. NO LENGTH LIMIT: explain the topic fully and completely, step by step. Do not cut or compress the explanation to fit a duration. Kartik (2026-12-28): there is no maximum or target length for a Long video. The file size rules of section 6 still apply to the MP4.
+3. FIRST 10 SECONDS: say what the viewer will get from the video (a benefit line). No long intro and no channel intro.
+4. RECAP OR FRESH EXAMPLE every 2 to 3 minutes, so viewers stay.
+5. TERMINAL DEMO: for every command, show the command, its real output and explain it (real output only, section 6 and 6A).
+6. COMMON MISTAKE: show one common mistake and its fix inside the video.
+7. QUESTIONS: ask a question in the middle and at the end, asking viewers to answer in the comments.
+8. ENDING: point to the next video, and add a pinned-comment line with the notes link. The pinned comment uses the same per-reel keyword rule as section 4A rule 2. The existing PDF-to-Drive and Auto-DM link-file rules (sections 4 and 10A) stay unchanged: the Long job never makes the PDF and never pushes a link file; the pinned comment reuses the link file that the Short job made.
+9. TITLE AND THUMBNAIL: the YouTube title states the problem or the benefit. Thumbnail text is 3 to 4 words, big, one idea. The existing thumbnail rules (section 8) are not changed.
+10. CROSS-LINKS: link the matching Short or reel to its Long video, and link the Long video to related Shorts.
+11. UPLOAD DAY: one fixed upload day each week for the Long video: fixed weekly day, set by Kartik.
+
+DURATION: section 5 says the duration follows the actual audio. No other line in this file sets a limit or target length for Long videos; any such line is superseded for Long videos by this section (2026-12-28).
+
+STILL APPLIES: no subtitles or captions (section 6); the Long video has no background music, narration plus sound effects only (section 7); thumbnails (section 8); the final checklist (section 12A).
+
+==================================================
 5. LONG VIDEO PRODUCTION
 
 When I select LONG:
@@ -797,6 +818,7 @@ Kartik's rule (2026-12-28). Applies to every series episode job and every standa
    - Long prompt fixed: prompts/Long_Form_Video_Prompt.txt, on main with the fix
    - Short prompt fixed: prompts/Short_Video_Prompt.txt, on main with the fix
    - Script rules (section 4A, rules 1 to 7, new scripts from 2026-12-28): ✅ only when the script on main follows all 7; otherwise ⬜ with the missing rule numbers named. Rule 2 keyword: ✅ only when the reel's keyword (one topic word, 3 to 8 CAPS letters, never a fixed word) is the same in the script CTA, in the TRIGGER KEYWORD line of the Notes PDF link file (when that file exists) and in the caption or card; a mismatch is ⬜ with rule 2 named.
+   - Long script rules (section 4B, rules 1 to 11, new Long scripts from 2026-12-28): ✅ only when the Long script on main follows all 11; otherwise ⬜ with the missing rule numbers named.
    - Long video: video/ (the Long MP4), only if it is on main
    - Short video: video/ (the Short MP4), only if it is on main
    - Notes PDF link file: metadata/..._PDF_LINK.txt. SHORT job only; in a LONG job leave this line out.
