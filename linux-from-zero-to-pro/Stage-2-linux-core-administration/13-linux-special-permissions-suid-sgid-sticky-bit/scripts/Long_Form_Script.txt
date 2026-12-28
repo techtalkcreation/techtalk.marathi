@@ -1,6 +1,8 @@
-तुम्ही Linux मध्ये chmod 777 वापरून access problem solve करता का? थांबा! काही वेळा खरी security समस्या तिथूनच सुरू होते. आज तुम्ही SUID, SGID आणि Sticky Bit समजून घ्याल, ते RHEL 9.8 मध्ये सुरक्षितपणे कसे तपासायचे आणि सेट करायचे हे शिकाल, आणि कोणत्या चुका production server ला धोक्यात टाकू शकतात हेही समजेल.
+chmod 777 हा security चा उपाय नाही!
 
-या Reel चा keyword आहे SUID. Notes PDF Instagram DM ने मिळवण्यासाठी comment करा: SUID. हा keyword लक्षात ठेवा.
+या Reel चा keyword SUID आहे. Notes PDF Instagram DM ने मिळवण्यासाठी comment करा: SUID.
+
+आज तुम्ही SUID, SGID आणि Sticky Bit समजून घ्याल, ते RHEL 9.8 मध्ये सुरक्षितपणे कसे तपासायचे आणि सेट करायचे हे शिकाल, आणि कोणत्या चुका production server ला धोक्यात टाकू शकतात हेही समजेल.
 
 मी Tux! चला, Linux च्या आत डोकावूया.
 
