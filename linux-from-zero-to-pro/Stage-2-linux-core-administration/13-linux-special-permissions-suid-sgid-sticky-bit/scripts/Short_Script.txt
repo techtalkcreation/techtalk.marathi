@@ -1,0 +1,13 @@
+chmod 777 हा उपाय नाही! Linux मध्ये तीन special permissions आहेत, आणि त्यांचा चुकीचा वापर security risk बनू शकतो.
+
+या Reel चा keyword SUID आहे. Notes PDF Instagram DM ने मिळवण्यासाठी comment करा: SUID.
+
+SUID म्हणजे executable file चालताना effective user ID त्या file च्या owner प्रमाणे होतो. SGID executable वर group identity बदलतो, आणि directory वर set केल्यास नवीन files group inherit करतात.
+
+Sticky Bit shared directory मध्ये दुसऱ्याची file delete किंवा rename करण्यापासून users ला रोखतो. म्हणूनच /tmp सारख्या directory मध्ये तो उपयोगी असतो.
+
+लक्षात ठेवा, lowercase s किंवा t आणि uppercase S किंवा T यांचा अर्थ वेगळा असतो. आणि production binaries वर कधीही प्रयोग करू नका.
+
+तुम्ही आधी SUID वापरलंय की SGID? Comment करा!
+
+पुढच्या Episode 14 मध्ये: Linux Package Management — APT, DNF आणि RPM.
