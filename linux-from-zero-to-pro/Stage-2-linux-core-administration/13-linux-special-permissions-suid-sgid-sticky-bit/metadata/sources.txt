@@ -1,0 +1,40 @@
+EPISODE 13 — RESEARCH SOURCES
+Linux Special Permissions — SUID, SGID, Sticky Bit | RHEL 9.8
+Research date: 2026-12-28
+
+OFFICIAL / PRIMARY REFERENCES
+
+1. Red Hat Enterprise Linux 9 Documentation — Configuring basic system settings, Chapter 9: Managing file system permissions.
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/
+Use for RHEL 9 permission model, ownership, chmod and general permission context.
+
+2. Red Hat Enterprise Linux 9 Documentation — Configuring basic system settings.
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/htmlsingle/configuring_basic_system_settings/index
+
+3. Linux man-pages — chmod(2).
+https://man7.org/linux/man-pages/man2/chmod.2.html
+Defines S_ISUID (04000), S_ISGID (02000), S_ISVTX (01000) and permission-bit behavior.
+
+4. Linux man-pages — mount(8).
+https://man7.org/linux/man-pages/man8/mount.8.html
+Documents suid/nosuid mount options and their effect on honoring SUID/SGID bits.
+
+5. Red Hat — Linux permissions: SUID, SGID, and sticky bit.
+https://www.redhat.com/en/blog/suid-sgid-sticky-bit
+Practical explanation and examples of SUID, SGID directory inheritance and Sticky Bit.
+
+6. OpenSCAP Security Guide — RHEL 9 guide.
+https://static.open-scap.org/ssg-guides/ssg-rhel9-guide-anssi_bp28_intermediary.html
+Security guidance for sticky bits on world-writable directories.
+
+TECHNICAL NOTES
+- SUID on an executable sets process effective UID to the executable file owner's UID when the bit is honored.
+- SGID on an executable sets process effective GID to the file's group. On a directory, newly created entries inherit the directory's group, subject to filesystem/application behavior.
+- Sticky Bit on a directory restricts deletion/renaming of entries; it does not make files immutable.
+- Lowercase s/t indicates special bit plus corresponding execute bit. Uppercase S/T indicates special bit set without the corresponding execute bit.
+- Octal special digit values: SUID 4, SGID 2, Sticky 1. Values combine.
+- SGID group inheritance does not guarantee group-write permission. Mode creation, umask, default ACL and application behavior still matter.
+- nosuid suppresses honoring SUID/SGID bits on that mounted filesystem.
+- SELinux is a separate mandatory access-control layer; special permission bits do not bypass SELinux policy.
+- /usr/bin/passwd and /tmp are read-only conceptual examples only. No changes to system files or directories are part of this lesson.
+- Authored terminal outputs are illustrative expected outputs unless production captures and verifies them live.
