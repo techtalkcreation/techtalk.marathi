@@ -1735,6 +1735,26 @@ QUALITY CHECK
   updated and clearly identify any episode whose final-video timestamp
   still needs verification.
 
+
+19.15 YOUTUBE TITLE EPISODE-NUMBER PREFIX (KARTIK'S RULE, 2026-12-30)
+
+- For every numbered Linux From Zero To Pro episode, the episode number
+  MUST be the very first text in the YouTube video title inside
+  metadata/youtube-metadata.txt.
+- Use this exact title pattern:
+  "Episode NN: <Topic Title> | Linux From Zero To Pro"
+  Example: "Episode 14: Linux Package Management — APT, DNF and RPM | Linux From Zero To Pro"
+- Use the correct two-digit episode number (00, 01, 02, ... 36).
+  Do not put an emoji, series name, hook, topic phrase or any other text
+  before "Episode NN:".
+- Apply this to the full-length YouTube video title only. Do not change
+  Instagram metadata, Short titles/captions, or standalone-video titles.
+- Before delivery, verify that the TITLE field in every newly created
+  episode's youtube-metadata.txt begins with the correct "Episode NN:".
+- This is mandatory for all future episodes. When revising an existing
+  episode's YouTube metadata, correct its title to this format as well,
+  without changing unrelated metadata.
+
 ======================================================================
 20. THUMBNAILS: NOT CREATED OR UPLOADED BY CHATGPT (OVERRIDES ALL EARLIER MENTIONS)
 ======================================================================
