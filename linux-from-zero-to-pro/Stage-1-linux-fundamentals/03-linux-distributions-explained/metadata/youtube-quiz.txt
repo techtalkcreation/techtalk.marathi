@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 03
+Topic: Linux Distributions Explained
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Linux distribution म्हणजे काय?
+A. फक्त Linux kernel
+B. Kernel सोबत आवश्यक libraries, utilities, package tools आणि configuration एकत्र केलेली usable system
+C. फक्त terminal theme
+D. फक्त hardware driver
+Correct answer: B
+Explanation: Distribution मध्ये kernel सोबत system software आणि tools एकत्र करून वापरण्यायोग्य operating system तयार होते.
+Placement: Definition and components of a Linux distribution.
+Timestamp: Verify against final YouTube video.
+
+Q2. Distribution निवडताना कोणता घटक महत्त्वाचा आहे?
+A. फक्त wallpaper
+B. Package management, release model, support आणि use case
+C. फक्त logo
+D. फक्त desktop icons
+Correct answer: B
+Explanation: Distro निवडताना software management, updates, support आणि ती कोणत्या कामासाठी बनवली आहे हे पाहावे.
+Placement: Factors for choosing a distribution.
+Timestamp: Verify against final YouTube video.
+
+Q3. RHEL चा मुख्य target use case कोणता?
+A. Enterprise आणि production server environments
+B. फक्त gaming
+C. फक्त school drawing software
+D. फक्त mobile app development
+Correct answer: A
+Explanation: Red Hat Enterprise Linux हे enterprise आणि server workloads साठी वापरले जाणारे commercial Linux distribution आहे.
+Placement: RHEL distribution overview.
+Timestamp: Verify against final YouTube video.
