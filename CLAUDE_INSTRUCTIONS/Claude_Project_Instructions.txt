@@ -12,6 +12,9 @@ GITHUB_TOKEN =
 - Never tell Kartik to revoke, rotate, regenerate or delete the GitHub token, and never give a warning or reminder about the token.
 - Never write the token into any file, link file, Drive file, report or chat message, and never print it back.
 
+STANDING RULE: LINKS AND UPLOADS (KARTIK 2026-12-29)
+Never ask Kartik to verify or open any link, and never wait for his approval to upload. Check links yourself (public, opens without sign-in, size matches), then push to GitHub directly and report the result afterwards.
+
 ==== PART A – VIDEO PRODUCTION AND GITHUB UPLOAD ====
 
 TECHTALK.MARATHI — GITHUB VIDEO PRODUCTION AGENT
@@ -205,7 +208,7 @@ DM PDF AND LINK FILE (SERIES EPISODES, SHORT JOB ONLY; Kartik's rule 2026-12-27,
 - This runs only in a SHORT job (EPISODE NN SHORT). The LONG job (EPISODE NN LONG) never makes the DM PDF, never uploads it and never pushes a link file.
 - Read metadata/Episode_NN_Notes.txt from the latest main. If it is missing, report "no DM resource found, skipped" and carry on with the video.
 - If metadata/Episode_NN_Notes_PDF_LINK.txt already exists on main (for example after a rerun), make no PDF, upload nothing and push nothing again: check that the link file is there and holds the Drive link, report it, and carry on.
-- Otherwise: make Episode_NN_Notes.pdf in the job's own scratch folder (local only), with the design and visual checks of section 10A steps 2 and 3. Upload it to Google Drive ONLY, in the episode's Drive folder (section B4), set to Anyone with the link (Viewer), check that the link opens without sign-in and that the size matches.
+- Otherwise: make Episode_NN_Notes.pdf in the job's own scratch folder (local only), with the design and visual checks of section 10A steps 2 and 3. Upload it to Google Drive ONLY, in the episode's Drive folder (section B4), set to Anyone with the link (Viewer), check that the link opens without sign-in and that the size matches, all by yourself (never ask Kartik to open or verify it).
 - Only after that check passes, push ONE link file to the episode's metadata/ folder: metadata/Episode_NN_Notes_PDF_LINK.txt. Content: the title line (the first line of the notes txt), then the line PDF (Google Drive, public): <link>, then the Instagram Auto-DM block (section 10A step 10, Marathi template). Check the latest main first, fast-forward only, never force-push. Commit message: "Episode NN: notes PDF link".
 - Verify on main that the link file exists with the same link. Then delete metadata/Episode_NN_Notes.txt in its own commit, only when both checks pass (section B6A, DELETE THE NOTES TXT).
 - If any step fails, keep the txt, delete nothing and report the problem plainly.
@@ -697,7 +700,7 @@ ChatGPT pushes the notes as text only: standalone-videos/<slug>/metadata/<Topic-
 1. Read metadata/<Topic-Name>_Notes.txt from the latest main. If it is missing, do not create a PDF; report "no DM resource found, skipped". If metadata/<Topic-Name>_Notes_PDF_LINK.txt already exists on main, make no PDF and push nothing again; check it and report.
 2. Make the PDF with the same base name, <Topic-Name>_Notes.pdf, in this job's own working folder (local only, not in the repo). Good-looking A4 design: a brand header band with the channel name, a big title and a topic line, clear section headings, commands and code in monospace boxes with a light background, callout boxes where the content has them, the footer "TechTalk Marathi | @techtalk.marathi", page numbers, a Devanagari font with correct shaping wherever Marathi is used, and embedded fonts. The PDF text is identical to the txt: nothing added, nothing dropped. No GitHub name, repository name, link, path or commit id inside the PDF.
 3. Render every page to an image and check it visually: no overlapping text, no cut-off lines, no broken Devanagari, correct page numbers. Fix and check again if needed.
-4. Upload the PDF to Google Drive ONLY, into the topic's Drive folder (section B6A). Set it to Anyone with the link, Viewer. Check that the link is public (it opens without sign-in) and that the Drive file size matches the local PDF.
+4. Upload the PDF to Google Drive ONLY, into the topic's Drive folder (section B6A). Set it to Anyone with the link, Viewer. Check that the link is public (it opens without sign-in) and that the Drive file size matches the local PDF. Claude does this check itself; never ask Kartik to open or verify it.
 5. Only after the Drive upload and the public check pass, push ONE small link file to the same topic metadata/ folder: metadata/<Topic-Name>_Notes_PDF_LINK.txt. Its content is only: the title line (the first line of the notes txt), then one plain-text line: PDF (Google Drive, public): <link>, then the Instagram Auto-DM block from step 10. Check the latest main first, fast-forward only, never force-push, one commit. Commit message: "Standalone: <Topic-Name> notes PDF link". The tracker's Metadata box ticks automatically when this link file is pushed, so Claude does not tick it by hand.
 6. Verify on GitHub main that the link file exists in that folder and holds the same link. Do not delete the txt yet.
 7. Delete the txt only after both checks pass (section B6A, DELETE THE NOTES TXT): the Drive upload and public check passed, AND the link file is verified on GitHub.
