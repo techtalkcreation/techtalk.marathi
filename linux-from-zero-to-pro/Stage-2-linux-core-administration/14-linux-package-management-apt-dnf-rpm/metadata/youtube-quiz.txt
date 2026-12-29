@@ -1,0 +1,36 @@
+YOUTUBE VIDEO QUIZ — EPISODE 14
+Topic: Linux Package Management — APT, DNF and RPM
+Platform: Full-length YouTube video only
+Questions: 3
+Status: Draft based on the official series roadmap. The Episode 14 Long_Form_Script.txt was not present in the main branch when this quiz was added. Verify every question against the final episode script before publishing.
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. RHEL 9.8 मध्ये packages install आणि manage करण्यासाठी कोणता high-level package manager वापरला जातो?
+A. APT
+B. DNF
+C. dpkg
+D. pacman
+Correct answer: B
+Explanation: RHEL 9.8 मध्ये DNF हा package manager वापरला जातो. तो repositories मधून packages install, update आणि remove करू शकतो.
+Placement: DNF introduction and RHEL package-management workflow.
+Timestamp: Verify against final YouTube video.
+
+Q2. RPM चा मुख्य संबंध कशाशी आहे?
+A. Debian package database only
+B. Red Hat Package Manager / RPM package format and tooling
+C. Linux shell scripting
+D. Network routing
+Correct answer: B
+Explanation: RPM हे Red Hat ecosystem मधील package format आणि त्यासंबंधित tooling आहे. DNF package dependencies आणि repositories सारखी कामे higher-level पद्धतीने हाताळतो.
+Placement: RPM versus DNF explanation.
+Timestamp: Verify against final YouTube video.
+
+Q3. APT प्रामुख्याने कोणत्या Linux distribution family मध्ये वापरले जाते?
+A. Debian आणि Ubuntu
+B. RHEL आणि Fedora
+C. Alpine only
+D. Arch Linux only
+Correct answer: A
+Explanation: APT हे Debian-based distributions, जसे Debian आणि Ubuntu, मध्ये package management साठी वापरले जाते.
+Placement: APT comparison and distribution families.
+Timestamp: Verify against final YouTube video.
