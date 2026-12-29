@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 09
+Topic: Linux File and Directory Management
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Absolute path ची सुरुवात कशाने होते?
+A. Current directory च्या नावाने
+B. Slash (/) ने
+C. Dot (.) नेच
+D. Home directory च्या username ने
+Correct answer: B
+Explanation: Absolute path root directory / पासून सुरू होतो आणि पूर्ण location दर्शवतो.
+Placement: Absolute versus relative paths.
+Timestamp: Verify against final YouTube video.
+
+Q2. File rename किंवा move करण्यासाठी कोणती command वापरतात?
+A. mv
+B. cp
+C. pwd
+D. cat
+Correct answer: A
+Explanation: mv source ला destination वर हलवते; त्याच directory मध्ये destination नाव बदलल्यास rename होते.
+Placement: Moving and renaming files.
+Timestamp: Verify against final YouTube video.
+
+Q3. चुकीच्या directory मधून destructive command चालण्याचा धोका कमी करण्यासाठी काय करावे?
+A. आधी pwd आणि ls वापरून location आणि contents तपासावेत
+B. प्रत्येक वेळी sudo वापरावे
+C. फक्त rm -rf वापरावे
+D. Terminal बंद करावा
+Correct answer: A
+Explanation: Destructive operation आधी current location आणि target files तपासणे महत्त्वाचे आहे.
+Placement: Safe file deletion / safety checks.
+Timestamp: Verify against final YouTube video.
