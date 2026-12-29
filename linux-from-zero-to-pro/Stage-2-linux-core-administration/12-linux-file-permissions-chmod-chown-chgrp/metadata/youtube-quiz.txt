@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 12
+Topic: Linux File Permissions — chmod, chown, chgrp
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Permission string -rw-r----- मध्ये पहिल्या तीन permission characters कोणासाठी असतात?
+A. Others
+B. Group
+C. Owner
+D. Root only
+Correct answer: C
+Explanation: File type character नंतरचे पहिले तीन bits owner साठी, पुढचे तीन group साठी आणि शेवटचे तीन others साठी असतात.
+Placement: Reading ls -l permission string.
+Timestamp: Verify against final YouTube video.
+
+Q2. File permissions बदलण्यासाठी कोणती command वापरतात?
+A. chmod
+B. chown
+C. chgrp
+D. useradd
+Correct answer: A
+Explanation: chmod file किंवा directory चे permission bits बदलते.
+Placement: chmod symbolic and numeric modes.
+Timestamp: Verify against final YouTube video.
+
+Q3. File चा group owner बदलण्यासाठी कोणती command वापरतात?
+A. chown
+B. chgrp
+C. chmod
+D. groupadd
+Correct answer: B
+Explanation: chgrp file किंवा directory चा group ownership बदलते.
+Placement: chgrp and ownership commands.
+Timestamp: Verify against final YouTube video.
