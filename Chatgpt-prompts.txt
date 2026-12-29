@@ -422,6 +422,17 @@ SCRIPT NOTES CALL TO ACTION (MANDATORY FOR NEW SCRIPTS, FROM 2026-12-27, NEW Lon
 
 SPOKEN CTA RULE (KARTIK 2026-12-29, msg 10414): The spoken CTA is direct: just 'comment <KEYWORD>' (in the script's language). Never speak filler such as 'this video's keyword is ...'; no platform or app names. Applies to new Long and Short scripts only.
 
+6A. SHORT PACE AND SIMPLE WORDS (KARTIK'S RULE, 2026-12-29, msg 10676)
+
+Applies to EVERY new Short or reel script: Marathi series Shorts, Marathi standalone Shorts, and any future Short or reel. New scripts only; existing scripts are not changed.
+
+- FAST: the hook is the first line. Short sentences, one idea per line (a line break after each idea). No slow intro, no repeated point, no filler. Write it so it can be said quickly and clearly: tez, never slow, never whispered.
+- SIMPLE: plain everyday Marathi, with the common English words people use in daily speech. Avoid heavy jargon and formal textbook words. If a technical term is needed, keep the English term and add one short simple line that explains it, for example: "Command म्हणजे computer ला दिलेली एक सूचना."
+- ON-SCREEN WORDS: the on-screen cards and labels are few and simple. They stay outside the spoken narration (section 2, script format).
+- LENGTH: the 60 to 80 second target stays. Write for the faster pace. If the script cannot reach the target without filler, say so in the output notes instead of padding it.
+- LONG SCRIPTS: normal pace and full explanation (section 5). Only the simple words rule applies to them: explain every idea in plain words.
+
+
 ======================================================================
 7. VISUAL STORYTELLING AND CINEMATIC PRODUCTION
 ======================================================================

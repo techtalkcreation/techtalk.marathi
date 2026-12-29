@@ -256,6 +256,21 @@ DURATION: section 5 says the duration follows the actual audio. No other line in
 
 STILL APPLIES: no subtitles or captions (section 6); the Long video has no background music, narration plus sound effects only (section 7); thumbnails (section 8); the final checklist (section 12A).
 
+4C. SHORT REELS: FAST PACE AND SIMPLE WORDS (KARTIK'S RULE, 2026-12-29, msg 10676)
+
+Scope: EVERY Short and reel: the Marathi series Shorts, the Marathi standalone Shorts, the desi reels, and any future Short or reel. It applies to every Short or reel made from 2026-12-29 on. Existing scripts, audio and videos are NOT changed by this section.
+
+1. FAST PACE: the narration is delivered quickly (tez, fast pace). Never slow, never whispered, never monotone. Rule 7 gives the voice setting.
+2. TIGHT SCENE CHANGES: cut to a new visual often. In a Short no still scene lasts more than 3 seconds (section 6 keeps the 5-second check for Long videos). No dead air: no empty gap, no long pause, no long intro.
+3. HOOK IN THE FIRST LINE: the first spoken line is the hook, and the first visual supports it (section 4A rule 1).
+4. SHORT SENTENCES: one idea per sentence. No long lists and no filler words.
+5. SIMPLE WORDS: explain every idea in plain everyday words. Avoid heavy jargon. If a technical term must be used (for example command, server, permission), explain it in one short, simple line right after it. Do not translate an English technical term just to sound fancy.
+6. SIMPLE ON-SCREEN TEXT: on-screen cards and labels are short and simple, a few plain words each. Section 6 still applies: no subtitles or captions of the narration.
+7. VOICE-OVER FOR SHORT AND REEL NARRATION (for the audio maker): always faster delivery (tez, fast pace), with the male voice gemini:Achird, in Marathi. Still clear: never slow, never whispered, no monotone.
+8. LONG VIDEOS ARE NOT MADE FASTER: a Long video keeps its normal pace and full explanation (section 4B). Rule 5 (simple words) applies to Long videos too: explain every idea simply.
+9. LENGTH: the Short length target (60 to 80 seconds) stays. If the faster pace makes a Short fall short of it, report it to Kartik. Do not add filler and do not cut the central idea.
+
+
 ==================================================
 5. LONG VIDEO PRODUCTION
 
@@ -449,6 +464,8 @@ NEVER:
 - Skip sections.
 - Unnaturally speed up the voice.
 - Replace the supplied MP3 with generated speech.
+
+SHORT AND REEL PACE (KARTIK 2026-12-29, msg 10676; see section 4C): new Short and reel narration is generated with faster delivery (tez) and the male voice gemini:Achird, never slow or whispered. Existing approved MP3 files are never re-speeded with an effect or replaced. Long narration keeps the normal pace. Every Short uses simple on-screen words (section 4C rule 6).
 
 START KEYWORD CTA CHECK (Kartik, 2026-12-27, new episodes and standalone videos only): where the voiceover is generated from the script as it is, check before use that the script carries the spoken keyword CTA line (section 4A rule 2: the reel's own keyword, never a fixed word) early, right after the hook (the first spoken sentence or two). Timings come from the real audio, never a fixed second count. If it is missing or comes too late, report it and do not edit the script.
 
