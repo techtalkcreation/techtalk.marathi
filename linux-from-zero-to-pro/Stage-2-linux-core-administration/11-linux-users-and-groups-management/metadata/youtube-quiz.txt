@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 11
+Topic: Linux Users and Groups Management
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Linux user ची numeric identity कोणती?
+A. GID
+B. UID
+C. PID
+D. UUID
+Correct answer: B
+Explanation: UID म्हणजे User ID. Linux user accounts ओळखण्यासाठी numeric UID वापरतो.
+Placement: UID and user identity.
+Timestamp: Verify against final YouTube video.
+
+Q2. नवीन group तयार करण्यासाठी RHEL मध्ये कोणती command वापरता येते?
+A. groupadd
+B. usermod
+C. passwd
+D. chmod
+Correct answer: A
+Explanation: groupadd command नवीन group तयार करते.
+Placement: Creating groups.
+Timestamp: Verify against final YouTube video.
+
+Q3. Existing user ला supplementary group मध्ये add करण्यासाठी कोणती command वापरता येते?
+A. usermod -aG
+B. userdel -r
+C. chgrp -R
+D. passwd -l
+Correct answer: A
+Explanation: usermod -aG वापरल्याने user च्या supplementary groups मध्ये group जोडता येतो. -a वापरणे महत्त्वाचे आहे, अन्यथा existing supplementary group list replace होऊ शकते.
+Placement: Adding users to supplementary groups.
+Timestamp: Verify against final YouTube video.
