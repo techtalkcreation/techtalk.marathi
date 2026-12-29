@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 13
+Topic: Linux Special Permissions — SUID, SGID, Sticky Bit
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Executable file वर SUID set असेल, तर process चा effective UID कोणाच्या UID प्रमाणे होतो?
+A. File च्या owner च्या UID प्रमाणे
+B. नेहमी root च्या UID प्रमाणे
+C. File execute करणाऱ्या group च्या GID प्रमाणे
+D. नेहमी nobody च्या UID प्रमाणे
+Correct answer: A
+Explanation: SUID executable चालवल्यावर process चा effective user ID त्या executable file च्या owner च्या UID प्रमाणे होतो.
+Placement: SUID behavior and effective UID.
+Timestamp: Verify against final YouTube video.
+
+Q2. Shared directory मध्ये Sticky Bit चा सामान्य उपयोग काय?
+A. प्रत्येक user ला root बनवणे
+B. Users ना इतर users च्या files delete किंवा rename करण्यापासून रोखणे
+C. सर्व files executable करणे
+D. Group ownership काढून टाकणे
+Correct answer: B
+Explanation: Sticky Bit असलेल्या shared directory मध्ये साधारणपणे file owner, directory owner किंवा privileged user ला file delete/rename करता येते.
+Placement: Sticky Bit behavior and shared directory example.
+Timestamp: Verify against final YouTube video.
+
+Q3. SGID directory वर set केल्यास नवीन files आणि subdirectories बाबत सामान्यतः काय होते?
+A. त्या directory चा group inherit होतो
+B. सर्व files root च्या मालकीच्या होतात
+C. प्रत्येक file ला SUID मिळतो
+D. Directory read-only होते
+Correct answer: A
+Explanation: SGID directory मध्ये नवीन entries parent directory चा group inherit करतात; यामुळे shared team directories manage करणे सोपे होते.
+Placement: SGID directory inheritance.
+Timestamp: Verify against final YouTube video.
