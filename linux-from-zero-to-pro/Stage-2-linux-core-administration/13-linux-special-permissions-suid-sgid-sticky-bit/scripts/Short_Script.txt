@@ -1,6 +1,6 @@
 chmod 777 हा उपाय नाही! Linux मध्ये तीन special permissions आहेत, आणि त्यांचा चुकीचा वापर security risk बनू शकतो.
 
-या video चा keyword SUID आहे. Notes PDF DM ने मिळवण्यासाठी comment करा: SUID.
+Notes साठी comment करा: SUID.
 
 SUID म्हणजे executable file चालताना effective user ID त्या file च्या owner प्रमाणे होतो. SGID executable वर group identity बदलतो, आणि directory वर set केल्यास नवीन files group inherit करतात.
 
