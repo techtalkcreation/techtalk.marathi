@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 00
+Topic: Your Complete Linux Learning Journey
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Episode 00 चा मुख्य उद्देश काय आहे?
+A. Linux commands ची advanced practice
+B. संपूर्ण Linux learning journey आणि roadmap समजावणे
+C. फक्त RHEL installation शिकवणे
+D. Linux server troubleshoot करणे
+Correct answer: B
+Explanation: Episode 00 हा series introduction आहे. तो पाच stages मधील संपूर्ण learning journey चा नकाशा देतो.
+Placement: Series roadmap / five stages explanation.
+Timestamp: Verify against final YouTube video.
+
+Q2. Technical अर्थाने Linux म्हणजे काय?
+A. Desktop environment
+B. Package manager
+C. Kernel
+D. Text editor
+Correct answer: C
+Explanation: Linux हा kernel आहे. रोजच्या वापरात Linux म्हणताना अनेकदा kernel आणि इतर tools असलेली पूर्ण distribution अभिप्रेत असते.
+Placement: Linux kernel versus distribution explanation.
+Timestamp: Verify against final YouTube video.
+
+Q3. Episode 00 हा 36 core lessons मध्ये मोजला जातो का?
+A. हो, तो Episode 01 आहे
+B. हो, तो Stage 1 चा पहिला lesson आहे
+C. नाही, तो series introduction आहे
+D. फक्त Stage 5 मध्ये मोजला जातो
+Correct answer: C
+Explanation: Episode 00 हा introduction आहे. 36 core lessons Episode 01 पासून सुरू होतात.
+Placement: Episode 00 and 36-core-lesson clarification.
+Timestamp: Verify against final YouTube video.
