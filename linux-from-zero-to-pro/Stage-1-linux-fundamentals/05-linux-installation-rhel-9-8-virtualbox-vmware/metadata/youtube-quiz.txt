@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 05
+Topic: Linux Installation — RHEL 9.8 on VirtualBox / VMware
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. VirtualBox किंवा VMware मध्ये Linux install करताना guest OS ला कोणते resources assign केले जातात?
+A. vCPU, RAM, virtual disk आणि network
+B. फक्त keyboard
+C. फक्त browser cache
+D. फक्त printer
+Correct answer: A
+Explanation: Virtual machine तयार करताना CPU, memory, storage आणि network सारखे virtual hardware resources configure केले जातात.
+Placement: Virtual machine creation and hardware allocation.
+Timestamp: Verify against final YouTube video.
+
+Q2. RHEL 9.8 installation सुरू करण्यासाठी कोणता installation media वापरला जातो?
+A. RHEL 9.8 ISO image
+B. PNG screenshot
+C. ZIP archive of logs
+D. HTML page
+Correct answer: A
+Explanation: RHEL installer boot करण्यासाठी योग्य RHEL 9.8 ISO image वापरली जाते.
+Placement: Downloading / attaching the RHEL ISO.
+Timestamp: Verify against final YouTube video.
+
+Q3. Installation करताना storage destination निवडण्यापूर्वी काय तपासणे महत्त्वाचे आहे?
+A. योग्य virtual disk निवडली आहे का
+B. Desktop wallpaper चा रंग
+C. Browser bookmarks
+D. Keyboard backlight
+Correct answer: A
+Explanation: चुकीची disk निवडल्यास data loss होऊ शकतो. Lab VM मध्ये योग्य virtual disk निवडल्याची खात्री करावी.
+Placement: Installation destination / storage configuration.
+Timestamp: Verify against final YouTube video.
