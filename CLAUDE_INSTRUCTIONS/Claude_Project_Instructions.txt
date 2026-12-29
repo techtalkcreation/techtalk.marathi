@@ -225,6 +225,8 @@ These rules apply to EVERY new Marathi episode script written from 2026-12-28 on
 7. CAPTION: the caption that goes with the reel includes a question, the reel's comment keyword (rule 2) and 3 to 5 relevant hashtags.
 8. PLATFORM-NEUTRAL NARRATION AND SCRIPT (KARTIK 2026-12-29, msg 10374): Never mention any social media or app/platform name in narration or script (no Instagram, YouTube, Facebook, WhatsApp, Telegram, Reels, Shorts, etc.): the Long video is posted on YouTube and the Short on other apps, so the audio must be platform neutral. Use neutral words (comment, link, profile, channel, video). Scope: on-screen cards, captions, file names and metadata may keep a platform name, and the Auto-DM block is unchanged. Where rule 2 above names Instagram in the spoken line, say DM only. "DM" is generic and stays.
 
+9. SPOKEN CTA IS DIRECT (KARTIK 2026-12-29, msg 10414): The spoken CTA is direct: just 'comment <KEYWORD>' (in the script's language). Never speak filler such as 'this video's keyword is ...'; no platform or app names. Applies to every new Long and Short script from 2026-12-29 on; existing scripts and audio are not changed.
+
 STILL APPLIES:
 - No subtitles or captions in the video (section 6). The hook and the CTA are spoken lines, not on-screen subtitles.
 - Before production, check the new script against rules 1 to 7. If a rule is missing, report it and do not edit the script (same check as the START KEYWORD CTA CHECK in section 7).

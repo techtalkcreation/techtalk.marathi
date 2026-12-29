@@ -420,6 +420,8 @@ Instagram edit.
 
 SCRIPT NOTES CALL TO ACTION (MANDATORY FOR NEW SCRIPTS, FROM 2026-12-27, NEW Long and Short scripts only): Every NEW Long and Short script must include one short spoken Marathi line about notes at the START of the narration: right after the hook, early in the script (the first spoken sentence or two). Long: that line right after the hook, plus one short repeat at about 60 to 65 percent. Short: one line right after the hook. The comment keyword is PER REEL (rule from 2026-12-28): one short word of 3 to 8 CAPS letters taken from this reel's topic and chosen in the script (examples: SUDO for a sudo vs su reel, ROOT for a root-access reel, CHMOD for a permissions reel). Never reuse the same keyword for two reels in the same stage unless the PDF is the same. The same keyword is used in the script CTA, in the Auto-DM block and in the caption. It is never a fixed word such as Notes. Example (one short sentence, here for a sudo reel): "नोट्स हवे असतील तर कमेंटमध्ये SUDO लिहा." Keep it natural, one sentence, not salesy. Source: CLAUDE_INSTRUCTIONS/Claude_Project_Instructions.txt section 4A rule 2. The end of the script does NOT repeat the notes comment call; the end keeps its own closing line. Existing scripts and their recorded audio are NOT changed.
 
+SPOKEN CTA RULE (KARTIK 2026-12-29, msg 10414): The spoken CTA is direct: just 'comment <KEYWORD>' (in the script's language). Never speak filler such as 'this video's keyword is ...'; no platform or app names. Applies to new Long and Short scripts only.
+
 ======================================================================
 7. VISUAL STORYTELLING AND CINEMATIC PRODUCTION
 ======================================================================
