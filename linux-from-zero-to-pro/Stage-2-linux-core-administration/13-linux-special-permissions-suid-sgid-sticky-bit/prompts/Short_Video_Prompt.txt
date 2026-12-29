@@ -3,28 +3,28 @@ CREATOR: TechTalk Marathi | @techtalk.marathi
 STAGE: Stage 2 — Linux Core Administration
 SOURCE SCRIPT: scripts/Short_Script.txt
 SOURCE NOTES: metadata/Episode_13_Notes.txt
-SOURCE AUDIO: audio/Short_Audio.mp3 (real narration, 58.36 s, mono 44.1 kHz, 96 kbps); use unchanged and synchronize to its actual duration
+SOURCE AUDIO: audio/Short_Audio.mp3 (real narration, 54.96 s, mono 44.1 kHz, 96 kbps); use unchanged and synchronize to its actual duration
 OUTPUT: video/Linux-Special-Permissions-SUID-SGID-Sticky-Bit_Short_Video.mp4
 FORMAT: 9:16, 1080x1920, 30 FPS, H.264. One Short for YouTube Shorts and Instagram Reels.
 THUMBNAIL COVER REFERENCES (cover use only, not for video frames):
 - thumbnails/thumbnail-instagram-linux-special-permissions-suid-sgid-sticky-bit-2026-12-29.png (1080x1920)
 
 SOURCE OF TRUTH
-Use the supplied Short script exactly. Do not rewrite, shorten, reorder, translate or add narration. The real narration is 58.36 s. The video length follows the real narration length (58.4 s); do not pad with silence, extra narration or freeze frames to reach a target length. No subtitles, captions or burned-in narration text.
+Use the supplied Short script exactly. Do not rewrite, shorten, reorder, translate or add narration. The real narration is 54.96 s. The video length follows the real narration length (55.0 s); do not pad with silence, extra narration or freeze frames to reach a target length. No subtitles, captions or burned-in narration text.
 
 LENGTH NOTE
-The platform guidance for this Short is 60–80 s, but the supplied script as written runs 58.4 s. Keep the script as written and the video at 58.4 s. Any change to the length is the creator's decision and is not made in this package.
+The platform guidance for this Short is 60–80 s, but the supplied script as written now runs 55.0 s after the name removal (the earlier take ran 58.4 s). Keep the script as written and the video at 55.0 s. The Short sits below that guidance; any change is the creator's decision. Any change to the length is the creator's decision and is not made in this package.
 
 VISUAL DIRECTION
 Premium fast-paced technical explainer, dark graphite/navy, restrained teal and orange, sharp typography, layered parallax, kinetic type, terminal typing, animated permission-bit chips, split-screen comparisons, camera push-ins and purposeful transitions. Tux appears briefly and consistently; never obscure commands. No generic cyberpunk imagery or slideshow.
 
 BEATS (anchored to real narration timestamps from the word-level transcript check)
-1. 0:00–0:09 Hook: chmod 777 warning; animate standard x changing to s.
-2. 0:09–0:14.5 Keyword CTA: compact card COMMENT: SUID / Notes via Instagram DM, shown 9.5–14.5 s to match the spoken keyword line. This is a CTA card, not subtitles.
-3. 0:15.7–0:22.2 SUID: effective UID chip changes to file-owner identity; show -rws marker. No exploit.
-4. 0:22.2–0:29.5 SGID: directory group inheritance diagram; new file receives developers group. Show rwx separately.
-5. 0:29.5–0:38.6 Sticky Bit: shared directory with two user files; one user cannot remove the other's entry. /tmp is read-only example only.
-6. 0:38.6–0:58.4 Safety warning, question and Episode 14 teaser: APT, DNF and RPM.
+1. 0:00–0:06.2 Hook: chmod 777 warning; animate standard x changing to s.
+2. 0:06.2–0:11.2 Keyword CTA: compact card COMMENT: SUID / Notes via Instagram DM, shown 6.3–11.2 s to match the spoken keyword line (about 6.3–11.1 s). This is a CTA card, not subtitles.
+3. 0:11.6–0:14.5 SUID: effective UID chip changes to file-owner identity; show -rws marker. No exploit.
+4. 0:15.3–0:20.6 SGID: directory group inheritance diagram; new file receives developers group. Show rwx separately.
+5. 0:21.0–0:27.2 Sticky Bit: shared directory with two user files; one user cannot remove the other's entry. /tmp is read-only example only.
+6. 0:27.6–0:54.96 Safety warning, question and Episode 14 teaser: APT, DNF and RPM.
 
 ANIMATION QUALITY (MANDATORY)
 No plain slides, fade-only transitions, static scene >5 seconds or decorative animation without teaching value. Use parallax, kinetic typography, annotation chips, moving arrows, terminal typing, permission highlights, quick 2D diagrams, purposeful transitions and synchronized SFX. No layout held longer than 10–15 seconds.

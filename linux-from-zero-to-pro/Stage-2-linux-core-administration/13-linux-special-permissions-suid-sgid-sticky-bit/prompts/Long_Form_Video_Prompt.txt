@@ -6,14 +6,14 @@ NEXT: Episode 14 — Linux Package Management — APT, DNF, RPM
 PRIMARY ENVIRONMENT: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
 SOURCE SCRIPT: scripts/Long_Form_Script.txt
 SOURCE NOTES: metadata/Episode_13_Notes.txt
-SOURCE AUDIO: audio/Long_Form_Audio.mp3 (real narration, 20:29.9 = 1229.9 s, mono 44.1 kHz, 96 kbps, about 14.7 MB)
+SOURCE AUDIO: audio/Long_Form_Audio.mp3 (real narration, 20:22.7 = 1222.7 s, mono 44.1 kHz, 96 kbps, about 14.7 MB)
 OUTPUT: video/Linux-Special-Permissions-SUID-SGID-Sticky-Bit_Long_Form_Video.mp4
 THUMBNAIL COVER REFERENCES (cover use only, not for video frames):
 - thumbnails/thumbnail-youtube-linux-special-permissions-suid-sgid-sticky-bit-2026-12-29.png (1920x1080)
 - thumbnails/thumbnail-instagram-linux-special-permissions-suid-sgid-sticky-bit-2026-12-29.png (1080x1920)
 
 SOURCE OF TRUTH
-Use the supplied Long_Form_Script.txt as the exact narration. Do not rewrite, shorten, reorder, translate or add narration. The real narration is supplied in audio/Long_Form_Audio.mp3 and is 1229.9 s (20:29.9) long. Use that file unchanged and align all visual events to its final waveform. The storyboard timings below are anchors on that real length; re-time everything else to the waveform.
+Use the supplied Long_Form_Script.txt as the exact narration. Do not rewrite, shorten, reorder, translate or add narration. The real narration is supplied in audio/Long_Form_Audio.mp3 and is 1222.7 s (20:22.7) long. Use that file unchanged and align all visual events to its final waveform. The storyboard timings below are anchors on that real length; re-time everything else to the waveform.
 
 FORMAT AND VISUAL IDENTITY
 Landscape 16:9, 1920x1080, 25 FPS (24/30 only if required), H.264 MP4. Dark graphite/deep navy base, restrained teal and warm orange highlights, premium editorial technology explainer. Tux is a small consistent black-and-white penguin with orange beak/feet. No generic cyberpunk montage, random holograms or floating code walls. No subtitles, captions or burned-in narration text. Long video has NO background music; narration plus subtle sound effects only.
@@ -34,29 +34,29 @@ TECHNICAL ACCURACY AND SAFETY
 - No live execution is claimed. Designed outputs must be labeled “Illustrative expected output”.
 
 MID-VIDEO AND OPENING NOTES CTA (on-screen only)
-- Opening keyword card: 0:03–0:11, matching the spoken keyword line (SUID, comment on Instagram for Notes). Compact card “COMMENT: SUID / Notes via Instagram DM”. Not subtitles.
-- Mid-video Notes card: 05:50–05:55 (5 s), at about 28% of runtime.
-- Repeat as a smaller lower-third: 12:50–12:54 (4 s), at about 63% of runtime.
+- Opening keyword card: 0:03–0:10, matching the spoken keyword line (SUID, comment on Instagram for Notes). Compact card “COMMENT: SUID / Notes via Instagram DM”. Not subtitles.
+- Mid-video Notes card: 04:56–05:04 (8 s), matching the spoken comment-and-Notes line (about 04:56–05:03), at about 24% of runtime.
+- Repeat as a smaller lower-third: 06:18–06:22 (4 s), matching the second spoken Notes line (about 06:18–06:22), at about 31% of runtime.
 - Text for both: “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा”
 - On-screen text only; not subtitles or narration.
 
-STORYBOARD — anchors on the real 1229.9 s narration
+STORYBOARD — anchors on the real 1222.7 s narration
 Beats keep the script order. Anchors below were checked against the narration with spoken-word timestamps; the beats between anchors are spread across the gap in script order and re-timed to the waveform.
-1. 0:00–0:11 hook and benefit. Show chmod 777 warning and permission string morphing from -rwxr-xr-x to -rwsr-xr-x. Opening keyword card 0:03–0:11.
+1. 0:00–0:11 hook and benefit. Show chmod 777 warning and permission string morphing from -rwxr-xr-x to -rwsr-xr-x. Opening keyword card 0:03–0:10.
 2. Tux and Episode context: transition from Episode 12 owner/group/others grid to the additional special-bits row.
 3. Why special bits exist: three distinct scenarios — controlled program privilege, shared team directory, public temporary directory.
 4. SUID anatomy: magnify -rwsr-xr-x; highlight user execute slot. Compare -rwSr-xr-x. Explain real UID vs effective UID.
 5. SUID example: /usr/bin/passwd as read-only conceptual reference only. Never alter it. Show safe audit command: sudo find /usr -xdev -type f -perm -4000 -print. Label output illustrative unless captured live.
 6. SGID executable: animate effective GID switching to file group; show -rwxr-sr-x and uppercase S comparison.
 7. SGID directory: Pune IT company collaboration example. Animate a newly created file inheriting developers group; visually separate group ownership from rwx/umask/default ACL.
-8. Safe RHEL lab: only /srv/techtalk-special-lab in disposable test VM. Show identity checks before optional setup. Show command sudo install -d -o root -g developers -m 2770 /srv/techtalk-special-lab and ls -ld. Warn that install -d can change existing path metadata; use only a newly verified path. Anchor: about 10:40 (640 s).
+8. Safe RHEL lab: only /srv/techtalk-special-lab in disposable test VM. Show identity checks before optional setup. Show command sudo install -d -o root -g developers -m 2770 /srv/techtalk-special-lab and ls -ld. Warn that install -d can change existing path metadata; use only a newly verified path. Anchor: about 10:33 (633 s).
 9. Sticky Bit: two users' files in a shared directory; show blocked cross-user delete/rename. Show /tmp only as a read-only example. Never change /tmp. Show drwxrwxrwt and uppercase T when others execute is absent.
 10. Numeric/symbolic modes: animate 4/2/1; show chmod g+s, chmod u-s, chmod g-s, chmod +t, chmod -t. Explain 4755, 2770, 1777, 3770.
 11. Common mistakes: 755 vs 4755; SGID inheritance does not guarantee group write; Sticky Bit is not immutable; lowercase vs uppercase markers.
 12. nosuid and SELinux: mount option gate suppressing SUID/SGID; SELinux as a separate policy layer.
 13. Audit workflow: SUID/SGID file and directory searches, stat, rpm -qf, findmnt and getcap. Do not label every SUID file malicious or recommend deleting it.
-14. AI ke saath: read-only investigation prompt with OS version, path, ls -l, stat, package owner and mount options. No fabricated AI answer. Safety: verify docs, understand commands, test in disposable VM; never blindly run as root. Anchor: about 16:40 (1000 s).
-15. Career/interview recap, Stage 2 challenge, comment questions and Episode 14 teaser. Anchor: summary and teaser section starts at about 19:30 (1170 s) and runs to the end at 20:29.9.
+14. AI ke saath: read-only investigation prompt with OS version, path, ls -l, stat, package owner and mount options. No fabricated AI answer. Safety: verify docs, understand commands, test in disposable VM; never blindly run as root. Anchor: about 16:33 (993 s).
+15. Career/interview recap, Stage 2 challenge, comment questions and Episode 14 teaser. Anchor: summary and teaser section starts at about 19:23 (1163 s) and runs to the end at 20:22.7.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 A. Inspect installed skill list and read instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt, plus relevant video/animation/audio skills. Invoke only installed, relevant skills. audio-effects-for-video is mandatory; if unavailable, report that honestly.
@@ -65,8 +65,8 @@ C. Narration unchanged and dominant. No Long background music. No clipping, pops
 D. No subtitles, captions or burned-in narration text.
 E. Final report: exact skills invoked, SFX files/timings/source path, limitations, actual duration, resolution, FPS, bitrate and file size. Never invent verification.
 F. Output file: Linux-Special-Permissions-SUID-SGID-Sticky-Bit_Long_Form_Video.mp4 in video/. Do not overwrite.
-G. High-bitrate H.264, aim around 90–100 MB, no harsh compression or low-quality animation. Verify with ffprobe and report exact values. Video length must equal the real narration length, 20:29.9.
+G. High-bitrate H.264, aim around 90–100 MB, no harsh compression or low-quality animation. Verify with ffprobe and report exact values. Video length must equal the real narration length, 20:22.7.
 H. If over 100 MB after reasonable adjustment, follow creator's Google Drive fallback; no Git LFS and no placeholder files.
 
 FINAL CHECKS
-Preserve narration; synchronize to the real 20:29.9 audio; no subtitles or Long music; thumbnails are cover references only (never rendered into the video frames); no dangerous permission changes; no static scene >5 seconds; report only skills/SFX/assets actually verified.
+Preserve narration; synchronize to the real 20:22.7 audio; no subtitles or Long music; thumbnails are cover references only (never rendered into the video frames); no dangerous permission changes; no static scene >5 seconds; report only skills/SFX/assets actually verified.

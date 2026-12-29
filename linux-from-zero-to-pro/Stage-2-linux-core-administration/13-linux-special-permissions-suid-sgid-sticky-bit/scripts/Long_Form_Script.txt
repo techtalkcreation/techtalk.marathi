@@ -1,6 +1,6 @@
 chmod 777 हा security चा उपाय नाही!
 
-या episode चा keyword SUID आहे. Notes PDF Instagram DM ने मिळवण्यासाठी comment करा: SUID.
+या episode चा keyword SUID आहे. Notes PDF DM ने मिळवण्यासाठी comment करा: SUID.
 
 आज तुम्ही SUID, SGID आणि Sticky Bit समजून घ्याल, ते RHEL 9.8 मध्ये सुरक्षितपणे कसे तपासायचे आणि सेट करायचे हे शिकाल, आणि कोणत्या चुका production server ला धोक्यात टाकू शकतात हेही समजेल.
 
@@ -22,13 +22,13 @@ SUID चा फायदा काय? एका मर्यादित का
 
 आता SUID कसा शोधायचा? find command वापरून filesystem मध्ये SUID bit असलेल्या regular files शोधता येतात. उदाहरणार्थ sudo find /usr -xdev -type f -perm -4000 -print हा read-only search आहे. इथे -xdev मुळे find दुसऱ्या filesystem वर जाणं टाळतो, -type f regular files निवडतो, आणि -perm -4000 SUID bit set असलेल्या files शोधतो. लक्षात ठेवा, हा audit command आहे; output मोठा असू शकतो. कोणती file संशयास्पद आहे हे ठरवताना तिचं package ownership, path, owner आणि purpose तपासा. फक्त SUID दिसलं म्हणून file malicious आहे असं समजू नका. काही system programs ना ते आवश्यक असू शकतं.
 
-या episode च्या practical notes हव्या असतील, तर Instagram वर comment मध्ये SUID लिहा. Notes resource उपलब्ध झाल्यावर DM workflow मधून मिळेल.
+या episode च्या practical notes हव्या असतील, तर comment मध्ये SUID लिहा. Notes resource उपलब्ध झाल्यावर DM workflow मधून मिळेल.
 
 आता SGID कडे वळूया. SGID चा अर्थ Set Group ID. Executable file वर SGID set असेल, तर execute झालेल्या process चा effective group ID त्या file च्या owning group प्रमाणे होतो. हे SUID सारखंच आहे, पण user identity ऐवजी group identity बदलते. Permission string मध्ये group च्या execute position वर s दिसतं. उदाहरणार्थ -rwxr-sr-x. इथे group execute position मध्ये lowercase s आहे. Group execute bit नसेल तर uppercase S दिसेल.
 
 पण SGID चा सर्वात practical उपयोग directories मध्ये दिसतो. समजा पुण्यातल्या एका IT company मध्ये Developers team एक shared project directory वापरते. प्रत्येक developer ने file तयार केली की त्या file चा group creator च्या primary group नुसार वेगळा होऊ शकतो. मग दुसऱ्या developer ला group-based access मिळण्यात अडचण येऊ शकते. Shared directory वर SGID set केल्यास त्या directory मध्ये नव्याने तयार होणाऱ्या files आणि subdirectories ना parent directory चा group inherit होतो. त्यामुळे team collaboration सोपं होतं. हा group inheritance आहे; SUID सारखा process identity बदल नाही.
 
-इथपर्यंतचे SUID आणि SGID चे differences notes मध्ये दिले आहेत. Instagram वर SUID comment केल्यावर Notes resource DM workflow मधून मिळवता येईल.
+इथपर्यंतचे SUID आणि SGID चे differences notes मध्ये दिले आहेत. SUID comment केल्यावर Notes resource DM workflow मधून मिळवता येईल.
 
 चला, आता lab design समजून घेऊ. हा demo फक्त isolated disposable RHEL 9.8 test VM वर करा. आपण /srv/techtalk-special-lab नावाची स्वतंत्र directory वापरणार आहोत. ही directory आधीपासून अस्तित्वात असेल तर आधी तिचा owner, group आणि content तपासा. Existing data कधीही overwrite करू नका. Lab साठी developers नावाचा group आणि rahul-demo, priya-demo असे test users वापरण्याचा विचार आहे. आधी getent group developers, id rahul-demo आणि id priya-demo ने अस्तित्व तपासा. नसतील तरच test VM वर create करा. sudo groupadd developers, sudo useradd -m -G developers rahul-demo, आणि sudo useradd -m -G developers priya-demo ही commands फक्त missing entries साठी आहेत. आधीच असलेल्या accounts वर blind rerun करू नका.
 

@@ -223,6 +223,7 @@ These rules apply to EVERY new Marathi episode script written from 2026-12-28 on
 5. SHORT SENTENCES: short sentences, only 2 to 3 points per reel, no long lists.
 6. NEXT-EPISODE TEASER: the very last line of the script is a teaser for the next episode. Example: "पुढच्या भागात: sudo vs su". The comment question of rule 3 sits just before it. If the next episode is not known yet, do not invent one: leave the teaser out and report it.
 7. CAPTION: the caption that goes with the reel includes a question, the reel's comment keyword (rule 2) and 3 to 5 relevant hashtags.
+8. PLATFORM-NEUTRAL NARRATION AND SCRIPT (KARTIK 2026-12-29, msg 10374): Never mention any social media or app/platform name in narration or script (no Instagram, YouTube, Facebook, WhatsApp, Telegram, Reels, Shorts, etc.): the Long video is posted on YouTube and the Short on other apps, so the audio must be platform neutral. Use neutral words (comment, link, profile, channel, video). Scope: on-screen cards, captions, file names and metadata may keep a platform name, and the Auto-DM block is unchanged. Where rule 2 above names Instagram in the spoken line, say DM only. "DM" is generic and stays.
 
 STILL APPLIES:
 - No subtitles or captions in the video (section 6). The hook and the CTA are spoken lines, not on-screen subtitles.
@@ -244,6 +245,7 @@ These rules apply to EVERY new Long YouTube script and Long video from 2026-12-2
 9. TITLE AND THUMBNAIL: the YouTube title states the problem or the benefit. Thumbnail text is 3 to 4 words, big, one idea. The existing thumbnail rules (section 8) are not changed.
 10. CROSS-LINKS: link the matching Short or reel to its Long video, and link the Long video to related Shorts.
 11. UPLOAD DAY: one fixed upload day each week for the Long video: fixed weekly day, set by Kartik.
+12. PLATFORM-NEUTRAL NARRATION AND SCRIPT (KARTIK 2026-12-29, msg 10374; same as section 4A rule 8): Never mention any social media or app/platform name in narration or script (no Instagram, YouTube, Facebook, WhatsApp, Telegram, Reels, Shorts, etc.): the Long video is posted on YouTube and the Short on other apps, so the audio must be platform neutral. Use neutral words (comment, link, profile, channel, video). Scope: on-screen cards, captions, file names and metadata may keep a platform name, and the Auto-DM block is unchanged. Where rule 2 above names Instagram in the spoken line, say DM only. "DM" is generic and stays.
 
 DURATION: section 5 says the duration follows the actual audio. No other line in this file sets a limit or target length for Long videos; any such line is superseded for Long videos by this section (2026-12-28).
 
