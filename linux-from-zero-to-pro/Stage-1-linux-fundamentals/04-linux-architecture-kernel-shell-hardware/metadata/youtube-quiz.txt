@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 04
+Topic: Linux Architecture — Kernel, Shell and Hardware
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Linux architecture मध्ये Kernel ची मुख्य भूमिका कोणती?
+A. Wallpapers manage करणे
+B. Hardware resources आणि processes यांचे व्यवस्थापन करणे
+C. फक्त commands display करणे
+D. फक्त user passwords store करणे
+Correct answer: B
+Explanation: Kernel process, memory, storage I/O, devices आणि इतर system resources manage करतो.
+Placement: Kernel responsibilities.
+Timestamp: Verify against final YouTube video.
+
+Q2. Shell काय करते?
+A. User कडून commands घेऊन त्यांचा अर्थ लावते आणि execute करण्यासाठी व्यवस्था करते
+B. RAM ला physical disk मध्ये बदलते
+C. CPU manufacture करते
+D. Network cable जोडते
+Correct answer: A
+Explanation: Shell हा user space मधील command interpreter आहे. तो commands आणि scripts चालवण्यास मदत करतो.
+Placement: Shell and user-space explanation.
+Timestamp: Verify against final YouTube video.
+
+Q3. User Space मध्ये कोणते components येतात?
+A. फक्त CPU आणि RAM
+B. Shell, commands आणि applications
+C. फक्त kernel drivers
+D. फक्त BIOS
+Correct answer: B
+Explanation: User space मध्ये shell, utilities आणि applications सारखे programs चालतात.
+Placement: Hardware, Kernel and User Space architecture.
+Timestamp: Verify against final YouTube video.
