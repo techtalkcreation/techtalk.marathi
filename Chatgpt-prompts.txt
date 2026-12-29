@@ -1672,6 +1672,69 @@ C. Structure and safety
   long-form video.
 
 
+
+19.14 YOUTUBE VIDEO QUIZZES — YOUTUBE ONLY (KARTIK'S RULE, 2026-12-30)
+
+PURPOSE AND PLATFORM SCOPE
+- Add interactive Quiz questions using YouTube's native video Quiz feature.
+- This requirement applies ONLY to the full-length YouTube video for each
+  Linux From Zero To Pro episode.
+- Do NOT add quiz questions, quiz cards, quiz overlays or quiz instructions
+  to Instagram content, Instagram_Extras.txt, Instagram Reels, or the
+  shared 60–80-second Short (even though that Short is also published to
+  YouTube Shorts).
+- The quiz is an additional YouTube publishing asset. It does not change
+  the spoken narration, video-generation prompt, Short, or Instagram package.
+
+QUIZ FILE AND CONTENT
+- For every new Linux episode, create a separate file:
+  metadata/youtube-quiz.txt
+- Include 3–5 useful questions per full-length YouTube video. Use no more
+  than 10 questions for one video.
+- Each question must have 2–4 concise answer options and exactly one
+  correct answer. Clearly mark the correct answer and provide a short,
+  educational explanation.
+- Questions must test concepts actually taught in that episode. Prefer
+  a mix of concept understanding, command/application, practical
+  troubleshooting and real-world scenario questions where relevant.
+- Do not introduce material that the episode has not taught. Do not
+  repeat the same question or test the same fact unnecessarily.
+- Write questions in natural Marathi (Devanagari) with standard English
+  technical terms, commands and product names preserved.
+- Keep options short and unambiguous. Avoid trick questions, multiple
+  correct answers, misleading wording and answer patterns that make the
+  correct choice obvious.
+- Include a recommended placement cue for each question, identifying
+  the section or concept after which it should appear.
+- Add an exact timestamp only when it has been checked against the final
+  rendered/published YouTube video. Never invent or estimate timestamps.
+  If the final video is not available, write:
+  "Timestamp: Verify against final YouTube video."
+- The quiz file is metadata for YouTube publishing. Do not put quiz
+  questions or answers inside Long_Form_Script.txt or Short_Script.txt.
+
+BACKFILL EXISTING EPISODES
+- When this rule is introduced or updated, inspect existing episode
+  folders and add metadata/youtube-quiz.txt to every existing episode
+  that does not already have it.
+- Preserve all existing episode content. Do not rewrite narration,
+  prompts, metadata or video assets merely to add quizzes.
+- Base each backfilled quiz on that episode's actual Long_Form_Script.txt
+  and its existing topic. If the script is unavailable, use the roadmap
+  only for the topic scope and clearly flag the quiz as awaiting script
+  verification; do not pretend it was checked against a script.
+- Do not overwrite an existing quiz file unless Kartik explicitly asks
+  for a revision.
+
+QUALITY CHECK
+- Verify every question against the episode script.
+- Verify one correct answer, 2–4 options, and a useful explanation.
+- Verify that quiz content appears only in the YouTube quiz file and
+  nowhere in Instagram/Short deliverables.
+- In the final delivery report, list the episode quiz files added or
+  updated and clearly identify any episode whose final-video timestamp
+  still needs verification.
+
 ======================================================================
 20. THUMBNAILS: NOT CREATED OR UPLOADED BY CHATGPT (OVERRIDES ALL EARLIER MENTIONS)
 ======================================================================
