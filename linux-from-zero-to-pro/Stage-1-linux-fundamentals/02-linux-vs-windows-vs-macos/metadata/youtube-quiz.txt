@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 02
+Topic: Linux vs Windows vs macOS
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Linux, Windows आणि macOS यांपैकी एकच OS प्रत्येक user साठी best असते का?
+A. हो, Linux नेहमी best आहे
+B. हो, Windows नेहमी best आहे
+C. हो, macOS नेहमी best आहे
+D. नाही, योग्य निवड काम, software, hardware आणि गरजांवर अवलंबून असते
+Correct answer: D
+Explanation: Operating System निवडताना use case, compatibility, budget, security needs आणि technical comfort विचारात घ्यावे लागतात.
+Placement: OS comparison and selection criteria.
+Timestamp: Verify against final YouTube video.
+
+Q2. Windows कोणत्या प्रकारची operating system family आहे?
+A. Microsoft ची proprietary OS family
+B. Linux distribution
+C. BSD kernel distribution
+D. फक्त mobile OS
+Correct answer: A
+Explanation: Windows ही Microsoft ची proprietary operating system family आहे.
+Placement: Windows overview.
+Timestamp: Verify against final YouTube video.
+
+Q3. Enterprise Windows environment मध्ये policy आणि identity management साठी कोणती साधने वापरली जाऊ शकतात?
+A. chmod आणि chown
+B. Active Directory / Microsoft Entra ID आणि Group Policy
+C. DNF आणि RPM
+D. systemctl आणि journalctl
+Correct answer: B
+Explanation: Windows enterprise environments मध्ये identity आणि device policy management साठी Microsoft ecosystem मधील ही साधने वापरली जाऊ शकतात.
+Placement: Windows enterprise administration tools.
+Timestamp: Verify against final YouTube video.
