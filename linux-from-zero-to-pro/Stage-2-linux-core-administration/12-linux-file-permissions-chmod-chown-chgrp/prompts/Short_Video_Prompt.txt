@@ -40,7 +40,7 @@ Times below are the real start and end seconds of each spoken line in audio/Shor
 - Spoken hook must remain exactly as in the supplied script.
 
 0:03.8–0:07.2 — NOTES CARD (MANDATORY, spoken CTA 3.84–6.33)
-- Display one compact on-screen card for about 3.4 seconds, starting at 3.8 seconds, the moment the spoken Notes line starts in audio/Short_Audio.mp3. This is inside the first 5 seconds of the video, right after the short hook.
+- Display one compact on-screen card for about 3.4 seconds, starting at 3.8 seconds, the moment the spoken Notes line starts in audio/Short_Audio.mp3. This is right after the short hook, timed to the spoken Notes line in audio/Short_Audio.mp3.
 - Exact on-screen text: “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा”.
 - Use one soft UI sound effect. Text-only card; no extra narration, no subtitles or captions. Respect safe areas: bottom 20%, top 12%, right 8% clear.
 - Tux pops in with a small wave after the card; use the same fixed series visual identity.

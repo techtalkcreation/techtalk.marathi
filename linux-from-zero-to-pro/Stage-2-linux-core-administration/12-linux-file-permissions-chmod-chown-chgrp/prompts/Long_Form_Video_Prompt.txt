@@ -37,7 +37,7 @@ Scene 1 — Hook and access problem (0:00–0:02)
 - Layered parallax on the file card and role chips; camera push-in to the question. No meaningless server-room stock montage.
 
 Scene 2 — Notes CTA and mascot intro (0:02–0:10)
-- The supplied script has NO spoken Notes line at the start (its only spoken Notes line is the repeat at 10:49.5, see the lower-third below). Do not add narration. Show one on-screen-only card for 5 seconds, starting at 0:04.0 and ending at 0:09.0, right after the hook (the hook ends at about 0:06.7) and inside the first 5 seconds of the card start. Exact text: “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा”.
+- The supplied script has NO spoken Notes line at the start (its only spoken Notes line is the repeat at 10:49.5, see the lower-third below). Do not add narration. Show one on-screen-only card for 5 seconds, starting at 0:04.0 and ending at 0:09.0, right after the hook (the hook ends at about 0:06.7) and it stays in sync with the spoken line in the real audio. Exact text: “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा”.
 - Card uses a polished compact glass UI, kinetic type easing and one soft UI sound effect. This is on-screen text only: do not add narration, subtitles or captions.
 - Tux appears after the card (about 0:09.0) with the fixed spoken line from the supplied script (spoken at about 0:07.4) and gives a welcoming wave.
 

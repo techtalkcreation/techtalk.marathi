@@ -34,7 +34,7 @@ FINAL CHECK
 Confirm actual duration is 60–80 seconds after editing; narration is verbatim Marathi; technical terms are correct; challenge and full-episode CTA are present; no separate Instagram version; no subtitles/captions; the rendered MP4 is checked before it is reported.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-- Show one on-screen card right after the hook: it appears at about 5 seconds (the hook ends at 5 seconds) and stays for 3 to 4 seconds, ending by about 9 seconds. It sits on top of the CPU, memory and kernel animation shot. No scene timing changes.
+- Show one on-screen card right after the hook: it appears exactly when the spoken Notes line starts in the real audio, and stays for 3 to 4 seconds. Timings come from the real audio, never a fixed second count. It sits on top of the CPU, memory and kernel animation shot. No scene timing changes.
 - Card text, exactly as written (Marathi with simple English words): नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
 - Large, bold and high-contrast on a clean charcoal panel with amber accents, readable on a phone. Use a Devanagari font that renders the matras and conjuncts correctly. Do not retype, translate or change the wording.
 - Keep the card inside the platform-safe area: away from the top 14 percent and bottom 20 percent of the 9:16 frame, with side margins.
