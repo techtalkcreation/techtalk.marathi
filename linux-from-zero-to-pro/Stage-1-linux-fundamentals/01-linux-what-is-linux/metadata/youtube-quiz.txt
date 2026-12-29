@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 01
+Topic: What Is Linux?
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Technical अर्थाने Linux कोणत्या component ला म्हणतात?
+A. Shell
+B. Kernel
+C. Desktop environment
+D. Package manager
+Correct answer: B
+Explanation: Linux kernel हा operating system चा core भाग आहे. तो hardware resources आणि software processes यांच्यातील interface सांभाळतो.
+Placement: Technical definition of Linux.
+Timestamp: Verify against final YouTube video.
+
+Q2. Linux distribution मध्ये साधारणपणे काय समाविष्ट असते?
+A. फक्त Linux kernel
+B. Kernel, system libraries, utilities आणि इतर system tools
+C. फक्त graphical desktop
+D. फक्त command-line applications
+Correct answer: B
+Explanation: वापरण्यायोग्य Linux distribution मध्ये kernel सोबत libraries, utilities, package tools, services आणि इतर software असतात.
+Placement: Kernel versus Linux distribution.
+Timestamp: Verify against final YouTube video.
+
+Q3. Operating System ची मुख्य जबाबदारी कोणती?
+A. फक्त web pages design करणे
+B. CPU, memory, storage आणि devices यांसारखे resources manage करणे
+C. फक्त internet speed वाढवणे
+D. फक्त files compress करणे
+Correct answer: B
+Explanation: Operating System applications आणि hardware यांच्यात coordination करून system resources manage करते.
+Placement: Operating System responsibilities.
+Timestamp: Verify against final YouTube video.
