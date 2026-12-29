@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 06
+Topic: Linux Terminal and Shell Explained
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Terminal आणि Shell यांतील योग्य फरक कोणता?
+A. दोन्ही नेहमी एकच गोष्ट असतात
+B. Terminal command input/output साठी interface देते; Shell commands interpret करते
+C. Terminal kernel आहे आणि Shell hardware आहे
+D. Shell फक्त files store करते
+Correct answer: B
+Explanation: Terminal हे command-line interaction चे interface आहे, तर Bash सारखी Shell command interpreter म्हणून काम करते.
+Placement: Terminal versus Shell distinction.
+Timestamp: Verify against final YouTube video.
+
+Q2. Bash कोणत्या प्रकारचे software आहे?
+A. Linux kernel
+B. Shell
+C. Filesystem
+D. Bootloader
+Correct answer: B
+Explanation: Bash ही widely used command-line shell आणि scripting language आहे.
+Placement: Bash / shell introduction.
+Timestamp: Verify against final YouTube video.
+
+Q3. Shell script चा मुख्य उपयोग काय?
+A. अनेक commands एका file मध्ये लिहून automate करणे
+B. RAM physically वाढवणे
+C. Monitor resolution बदलणे
+D. Linux kernel compile न करता replace करणे
+Correct answer: A
+Explanation: Shell scripts commands आणि logic एकत्र करून repeat होणारी कामे automate करू शकतात.
+Placement: Shell commands and scripting use.
+Timestamp: Verify against final YouTube video.
