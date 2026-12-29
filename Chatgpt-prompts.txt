@@ -418,7 +418,7 @@ channel name, account handle or link. - Do not use the old account handle
 @techtalk.desi. - Do not create a separate Instagram script or separate
 Instagram edit.
 
-SCRIPT NOTES CALL TO ACTION (MANDATORY FOR NEW SCRIPTS, FROM 2026-12-27, NEW Long and Short scripts only): Every NEW Long and Short script must include one short spoken Marathi line about notes at the START of the narration: right after the hook, early in the script (the first spoken sentence or two). Long: that line right after the hook, plus one short repeat at about 60 to 65 percent. Short: one line right after the hook. The keyword is Notes, the same as the DM resource and the Auto-DM block. Example (one short sentence): "नोट्स हवे असतील तर कमेंटमध्ये Notes लिहा." Keep it natural, one sentence, not salesy. The end of the script does NOT repeat the notes comment call; the end keeps its own closing line. Existing scripts and their recorded audio are NOT changed.
+SCRIPT NOTES CALL TO ACTION (MANDATORY FOR NEW SCRIPTS, FROM 2026-12-27, NEW Long and Short scripts only): Every NEW Long and Short script must include one short spoken Marathi line about notes at the START of the narration: right after the hook, early in the script (the first spoken sentence or two). Long: that line right after the hook, plus one short repeat at about 60 to 65 percent. Short: one line right after the hook. The comment keyword is PER REEL (rule from 2026-12-28): one short word of 3 to 8 CAPS letters taken from this reel's topic and chosen in the script (examples: SUDO for a sudo vs su reel, ROOT for a root-access reel, CHMOD for a permissions reel). Never reuse the same keyword for two reels in the same stage unless the PDF is the same. The same keyword is used in the script CTA, in the Auto-DM block and in the caption. It is never a fixed word such as Notes. Example (one short sentence, here for a sudo reel): "नोट्स हवे असतील तर कमेंटमध्ये SUDO लिहा." Keep it natural, one sentence, not salesy. Source: CLAUDE_INSTRUCTIONS/Claude_Project_Instructions.txt section 4A rule 2. The end of the script does NOT repeat the notes comment call; the end keeps its own closing line. Existing scripts and their recorded audio are NOT changed.
 
 ======================================================================
 7. VISUAL STORYTELLING AND CINEMATIC PRODUCTION
@@ -1024,7 +1024,7 @@ Claude converts that text into the good-looking PDF, uploads the PDF to Google D
    metadata/ folder. Everything stays in the same metadata/ folder. Do not put a DM resource in any other folder, and
    do not use any other file name for it.
 6. Every new episode must have this notes text and, after the added trigger,
-   its notes PDF on Google Drive and its link file on GitHub, because the video asks viewers to comment "Notes" (see 18.8).
+   its notes PDF on Google Drive and its link file on GitHub, because the video asks viewers to comment the reel's own keyword, chosen per reel (see the SCRIPT NOTES CALL TO ACTION rule in section 6 and 18.8).
    Use no other names for these files.
 7. Google Drive upload: Claude uploads the PDF (metadata/Episode_NN_Notes.pdf),
    not the txt, to the Drive folder of section 18.4 / 21.6. Sharing is set to
@@ -1430,12 +1430,12 @@ without requiring the creator to reconstruct missing instructions.
 - NO BACKGROUND MUSIC in the Long video — only the provided narration audio + sound effects from the audio-effects-for-video skill. Short videos keep their own music rules.
 
 MID-VIDEO CALL TO ACTION (MANDATORY, placed before the block below)
-- Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must include a paragraph headed "MID-VIDEO CALL TO ACTION (MANDATORY)" immediately before the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block. The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा
+- Every Long_Form_Video_Prompt.txt and Short_Video_Prompt.txt must include a paragraph headed "MID-VIDEO CALL TO ACTION (MANDATORY)" immediately before the CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block. The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये '<KEYWORD>' लिहा. <KEYWORD> is this reel's own comment keyword (per reel, 3 to 8 CAPS letters, the same word as in the script CTA and the caption; see the SCRIPT NOTES CALL TO ACTION rule in section 6), never a fixed word such as Notes
 - Long (from 2026-12-27, new episodes and standalone videos): one on-screen card for about 5 seconds, starting right after the hook and intro, in sync with the spoken Notes line. Timings come from the real audio, never a fixed second count. Then a smaller lower-third with the same line for about 4 seconds at about 60 to 65 percent. Each prompt names the scene and timestamp from its own timeline.
 - Short (from 2026-12-27): one on-screen card right after the hook, starting in sync with the spoken Notes line, for 3 to 4 seconds. Timings come from the real audio, never a fixed second count. There is no end card and no lower-third in a Short. In a Short the card sits inside the Instagram safe zone: bottom 20 percent, top 12 percent and right 8 percent kept free.
 - The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. It never adds narration or changes audio or scene timing. No subtitles or captions are added. The card sits right after the hook, so viewers see the call to action at the start.
 - ChatGPT-written video prompts must include this paragraph in the same place, so Claude renders the card in every new Long and Short. 
-- The "Notes" call to action promises a resource, so section 15 applies: the notes must actually exist and be delivered truthfully. Do not claim automatic delivery and do not invent DM automation. The Short's main CTA remains the full YouTube episode.
+- The notes call to action (with the reel's own keyword) promises a resource, so section 15 applies: the notes must actually exist and be delivered truthfully. Do not claim automatic delivery and do not invent DM automation. The Short's main CTA remains the full YouTube episode.
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
@@ -1767,7 +1767,7 @@ thumbnails, the PDF or the video files.
   It must not contain any GitHub name, repository name, GitHub link or path,
   or commit id.
 - metadata/<Topic-Name>_Notes_PDF_LINK.txt: the link file that Claude pushes to GitHub after the PDF is on Google Drive (section 21.8 and 15.1). Its content is the title and one line with the public Drive link. The PDF itself is made by Claude from the text with the same base name and goes to Google Drive only, never to GitHub. Claude deletes the txt only after the Drive upload and the public-link check pass and the link file is verified on GitHub (section 15.1 item 8), so the repo keeps the link file, not the PDF.
-- Mid-video call to action: the same "Notes" line as the series (section
+- Mid-video call to action: the same notes line with the reel's own keyword as the series (section
   18.8). In a standalone video it is only used when the topic has its notes
   PDF in metadata/.
 - Video size: the Long and Short video prompts also carry the Google Drive
