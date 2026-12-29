@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 10
+Topic: Linux File Viewing and Editing
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. मोठी text file page-by-page वाचण्यासाठी कोणती command योग्य आहे?
+A. less
+B. mkdir
+C. chmod
+D. touch
+Correct answer: A
+Explanation: less मोठ्या files मधून page-by-page किंवा scroll करून वाचण्यास मदत करते.
+Placement: Viewing large files with less.
+Timestamp: Verify against final YouTube video.
+
+Q2. File च्या शेवटच्या काही lines पाहण्यासाठी कोणती command वापरतात?
+A. head
+B. tail
+C. pwd
+D. cp
+Correct answer: B
+Explanation: tail file च्या शेवटच्या lines दाखवते. Logs monitor करताना tail -f उपयोगी ठरू शकते.
+Placement: head and tail demonstrations.
+Timestamp: Verify against final YouTube video.
+
+Q3. Terminal मधून text file edit करण्यासाठी कोणते editors शिकवले आहेत?
+A. nano आणि vim
+B. ls आणि cd
+C. df आणि du
+D. ps आणि top
+Correct answer: A
+Explanation: nano आणि vim हे terminal-based text editors आहेत.
+Placement: nano and vim editing section.
+Timestamp: Verify against final YouTube video.
