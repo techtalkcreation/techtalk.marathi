@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 08
+Topic: Linux File System Hierarchy
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. Linux filesystem hierarchy ची सुरुवात कोणत्या directory पासून होते?
+A. /home
+B. /root
+C. /
+D. /etc
+Correct answer: C
+Explanation: Slash (/) ही root directory आहे. Linux filesystem मधील इतर directories तिच्या खाली असतात.
+Placement: Root directory and hierarchy overview.
+Timestamp: Verify against final YouTube video.
+
+Q2. System-wide configuration files साधारणपणे कुठे असतात?
+A. /etc
+B. /home
+C. /media
+D. /tmp
+Correct answer: A
+Explanation: /etc मध्ये system आणि service configuration files ठेवलेल्या असतात.
+Placement: Important directories — /etc.
+Timestamp: Verify against final YouTube video.
+
+Q3. Frequently changing variable data, जसे logs, कुठे आढळू शकतात?
+A. /var
+B. /boot
+C. /dev
+D. /proc
+Correct answer: A
+Explanation: /var मध्ये logs, spool files आणि इतर variable data ठेवले जाऊ शकतात.
+Placement: Important directories — /var.
+Timestamp: Verify against final YouTube video.
