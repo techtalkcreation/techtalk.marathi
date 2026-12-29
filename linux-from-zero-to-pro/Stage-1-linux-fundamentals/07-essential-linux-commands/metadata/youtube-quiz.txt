@@ -1,0 +1,35 @@
+YOUTUBE VIDEO QUIZ — EPISODE 07
+Topic: Essential Linux Commands
+Platform: Full-length YouTube video only
+Questions: 3
+Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+
+Q1. सध्याची working directory पाहण्यासाठी कोणती command वापरतात?
+A. pwd
+B. whoami
+C. date
+D. uname
+Correct answer: A
+Explanation: pwd म्हणजे print working directory. ती सध्याचा directory path दाखवते.
+Placement: Navigation commands / pwd demonstration.
+Timestamp: Verify against final YouTube video.
+
+Q2. Directory मधील files आणि folders list करण्यासाठी कोणती command वापरतात?
+A. ls
+B. cd
+C. touch
+D. clear
+Correct answer: A
+Explanation: ls directory contents दाखवते. Options वापरून hidden files किंवा detailed listing देखील पाहता येते.
+Placement: Listing files with ls.
+Timestamp: Verify against final YouTube video.
+
+Q3. Directory बदलण्यासाठी कोणती command वापरतात?
+A. mkdir
+B. cd
+C. cp
+D. rm
+Correct answer: B
+Explanation: cd म्हणजे change directory. ती current working directory बदलते.
+Placement: Directory navigation with cd.
+Timestamp: Verify against final YouTube video.
