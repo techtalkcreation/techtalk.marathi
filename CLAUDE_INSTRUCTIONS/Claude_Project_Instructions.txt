@@ -385,7 +385,7 @@ NOT ALLOWED:
 REQUIRED (premium, rich, professional motion design):
 
 - Layered backgrounds with depth and parallax.
-- Animated gradients and soft glow in one consistent premium theme (dark tech, teal and orange accents).
+- Animated gradients and soft glow in one consistent premium theme (dark tech, teal and orange accents), except the Marathi Long-Form video, which uses the calm dark background of the rule below.
 - Kinetic typography with easing: words enter, scale and settle on the narration timing.
 - Animated diagrams and flowcharts that build step by step.
 - Animated terminal and code scenes with typing and highlighting (real commands only, no fake outputs).
@@ -397,6 +397,14 @@ REQUIRED (premium, rich, professional motion design):
 - Sound-effect sync: place whooshes, clicks and risers with the audio-effects-for-video skill, only where the picture moves (section 7).
 - Every scene visually distinct and tied to the narration. Do not repeat the same layout for more than about 10 to 15 seconds.
 - If an episode prompt asks for a plainer design, keep its content and facts, still meet this block, and say so in the report.
+
+MARATHI LONG-FORM VIDEO ONLY: CALM DARK BACKGROUND (KARTIK 2026-12-30, msgs 11140 and 11148):
+
+- The Marathi Long-Form video only (the <Topic-Name>_Long_Form_Video.mp4 of the Marathi series and of standalone videos) must NOT use a colourful background. No multi-colour, bright, rainbow or many-hue gradient, and no colourful blobs or glows behind the scene.
+- Use a calm, plain dark or neutral background: one dark colour, or a very subtle dark gradient of one hue. Depth and motion stay, in dark and neutral tones.
+- Accent colours (teal, orange) stay on text, cards, annotation chips and highlights only.
+- The video still meets the rest of this block (premium motion design, no simple animations). The "plain text on a flat background" point above still applies to text: the Long video keeps its animated text and motion.
+- This does NOT apply to Marathi Short and reel videos, or to desi videos.
 
 STILL REQUIRED WITH THIS BLOCK:
 
