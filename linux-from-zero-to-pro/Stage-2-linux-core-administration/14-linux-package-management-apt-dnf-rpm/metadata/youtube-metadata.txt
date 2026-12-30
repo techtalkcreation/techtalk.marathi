@@ -1,0 +1,49 @@
+YOUTUBE — LONG-FORM VIDEO
+
+Title:
+Episode 14 | Linux Package Management Explained | APT vs DNF vs RPM | RHEL 9.8 Marathi
+
+Description:
+Linux मध्ये software install, update आणि remove कसं होतं? APT, DNF आणि RPM मध्ये नेमका फरक काय? Package, Repository आणि Dependencies कशा काम करतात?
+
+LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey च्या Episode 14 मध्ये आपण Linux Package Management सुरुवातीपासून शिकणार आहोत. Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+
+या episode मध्ये:
+- Package, Package Manager, Repository आणि Dependency
+- DEB vs RPM package formats
+- APT commands: update, upgrade, install, search, show, remove, purge
+- RHEL 9.8 DNF: repolist, search, info, install, check-update, upgrade, remove
+- RPM: query, package info, installed files, file ownership आणि verification
+- Local RPM installation आणि DNF dependency resolution
+- Repository trust, GPG checks आणि safe production workflow
+- AI-assisted package troubleshooting आणि interview questions
+
+SAFETY:
+Practice in a disposable RHEL 9.8 lab VM. Review every DNF transaction before confirming. Do not install random packages from unknown sources or disable GPG checks. Production updates require testing, backups, change approval and a maintenance plan. Terminal output is illustrative unless explicitly identified as a live capture.
+
+PREVIOUS: Episode 13 — Linux Special Permissions — SUID, SGID, Sticky Bit
+NEXT: Episode 15 — Linux Environment Variables — PATH, HOME, export
+
+CHAPTERS (EDITORIAL ESTIMATES — ALIGN TO FINAL AUDIO)
+00:00 Hook — dependency problems
+00:45 Package, manager and repository
+02:30 DEB, RPM, APT and DNF
+04:00 APT commands
+06:00 RHEL 9.8 DNF preflight and repositories
+07:30 Search, inspect and install with DNF
+10:00 RPM query and verification
+11:30 Update, remove and local RPM files
+13:00 Dependencies, versions and repository security
+14:00 Common mistakes, AI troubleshooting and challenge
+
+SHORT:
+Episode 14 Short | APT vs DNF vs RPM in 60 Seconds
+
+SEO KEYWORDS:
+Linux package management, APT vs DNF, DNF vs RPM, Linux package manager, RHEL 9.8, dnf install, rpm query, apt update, Linux Marathi, Linux System Administration, DEB package, RPM package, TechTalk Marathi
+
+YOUTUBE TAGS:
+Linux, Linux Marathi, Package Management, APT, DNF, RPM, apt install, dnf install, rpm command, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux System Administration, TechTalk Marathi
+
+HASHTAGS:
+#Linux #LinuxMarathi #APT #DNF #RPM #RHEL9 #LinuxAdministration #TechTalkMarathi
