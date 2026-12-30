@@ -1,0 +1,27 @@
+INSTAGRAM REEL — EPISODE 14
+
+Caption:
+Linux मध्ये software install करताना dependencies manually शोधण्याची गरज नाही! 📦
+
+APT = Debian/Ubuntu package management
+DNF = RHEL repository-aware package management
+RPM = package format + low-level package tool
+
+RHEL 9.8 मध्ये:
+sudo dnf install nginx
+sudo dnf check-update
+rpm -q nginx
+
+Command चालवण्याआधी transaction summary नक्की वाचा.
+
+Notes साठी comment करा: PKG
+
+APT, DNF आणि RPM चा complete practical comparison पाहण्यासाठी @techtalk.marathi वरील full YouTube explanation पाहा.
+
+#Linux #LinuxMarathi #APT #DNF #RPM #RHEL9 #LinuxAdmin #TechTalkMarathi
+
+PUBLISHING:
+- Use this exact same Short on YouTube Shorts and Instagram Reels.
+- Reel keyword: PKG.
+- Keyword must match the spoken CTA and the Notes resource workflow.
+- Do not claim an automatic DM is configured or that the Notes PDF link is already live.
