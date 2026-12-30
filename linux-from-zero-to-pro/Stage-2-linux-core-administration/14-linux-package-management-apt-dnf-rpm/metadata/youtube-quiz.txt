@@ -2,8 +2,8 @@ YOUTUBE VIDEO QUIZ — EPISODE 14
 Topic: Linux Package Management — APT, DNF and RPM
 Platform: Full-length YouTube video only
 Questions: 3
-Status: Draft based on the official series roadmap. The Episode 14 Long_Form_Script.txt was not present in the main branch when this quiz was added. Verify every question against the final episode script before publishing.
-Note: Verify each placement against the final published video. Exact timestamps have not been verified.
+Status: Checked against the Episode 14 Long_Form_Script.txt now present on main. Questions and answers align with the episode narration.
+Note: Verify each placement against the final rendered and published video. Exact timestamps have not yet been verified.
 
 Q1. RHEL 9.8 मध्ये packages install आणि manage करण्यासाठी कोणता high-level package manager वापरला जातो?
 A. APT
