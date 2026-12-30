@@ -1,0 +1,21 @@
+INSTAGRAM EXTRAS — EPISODE 14
+
+Suggested pinned comment:
+APT, DNF आणि RPM मधला फरक एका वाक्यात सांगू शकता का? तुमचं उत्तर comment करा.
+
+Suggested story poll:
+तुम्ही कोणता package manager वापरता?
+- APT
+- DNF
+- RPM directly
+- अजून शिकतोय
+
+Suggested reel cover text (metadata reference only; no image is created):
+APT vs DNF vs RPM
+
+Short publishing:
+- Publish the same vertical Short on YouTube Shorts and Instagram Reels.
+- Do not create a separate Instagram narration or edit.
+- Main CTA: watch the full YouTube explanation.
+- Notes keyword: PKG.
+- Notes PDF is not yet created or uploaded by ChatGPT. Claude handles the PDF/Drive workflow in the Short production job only.
