@@ -1041,8 +1041,12 @@ Claude converts that text into the good-looking PDF, uploads the PDF to Google D
    Use no other names for these files.
 7. Google Drive upload: Claude uploads the PDF (metadata/Episode_NN_Notes.pdf),
    not the txt, to the Drive folder of section 18.4 / 21.6. Sharing is set to
-   Anyone with the link (Viewer). Claude opens the link to check that it is
-   public before it pushes the link file. The PDF is never pushed to GitHub.
+   Anyone with the link (Viewer). Claude checks that the link is public itself,
+   with a plain request that uses no sign-in (the response must be the PDF),
+   and that the size matches, before it pushes the link file. If a check fails,
+   Claude fixes it and retries on its own. NEVER ask Kartik to verify or open
+   the link, and never wait for his approval: push directly.
+   The PDF is never pushed to GitHub.
 8. Standing rule (Kartik's instruction, 2026-12-26, updated 2026-12-26): ChatGPT
    pushes the notes txt. Claude makes the PDF with the same base name, uploads it
    to Google Drive only (public link) and checks the public link. Claude then
