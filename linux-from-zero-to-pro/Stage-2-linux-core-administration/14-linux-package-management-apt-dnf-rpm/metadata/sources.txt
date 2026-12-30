@@ -1,0 +1,48 @@
+EPISODE 14 — RESEARCH SOURCES
+Linux Package Management — APT, DNF, RPM | RHEL 9.8
+Research date: 2026-12-29
+
+OFFICIAL / PRIMARY REFERENCES
+
+1. Red Hat Enterprise Linux 9 — Managing software with the DNF tool
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool/
+Used for DNF install, search, query, update, remove, repositories and transaction workflows.
+
+2. Red Hat Enterprise Linux 9 — Installing RHEL 9 content
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool/assembly_installing-rhel-9-content_managing-software-with-the-dnf-tool
+Used for dnf install, dependency resolution and local RPM installation through DNF.
+
+3. Red Hat Enterprise Linux 9 — Searching for RHEL 9 content
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool/assembly_searching-for-rhel-9-content_managing-software-with-the-dnf-tool
+Used for dnf search, repoquery, provides and package listing.
+
+4. Red Hat Enterprise Linux 9 — Updating RHEL 9 content
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool/assembly_updating-rhel-9-content_managing-software-with-the-dnf-tool
+Used for dnf check-update, dnf upgrade and security update workflows.
+
+5. Red Hat Enterprise Linux 9 — Removing RHEL 9 content
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool/assembly_removing-rhel-9-content_managing-software-with-the-dnf-tool
+Used for DNF package removal and transaction impact.
+
+6. Debian Manpages — apt(8)
+https://manpages.debian.org/testing/apt/apt.8.en.html
+Used for apt update, upgrade, install, remove, purge, autoremove, search and show semantics.
+
+7. Debian Manpages — apt-get(8)
+https://manpages.debian.org/testing/apt/apt-get.8.en.html
+Used for package index refresh, dependency handling, upgrade, remove and purge details.
+
+8. RPM Project — rpm(8)
+https://rpm.org/docs/latest/man/rpm.8
+Used for RPM query, verify, install, upgrade, reinstall and erase operations.
+
+TECHNICAL NOTES
+- APT is a high-level package management interface used on Debian-family systems; DEB is the package format.
+- DNF is the repository-aware package manager for RHEL 9; RPM is the package format and rpm command manages individual RPM packages and the RPM database.
+- DNF can resolve dependencies using enabled repositories; direct rpm operations do not provide the same repository-based dependency resolution.
+- apt update refreshes package indexes; apt upgrade upgrades installed packages.
+- dnf check-update checks for available updates; dnf upgrade applies updates.
+- apt remove generally leaves configuration files; apt purge removes package configuration files.
+- DNF transaction summaries must be reviewed before install, upgrade or removal.
+- Repository trust, GPG signature verification, release compatibility and architecture are important security and reliability controls.
+- All terminal outputs are illustrative expected output unless captured and verified live.
