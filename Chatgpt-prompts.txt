@@ -505,7 +505,8 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
   default or template slides, fade-only transitions, any static scene longer
   than 5 seconds, decorative animation that explains nothing.
 - REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
-  orange accents), kinetic typography with easing, step-by-step diagrams that
+  orange accents, except the Marathi Long-Form video: see the Long-only rule
+  below), kinetic typography with easing, step-by-step diagrams that
   build piece by piece, terminal typing with real commands and real output
   only, icons and labels, animated annotation chips, callouts and arrows, camera
   zoom and pan, purposeful transitions, micro-animations on key moments,
@@ -517,6 +518,16 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 - QUALITY CHECK: list the animation techniques used in each section, flag any
   static scene over 5 seconds, fix it before delivering, and report the result
   in the final report.
+- MARATHI LONG-FORM VIDEO ONLY: CALM DARK BACKGROUND (KARTIK 2026-12-30, msgs
+  11140 and 11148): the Marathi Long-Form video only (the
+  <Topic-Name>_Long_Form_Video.mp4 of the Marathi series and of standalone
+  videos) must NOT use a colourful background: no multi-colour, bright, rainbow
+  or many-hue gradient, and no colourful blobs or glows behind the scene. Use a
+  calm, plain dark or neutral background: one dark colour, or a very subtle dark
+  gradient of one hue. Accent colours (teal, orange) stay on text, cards,
+  annotation chips and highlights only. The video still meets the rest of this
+  section (premium motion design, no simple animations). This does NOT apply to
+  Marathi Short and reel videos, or to desi videos.
 
 ======================================================================
 8. THUMBNAIL CREATION — TWO ACTUAL IMAGES FOR EVERY TOPIC
