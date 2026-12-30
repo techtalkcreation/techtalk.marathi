@@ -1,0 +1,132 @@
+LINUX PACKAGE MANAGEMENT — APT, DNF AND RPM
+Episode 14 — Linux From Zero To Pro | Stage 2: Linux Core Administration
+
+1. What Is a Package?
+- A package is a structured software bundle containing files and metadata.
+- It can include binaries, libraries, configuration templates, documentation and package metadata.
+- Metadata can describe name, version, architecture and dependencies.
+
+2. Three Important Terms
+- Package: the software bundle.
+- Package Manager: the tool that installs, updates, removes, queries and verifies packages.
+- Repository: a configured source that provides packages and package metadata.
+- Dependency: another package or capability required by software.
+
+3. Package Formats and Tools
+- Debian family: DEB package format; APT is the high-level package management tool.
+- Red Hat family: RPM package format; DNF is the repository-aware package management tool.
+- RPM is also the command-line tool/database used to query, verify and manage individual RPM packages.
+- APT and DNF are tools; DEB and RPM are package formats.
+
+4. APT Commands (Debian / Ubuntu)
+- Refresh package indexes:
+  sudo apt update
+- Upgrade installed packages:
+  sudo apt upgrade
+- Search:
+  apt search nginx
+- Show package details:
+  apt show nginx
+- Install:
+  sudo apt install nginx
+- Remove package, generally retaining configuration:
+  sudo apt remove nginx
+- Remove package and configuration:
+  sudo apt purge nginx
+- Review unused automatically installed dependencies:
+  sudo apt autoremove
+- Always review proposed changes before confirming.
+
+5. DNF Commands (RHEL 9.8)
+- Check OS:
+  cat /etc/redhat-release
+- DNF version:
+  dnf --version
+- List enabled repositories:
+  dnf repolist
+- Search repositories:
+  dnf search nginx
+- Show package details:
+  dnf info nginx
+- Query package in repositories:
+  dnf repoquery nginx
+- Find which package provides a file:
+  dnf provides /path/to/file
+- Install:
+  sudo dnf install nginx
+- Check available updates:
+  sudo dnf check-update
+- Upgrade one package:
+  sudo dnf upgrade nginx
+- Upgrade all eligible packages:
+  sudo dnf upgrade
+- Remove:
+  sudo dnf remove nginx
+- Read the transaction summary before confirming every install, upgrade or removal.
+
+6. RPM Query and Verification
+- Query one installed package:
+  rpm -q nginx
+- List all installed packages:
+  rpm -qa
+- Detailed package information:
+  rpm -qi nginx
+- List files installed by a package:
+  rpm -ql nginx
+- Find package owner of a file:
+  rpm -qf /path/to/file
+- Verify installed files against RPM metadata:
+  rpm -V nginx
+- Query output and verification differences require interpretation; do not modify files blindly.
+
+7. Local RPM Files
+- Preferred repository-aware local installation:
+  sudo dnf install ./package-name.rpm
+- Direct RPM upgrade operation:
+  sudo rpm -Uvh package-name.rpm
+- Direct RPM operations do not provide the same repository-based dependency resolution as DNF.
+- Use trusted packages and verify signatures/source.
+
+8. Core Differences
+- apt update refreshes package indexes; it does not upgrade installed packages.
+- apt upgrade applies available upgrades.
+- dnf check-update checks for updates; dnf upgrade applies updates.
+- dnf install resolves dependencies using enabled repositories.
+- rpm -q and rpm -V query and verify the local RPM database/files.
+- apt remove and apt purge differ in treatment of configuration files.
+
+9. Repository and Security Hygiene
+- RHEL repository definitions commonly live under /etc/yum.repos.d/.
+- Debian APT sources commonly use /etc/apt/sources.list and /etc/apt/sources.list.d/.
+- Keep package signature/GPG verification enabled.
+- Do not install random packages from unknown websites.
+- Check release compatibility, architecture, package origin and repository configuration.
+- Never approve an unexpected transaction without understanding it.
+
+10. Safe Production Workflow
+- Confirm OS release and repository access.
+- Review package name, version, origin and dependencies.
+- Check change window, backups, compatibility and application impact.
+- Read the complete package transaction summary.
+- Apply changes in a test environment before production.
+- Verify package state and service/application health after changes.
+
+11. Interview Quick Answers
+- DNF is the repository-aware package manager used on RHEL 9; RPM is the package format and low-level package tool.
+- A repository is a configured source of packages and metadata.
+- A dependency is a package/capability required by another package.
+- apt update refreshes indexes; apt upgrade upgrades installed packages.
+- rpm -q checks whether a named RPM package is installed.
+- rpm -V compares installed package files with stored RPM metadata.
+
+12. Lab Practice
+- On a disposable RHEL 9.8 VM, inspect the release and enabled repositories.
+- Search for nginx and inspect package details.
+- Install nginx only after reviewing the DNF transaction.
+- Verify with rpm -q nginx and inspect files with rpm -ql nginx.
+- Check for updates and inspect the proposed transaction.
+- Remove only in the disposable lab and review the removal summary.
+
+Terminal examples in the lesson are illustrative unless explicitly captured live. Do not copy commands blindly into production.
+
+TechTalk Marathi | @techtalk.marathi
