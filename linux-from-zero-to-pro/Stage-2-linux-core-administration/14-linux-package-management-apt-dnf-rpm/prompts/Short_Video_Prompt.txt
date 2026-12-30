@@ -3,12 +3,14 @@ CREATOR: TechTalk Marathi | @techtalk.marathi
 STAGE: Stage 2 — Linux Core Administration
 SOURCE SCRIPT: scripts/Short_Script.txt
 SOURCE NOTES: metadata/Episode_14_Notes.txt
-SOURCE AUDIO: audio/Short_Audio.mp3 (Claude creates from exact script; verify actual duration)
+SOURCE AUDIO: audio/Short_Audio.mp3 (real narration, 54.31 s, mono 44.1 kHz, 96 kbps, faster delivery as set for Shorts); use that file unchanged and synchronize to its actual duration
+THUMBNAIL COVER REFERENCES (cover use only, not for video frames):
+- thumbnails/thumbnail-instagram-linux-package-management-apt-dnf-rpm-2026-12-30.png (1080x1920)
 OUTPUT: video/Linux-Package-Management-APT-DNF-RPM_Short_Video.mp4
 FORMAT: 9:16, 1080x1920, 30 FPS, H.264. ONE Short for YouTube Shorts and Instagram Reels.
 
 SOURCE OF TRUTH
-Use scripts/Short_Script.txt exactly. Do not rewrite, shorten, reorder, translate or add narration. Target 60–80 seconds inclusive; generate the voiceover and verify actual duration. If the first take falls outside the range, adjust narration pacing only within natural delivery and revise/record an approved script take so the final audio is 60–80 seconds. Do not pad with silence.
+Use scripts/Short_Script.txt exactly. Do not rewrite, shorten, reorder, translate or add narration. Target 60–80 seconds inclusive. The supplied audio is 54.31 s (below the target; open point for the producer). Use the supplied audio as it is: do not re-record, speed up, slow down or pad with silence. Verify the actual duration in the final video.
 
 VISUAL DIRECTION
 Premium fast-paced technical explainer, dark graphite/navy, restrained teal and orange, sharp typography, layered parallax, kinetic type, animated package boxes, dependency graph, APT/DNF/RPM comparison, terminal typing, annotation chips, split-screen comparisons, camera push-ins and purposeful transitions. Tux appears briefly and consistently; never obscure commands. No generic cyberpunk imagery or slideshow.
@@ -41,7 +43,7 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
   result in the final report.
 
 MID-VIDEO CALL TO ACTION (MANDATORY)
-Show the exact on-screen text “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'PKG' लिहा” as one compact 3–4 second card immediately after the hook, synchronized to the spoken Notes line in the actual audio. The card is on-screen text only, not subtitles or captions. Use one soft UI sound effect. Do not add narration or alter the audio timing. Keep top 12%, bottom 20% and right 8% clear.
+Show the exact on-screen text “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'PKG' लिहा” as one compact card immediately after the hook, at about 8.3–11.5 s (3.2 s), synchronized to the spoken Notes line “Notes हव्या असतील तर comment करा: PKG.” in the actual 54.31 s audio. Verify the exact timing against the waveform before editing. The card is on-screen text only, not subtitles or captions. Use one soft UI sound effect. Do not add narration or alter the audio timing. Keep top 12%, bottom 20% and right 8% clear.
 
 TECHNICAL ACCURACY
 APT is Debian-family tool; DEB is format. DNF is RHEL 9 repository-aware tool; RPM is package format and rpm command can query/verify/install/erase individual RPM packages. apt update refreshes indexes, apt upgrade upgrades packages. dnf check-update checks, dnf upgrade applies. Never claim outputs are live unless actually captured. Do not encourage random downloads or disabling GPG checks.
