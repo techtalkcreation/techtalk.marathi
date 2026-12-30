@@ -1,0 +1,130 @@
+PROJECT: Linux From Zero To Pro — Episode 14: Linux Package Management — APT, DNF, RPM
+CREATOR: TechTalk Marathi | @techtalk.marathi
+STAGE: Stage 2 — Linux Core Administration | EPISODE 14 OF 36
+PREVIOUS: Episode 13 — Linux Special Permissions — SUID, SGID, Sticky Bit
+NEXT: Episode 15 — Linux Environment Variables — PATH, HOME, export
+PRIMARY ENVIRONMENT: Red Hat Enterprise Linux 9.8 (RHEL 9.8)
+SOURCE SCRIPT: scripts/Long_Form_Script.txt
+SOURCE NOTES: metadata/Episode_14_Notes.txt
+SOURCE AUDIO: audio/Long_Form_Audio.mp3 (Claude creates the male Marathi voiceover from the exact script; verify actual duration before editing)
+OUTPUT: video/Linux-Package-Management-APT-DNF-RPM_Long_Form_Video.mp4
+
+SOURCE OF TRUTH
+Use scripts/Long_Form_Script.txt as the exact narration. Do not rewrite, shorten, reorder, translate or add narration. Claude must create the audio from this script, then synchronize all visual events to the actual final waveform. The target runtime is topic-dependent; use the complete narration duration and never pad it.
+
+FORMAT AND VISUAL IDENTITY
+Landscape 16:9, 1920x1080, 25 FPS (24/30 only if required), H.264 MP4. Dark graphite/deep navy base, restrained teal and warm orange highlights, premium editorial technology explainer. Tux is a small consistent black-and-white penguin with orange beak/feet. No generic cyberpunk montage, random holograms or floating code walls. No subtitles, captions or burned-in narration text. Long video has NO background music; narration plus subtle sound effects only.
+
+TEACHING OBJECTIVES
+- Define package, package manager, repository and dependency.
+- Distinguish package formats (DEB/RPM) from management tools (APT/DNF).
+- Explain APT workflow on Debian/Ubuntu conceptually and with safe command examples.
+- Demonstrate RHEL 9.8 DNF repository, search, info, install, update, remove and transaction review workflow.
+- Explain RPM query, list files, file ownership and verification commands.
+- Compare APT vs DNF vs RPM and explain common admin mistakes.
+- Use only RHEL 9.8 as the primary live lab. APT commands are conceptual/illustrative on a Debian/Ubuntu example, not executed on RHEL.
+
+TECHNICAL ACCURACY AND SAFETY
+- APT is a high-level package management interface for Debian-family systems; DEB is the package format.
+- DNF is the repository-aware package manager for RHEL 9; RPM is the package format and rpm command manages individual RPM packages/database.
+- Do not say RPM cannot install packages; it can install/query/verify/erase local RPMs, but DNF is preferred for repository metadata and dependency resolution.
+- apt update refreshes package indexes; it does not upgrade installed packages. apt upgrade upgrades installed packages.
+- dnf check-update checks for available updates; dnf upgrade applies updates.
+- dnf install resolves dependencies from enabled repositories; inspect transaction summary before confirming.
+- dnf remove may remove dependent/unused packages; inspect transaction summary.
+- apt remove generally leaves package configuration files; apt purge removes them. Explain cautiously.
+- rpm -q, -qa, -qi, -ql, -qf and -V are query/verify examples.
+- Repository trust, GPG signature checking, release compatibility and package architecture matter.
+- Do not disable GPG checks or install random packages from unknown sources.
+- Production package updates require maintenance planning, backups, testing and approval.
+- All terminal outputs not captured live must be labeled “Illustrative expected output”. Do not claim live execution.
+
+SCENE PLAN — editorial timing anchors; re-time to real audio
+1. Hook: dependency conflict chaos transforms into a clean package transaction; promise APT, DNF, RPM.
+2. Package manager analogy: Pune housing-society maintenance office; label analogy as simplified, then transition to real package metadata.
+3. Package anatomy: binary, libraries, config, docs, metadata; animated package exploded view.
+4. Package / manager / repository / dependency: four connected cards and repository trust boundary.
+5. Package families: DEB/APT and RPM/DNF map; visually distinguish formats from tools.
+6. APT flow: apt update vs apt upgrade; install/search/show/remove/purge/autoremove; Debian terminal panel labelled illustrative.
+7. RHEL 9.8 lab preflight: cat /etc/redhat-release, dnf --version, dnf repolist; show subscription/repository access checkpoint.
+8. DNF search and inspect: dnf search nginx, dnf info nginx, dnf repoquery nginx, dnf provides <path>.
+9. DNF install: sudo dnf install nginx; dependency graph builds; pause on transaction summary before approval.
+10. RPM verification: rpm -q nginx, rpm -qi nginx, rpm -ql nginx, rpm -qf <file>, rpm -V nginx.
+11. Update and remove: dnf check-update, dnf upgrade nginx, dnf upgrade, dnf remove nginx; warning panel to inspect package transaction.
+12. RPM local package operations: explain dnf install ./file.rpm vs rpm -Uvh; dependency-resolution distinction.
+13. Dependencies, version/NEVRA, architecture and repository config; /etc/yum.repos.d/ and GPG trust.
+14. Common mistakes: apt update vs upgrade, direct rpm dependency expectations, random RPMs, unreviewed transaction, remove vs purge.
+15. AI ke saath: safe error-diagnosis prompt, redact secrets, read-only checks first, verify with man pages/Red Hat docs.
+16. Stage 2 challenge, interview recap, safety reminder, next episode teaser: Episode 15 — Environment Variables.
+17. Closing brand moment: TechTalk Marathi | @techtalk.marathi; no thumbnail creation.
+
+MID-VIDEO CALL TO ACTION (MANDATORY)
+Show the exact on-screen text “नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'PKG' लिहा”. Place one compact 5-second card right after the hook and intro, synchronized to the spoken Notes line in the actual audio. Repeat the same line as a smaller lower-third for about 4 seconds at about 60–65 percent of the actual runtime, synchronized to the second spoken Notes line if present in the audio. The Notes keyword is PKG. On-screen text only, not subtitles; one soft UI click from the audio-effects-for-video skill. Do not add narration or alter scene timing.
+
+ANIMATION AND DESIGN QUALITY (MANDATORY, KARTIK'S RULE, 2026-12-26)
+This applies to ALL videos (series, standalone and desi), not only standalone: every series episode (Long and Short), every standalone video (Long and Short), every Short or Reel, and every desi video. Never make a video with simple animations or plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images,
+  default or template slides, fade-only transitions, any static scene longer
+  than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal
+  and orange accents), kinetic typography with easing, step-by-step diagrams
+  that build piece by piece, terminal typing with real commands and real
+  output only, icons and labels, animated annotation chips, callouts and
+  arrows, camera zoom and pan, purposeful transitions, micro-animations on
+  key moments, sound effects synced to visible actions, every scene visually
+  distinct, and no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: no subtitles or captions; the Long video has no background
+  music; the file size rules in this file; animation timed to the real final
+  audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag
+  any static scene over 5 seconds, fix it before delivering, and report the
+  result in the final report.
+
+FINAL CHECKS
+- Narration is unchanged and fully synchronized to actual audio.
+- No Long background music; no subtitles, captions or burned-in narration text.
+- No static scene longer than 5 seconds; no layout held longer than 10–15 seconds.
+- All package commands are technically accurate and safe.
+- Clearly label illustrative terminal output; do not claim live RHEL execution unless captured.
+- Report exact actual duration, resolution, FPS, bitrate, file size, skills and SFX only after verification.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+A. SKILLS
+- Before production, inspect the installed skill list and read the SKILL.md and supporting instructions for audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Also inspect any other installed skill relevant to video, animation, design, audio or rendering.
+- Use the relevant skills by their exact documented name. Do not assume what a skill does from its name, and do not invent a skill name.
+- The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and follow its instructions for all sound effects.
+- Do not claim a skill was used unless it was actually invoked. If a named skill is not installed, say so in the final report and continue.
+
+B. AUDIO EFFECTS
+- Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
+- Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
+- Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
+- Audition the candidates and choose only the effects that fit the scene.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
+- Never place a sound effect over a key technical term or an important spoken word.
+- If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
+
+C. MIX
+- The supplied Marathi narration audio is used unchanged and is always the dominant layer.
+- Long video: NO background music. Only the narration and sound effects are mixed; sound effects stay subtle, under the narration and never cover it.
+- Short video: music and sound effects are ducked under the narration.
+- No clipping, no abrupt cuts and no audible pops at edit points.
+
+D. NO SUBTITLES OR CAPTIONS
+- Do not add subtitles, captions or a burned-in text track anywhere in the video.
+
+E. FINAL REPORT
+- List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
+
+F. FILE NAME
+- Save the finished MP4 in the episode's video/ folder as Linux-Package-Management-APT-DNF-RPM_Long_Form_Video.mp4 for the long-form video or Linux-Package-Management-APT-DNF-RPM_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
+
+G. VIDEO QUALITY AND FILE SIZE
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
