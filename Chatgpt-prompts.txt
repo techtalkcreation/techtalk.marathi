@@ -1033,7 +1033,7 @@ Claude converts that text into the good-looking PDF, uploads the PDF to Google D
    link opens (see item 7). Only after that check passes, Claude pushes one
    small link file to the same metadata/ folder on GitHub:
    metadata/Episode_NN_Notes_PDF_LINK.txt. Its content is plain text: the title,
-   then one line "PDF (Google Drive, public): <link>". Claude checks the link
+   then one line "PDF (Google Drive, public): <link>", and directly below it the line "YouTube channel: https://youtube.com/@techtalk.marathi" (the clean channel link). Claude checks the link
    file on GitHub (main) and only then deletes the txt (see item 8).
 4. The PDF design (what Claude produces, and what the text is prepared for): A4
    pages, a brand header band with the channel name, a big title and an
@@ -1877,7 +1877,7 @@ thumbnails, the PDF or the video files.
   ChatGPT in the section 15.1 text format (same rules, with this topic's name).
   It must not contain any GitHub name, repository name, GitHub link or path,
   or commit id.
-- metadata/<Topic-Name>_Notes_PDF_LINK.txt: the link file that Claude pushes to GitHub after the PDF is on Google Drive (section 21.8 and 15.1). Its content is the title and one line with the public Drive link. The PDF itself is made by Claude from the text with the same base name and goes to Google Drive only, never to GitHub. Claude deletes the txt only after the Drive upload and the public-link check pass and the link file is verified on GitHub (section 15.1 item 8), so the repo keeps the link file, not the PDF.
+- metadata/<Topic-Name>_Notes_PDF_LINK.txt: the link file that Claude pushes to GitHub after the PDF is on Google Drive (section 21.8 and 15.1). Its content is the title, one line with the public Drive link and the line YouTube channel: https://youtube.com/@techtalk.marathi below it. The PDF itself is made by Claude from the text with the same base name and goes to Google Drive only, never to GitHub. Claude deletes the txt only after the Drive upload and the public-link check pass and the link file is verified on GitHub (section 15.1 item 8), so the repo keeps the link file, not the PDF.
 - Mid-video call to action: the same notes line with the reel's own keyword as the series (section
   18.8). In a standalone video it is only used when the topic has its notes
   PDF in metadata/.
