@@ -1,7 +1,7 @@
 YOUTUBE — LONG-FORM VIDEO
 
 Title:
-Episode 15: Linux Environment Variables Explained | PATH, HOME, export | Linux From Zero To Pro
+Episode 15: Linux Environment Variables — PATH, HOME, export | Linux From Zero To Pro
 
 Description:
 Command terminal मध्ये चालतो, पण script मध्ये command not found येतोय? Linux Environment Variables समजून घ्या. PATH, HOME, export आणि child processes यांचा practical अर्थ RHEL 9.8 मध्ये पाहू.
