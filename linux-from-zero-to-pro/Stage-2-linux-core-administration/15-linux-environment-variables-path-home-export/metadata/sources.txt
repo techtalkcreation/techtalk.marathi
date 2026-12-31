@@ -1,0 +1,34 @@
+EPISODE 15 — RESEARCH SOURCES
+Linux Environment Variables — PATH, HOME, export | RHEL 9.8
+Research date: 2026-12-31
+
+OFFICIAL / PRIMARY REFERENCES
+
+1. GNU Bash Reference Manual — Environment
+https://www.gnu.org/software/bash/manual/html_node/Environment.html
+Use: Environment inherited by child processes and exported shell variables.
+
+2. GNU Bash Reference Manual — Bourne Shell Builtins (export, unset, source)
+https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html
+Use: export, unset and source builtin behavior.
+
+3. GNU Bash Reference Manual — Bash Startup Files
+https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html
+Use: Login and interactive shell startup file behavior.
+
+4. GNU Coreutils Manual — printenv
+https://www.gnu.org/software/coreutils/manual/html_node/printenv-invocation.html
+Use: Displaying environment variables.
+
+5. Red Hat Enterprise Linux 9 Documentation — Configuring basic system settings
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9
+Use: RHEL 9 system configuration context. Distribution-specific profile behavior should be checked against the installed release.
+
+EDITORIAL / TECHNICAL NOTES
+- RHEL 9.8 is the primary lab environment.
+- PATH is a colon-separated search path used by command lookup; exact entries differ by host and user.
+- HOME, USER, SHELL, PWD and LANG values are environment/session dependent.
+- Bash startup file selection depends on whether the shell is login, interactive or non-interactive.
+- Example paths and values are illustrative, not claimed as live output from a VM.
+- Never expose credentials or tokens when printing environment variables.
+- Do not treat environment variables as encrypted secret storage.
