@@ -10,4 +10,4 @@ PATH पाहण्यासाठी echo "$PATH" वापरा. एखा�
 
 लक्षात ठेवा, terminal मधील बदल कायमस्वरूपी नसतो. Bash configuration files मध्ये सुरक्षितपणे बदल केल्यावरच पुढील sessions साठी तो टिकतो.
 
-Notes हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. पूर्ण explanation साठी Episode 15 पहा आणि @techtalk.marathi follow करा!
+Notes हवेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'ENV' लिहा. पूर्ण explanation साठी Episode 15 पहा आणि @techtalk.marathi follow करा!
