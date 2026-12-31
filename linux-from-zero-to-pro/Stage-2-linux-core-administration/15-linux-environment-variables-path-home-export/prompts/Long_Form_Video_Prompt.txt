@@ -53,6 +53,13 @@ This applies to ALL videos (series, standalone and desi), not only standalone: e
 - STILL REQUIRED: no subtitles or captions; the Long video has no background music; the file size rules in this file; animation timed to the real final audio, never guessed.
 - QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
 
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY) block. The on-screen text is: नोट्स हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये '<KEYWORD>' लिहा. <KEYWORD> is this reel's own comment keyword (per reel, 3 to 8 CAPS letters, the same word as in the script CTA and the caption; see the SCRIPT NOTES CALL TO ACTION rule in section 6), never a fixed word such as Notes
+- Long (from 2026-12-27, new episodes and standalone videos): one on-screen card for about 5 seconds, starting right after the hook and intro, in sync with the spoken Notes line. Timings come from the real audio, never a fixed second count. Then a smaller lower-third with the same line for about 4 seconds at about 60 to 65 percent. Each prompt names the scene and timestamp from its own timeline.
+- Short (from 2026-12-27): one on-screen card right after the hook, starting in sync with the spoken Notes line, for 3 to 4 seconds. Timings come from the real audio, never a fixed second count. There is no end card and no lower-third in a Short. In a Short the card sits inside the Instagram safe zone: bottom 20 percent, top 12 percent and right 8 percent kept free.
+- The card is on-screen text only, with one soft UI sound effect from the audio-effects-for-video skill. It never adds narration or changes audio or scene timing. No subtitles or captions are added. The card sits right after the hook, so viewers see the call to action at the start.
+- ChatGPT-written video prompts must include this paragraph in the same place, so Claude renders the card in every new Long and Short. 
+- The notes call to action (with the reel's own keyword) promises a resource, so section 15 applies: the notes must actually exist and be delivered truthfully. Do not claim automatic delivery and do not invent DM automation. The Short's main CTA remains the full YouTube episode.
+
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
 A. SKILLS
@@ -65,15 +72,15 @@ B. AUDIO EFFECTS
 - Use the audio-effects-for-video skill for the sound effects. Use the sound-effect library that the skill provides or points to, and record the exact path used.
 - Only if the skill does not provide a library, search the project and the skills directories for "Audio effects.zip" or an already extracted sound-effects library as a fallback, and record the exact path that is found.
 - Keep the ZIP file unchanged. Extract it safely into a new directory under assets/audio_sfx/ without overwriting any unrelated file.
-- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category.
+- Build a manifest of every extracted audio file with ffprobe: file name, format, duration, sample rate, channels and a functional category (for example whoosh, click, riser, keyboard, ambience).
 - Audition the candidates and choose only the effects that fit the scene.
-- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal, and typing sounds only when keystrokes are visible.
+- Place sound effects only where they fit: whooshes on transitions, soft clicks on visible UI actions, risers only on a genuine reveal that resolves at the reveal, and typing sounds only when keystrokes are visible.
 - Never place a sound effect over a key technical term or an important spoken word.
 - If the audio-effects-for-video skill is not installed or no library can be found, say so and use restrained original alternatives instead. Do not claim the skill or a library was used.
 
 C. MIX
 - The supplied Marathi narration audio is used unchanged and is always the dominant layer.
-- Long video: NO background music. Only narration and subtle sound effects.
+- Long video: NO background music. Only the narration and sound effects are mixed; sound effects stay subtle, under the narration and never cover it.
 - Short video: music and sound effects are ducked under the narration.
 - No clipping, no abrupt cuts and no audible pops at edit points.
 
@@ -82,15 +89,17 @@ D. NO SUBTITLES OR CAPTIONS
 
 E. FINAL REPORT
 - List the skills actually invoked, by exact name. audio-effects-for-video must be in this list.
-- List sound-effect files actually in the final mix with timings.
-- State the sound-effect source, exact path and limitations.
+- List the sound-effect files that are actually in the final mix, with their timings.
+- State which sound-effect source was used (the audio-effects-for-video skill's library, or the ZIP as fallback), its exact path, and any limitations.
 
 F. FILE NAME
-- Save the finished MP4 in the episode's video/ folder as Linux-Environment-Variables-Path-Home-Export_Long_Form_Video.mp4 or Linux-Environment-Variables-Path-Home-Export_Short_Video.mp4. Keep Long or Short in the name. Do not rename, move or overwrite existing video files.
+- Save the finished MP4 in the episode's video/ folder as <Topic-Name>_Long_Form_Video.mp4 for the long-form video or <Topic-Name>_Short_Video.mp4 for the short. Keep Long or Short in the name.
+- Do not rename, move or overwrite existing video files.
 
 G. VIDEO QUALITY AND FILE SIZE
-- Final MP4 expected size: about 90 to 100 MB. Do not hard-compress or deliver low-bitrate output.
-- Use high-bitrate H.264, sharp text and diagrams, smooth motion and polished detailed animation.
-- Check with ffprobe. Report size, resolution, frame rate and video bitrate. If far below about 90 MB, improve quality before reporting done.
+- The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome. Do not shrink the file or compress it hard to make it smaller.
+- Do not deliver a low-quality or low-bitrate video, and do not use simple or low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17 with a slow or medium preset and a high maximum bitrate), sharp text and diagrams, smooth motion and polished, detailed animation in every scene.
+- Check the final file with ffprobe before finishing. In the final report state the file size in MB, the resolution, the frame rate and the video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before reporting it as done.
+
 
 END OF PROMPT
