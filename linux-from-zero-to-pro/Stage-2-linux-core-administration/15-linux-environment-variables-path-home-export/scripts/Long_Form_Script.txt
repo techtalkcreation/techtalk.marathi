@@ -22,6 +22,8 @@ PATH मध्ये directory तात्पुरती जोडायची
 
 USER आणि LOGNAME हे current login user संदर्भात माहिती देऊ शकतात. SHELL login shell चा path दाखवू शकतो, जसे /bin/bash. PWD current working directory दर्शवतो. LANG locale आणि language settings साठी वापरला जातो. या values system आणि session नुसार बदलू शकतात. Security-critical कामासाठी फक्त environment variable वर आंधळा विश्वास ठेवू नका; आवश्यक असेल तेव्हा system account databases आणि configuration तपासा.
 
+Notes हवेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'ENV' लिहा. हा Notes card लगेच दिसेल, त्यामुळे video skip करणाऱ्यांनाही resource मिळवण्याची माहिती दिसेल.
+
 आता temporary आणि persistent variables मधला फरक समजून घेऊ. Terminal मध्ये export APP_ENV=development केलं तर ते current shell session साठी आहे. Terminal बंद केल्यावर ते संपेल. एखाद्या command पुरतं variable द्यायचं असेल तर APP_ENV=testing ./run-tests.sh अशी syntax वापरू शकता. ही assignment त्या command च्या environment साठी असते; current shell मध्ये कायमची export होत नाही.
 
 Persistent configuration साठी Bash startup files समजून घ्या. Interactive non-login Bash shell सुरू होताना साधारणपणे ~/.bashrc वाचली जाते. Login shell साठी ~/.bash_profile, ~/.bash_login किंवा ~/.profile पैकी उपलब्ध file वापरली जाऊ शकते; नेमका क्रम Bash documentation नुसार असतो. अनेक systems मध्ये ~/.bash_profile मधून ~/.bashrc source केली जाते. System-wide configuration साठी /etc/profile आणि /etc/profile.d/ मधील scripts वापरले जाऊ शकतात. पण प्रत्येक file प्रत्येक प्रकारच्या shell मध्ये वाचली जाते असं समजू नका.
@@ -36,6 +38,8 @@ DevOps मध्ये Environment Variables खूप वापरले जा
 
 आणखी एक महत्त्वाचा command म्हणजे unset. unset project वापरून current shell मधील variable काढता येते. जर ती export केलेली असेल तर environment मधूनही ती काढली जाईल. readonly वापरून shell variable बदलण्यास प्रतिबंध करता येतो, पण तो security boundary नाही. Shell scripts मध्ये variable names uppercase ठेवण्याची convention असते, जसे APP_ENV; मात्र Bash case-sensitive आहे, त्यामुळे app_env आणि APP_ENV वेगळे आहेत.
 
+Notes हवेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'ENV' लिहा. हा आपला दुसरा reminder आहे; Notes text या episode सोबत उपलब्ध आहे.
+
 आता AI के साथ — समजा PATH मध्ये चुकीची directory जोडल्यामुळे command resolve होत नाही. तुम्ही AI ला असा prompt देऊ शकता: “मी RHEL 9.8 वापरतो. echo $PATH चा output आणि command -v toolname चा result खाली दिला आहे. कोणते read-only diagnostic steps घ्यावेत ते समजावून सांगा. कोणतीही destructive command सुचवू नका.” AI ने दिलेलं उत्तर official Bash आणि Red Hat documentation शी verify करा. AI ने सांगितलेली command थेट root म्हणून किंवा production server वर चालवू नका. आधी समजून घ्या आणि test VM मध्ये तपासा.
 
 Tux म्हणतो, “PATH मध्ये योग्य रस्ता नसेल, तर command ला destination सापडणार कसं?” आणि हो, चुकीचा PATH म्हणजे पुण्यात Google Maps ला फक्त एकच रस्ता दाखवण्यासारखं — बाकीचे सगळे रस्ते गायब!
@@ -46,4 +50,4 @@ Interview मध्ये विचारलं जाऊ शकतं: What is 
 
 आज आपण Environment Variables, PATH, HOME, USER, SHELL, printenv, env, export आणि unset शिकलो. Temporary आणि persistent configuration मधला फरकही समजला. पुढच्या Episode 16 मध्ये आपण Bash Shell Scripting Fundamentals शिकणार आहोत. आज शिकलेली variables आणि export हीच scripting ची पायाभरणी आहे.
 
-व्हिडिओ उपयोगी वाटला असेल तर TechTalk Marathi ला Subscribe करा. Notes हवे आहेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'Notes' लिहा. Linux From Zero To Pro ही learning journey पूर्णपणे free आहे. मी भेटतो पुढच्या episode मध्ये. तोपर्यंत शिकत रहा, practice करत रहा आणि Linux From Zero To Pro बनत रहा. जय महाराष्ट्र!
+व्हिडिओ उपयोगी वाटला असेल तर TechTalk Marathi ला Subscribe करा. Notes हवेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'ENV' लिहा. Linux From Zero To Pro ही learning journey पूर्णपणे free आहे. मी भेटतो पुढच्या episode मध्ये. तोपर्यंत शिकत रहा, practice करत रहा आणि Linux From Zero To Pro बनत रहा. जय महाराष्ट्र!
