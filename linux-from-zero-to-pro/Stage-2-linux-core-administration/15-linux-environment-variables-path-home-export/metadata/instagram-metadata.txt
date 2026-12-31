@@ -1,0 +1,19 @@
+INSTAGRAM REEL — EPISODE 15
+
+Caption:
+Command terminal मध्ये चालतो, पण script मध्ये command not found? 🤔
+
+Linux मधील PATH आणि export समजून घ्या:
+- PATH = commands शोधण्यासाठी directories ची list
+- HOME = user चा home directory
+- export = variable child processes पर्यंत पोहोचवतो
+
+RHEL 9.8 lab मध्ये practice करा. PATH replace करू नका आणि untrusted directory add करू नका.
+
+पूर्ण explanation साठी Episode 15 YouTube video पाहा.
+
+तुम्हाला कोणता environment variable सर्वात जास्त उपयोगी वाटतो? Comment करा!
+
+@techtalk.marathi
+
+#Linux #LinuxMarathi #EnvironmentVariables #PATH #Bash #RHEL9 #DevOps #TechTalkMarathi
