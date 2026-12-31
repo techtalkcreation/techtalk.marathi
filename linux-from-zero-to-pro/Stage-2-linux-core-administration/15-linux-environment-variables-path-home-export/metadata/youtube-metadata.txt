@@ -1,0 +1,54 @@
+YOUTUBE — LONG-FORM VIDEO
+
+Title:
+Episode 15: Linux Environment Variables Explained | PATH, HOME, export | Linux From Zero To Pro
+
+Description:
+Command terminal मध्ये चालतो, पण script मध्ये command not found येतोय? Linux Environment Variables समजून घ्या. PATH, HOME, export आणि child processes यांचा practical अर्थ RHEL 9.8 मध्ये पाहू.
+
+LINUX FROM ZERO TO PRO — A Complete Marathi Linux Learning Journey च्या Episode 15 मध्ये आपण Environment Variables सुरुवातीपासून शिकणार आहोत. Primary practical environment: Red Hat Enterprise Linux 9.8 (RHEL 9.8).
+
+या episode मध्ये:
+- Shell variables vs Environment Variables
+- printenv, env, set आणि unset
+- PATH, HOME, USER, SHELL, PWD आणि LANG
+- export आणि child process inheritance
+- PATH मध्ये directory सुरक्षितपणे जोडणे
+- Temporary vs persistent variables
+- ~/.bashrc, ~/.bash_profile आणि /etc/profile
+- command not found troubleshooting
+- DevOps, CI/CD आणि application configuration
+- Environment variable security आणि AI-assisted troubleshooting
+
+SAFETY:
+Practice in a disposable RHEL 9.8 lab VM. Back up shell configuration files before editing. Never replace PATH blindly or add untrusted writable directories. Environment variables are not encrypted secret storage. Never expose tokens or passwords in logs or Git repositories. Verify AI-generated commands before running them.
+
+PREVIOUS: Episode 14 — Linux Package Management — APT, DNF, RPM
+NEXT: Episode 16 — Linux Shell Scripting Fundamentals
+
+CHAPTERS (EDITORIAL ESTIMATES — ALIGN TO FINAL AUDIO)
+00:00 Hook — command works in terminal, fails in script
+00:45 Shell variables and environment variables
+02:30 printenv, env and set
+03:45 PATH and command lookup
+06:00 export and child process inheritance
+07:30 HOME and common environment variables
+09:00 Temporary vs persistent variables
+11:00 Bash startup files and safe PATH configuration
+13:00 DevOps use cases, security and troubleshooting
+15:00 AI-assisted learning, challenge and recap
+
+SHORT:
+Episode 15 Short | PATH and export explained
+
+SEO KEYWORDS:
+Linux environment variables, PATH variable Linux, HOME variable, export command Linux, printenv, env command, Bash environment variables, RHEL 9.8, Linux Marathi, Linux System Administration, command not found, Bash scripting
+
+YOUTUBE TAGS:
+Linux, Linux Marathi, Environment Variables, PATH, HOME, export command, printenv, env command, Bash, RHEL 9.8, Red Hat Enterprise Linux, Linux Tutorial Marathi, Linux System Administration, TechTalk Marathi
+
+HASHTAGS:
+#Linux #LinuxMarathi #EnvironmentVariables #PATH #Bash #RHEL9 #LinuxAdministration #TechTalkMarathi
+
+PINNED COMMENT SUGGESTION:
+तुमच्या child Bash process मध्ये exported आणि non-exported variable मध्ये काय फरक दिसतो? तुमचं उत्तर आणि command sequence comment करा.
