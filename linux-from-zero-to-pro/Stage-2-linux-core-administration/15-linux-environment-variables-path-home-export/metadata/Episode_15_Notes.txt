@@ -1,0 +1,69 @@
+LINUX ENVIRONMENT VARIABLES — PATH, HOME, EXPORT
+Episode 15 — Linux From Zero To Pro | Stage 2: Linux Core Administration
+
+1. Variable Basics
+- Bash variable assignment: project=linux-lab (no spaces around =).
+- Read a variable: echo "$project".
+- Shell variables belong to the current shell.
+- Exported environment variables are inherited by child processes.
+
+2. Inspect Environment
+- printenv: display environment variables.
+- printenv PATH: display one variable.
+- env: display or construct a command environment.
+- set: show Bash shell state, including shell variables and functions.
+- unset NAME: remove a variable from the current shell.
+
+3. Common Variables
+- PATH: colon-separated directories searched for commands.
+- HOME: current user's home directory.
+- USER / LOGNAME: login identity information.
+- SHELL: configured login shell path.
+- PWD: current working directory.
+- LANG: locale setting.
+
+4. PATH Commands
+- echo "$PATH"
+- command -v bash
+- export PATH="$PATH:$HOME/bin"
+- Prepend a trusted directory: export PATH="/opt/company/bin:$PATH"
+- Never replace PATH blindly; preserve existing entries.
+- Only add trusted directories. Writable or untrusted PATH entries can create command-hijacking risk.
+
+5. Export and Child Processes
+- MY_PROJECT=linux-admin
+- bash
+- echo "$MY_PROJECT"  # not normally inherited until exported
+- export MY_PROJECT
+- bash
+- echo "$MY_PROJECT"  # inherited by child shell
+
+6. Temporary vs Persistent
+- One command only: APP_ENV=testing ./run-tests.sh
+- Current session: export APP_ENV=development
+- User interactive Bash configuration: ~/.bashrc
+- Bash login configuration: ~/.bash_profile, ~/.bash_login or ~/.profile (depending on which exists and shell startup mode).
+- System-wide profile configuration: /etc/profile and /etc/profile.d/.
+- source ~/.bashrc applies changes in the current shell.
+- Back up configuration before editing: cp -a ~/.bashrc ~/.bashrc.bak
+
+7. Troubleshooting
+- Check PATH: echo "$PATH"
+- Resolve command: command -v toolname
+- Check script interpreter / shebang.
+- Non-interactive scripts and services may receive a different environment.
+- Do not print secrets while debugging environment variables.
+
+8. DevOps and Security
+- Environment variables are often used for application configuration and CI/CD.
+- Environment variables are not encrypted secret storage.
+- Never commit API keys, passwords or tokens to Git.
+- Use a proper secret manager or platform secret facility for sensitive values.
+- Verify AI-generated commands before running; never run them directly as root or on production.
+
+Practice Challenge
+1. Set MY_PROJECT=linux-admin.
+2. Start a child Bash shell and check whether it can read the variable.
+3. Export MY_PROJECT and repeat.
+4. Append $HOME/bin to PATH safely.
+5. Use command -v bash to inspect command resolution.
