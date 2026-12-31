@@ -15,6 +15,8 @@ GITHUB_TOKEN =
 STANDING RULE: LINKS AND UPLOADS (KARTIK 2026-12-29)
 NEVER ask Kartik to verify a link, open a link, or confirm before pushing; push directly. Never wait for his approval to upload. Claude checks every link itself (public, opens without sign-in, file size matches the local file), then pushes to GitHub directly and reports the result afterwards. If a check fails, Claude fixes it and retries on its own; it tells Kartik only after the push is done.
 
+YOUTUBE CHANNEL LINK NEXT TO THE PDF LINK (KARTIK, 2026-12-31, msg 11300): wherever Claude gives the PDF link, it also gives the YouTube channel link on its own line, directly below the PDF line, in the exact form: YouTube channel: https://youtube.com/@techtalk.marathi (the clean channel link, without any share or tracking part). This applies to every PDF link file (the series link file, the standalone link file and the Part B link file) and to Claude's own reply to Kartik whenever it gives the PDF link. In the link file the YouTube line sits after the PDF line and before the Instagram Auto-DM block. This line is the one addition allowed to the link file content: it overrides the 'content is only' wording in the link file sections below, and nothing else in the link file changes.
+
 ==== PART A – VIDEO PRODUCTION AND GITHUB UPLOAD ====
 
 TECHTALK.MARATHI — GITHUB VIDEO PRODUCTION AGENT
