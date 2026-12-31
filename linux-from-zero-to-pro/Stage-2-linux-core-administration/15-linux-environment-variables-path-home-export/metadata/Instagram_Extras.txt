@@ -1,0 +1,50 @@
+INSTAGRAM EXTRAS — EPISODE 15
+
+1) 30-SECOND “AAJ KA COMMAND” REEL SCRIPT
+आजचा command आहे printenv. Linux terminal मध्ये printenv PATH लिहून Enter दाबा. हा command तुमच्या current shell environment मधील PATH variable दाखवतो. PATH मध्ये त्या directories असतात जिथे shell executable commands शोधतो. एखादा command कुठून resolve होतो हे पाहण्यासाठी command -v bash वापरा. PATH बदलताना जुना PATH जपणं महत्त्वाचं आहे. अशाच Linux tips साठी @techtalk.marathi follow करा!
+
+2) CHEAT-SHEET CAROUSEL — SLIDE-BY-SLIDE TEXT
+
+Slide 1 — LINUX ENVIRONMENT VARIABLES
+PATH • HOME • export
+Episode 15 | Linux From Zero To Pro
+
+Slide 2 — VARIABLE TYPES
+Shell variable = current shell
+Environment variable = inherited by child processes
+
+Slide 3 — INSPECT VARIABLES
+printenv
+env
+echo "$PATH"
+printenv HOME
+
+Slide 4 — PATH
+Colon-separated directories
+Shell searches these locations for commands
+command -v bash
+
+Slide 5 — EXPORT
+MY_PROJECT=linux-admin
+export MY_PROJECT
+Child processes inherit exported values
+
+Slide 6 — TEMPORARY VS PERSISTENT
+APP_ENV=testing ./run-tests.sh
+~/.bashrc for interactive Bash configuration
+Back up before editing
+
+Slide 7 — SAFE PATH UPDATE
+export PATH="$PATH:$HOME/bin"
+Preserve existing PATH
+Only add trusted directories
+
+Slide 8 — SECURITY
+Environment variables are not encrypted secrets
+Never commit passwords or tokens
+Test changes in a safe lab
+
+3) COMMENT-TO-DM KEYWORD — OPTIONAL FREE RESOURCE
+Keyword: ENV
+Resource offered: Episode_15_Notes.txt, prepared as source text for the later PDF workflow.
+Only offer/send a PDF after the actual PDF has been created and its public delivery link verified. Do not claim automatic DM delivery is configured.
