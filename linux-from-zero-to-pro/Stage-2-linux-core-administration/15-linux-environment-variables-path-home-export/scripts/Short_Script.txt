@@ -1,5 +1,7 @@
 Command terminal मध्ये चालतो, पण script मध्ये command not found येतोय? Linux मधील PATH आणि Environment Variables समजून घ्या!
 
+Notes हवेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'ENV' लिहा.
+
 Environment Variable म्हणजे अशी value जी process च्या environment मध्ये ठेवली जाते आणि child process पर्यंत पोहोचू शकते. उदाहरणार्थ HOME तुमचा home directory path दाखवतो, तर PATH मध्ये command शोधण्यासाठीच्या directories असतात.
 
 PATH पाहण्यासाठी echo "$PATH" वापरा. एखादा command कुठे आहे हे तपासण्यासाठी command -v bash वापरा.
@@ -8,6 +10,4 @@ PATH पाहण्यासाठी echo "$PATH" वापरा. एखा�
 
 पण export का? कारण ते variable child processes पर्यंत पोहोचवतो. Variable export नसेल तर child shell ला ती मिळणार नाही.
 
-लक्षात ठेवा, terminal मधील बदल कायमस्वरूपी नसतो. Bash configuration files मध्ये सुरक्षितपणे बदल केल्यावरच पुढील sessions साठी तो टिकतो.
-
-Notes हवेत? चॅनेल Subscribe करा आणि कमेंटमध्ये 'ENV' लिहा. पूर्ण explanation साठी Episode 15 पहा आणि @techtalk.marathi follow करा!
+लक्षात ठेवा, terminal मधील बदल कायमस्वरूपी नसतो. Bash configuration files मध्ये सुरक्षितपणे बदल केल्यावरच पुढील sessions साठी तो टिकतो. पूर्ण explanation साठी Episode 15 पहा आणि @techtalk.marathi follow करा!
