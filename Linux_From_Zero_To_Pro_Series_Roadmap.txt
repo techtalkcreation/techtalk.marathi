@@ -1,3 +1,24 @@
+BRAND ARCHITECTURE v3.0 (SOURCE OF TRUTH, APPLIED 2027-01-02)
+=============================================================
+This section is the source of truth for the brand. Where any older text in this file conflicts with it, v3.0 takes precedence.
+- Parent brand: TechTalk Creation.
+- Marathi brand: TechTalk Marathi. Marathi content goes only to Marathi accounts, and Desi content only to Desi accounts.
+- Instagram: @techtalk.marathi.
+- Facebook page: TechTalk Marathi (@techtalk.marathi).
+- YouTube: one channel, TechTalk Creation @techtalkcreation, for both languages, with separate Marathi and Hindi playlists. Channel link: https://youtube.com/@techtalkcreation
+- Desi brand for reference only (never use its handle here): TechTalk Desi, Instagram @techtalk.desi, Facebook page TechTalk Desi (@techtalk.desi).
+- Official brand email: techtalkcreation@gmail.com. Use it only as the official brand email if ever needed. Never put personal data in any file.
+- LinkedIn: PENDING. Add nothing active for LinkedIn.
+- Faceless brand: no face of a person in the video.
+- SHORTS: ONE master asset per Short (9:16, 1080x1920, 30 FPS, H.264, generally 30 to 80 seconds), published unchanged to Instagram Reels, Facebook Reels and YouTube Shorts. Per-platform metadata stays separate: YouTube Shorts, Instagram Reels, Facebook Reels and long-form YouTube each have their own metadata.
+- SPOKEN TEXT: the narration and voiceover never name a platform or "page" (no YouTube, Instagram, Facebook, Reels, Shorts, channel Subscribe). On-screen cards, captions and metadata may name them.
+- SHORT CTA: brand CTAs only. Marathi Shorts: "TechTalk Marathi" (optional "TechTalk Desi"). Do not force a CTA.
+- LONG-FORM CTA: TechTalk Creation. A YouTube subscribe request is allowed.
+- YouTube series titles start with "Episode NN |".
+- The separate Instagram-only "AAJ KA COMMAND" 30-second reel is NOT required for new episodes. One master Short only.
+- Privacy: never write a token, key, password, login code or personal data into any repo file.
+
+
 LINUX FROM ZERO TO PRO A COMPLETE MARATHI LINUX LEARNING JOURNEY SERIES
 ROADMAP AND CONTINUITY FILE
 
@@ -198,7 +219,7 @@ viewers understand Linux fundamentals.
 PUBLISHING STRATEGY: - Publish Episode 00 first as the complete series
 introduction. - Publish each core episode as its own separate long-form
 YouTube video. - Create one 60–80-second Short for each core episode. -
-Publish the same Short to YouTube Shorts and Instagram Reels. Do not
+Publish the same Short to Instagram Reels, Facebook Reels and YouTube Shorts. Do not
 create a separate Instagram edit or narration. - Organize the individual
 lessons into five YouTube playlists, one for each stage. - After
 completing a stage, optionally create one compilation video containing
@@ -290,8 +311,7 @@ B. ONE SHORT VIDEO PACKAGE - One Short of 60–80 seconds. - Complete
 Marathi Devanagari narration. - One strong selected hook. - One useful
 central lesson. - Topic-specific visual plan. - Short video-generation /
 editing prompt. - Natural CTA to watch the matching full YouTube
-episode. - The exact same finished Short is published on YouTube Shorts
-and Instagram Reels. - No separate Instagram script or separate
+episode. - The exact same finished Short is published on Instagram Reels, Facebook Reels and YouTube Shorts. - No separate Instagram script or separate
 Instagram edit.
 
 C. TWO ACTUAL THUMBNAILS - One landscape 16:9 YouTube thumbnail. - One
@@ -304,9 +324,8 @@ was actually created.
 D. PUBLISHING PACKAGE - Long-form YouTube title. - Long-form YouTube
 description. - Chapters/timestamps when available. - SEO keywords. -
 YouTube tags and hashtags. - Short title and description where useful. -
-Instagram caption for the same Short. - Relevant hashtags. - Natural CTA
-to the full YouTube video. - Use @techtalk.marathi on both YouTube and
-Instagram.
+Instagram caption for the same Short, plus a Facebook Reels caption (facebook-metadata.txt) and a YouTube Shorts block for new Shorts (v3.0). - Relevant hashtags. - Natural CTA
+to the full YouTube video. - Use the v3.0 identities: Instagram @techtalk.marathi, Facebook page TechTalk Marathi, YouTube channel TechTalk Creation @techtalkcreation (long-form).
 
 E. QUALITY AND PRODUCTION REPORT - Distinguish actual completed assets
 from prompts and plans. - Confirm actual video duration only if rendered
@@ -320,10 +339,9 @@ or SFX was created or used unless verified.
 BRANDING AND FREE-LEARNING RULES
 ============================================================
 
-Account handle: @techtalk.marathi
+Account handles (v3.0): Instagram and the Facebook page are @techtalk.marathi (TechTalk Marathi); YouTube is TechTalk Creation @techtalkcreation (one channel for both languages).
 
--   Use @techtalk.marathi as the account identity on BOTH YouTube and
-    Instagram.
+-   Use @techtalk.marathi for Instagram and the Facebook page TechTalk Marathi; use @techtalkcreation for YouTube.
 -   Never use the old handle @techtalk.desi.
 -   Do not invent another channel name, account handle, website or URL.
 -   Keep branding consistent across videos, Shorts, thumbnails, captions

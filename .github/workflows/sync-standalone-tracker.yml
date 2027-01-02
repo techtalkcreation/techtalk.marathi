@@ -74,7 +74,7 @@ jobs:
           # Layout it understands:
           #   standalone-videos/<topic-slug>/{scripts,audio,thumbnails,video,metadata,prompts}
           #   Audio:      a file whose name says "long" counts for Audio Long, "short" for Audio Short.
-          #   Thumbnails: a file in thumbnails/ whose name says "youtube" or "instagram".
+          #   Thumbnails: a file in thumbnails/ whose name says "youtube", "instagram" or "facebook" (the Facebook one is optional and only shows when such a file exists).
           #   Video:      video/<Topic-Name>_Long_Form_Video.<ext> counts for Video Long,
           #               video/<Topic-Name>_Short_Video.<ext> for Video Short (only the end of the file name is read,
           #               so a topic name that contains "long" or "short" is not a problem).
@@ -166,11 +166,10 @@ jobs:
               if not under(rel, "thumbnails"):
                   return None
               name = basename_low(rel)
-              has_yt = "youtube" in name
-              has_ig = "instagram" in name
-              if has_yt == has_ig:
+              hits = [kind for kind in ("youtube", "instagram", "facebook") if kind in name]
+              if len(hits) != 1:
                   return None
-              return "youtube" if has_yt else "instagram"
+              return hits[0]
 
 
           # Each item: (label as written in the issue, predicate on a path inside the topic folder, optional)
@@ -180,6 +179,7 @@ jobs:
               ("Audio Short", lambda r: audio_kind(r) == "short", False),
               ("Thumbnail YouTube", lambda r: thumb_kind(r) == "youtube", False),
               ("Thumbnail Instagram", lambda r: thumb_kind(r) == "instagram", False),
+              ("Thumbnail Facebook", lambda r: thumb_kind(r) == "facebook", True),
               ("Video Long", lambda r: video_kind(r) == "long" or drive_kind(r) == "long", False),
               ("Video Short", lambda r: video_kind(r) == "short" or drive_kind(r) == "short", False),
               ("Metadata", lambda r: under(r, "metadata") and not r.lower().endswith((".pdf", "_pdf_link.txt")), False),

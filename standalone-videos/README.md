@@ -1,5 +1,7 @@
 # Standalone videos
 
+Brand architecture v3.0 (2027-01-02): a Short is one master file for Instagram Reels, Facebook Reels and YouTube Shorts. Spoken text never names a platform. The YouTube channel is TechTalk Creation @techtalkcreation. v3.0 takes precedence over older text in this folder.
+
 This folder holds Marathi videos that are **not** part of the "Linux From Zero To Pro" series, for example "Git explained".
 
 ## Rules
@@ -8,7 +10,7 @@ This folder holds Marathi videos that are **not** part of the "Linux From Zero T
 - **Not part of the series.** The series folders (`linux-from-zero-to-pro/`) and the series Progress Tracker (issue #1) are not changed by this folder.
 - **No duration limit.** The length is decided by the topic and the script (for example 8 minutes or 40 minutes). The series targets (about 15 minutes for Long, 73 seconds for Short) do not apply.
 - **Long and Short are separate.** A topic can have a Long video, a Short video, or both. Each one has its own script and its own video prompt.
-- **Same production rules as the series:** male voice (Achird) for the narration audio, YouTube 1920x1080 and Instagram 1080x1920 thumbnails, no subtitles, no background music in Long videos, the mid-video "Notes" call to action, and the audio-effects-for-video block in every video prompt.
+- **Same production rules as the series:** male voice (Achird) for the narration audio, YouTube 1920x1080 and Instagram 1080x1920 thumbnails (and a Facebook 1080x1920 cover for new Shorts, v3.0), no subtitles, no background music in Long videos, the mid-video "Notes" call to action, and the audio-effects-for-video block in every video prompt.
 - **DM resource is always a good-looking PDF, kept on Google Drive.** ChatGPT pushes the notes as `<Topic-Name>_Notes.txt`. Claude makes the PDF with the same base name, uploads it to Google Drive only (public link, checked), then pushes a small link file `<Topic-Name>_Notes_PDF_LINK.txt` to this metadata/ folder, and deletes the txt only after both checks pass (master section 15.1 and 21.8). The PDF is never pushed to GitHub. Hyv does not make DM PDFs. The PDF must not contain any GitHub name, repository name, GitHub link or path, or commit id. Brand handles are fine.
 - **Animation and design quality applies to ALL videos (series, standalone, desi), not only standalone** (master section 7A and 21.12). No simple animations or plain designs; every Long and Short prompt carries the block.
 - **Teaching style:** the videos explain like a good teacher, with annotation-chip animations, step-by-step demos and recaps (master section 21.11). Short keywords only on screen; no subtitles.
@@ -22,10 +24,10 @@ standalone-videos/<topic-slug>/
   scripts/      Long_Form_Script.txt, Short_Script.txt
   prompts/      Long_Form_Video_Prompt.txt, Short_Video_Prompt.txt, Thumbnail_Prompt.txt
   audio/        Long_Form_Audio.mp3, Short_Audio.mp3
-  thumbnails/   thumbnail-youtube-<topic-slug>.png, thumbnail-instagram-<topic-slug>.png
+  thumbnails/   thumbnail-youtube-<topic-slug>.png, thumbnail-instagram-<topic-slug>.png, thumbnail-facebook-<topic-slug>.png (new Shorts, v3.0)
   video/        <Topic-Name>_Long_Form_Video.mp4, <Topic-Name>_Short_Video.mp4
                 (or the pointer file VIDEO_ON_DRIVE_long.txt / VIDEO_ON_DRIVE_short.txt when the video is kept on Google Drive)
-  metadata/     youtube-metadata.txt, instagram-metadata.txt, sources.txt, <Topic-Name>_Notes.txt (then <Topic-Name>_Notes_PDF_LINK.txt pushed by Claude; the PDF itself is on Google Drive only)
+  metadata/     youtube-metadata.txt (with a YouTube Shorts block for new Shorts), instagram-metadata.txt, facebook-metadata.txt (new Shorts), sources.txt, <Topic-Name>_Notes.txt (then <Topic-Name>_Notes_PDF_LINK.txt pushed by Claude; the PDF itself is on Google Drive only)
 ```
 
 `<Topic-Name>` is the topic slug with each word capitalised and hyphens kept, for example `Git-Explained`. Example for the topic `git-explained`:

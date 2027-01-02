@@ -26,7 +26,7 @@ Each stage folder holds its episodes. Each episode has its own folder named `<NN
 - prompts/
 - audio/
 - thumbnails/
-- metadata/ with youtube-metadata.txt, instagram-metadata.txt, sources.txt and Instagram_Extras.txt
+- metadata/ with youtube-metadata.txt, instagram-metadata.txt, sources.txt and Instagram_Extras.txt (existing episodes only), plus facebook-metadata.txt for new Shorts (v3.0)
 
 No subtitles or captions are used in the videos.
 
